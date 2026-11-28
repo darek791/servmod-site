@@ -75,7 +75,10 @@ document.addEventListener('click',function(e){var t=e.target, id; if(t.closest) 
   else if(t.id==='ad-lm'){licLoad(true)}
   else if(t.id==='a-del'){ if(confirm('Delete your account and licences permanently? This cannot be undone.')) api('DELETE','/api/me').then(function(){show('a-login');say('Your account was deleted.')}) } });
 $('ad-q').addEventListener('input',function(){clearTimeout(lic.tmr);lic.tmr=setTimeout(function(){lic.q=$('ad-q').value.trim();licLoad(false)},300)});
-$('a-grant').addEventListener('submit',function(e){e.preventDefault();api('POST','/api/admin/grant',{email:$('g-email').value.trim(),seats:+$('g-seats').value||1}).then(function(){say('Free licence given.');$('g-email').value='';licLoad(false);tabs('lic')}).catch(function(x){say(x.message,'err')})});
+function grantSync(){var p=$('g-plan').value; $('g-years').disabled=(p==='all'||p==='pro')}
+$('g-plan').addEventListener('change',grantSync); grantSync();
+$('a-grant').addEventListener('submit',function(e){e.preventDefault();var em=$('g-email').value.trim(); if(!em) return say('Enter the customer e-mail.','err');
+  api('POST','/api/admin/grant',{email:em,seats:+$('g-seats').value||1,plan:$('g-plan').value,years:+$('g-years').value||1,notify:$('g-notify').checked}).then(function(r){say('Licence given to '+em+' ('+featl(r.features)+')'+(r.mailed?'; e-mail sent.':'; no e-mail sent.'));$('g-email').value='';licLoad(false);tabs('lic')}).catch(function(x){say(x.message,'err')})});
 // magic link: #t=TOKEN (fragment never reaches servers or logs)
 var m=/[#&]t=([\w-]+)/.exec(location.hash);
 if(m){ history.replaceState(null,'',location.pathname); say('Signing you in…');

@@ -494,3 +494,13 @@ def test_app033_renewal_reissues_codes_for_all_phones(c, monkeypatch):
     codes = re.findall(r"(WL1\.\S+)", txt)
     assert len(codes) == 2 and all(licence.code_features(x).startswith("PRO,SUB:") for x in codes)
     assert "PHONEA-0001" in txt and "PHONEB-0002" in txt
+
+def test_admin_give_licence_plans_and_notify(c):
+    from servmod_api import mail, licence
+    tok, _ = login(c, "boss@x.com"); assert c.post("/api/auth/verify", json={"token": tok}, headers=H).status_code == 200
+    r = c.post("/api/admin/grant", json={"email": "Gift@x.com", "plan": "pro_sub", "years": 2, "seats": 2, "notify": True}, headers=H).json()
+    assert r["features"].startswith("PRO,SUB:") and r["mailed"] is True
+    assert mail.OUTBOX[-1][0] == "gift@x.com" and "Device ID" in mail.OUTBOX[-1][2]
+    assert c.post("/api/admin/grant", json={"email": "g2@x.com", "plan": "pro"}, headers=H).json() == {"ok": True, "features": "PRO", "mailed": False}
+    assert c.post("/api/admin/grant", json={"email": "g3@x.com", "plan": "all"}, headers=H).json()["features"] == "ALL"
+    assert c.post("/api/admin/grant", json={"email": "g4@x.com", "plan": "bogus"}, headers=H).status_code == 400

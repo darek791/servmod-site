@@ -1,4 +1,4 @@
-import os, json, logging, secrets, threading, time, re
+import os, datetime, json, logging, secrets, threading, time, re
 from urllib.parse import urlparse
 from fastapi import FastAPI, Request, Response, HTTPException
 from fastapi.responses import JSONResponse, RedirectResponse
@@ -325,6 +325,16 @@ async def purge(req: Request):
     core.audit(a["email"], "purge-account", str(uid))
     return {"ok": True}
 
+def _grant_features(d):
+    """Plan chosen in the admin form -> features string (never trust a free-form string from the browser form)."""
+    plan = str(d.get("plan") or "")
+    if not plan: return str(d.get("features") or DEFAULT_FEATURES())[:200]
+    years = max(1, min(int(d.get("years", 1) or 1), 5))
+    end = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(days=365 * years)).strftime("%Y%m%d")
+    f = {"pro": "PRO", "sub": "SUB:" + end, "pro_sub": "PRO,SUB:" + end, "all": "ALL"}.get(plan)
+    if not f: raise HTTPException(400, "unknown plan")
+    return f
+
 @app.post("/api/admin/grant")
 async def grant(req: Request):
     a = admin(req); d = await body(req)
@@ -332,10 +342,19 @@ async def grant(req: Request):
     if not email: raise HTTPException(400, "invalid email")
     u = core._user_for(email)
     seats = max(1, min(int(d.get("seats", 1) or 1), 20))
+    feats = _grant_features(d)
     core.q("INSERT INTO entitlements(user_id,product,features,seats,source,created) VALUES(?,?,?,?,?,?)",
-           (u["id"], "servmod", str(d.get("features") or DEFAULT_FEATURES())[:200], seats, "admin:" + a["email"], core.now()))
-    core.audit(a["email"], "grant", email)
-    return {"ok": True}
+           (u["id"], "servmod", feats, seats, "admin:" + a["email"], core.now()))
+    core.audit(a["email"], "grant", f"{email}:{feats}:{seats}")
+    mailed = False
+    if d.get("notify"):
+        mailed = mail.send(email, "Your ServMod licence", "You have been given a ServMod licence.\n\nTo activate it:\n"
+            "1. Open the app, Settings > Subscription, and copy the Device ID.\n"
+            f"2. Sign in at {core.SITE_URL}/account/ with this e-mail address ({email}).\n"
+            "3. Paste the Device ID and the activation code appears on the page.\n"
+            "4. Paste the code in the app (Settings > Subscription) and tap Activate.\n\n"
+            f"It works on up to {seats} phone{'s' if seats > 1 else ''}.\n\nQuestions: reply to this e-mail.\n\nServMod")
+    return {"ok": True, "features": feats, "mailed": mailed}
 
 @app.post("/api/admin/revoke")
 async def revoke(req: Request):

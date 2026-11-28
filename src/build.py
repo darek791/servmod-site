@@ -586,7 +586,14 @@ def account():
   <div id="ad-p-sup" hidden><div id="ad-t"></div></div>
   <div id="ad-p-vis" hidden><div id="ad-v"></div></div>
   <div id="ad-p-grant" hidden>
-  <form class="f" id="a-grant" style="max-width:560px" novalidate><div class="row"><div><label for="g-email">Give a free licence to (e-mail)</label><input id="g-email" type="email"></div><div><label for="g-seats">Phones</label><input id="g-seats" type="number" min="1" max="20" value="1"></div></div><div><button class="btn" type="submit">Give licence</button></div></form>
+  <form class="f" id="a-grant" style="max-width:560px" novalidate>
+  <p class="hint">Gives a free licence to this e-mail straight away, no payment. Nothing is sent to the customer unless the box below is ticked.</p>
+  <div><label for="g-email">Customer e-mail</label><input id="g-email" type="email"></div>
+  <div class="row"><div><label for="g-plan">What they get</label><select id="g-plan"><option value="all">Everything (Pro + Subscription, no end date)</option><option value="pro">Pro only (no end date)</option><option value="pro_sub">Pro + Subscription for a period</option><option value="sub">Subscription only, for a period</option></select></div>
+  <div><label for="g-years">Subscription period</label><select id="g-years"><option value="1">1 year</option><option value="2">2 years</option><option value="3">3 years</option></select></div></div>
+  <div class="row"><div><label for="g-seats">Phones</label><input id="g-seats" type="number" min="1" max="20" value="1"></div></div>
+  <div><label><input id="g-notify" type="checkbox" checked> E-mail the customer how to activate it</label></div>
+  <div><button class="btn" type="submit">Give licence</button></div></form>
   </div>
 </section></div>"""
     return page("", "Your account", "Sign in to ServMod to manage your licence and activation codes.", body, "/account/", extra_head='<script src="/account.js" defer></script>', noindex=True)
