@@ -277,7 +277,6 @@ def main():
     ap.add_argument("--dry", action="store_true", help="only count the segments")
     ap.add_argument("--serve", action="store_true", help="after translating (or alone) open a local preview server on http://127.0.0.1:8088/<lang>/")
     a = ap.parse_args()
-    if a.serve and not os.path.isdir(a.cache) and not os.path.isdir(a.out): sys.exit("Nothing to preview yet: run the translation first.")
     langs = [l.strip() for l in a.lang.split(",") if l.strip()]
     for l in langs:
         if l not in LANGS: sys.exit("unknown language " + l)
