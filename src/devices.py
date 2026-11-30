@@ -37,7 +37,7 @@ DEVICES = [
   files=["danfoss_fc51_1_adapter_rs485", "danfoss_fc51_2_box_rs485"],
   ways=["USB-RS485 adapter on terminals 68 (P/+) and 69 (N/-). FC protocol, 9600 baud, 8E1, slave 1. Swap the two wires if there is no answer.", "ServMod Box RS-485 channel to 68 and 69 (not yet tried on a drive)."],
   facts=["RS-485 only: this drive has no USB port.", "Reads 331 parameters, with tables."],
-  note="In the next release of the app. Partly tested on a real drive (2026-11-20): read, backup, compare and write work over a USB-RS485 adapter. Start/stop, Setup (8 layouts) and use through the ServMod Box are not yet tried, so those are in field testing."),
+  note="Partly tested on a real drive (2026-11-20): read, backup, compare and write work over a USB-RS485 adapter. Start/stop, Setup (8 layouts) and use through the ServMod Box are not yet tried, so those are in field testing."),
  dict(slug="lenze-8400", name="Lenze 8400 StateLine C", brand="Lenze", kind=DRIVE, st="T", wiring="lenze8400",
   files=["lenze8400_1_box_can"],
   ways=["ServMod Box CAN channel to the X1 terminals CH, CL and CG (CAN-High, CAN-Low, ground). Twisted pair, terminated at both ends."],
