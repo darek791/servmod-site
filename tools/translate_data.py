@@ -246,3 +246,7 @@ OVERRIDES.update({
     'Sign in': {'pl': 'Zaloguj się', 'de': 'Anmelden', 'es': 'Iniciar sesión', 'pt': 'Entrar', 'fr': 'Se connecter', 'it': 'Accedi'},
     'My account': {'pl': 'Moje konto', 'de': 'Mein Konto', 'es': 'Mi cuenta', 'pt': 'Minha conta', 'fr': 'Mon compte', 'it': 'Il mio account'},
 })
+
+# parameter names stay as in the manufacturer's manual and in the app (the app keeps them in English too)
+for _n in ("Acceleration time 1", "Deceleration time 1", "Carrier frequency"):
+    OVERRIDES[_n] = {l: _n for l in ("pl", "de", "es", "pt", "fr", "it")}
