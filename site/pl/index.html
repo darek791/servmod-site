@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ServMod – kopia zapasowa falownika i inwertera częstotliwości, parametry i kody błędów na Androida</title>
-<meta name="description" content="Kopia zapasowa, porównywanie i zapis parametrów falowników, inwerterów częstotliwości i napędów AC z telefonu Android (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, plus kody błędów, schematy podłączenia i ponad 25 narzędzi serwisowych. Działa offline.">
+<title>ServMod – kopia zapasowa falownika (przemiennika częstotliwości), parametry i kody awarii na Androida</title>
+<meta name="description" content="Kopia zapasowa, porównywanie i zapis parametrów falowników, falowników częstotliwości i napędów AC z telefonu Android (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, plus kody awarii, schematy podłączenia i ponad 25 narzędzi serwisowych. Działa offline.">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://servmod.com/pl/">
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
-<meta property="og:title" content="ServMod – kopia zapasowa falownika i inwertera częstotliwości, parametry i kody błędów na Androida"><meta property="og:description" content="Kopia zapasowa, porównywanie i zapis parametrów falowników, inwerterów częstotliwości i napędów AC z telefonu Android (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, plus kody błędów, schematy podłączenia i ponad 25 narzędzi serwisowych. Działa offline.">
+<meta property="og:title" content="ServMod – kopia zapasowa falownika (przemiennika częstotliwości), parametry i kody awarii na Androida"><meta property="og:description" content="Kopia zapasowa, porównywanie i zapis parametrów falowników, falowników częstotliwości i napędów AC z telefonu Android (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, plus kody awarii, schematy podłączenia i ponad 25 narzędzi serwisowych. Działa offline.">
 <meta property="og:url" content="https://servmod.com/"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -22,68 +22,29 @@
 <body><p class="fine" style="text-align:center;padding:8px 12px;margin:0">Ta strona została przetłumaczona automatycznie. Obowiązująca jest wersja angielska. <a href="/">Wersja angielska</a></p> <a class="skip" href="#main">Przejdź do treści</a> <header class="top"><div class="wrap">
   <a class="brand" href="/pl/" aria-label="ServMod home"><img src="/assets/logo-wide.png" srcset="/assets/logo-wide.png 1x,/assets/logo-wide@2x.png 2x" width="172" height="30" alt="ServMod"></a>
   <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
-  <nav class="nav" id="nav" aria-label="Główna"><a href="/pl/features.html">Moduły</a><a href="/pl/equipment.html">Urządzenia</a><a href="/pl/guides.html">Instrukcje połączeń</a><a href="/fault-codes/">Kody awarii</a><a href="/pl/pricing.html">Cennik</a><a href="/pl/about.html">O nas</a><a href="/pl/support.html">Pomoc techniczna</a><a class="btn" data-dl href="/pl/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Pobierz</a></nav> <a class="acct" id="acct-link" href="/account/">Zaloguj się</a><details class="lang"><summary aria-label="Język"><img src="/assets/flags/pl.svg" width="22" height="15" alt=""></summary><div><a href="/" hreflang="en" lang="en"><img src="/assets/flags/gb.svg" width="22" height="15" alt="">English</a><strong><img src="/assets/flags/pl.svg" width="22" height="15" alt="">Polski</strong><a href="/de/" hreflang="de" lang="de"><img src="/assets/flags/de.svg" width="22" height="15" alt="">Deutsch</a><a href="/es/" hreflang="es" lang="es"><img src="/assets/flags/es.svg" width="22" height="15" alt="">Español</a><a href="/pt/" hreflang="pt" lang="pt"><img src="/assets/flags/br.svg" width="22" height="15" alt="">Português (Brasil)</a><a href="/fr/" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" width="22" height="15" alt="">Français</a><a href="/it/" hreflang="it" lang="it"><img src="/assets/flags/it.svg" width="22" height="15" alt="">Italiano</a></div></details> </div></header>
+  <nav class="nav" id="nav" aria-label="Główna"><a href="/pl/equipment.html">Falowniki</a><a href="/pl/features.html">Narzędzia</a><a href="/pl/connect.html">Połączenie</a><a href="/fault-codes/">Kody awarii</a><a href="/pl/pricing.html">Cennik</a><a class="btn" data-dl href="/pl/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Pobierz</a></nav> <a class="acct" id="acct-link" href="/account/">Zaloguj się</a><details class="lang"><summary aria-label="Język"><img src="/assets/flags/pl.svg" width="22" height="15" alt=""></summary><div><a href="/" hreflang="en" lang="en"><img src="/assets/flags/gb.svg" width="22" height="15" alt="">English</a><strong><img src="/assets/flags/pl.svg" width="22" height="15" alt="">Polski</strong><a href="/de/" hreflang="de" lang="de"><img src="/assets/flags/de.svg" width="22" height="15" alt="">Deutsch</a><a href="/es/" hreflang="es" lang="es"><img src="/assets/flags/es.svg" width="22" height="15" alt="">Español</a><a href="/pt/" hreflang="pt" lang="pt"><img src="/assets/flags/br.svg" width="22" height="15" alt="">Português (Brasil)</a><a href="/fr/" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" width="22" height="15" alt="">Français</a><a href="/it/" hreflang="it" lang="it"><img src="/assets/flags/it.svg" width="22" height="15" alt="">Italiano</a></div></details> </div></header>
 <main id="main">
 <section class="hero"><div class="wrap">
   <div>
-    <h1>Naprawiaj szybciej. Aplikacja pamięta za Ciebie.</h1>
-    <p class="lead">Zapisz ustawienia każdego falownika w telefonie, a następnie wymień uszkodzony w kilka minut: odczytaj, przechowaj, zapisz do nowego falownika. Schematy podłączenia i kody błędów są również w aplikacji, więc jest mniej rzeczy do wyszukiwania. Bez laptopa, bez sygnału komórkowego, bez oprogramowania do instalacji na komputerze PC.</p>
+    <h1>Back up and restore VFD parameters from your Android phone</h1>
+    <p class="lead">Read every parameter of a frequency inverter, keep the backup on your phone, compare it with the drive and write it to the replacement in minutes. USB or RS-485, no laptop, no mobile signal, no PC software. Wiring and fault codes are in the app too.</p>
     <div class="actions"><a class="btn" data-dl href="/pl/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Pobierz za darmo na Androida</a><a class="btn ghost" href="#job">Zobacz, jak wygląda praca</a></div>
     <ul class="facts"><li>Działa offline, bez potrzeby zakładania konta</li><li><a href="/pl/download.html#install">Jak zainstalować</a></li><li>Android 7.0 lub nowszy</li><li>Hitachi, Allen-Bradley, Danfoss, Lenze i inne</li></ul>
   </div>
   <figure class="heroimg"><p class="herobadge"><b>Jedna aplikacja.</b> 28 narzędzi.</p><img src="/assets/app/hero-app.jpg" width="1600" height="1000" fetchpriority="high" alt="Trzy telefony Android pokazujące ServMod: lista obsługiwanych falowników, ekran główny narzędzi i ekran kopii zapasowej parametrów, przed szafą sterowniczą elektryczną"></figure>
-</div></section><div class="strip"><div class="wrap"><div><b>Hitachi</b><span>WJ200, WL200</span></div><div><b>Allen-Bradley</b><span>PowerFlex 520, 525</span></div><div><b>Danfoss</b><span>VLT FC 280, VLT 2800</span></div><div><b>Lenze</b><span>8400 przez CAN</span></div><div><b>I więcej</b><span>Omron, Siemens, Schneider, ABB, Delta</span></div><div><b>Drukarki etykiet</b><span>Honeywell PM45</span></div></div></div><section id="how"><div class="wrap">
-<h2>Jak się podłącza</h2>
-<p class="sub">Twój telefon to narzędzie. Mały adapter lub ServMod Box łączy go z urządzeniem.</p>
-<div class="flow">
- <div class="fcol"><div class="fnode main"><b>Twój telefon z Androidem</b><span>Aplikacja ServMod</span><small>Działa offline. Kopie zapasowe, parametry, sterowanie ręczne, kody błędów, schematy podłączenia i narzędzia terenowe.</small></div></div>
- <div class="farrow" aria-hidden="true"></div>
- <div class="fcol links">
-  <div class="fnode"><b>Adapter USB-RS485</b><small>Kabel OTG do telefonu, RS-485 do urządzenia</small></div>
-  <div class="fnode"><b>ServMod Box</b><small>RS-485, RS-232, CAN, host USB, Ethernet. Dostępne przez Wi-Fi lub Bluetooth</small></div>
-  <div class="fnode"><b>Kabel USB</b><small>Bezpośrednio do falowników z portem USB, płytkom ESP32 i pendrive’om</small></div>
-  <div class="fnode"><b>Wi-Fi, Ethernet, Bluetooth</b><small>Sprzęt sieciowy, drukarki, PLC i adaptery OBD2 do samochodów</small></div>
- </div>
- <div class="farrow" aria-hidden="true"></div>
- <div class="fcol targets">
-  <div class="fnode"><b>Falowniki</b><small>Hitachi, Allen-Bradley, Danfoss, Lenze i inne</small></div>
-  <div class="fnode"><b>Regulatory temperatury</b><small>Omron E5CN</small></div>
-  <div class="fnode"><b>PLC i panele</b><small>Omron, Allen-Bradley, Siemens OP17</small></div>
-  <div class="fnode"><b>Drukarki i sieci</b><small>Honeywell PM45, Zodiac, dowolne połączenie Wi-Fi lub Ethernet</small></div>
-  <div class="fnode"><b>Samochody i płytki</b><small>Diagnostyka OBD2, wgrywanie firmware do ESP32</small></div>
- </div>
-</div>
-<p class="hint" style="margin-top:14px">Własne czujniki i kamera telefonu działają również bez połączenia: poziom, magnetometr, tachometr, zwolniony ruch, lupa, stroboskop, detektor wycieków i wiele innych. Zobacz <a href="/pl/wiring.html">schematy podłączenia</a> dla każdego falownika oraz <a href="/pl/guides.html">instrukcje dotyczące podłączania kabli</a>.</p>
 </div></section>
-<section id="app"><div class="wrap">
-  <h2>W aplikacji</h2>
-  <p class="intro">Rzeczywiste ekrany ServMod na telefonie: najpierw działa falownik, potem narzędzia wokół niego.</p>
-  <h3 class="gal">Praca z falownikami</h3>
-  <div class="shots appshots">
-    <figure class="appshot"><img src="/assets/app/card-inv.jpg" width="900" height="1125" loading="lazy" alt="Lista falowników obsługiwanych przez ServMod: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi, Delta, INVT, ABB, Inovance"><figcaption>Wybierz falownik</figcaption></figure>
-    <figure class="appshot"><img src="/assets/app/card-backup.jpg" width="900" height="1125" loading="lazy" alt="Ekran tworzenia kopii zapasowej ServMod z opcjami Utwórz kopię zapasową, Importuj CSV i listą zapisanych kopii zapasowych"><figcaption>Zapisz ustawienia, wymień falownik</figcaption></figure>
-    <figure class="appshot"><img src="/assets/app/card-lenze.jpg" width="900" height="1125" loading="lazy" alt="Okno dialogowe ServMod Compare i zapisujące trzy różnice między kopią zapasową a falownikiem, każda z polem wyboru."><figcaption>Porównaj, a następnie zapisz tylko to, co zaznaczysz</figcaption></figure>
-    <figure class="appshot"><img src="/assets/app/card-converter.jpg" width="900" height="1125" loading="lazy" alt="Konwerter ServMod Drive: wybierz kopię zapasową starego falownika, a następnie markę nowego falownika, z listą falowników oznaczoną wszystkimi znalezionymi parametrami."><figcaption>Konwerter: stara kopia na nowy falownik (wersja robocza)</figcaption></figure>
-    <figure class="appshot"><img src="/assets/app/card-setup.jpg" width="900" height="1125" loading="lazy" alt="Ekran konfiguracji ServMod z wybranym silnikiem, falownikiem i układem, schemat podłączenia Start/Stop plus Up/Down oraz przyciski Zapisz plik i Zapisz do falownika"><figcaption>Konfiguracja: wybierz układ, pobierz schemat podłączenia (wersja robocza)</figcaption></figure>
-    <figure class="appshot"><img src="/assets/app/card-nameplate.jpg" width="900" height="1125" loading="lazy" alt="Ekran tabliczki znamionowej ServMod z wartościami silnika, takimi jak moc, częstotliwość, napięcie, prąd, prędkość i bieguny wypełnione na podstawie zdjęcia"><figcaption>Tabliczka znamionowa: opcjonalny odczyt ze zdjęcia przez AI, zawsze sprawdzaj wartości</figcaption></figure>
-  </div>
-  <h3 class="gal">Skrzynka narzędziowa</h3>
-  <div class="shots appshots">
-    <figure class="appshot"><img src="/assets/app/card-home.jpg" width="900" height="1125" loading="lazy" alt="Ekran główny ServMod z siatką narzędzi: Falowniki, Regulatory temperatury, Drukarki, Stan, Sieć, Obliczenia, Dostęp, Notatki, Części, PLC, HMI, Instrukcje i inne"><figcaption>Jedna aplikacja do całego zestawu narzędzi</figcaption></figure>
-    <figure class="appshot"><img src="/assets/app/card-tools.jpg" width="900" height="1125" loading="lazy" alt="Siatka narzędzi ServMod: Poziom, Magnes, Tachometr, Zwolniony ruch, Lupa, Stroboskop, Wyciek, Linijka, Obraz, Wysokość, Kolor, Słoneczny, Wibracje, Rura/Kabel i IR"><figcaption>Narzędzia z czujnikami telefonu, bez podłączania</figcaption></figure>
-    <figure class="appshot"><img src="/assets/app/card-solar.jpg" width="900" height="1125" loading="lazy" alt="Narzędzie ServMod Solar pokazujące wykres ścieżki słońca oraz kąt nachylenia i kierunek do ustawienia panelu słonecznego."><figcaption>Ustawianie paneli słonecznych</figcaption></figure>
-    <figure class="appshot"><img src="/assets/app/card-plc.jpg" width="900" height="1125" loading="lazy" alt="Emulator linii pakującej ServMod demo z symulowanymi wejściami i wyjściami oraz informacją, że nie podłączono PLC"><figcaption>Emulator PLC: symulowane dane, nie testowane na sprzęcie (Wersja robocza).</figcaption></figure>
-    <figure class="appshot"><img src="/assets/app/card-nfc.jpg" width="900" height="1125" loading="lazy" alt="Ekran ServMod NFC i kodów kreskowych z podglądem naklejki QR i przyciskiem do drukowania dwunastu etykiet."><figcaption>Etykiety: naklejki QR do kopii zapasowych i narzędzi (wersja robocza)</figcaption></figure>
-    <figure class="appshot"><img src="/assets/app/card-wiring.jpg" width="900" height="1125" loading="lazy" alt="Arkusz oszust ServMod pokazujący kolory przewodów i funkcje pinów Ethernet T568B"><figcaption>Ściągawka z podłączeń</figcaption></figure>
-    <figure class="appshot"><img src="/assets/app/card-resistor.jpg" width="900" height="1125" loading="lazy" alt="Kalkulator kolorów oporników ServMod pokazujący 4,7 kilooma z tolerancją 5 procent"><figcaption>Kody kolorów rezystorów</figcaption></figure>
-  </div>
-</div></section><section id="job"><div class="wrap split">
+<section><div class="wrap">
+  <h2>Testowane na rzeczywistych falownikach</h2>
+  <p class="intro">These drives have been read, backed up and written on live equipment. Every other drive is listed on the <a href="/pl/equipment.html">Drives page</a> with an honest status.</p>
+  <ul class="facts" style="margin-top:22px"><li><a href="/pl/equipment/hitachi-wl200.html">Hitachi WL200</a></li><li><a href="/pl/equipment/hitachi-wj-c1.html">Hitachi WJ C1</a></li><li><a href="/pl/equipment/allen-bradley-powerflex-525.html">Allen-Bradley PowerFlex 525</a></li><li><a href="/pl/equipment/danfoss-fc-280.html">Danfoss VLT FC 280</a></li><li><a href="/pl/equipment/danfoss-vlt-2800.html">Danfoss VLT 2800</a></li><li><a href="/pl/equipment/lenze-8400.html">Lenze 8400 StateLine C</a></li></ul>
+</div></section>
+<section id="job"><div class="wrap split">
   <div>
     <h2>Praca, od kabla do sprawdzonego zapisu</h2>
     <p class="intro">Ekrany są takie same dla każdego obsługiwanego falownika, więc poznajesz procedurę raz.</p>
     <ol class="steps">
       <li><h3>Połącz</h3><p>Podłącz adapter USB-RS485 do telefonu i podłącz A i B do falownika. ServMod wykrywa adapter i poprosi o uprawnienia raz.</p></li>
-      <li><h3>Zrób kopię</h3><p>Przeczytaj każdy parametr i zapisz [kopia zapasowa] na telefonie. Możesz ją udostępnić jako plik lub zachować jako odniesienie dla maszyny.</p></li>
+      <li><h3>Zrób kopię</h3><p>Przeczytaj każdy parametr i zapisz kopia zapasowa na telefonie. Możesz ją udostępnić jako plik lub zachować jako odniesienie dla maszyny.</p></li>
       <li><h3>Porównaj</h3><p>Ustaw dowolną kopię zapasową względem falownika, lub falownik względem ustawień fabrycznych, i zobacz tylko różnice.</p></li>
       <li><h3>Zapis i sprawdzenie</h3><p>Zmień wartość, zapisz ją i odczytaj falownik ponownie przed opuszczeniem maszyny.</p></li>
     </ol>
@@ -97,66 +58,63 @@
     <tr><td><code>b083</code></td><td>Częstotliwość nośna</td><td class="r">5,0 kHz</td><td class="r chg">8,0 kHz</td></tr>
     </tbody></table>
   </div>
+</div></section><section id="app"><div class="wrap">
+  <h2>W aplikacji</h2>
+  <div class="shots appshots">
+    <figure class="appshot"><img src="/assets/app/card-inv.jpg" width="900" height="1125" loading="lazy" alt="Lista falowników obsługiwanych przez ServMod: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi, Delta, INVT, ABB, Inovance"><figcaption>Wybierz falownik</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-backup.jpg" width="900" height="1125" loading="lazy" alt="Ekran tworzenia kopii zapasowej ServMod z opcjami Utwórz kopię zapasową, Importuj CSV i listą zapisanych kopii zapasowych"><figcaption>Zapisz ustawienia, wymień falownik</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-lenze.jpg" width="900" height="1125" loading="lazy" alt="Okno dialogowe ServMod Compare i zapisujące trzy różnice między kopią zapasową a falownikiem, każda z polem wyboru."><figcaption>Porównaj, a następnie zapisz tylko to, co zaznaczysz</figcaption></figure>
+  </div>
+  <p class="intro" style="margin-top:18px"><a href="/pl/features.html#app">More screens and all the tools</a></p>
 </div></section>
-<section><div class="wrap">
-  <h2>Testowane na rzeczywistych falownikach</h2>
-  <p class="intro">Te falowniki zostały odczytane, wykonano ich kopie zapasowe i zapisano na działającym sprzęcie. Każdy inny falownik jest wymieniony na stronie Urządzenia z uczciwym statusem.</p>
-  <ul class="facts" style="margin-top:22px"><li><a href="/pl/equipment/hitachi-wl200.html">Hitachi WL200</a></li><li><a href="/pl/equipment/hitachi-wj-c1.html">Hitachi WJ C1</a></li><li><a href="/pl/equipment/allen-bradley-powerflex-525.html">Allen-Bradley PowerFlex 525</a></li><li><a href="/pl/equipment/danfoss-fc-280.html">Danfoss VLT FC 280</a></li><li><a href="/pl/equipment/danfoss-vlt-2800.html">Danfoss VLT 2800</a></li><li><a href="/pl/equipment/danfoss-fc-51.html">Falownik Danfoss VLT Micro Drive FC 51</a></li><li><a href="/pl/equipment/lenze-8400.html">Lenze 8400 StateLine C</a></li></ul>
-  <p class="intro" style="margin-top:22px"><a href="/pl/equipment.html">Wszystkie obsługiwane falowniki</a></p>
+<section><div class="wrap split">
+  <div>
+    <h2>What you need</h2>
+    <p class="intro">An Android 7.0 or newer phone with USB host (OTG). The rest depends on the drive.</p>
+  </div>
+  <div class="stack">
+    <ul>
+      <li>Drives with RS-485: a USB-RS485 adapter (FTDI, CP210x, CH34x or CH343 chip), or the ServMod Box.</li>
+      <li>Drives with a USB port, such as the Hitachi WL200 and Danfoss FC 280: a USB cable and an OTG adapter.</li>
+    </ul>
+    <div class="actions"><a class="btn ghost" href="/pl/connect.html">Cables and wiring diagrams</a></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <h2>Free to use, Pro to write</h2>
+    <p class="intro">Free needs no account and no code: connect, read, back up, compare, fault codes, wiring and the field tools. Pro, &pound;40 once, unlocks writing, restore, manual control and resets. An optional &pound;20 a year Subscription adds modules and drive brands released after you buy.</p>
+  </div>
+  <div class="stack">
+    <div class="actions"><a class="btn" data-dl href="/pl/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Pobierz za darmo na Androida</a><a class="btn ghost" href="/pl/pricing.html">Zobacz plany i ceny</a></div>
+    <p class="hint">Pay by card or PayPal. Each licence is tied to your email, so a lost phone does not cost you the licence.</p>
+  </div>
 </div></section>
 
 <section><div class="wrap">
-  <h2>I cały zestaw narzędzi obok falowników</h2>
-  <p class="intro">28 narzędzi w jednej aplikacji, więc jeden telefon pokrywa torbę serwisową. Każde narzędzie ma uczciwy status; pełna lista ze statusem znajduje się na stronie <a href="/pl/features.html">Moduły</a>.</p>
-  <div class="rules" style="margin-top:28px">
-    <div><h3>Więcej pracy z falownikami</h3><p>Konfiguracja falownika i przetwornika, programy EzSQ, płytki Bilwinco, panele Siemens OP17, ServMod Box dla RS-485, RS-232, CAN i Ethernet. <span class="st test">W testach w terenie</span> i <span class="st draft">Wersja robocza</span></p></div>
-    <div><h3>Drukarki i etykiety</h3><p>Drukarki Honeywell PM45 i ICE (Zodiac): listy, ustawienia, sprawdzenie kabli. <span class="st test">W testach w terenie</span></p></div>
-    <div><h3>Stan maszyny i sieć</h3><p>Kontrola wibracji i dźwięku z historią, analiza Wi-Fi i Ethernet z pingiem, skanowaniem portów i odczytem Modbus TCP, PLC tylko do odczytu. <span class="st test">W testach w terenie</span></p></div>
-    <div><h3>Narzędzia do czujników telefonów</h3><p>Poziomica, miernik magnetyczny, tachometr, zwolniony ruch dla szybkich maszyn, lupa, stroboskop, detektor wycieków, linijka, czytnik tabliczek znamionowych. <span class="st test">W testach w terenie</span></p></div>
-    <div><h3>Na co dzień</h3><p>Obliczenia dla mocy, rozmiaru kabla, kolorów rezystorów i układów pinów Ethernet; Dostęp do zaszyfrowanych haseł; Notatki ze zdjęciami; Wyszukiwanie części. <span class="st ready">Gotowe</span></p></div>
-    <div><h3>Płytki, pendrive'y i samochody</h3><p>Ładowarka ESP32 (<span class="st ready">Gotowe</span>), narzędzia z pendrive, NFC i etykiety kodów kreskowych, skaner OBD2, panel testowy silnika krokowego. <span class="st draft">Wersja robocza</span>, jeśli nie zostały jeszcze przetestowane na żywym sprzęcie.</p></div>
-  </div>
-  <p class="intro" style="margin-top:22px"><a href="/pl/features.html">Wszystkie 28 narzędzi ze statusem</a></p>
+  <h2>More than drives</h2>
+  <p class="intro">The same app holds 28 tools for the service bag: printers and labels, Wi-Fi and Ethernet checks, vibration and sound, phone-sensor tools, calculators, notes, encrypted passwords, an ESP32 loader and an OBD2 scanner. Each tool carries an honest status. <a href="/pl/features.html">All tools with statuses</a></p>
 </div></section>
 
 <section><div class="wrap">
   <h2>Ostrożność w projekcie</h2>
   <div class="rules">
-    <div><h3>Domyślnie offline</h3><p>Kopie zapasowe, listy drukarek, notatki i hasła pozostają w telefonie. Dwie opcjonalne funkcje łączą się z siecią, tylko gdy tego chcesz: zaszyfrowana kopia zapasowa do własnego folderu w chmurze oraz Nameplate, które wysyła zdjęcie tabliczki silnika do Google Gemini z Twoim kluczem. Aplikacja sprawdza dostępność nowej wersji.</p></div>
+    <div><h3>Domyślnie offline</h3><p>Backups, notes and passwords stay on the phone. Only two optional features go online, when you choose them: the encrypted Backup copy to your own cloud folder, and Nameplate, which sends a photo of a motor plate to Google Gemini with your own key.</p></div>
     <div><h3>Moduł PLC odczytuje tylko dane.</h3><p>Nie posiada funkcji zapisu, więc można obserwować działający regulator bez ryzyka zmiany ustawień.</p></div>
-    <div><h3>Hasła pozostają zaszyfrowane</h3><p>Szafka dostępu wykorzystuje AES-GCM przez Android keystore, ukrywa się przed zrzutami ekranu i czyści schowek po 30 sekundach.</p></div>
     <div><h3>Nazwy instrukcji, nie przezwiska</h3><p>Parametry zachowują kody i nazwy z instrukcji producenta, więc to, co widzisz na ekranie, odpowiada temu, co jest w papierowej wersji.</p></div>
-  </div>
-</div></section>
-
-<section><div class="wrap split">
-  <div>
-    <h2>Zacznij od wersji Free</h2>
-    <p class="intro">Plan Free nie wymaga konta ani kodu. Pro, zakupiony raz, umożliwia zapis do falownika. Jest to jedno [dotknij] w aplikacji.</p>
-  </div>
-  <div><p><a class="btn" data-dl href="/pl/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Pobierz za darmo na Androida</a></p><p class="hint" style="margin-top:10px">Android 7.0 lub nowszy.</p></div>
-</div></section>
-
-<section><div class="wrap split">
-  <div>
-    <h2>Zamawianie</h2>
-    <p class="intro">Darmowy w użyciu. Pro (jednorazowy) odblokowuje zapisywanie, a jest to jedno dotknięcie w aplikacji.</p>
-  </div>
-  <div class="stack">
-    <p style="margin:0;color:#d4d4d4">Kup Pro raz, z aplikacji lub ze strony cenowej. Właściciele Pro mogą dodać roczną Subskrypcję dla późniejszych aktualizacji. Płać kartą lub PayPal, a aplikacja aktywuje się automatycznie. Każda licencja powiązana jest z Twoim adresem e-mail, więc zgubienie lub wymiana telefonu nie kosztuje Cię licencji.</p>
-    <div class="actions"><a class="btn" href="/pl/pricing.html">Zobacz plany i ceny</a><a class="btn ghost" href="/pl/support.html">Zadaj pytanie</a></div>
   </div>
 </div></section>
 </main>
 <footer><div class="wrap">
   <div class="block">
     <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Zestaw narzędzi serwisowych dla Androida, przeznaczony dla inżynierów utrzymania ruchu.</p></div>
-    <div><h4>Produkt</h4><ul><li><a href="/pl/features.html">Moduły</a></li><li><a href="/pl/equipment.html">Obsługiwany sprzęt</a></li><li><a href="/pl/guides.html">Instrukcje połączeń</a></li><li><a href="/pl/wiring.html">Schematy podłączeń</a></li><li><a href="/modbox.html">Zbuduj własny Box (Pro)</a></li><li><a href="/pl/pricing.html">Cennik</a></li><li><a href="/pl/download.html">Pobierz</a></li><li><a href="/whats-new.html">Co nowego</a></li></ul></div>
-    <div><h4>Pomoc</h4><ul><li><a href="/pl/support.html">Pomoc techniczna</a></li><li><a href="/pl/support.html#faq">FAQ</a></li><li><a href="/pl/requests.html">Zapytania</a></li></ul></div>
+    <div><h4>Produkt</h4><ul><li><a href="/pl/equipment.html">Falowniki</a></li><li><a href="/pl/features.html">Tools and modules</a></li><li><a href="/pl/connect.html">Connect: cables and wiring</a></li><li><a href="/modbox.html">Zbuduj własny Box (Pro)</a></li><li><a href="/pl/pricing.html">Cennik</a></li><li><a href="/pl/download.html">Pobierz</a></li><li><a href="/whats-new.html">Co nowego</a></li></ul></div>
+    <div><h4>Pomoc</h4><ul><li><a href="/pl/support.html">Pomoc techniczna</a></li><li><a href="/pl/support.html#faq">FAQ</a></li><li><a href="/pl/requests.html">Zapytania</a></li><li><a href="/pl/about.html">O nas</a></li></ul></div>
     <div><h4>Prawne</h4><ul><li><a href="/terms.html">Warunki użytkowania</a></li><li><a href="/privacy.html">Polityka prywatności</a></li><li><a href="/app-privacy.html">Polityka prywatności aplikacji</a></li><li><a href="/delete-data.html">Usuń dane</a></li><li><a href="/refunds.html">Zwroty</a></li><li><a href="/licence.html">Licencja</a></li></ul></div>
   </div>
   <p class="fine">ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, w testach. Utworzone przez Dariusz Grabowski, Wielka Brytania.</p>
 </div><p class="fine langs" style="text-align:center">Język: <a href="/" hreflang="en" lang="en">English</a> · <strong>Polski</strong> · <a href="/de/" hreflang="de" lang="de">Deutsch</a> · <a href="/es/" hreflang="es" lang="es">Español</a> · <a href="/pt/" hreflang="pt" lang="pt">Português (Brasil)</a> · <a href="/fr/" hreflang="fr" lang="fr">Français</a> · <a href="/it/" hreflang="it" lang="it">Italiano</a></p></footer>
-<script src="/site.js?v=5e7c2641" defer></script>
+<script src="/site.js?v=03a27521" defer></script>
 </body>
 </html>

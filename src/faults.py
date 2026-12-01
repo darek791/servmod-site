@@ -71,7 +71,7 @@ def make(page, DOMAIN, ICON_SVG, HERE):
 <h1>{e(name)} fault codes: meaning and checks</h1>
 <p class="intro">{len(codes)} fault and warning codes of the {e(name)}, each with what it means and what to check first. Tap a code for the full checklist.</p>
 <div style="overflow-x:auto"><table class="plans"><thead><tr><th>Code</th><th>Name</th><th>Meaning</th></tr></thead><tbody>{rows}</tbody></table></div>
-<p>Source: {docline}. <a href="{e(doc["url"])}" rel="noopener" target="_blank">Manufacturer page</a>. See also the <a href="/parameters/{k}/">{e(name)} parameter list</a>, the <a href="/equipment/{dv["dev"]}.html">connection and backup page</a> and the <a href="/wiring.html#{dv["wiring"]}">wiring diagrams</a>.</p>
+<p>Source: {docline}. <a href="{e(doc["url"])}" rel="noopener" target="_blank">Manufacturer page</a>. See also the <a href="/parameters/{k}/">{e(name)} parameter list</a>, the <a href="/equipment/{dv["dev"]}.html">connection and backup page</a> and the <a href="/connect.html#{dv["wiring"]}">wiring diagrams</a>.</p>
 {cta}{disc}</div></div>"""
         out[f"fault-codes/{k}/index.html"] = page("manuals", f"{name} fault codes: meaning and checks",
             f"All {len(codes)} fault codes of the {name} with meaning and a short checklist for each, plus the page of the manufacturer's manual.", body, f"/fault-codes/{k}/",
@@ -93,7 +93,7 @@ def make(page, DOMAIN, ICON_SVG, HERE):
 <ol>{checks}</ol>
 <p>Source: {docline}{pg}{kindtxt}. <a href="{e(doc["url"])}" rel="noopener" target="_blank">Manufacturer page</a>.</p>
 <h2>Keep the settings safe before you change anything</h2>
-<p>Before you reset, replace or reprogram a {e(name)}, save all its parameters to your phone with ServMod, so a replacement can be set up in minutes. See how to <a href="/equipment/{dv["dev"]}.html">connect the {e(name)} to a phone</a> and the <a href="/wiring.html#{dv["wiring"]}">wiring diagrams</a>.</p>
+<p>Before you reset, replace or reprogram a {e(name)}, save all its parameters to your phone with ServMod, so a replacement can be set up in minutes. See how to <a href="/equipment/{dv["dev"]}.html">connect the {e(name)} to a phone</a> and the <a href="/connect.html#{dv["wiring"]}">wiring diagrams</a>.</p>
 {cta}
 <h2>Other {e(name)} fault codes</h2>
 <p class="chips">{chips}</p>

@@ -174,6 +174,7 @@ def clean(src, tr, lang=None):
     for ch in "{}":
         if ch not in src: tr = tr.replace(ch, "")
     tr = re.sub(r"(\d+(?:[.,]\d+)?) ?£", r"£\1", tr)
+    tr = re.sub(r"\[(?!s\d+\]|br\])([^\]\[/\d][^\]\[]*)\]", r"\1", tr)   # glossary words that the model echoed in brackets
     for a, b in D.FIXES.get(lang, []): tr = re.sub(a, b, tr)
     return re.sub(r"  +", " ", tr)
 

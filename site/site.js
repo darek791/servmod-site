@@ -52,7 +52,8 @@
       if (!list.length) return;
       rel.innerHTML = list.map(function (v) {
         var d = v.date ? new Date(v.date + 'T12:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
-        return '<article class="rel"><h2>' + esc(v.versionName) + ' <small>' + esc(d) + '</small></h2><ul>' + (v.notes || []).slice(0, 8).map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul></article>';
+        var notes = []; (v.notes || []).forEach(function (n) { String(n).split(/;\s+(?=[A-Z0-9])/).forEach(function (x) { x = x.trim(); if (x) notes.push(x); }); });
+        return '<article class="rel"><h2>' + esc(v.versionName) + ' <small>' + esc(d) + '</small></h2><ul>' + notes.slice(0, 8).map(function (n) { return '<li>' + esc(n) + '</li>'; }).join('') + '</ul></article>';
       }).join('');
     }).catch(function () {});
   }

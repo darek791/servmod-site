@@ -9,9 +9,8 @@ APP_VERSION = "0.99.296"
 TODAY = datetime.date.today().isoformat()
 ICON_SVG = '<svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
-NAV = [("features", "/features.html", "Modules"), ("equipment", "/equipment.html", "Equipment"),
-       ("guides", "/guides.html", "Connection guides"), ("manuals", "/fault-codes/", "Fault codes"), ("pricing", "/pricing.html", "Pricing"),
-       ("about", "/about.html", "About"), ("support", "/support.html", "Support")]
+NAV = [("equipment", "/equipment.html", "Drives"), ("features", "/features.html", "Tools"), ("connect", "/connect.html", "Connect"),
+       ("manuals", "/fault-codes/", "Fault codes"), ("pricing", "/pricing.html", "Pricing")]
 
 def page(key, title, desc, body, path, extra_head="", noindex=False):
     nav = "".join(f'<a href="{h}"{" aria-current=page" if k == key else ""}>{t}</a>' for k, h, t in NAV)
@@ -58,8 +57,8 @@ def page(key, title, desc, body, path, extra_head="", noindex=False):
 FOOTER = f"""<footer><div class="wrap">
   <div class="block">
     <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Service toolbox for Android, made for maintenance engineers.</p></div>
-    <div><h4>Product</h4><ul><li><a href="/features.html">Modules</a></li><li><a href="/equipment.html">Supported equipment</a></li><li><a href="/guides.html">Connection guides</a></li><li><a href="/wiring.html">Wiring diagrams</a></li><li><a href="/modbox.html">Build your own Box (Pro)</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/whats-new.html">What's new</a></li></ul></div>
-    <div><h4>Help</h4><ul><li><a href="/support.html">Support</a></li><li><a href="/support.html#faq">FAQ</a></li><li><a href="/requests.html">Requests</a></li></ul></div>
+    <div><h4>Product</h4><ul><li><a href="/equipment.html">Drives</a></li><li><a href="/features.html">Tools and modules</a></li><li><a href="/connect.html">Connect: cables and wiring</a></li><li><a href="/modbox.html">Build your own Box (Pro)</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/whats-new.html">What's new</a></li></ul></div>
+    <div><h4>Help</h4><ul><li><a href="/support.html">Support</a></li><li><a href="/support.html#faq">FAQ</a></li><li><a href="/requests.html">Requests</a></li><li><a href="/about.html">About</a></li></ul></div>
     <div><h4>Legal</h4><ul><li><a href="/terms.html">Terms of use</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/app-privacy.html">App privacy</a></li><li><a href="/delete-data.html">Delete data</a></li><li><a href="/refunds.html">Refunds</a></li><li><a href="/licence.html">Licence</a></li></ul></div>
   </div>
   <p class="fine">ServMod is an independent tool. It is not made, approved or supported by Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell or any other manufacturer. Product and company names belong to their owners. Use it at your own risk and bench-test before working on production equipment; it is not a safety function and not an emergency stop. App release {APP_VERSION}, in testing. Created by Dariusz Grabowski, United Kingdom.</p>
@@ -95,8 +94,8 @@ HERO_SVG = """<svg viewBox="0 40 600 390" role="img" aria-label="Diagram: an And
 def hero():
     return f"""<section class="hero"><div class="wrap">
   <div>
-    <h1>Fix it faster. The app remembers for you.</h1>
-    <p class="lead">Save the settings of every drive on your phone, then swap a faulty one in minutes: read, store, write to the new drive. Wiring and fault codes are in the app too, so there is less to look up. No laptop, no mobile signal, no software to install on a PC.</p>
+    <h1>Back up and restore VFD parameters from your Android phone</h1>
+    <p class="lead">Read every parameter of a frequency inverter, keep the backup on your phone, compare it with the drive and write it to the replacement in minutes. USB or RS-485, no laptop, no mobile signal, no PC software. Wiring and fault codes are in the app too.</p>
     <div class="actions"><a class="btn" data-dl href="/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download free for Android</a><a class="btn ghost" href="#job">See how a job goes</a></div>
     <ul class="facts"><li>Works offline, no account needed</li><li><a href="/download.html#install">How to install</a></li><li>Android 7.0 or newer</li><li>Hitachi, Allen-Bradley, Danfoss, Lenze and more</li></ul>
   </div>
@@ -135,11 +134,11 @@ DIAGRAM = """<section id="how"><div class="wrap">
   <div class="fnode"><b>Cars and boards</b><small>OBD2 diagnostics, ESP32 flashing</small></div>
  </div>
 </div>
-<p class="hint" style="margin-top:14px">The phone's own sensors and camera also work with no connection at all: level, magnet meter, tachometer, slow motion, loupe, strobe, leak finder and more. See the <a href="/wiring.html">wiring diagrams</a> for every drive and the <a href="/guides.html">connection guides</a> for cables.</p>
+<p class="hint" style="margin-top:14px">The phone's own sensors and camera also work with no connection at all: level, magnet meter, tachometer, slow motion, loupe, strobe, leak finder and more. Wiring diagrams for every drive and the cables you need are further down this page.</p>
 </div></section>
 """
 
-GALLERY = f"""<section id="app"><div class="wrap">
+GALLERY = f"""<section id="app" class="tight"><div class="wrap">
   <h2>In the app</h2>
   <p class="intro">Real screens from ServMod on a phone: the drive work first, then the toolbox around it.</p>
   <h3 class="gal">Drive work</h3>
@@ -151,6 +150,16 @@ GALLERY = f"""<section id="app"><div class="wrap">
     {_card("setup", "ServMod Setup screen with motor, drive and layout chosen, a Start/Stop plus Up/Down wiring diagram and Save file and Write to drive buttons", "Setup: pick the layout, get the wiring (Draft)")}
     {_card("nameplate", "ServMod Nameplate screen with motor values such as power, frequency, voltage, current, speed and poles filled in from a photo", "Nameplate: optional AI photo reading, always check the values")}
   </div>
+  <h3 class="gal">Layout, language and OBD2</h3>
+  <div class="shots appshots">
+    {_card("wheel", "ServMod home screen in the optional thumb-wheel layout: Inverters, Setup, Swap and Temp control on a curved wheel, with a Search tools box", "Home screen in the optional thumb-wheel layout")}
+    {_card("invwheel", "ServMod list of drives in the thumb-wheel layout: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi and more", "The drive list in the same layout")}
+    {_card("appearance", "ServMod Appearance settings: for each screen choose a normal layout or the wheel", "Appearance: choose icons, list or wheel for each screen")}
+    {_card("wallpapers", "ServMod wallpaper picker with sliders for dimming and a grid of built-in wallpapers", "73 built-in wallpapers, dimming adjustable")}
+    {_card("language", "ServMod Language screen listing Automatic, English, Polski, Francais, Portugues, Italiano and Espanol", "Interface language: seven, machine-translated and not yet reviewed")}
+    {_card("obd2", "ServMod OBD2 Scanner menu with Connect, Live data, Record, Codes, Modules, Vehicle, Dashboard and Terminal", "OBD2 Scanner menu (Draft, not yet tried in a car)")}
+  </div>
+  <figure class="appshot" style="margin:1rem 0 0"><img src="/assets/app/wide-obd2-dashboard.jpg" width="1400" height="674" loading="lazy" alt="ServMod OBD2 virtual dashboard in landscape with three gauges and two bars, all idle because no car is connected"><figcaption>OBD2 virtual dashboard in landscape, shown idle without a car (Draft)</figcaption></figure>
   <h3 class="gal">The toolbox</h3>
   <div class="shots appshots">
     {_card("home", "ServMod home screen with a grid of tools: Inverters, Thermocontrollers, Printers, Condition, Network, Calc, Access, Notes, Parts, PLC, HMI, Manuals and more", "One app for the whole toolbox")}
@@ -161,6 +170,16 @@ GALLERY = f"""<section id="app"><div class="wrap">
     {_card("wiring", "ServMod cheat sheet showing the T568B Ethernet wiring colours and pin functions", "Wiring cheat sheet")}
     {_card("resistor", "ServMod resistor colour band calculator showing 4.7 kilohm with 5 percent tolerance", "Resistor colour codes")}
   </div>
+</div></section>"""
+
+HOME_GALLERY = f"""<section id="app"><div class="wrap">
+  <h2>In the app</h2>
+  <div class="shots appshots">
+    {_card("inv", "ServMod list of supported inverters: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi, Delta, INVT, ABB, Inovance", "Choose the drive")}
+    {_card("backup", "ServMod backup screen with Create backup, Import CSV and a list of saved backups", "Save the settings, swap the drive")}
+    {_card("lenze", "ServMod Compare and write dialog listing three differences between a backup and the inverter, each with a tick box", "Compare, then write only what you tick")}
+  </div>
+  <p class="intro" style="margin-top:18px"><a href="/features.html#app">More screens and all the tools</a></p>
 </div></section>"""
 
 JOB = """<section id="job"><div class="wrap split">
@@ -186,7 +205,7 @@ JOB = """<section id="job"><div class="wrap split">
 </div></section>"""
 
 MODULES = [
- ("Inverters", "Hitachi WL200, WJ200 and WJ-C1, Allen-Bradley PowerFlex 520 and 525, Danfoss FC 280 and VLT 2800, Lenze 8400 over CAN, and more: Omron MX2, Mitsubishi FR-D700 and FR-E800, Schneider ATV320, Siemens V20, Delta, INVT, ABB, Inovance and Yaskawa. Also Danfoss FC 302, Mitsubishi FR-E800 and Hitachi SJ200. Allen-Bradley PowerFlex 40, Siemens MM420 and SIMOVERT P 6SE21, and Danfoss iC2-Micro. Read, back up, compare, edit, restore, run the motor manually, and look up fault causes. The first six are tested on real drives; the others are new and not yet tried on a drive. A Terminals button on a saved backup draws a wiring sketch of the old drive from its parameters (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); not yet checked on every drive. Leaving the Control screen puts the original control source back (checked on Hitachi WJ-C1, Danfoss FC 302 and MM420), the model can be left on Auto or chosen by hand, and the PDF report marks values that depend on the drive size.", "test", "In field testing"),
+ ("Inverters", "Back up, compare, edit, restore and run the motor manually on drives from Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance and Yaskawa, and look up fault causes. Tested on real drives: Hitachi WL200 and WJ-C1, Allen-Bradley PowerFlex 525, Danfoss FC 280 and VLT 2800, Lenze 8400 over CAN and Mitsubishi FR-E800. Partly tested: Hitachi WJ200, Danfoss FC 51 and FC 302, PowerFlex 40, Siemens MM420 and Schneider ATV320. The rest are built from the manuals and not yet tried on a drive; every drive has its own status on the Drives page.", "test", "In field testing"),
  ("Thermocontrollers", "Read and set Omron E5CN temperature controllers over RS-485: present value, setpoint, alarms and parameters. JUMO safetyM STB/STW 701150 over its USB mini-B port: read, edit single parameters, backup, compare and write the whole file. Checked on a test module.", "draft", "Draft, bench only"),
  ("OBD2 Scanner", "Car diagnostics with an ELM327 adapter (Wi-Fi or Bluetooth): trouble codes with descriptions, freeze frame, live data with CSV recording, VIN and readiness monitors, raw terminal. A virtual dashboard in landscape with gauges in several styles, your own wallpaper and saved layouts; not yet tried in a car.", "draft", "Draft, bench only"),
  ("Printers", "Check the Ethernet port and test printing on Honeywell PM45 label printers. Cable check finds a corroded plug or damaged cable by counting link drops, lost replies and slow links. Fault guide for the PM45 included.", "test", "In field testing"),
@@ -213,7 +232,7 @@ MODULES = [
  ("ESP32 Loader", "Flash ESP32, ESP32-S3 and CYD boards over USB from .bin files, with checksum verification. Pro users can download the ServMod Box firmware straight into the loader.", "ready", "Ready"),
  ("Werma", "Read, edit and write the configuration of a Werma eSIGN signal tower over its USB-C port: colours, effects and brightness for each input combination. Signal Tower mode lights a fixed band for each input; Filling Level mode works as a bar graph. A built-in emulator shows what the tower would display. Checked against the vendor files, not yet tried on a tower.", "draft", "Draft"),
  ("Charger", "Phone-side charging meter: power, voltage, current, battery temperature and charge phase, a graph with CSV export, battery health and wear, and a 60 second stability test to compare saved chargers and cables. It measures on the phone, not at the charger output. Not yet tried.", "draft", "Draft"),
- ("Appearance", "Optional one-handed thumb-wheel layout for the home screen, Tools, Parts and the drive lists, and a choice of interface language (English, Polish, German, Spanish, Portuguese, French and Italian; the translations are machine-made and not yet reviewed). Also 73 built-in wallpapers for the home screen or all screens, and a home search that finds brands, models and tools inside the tiles. Not yet tried on a phone.", "draft", "Draft"),
+ ("Appearance", "Optional one-handed thumb-wheel layout for the home screen, Tools, Parts and the drive lists, and a choice of interface language (English, Polish, German, Spanish, Portuguese, French and Italian; the translations are machine-made). Also 73 built-in wallpapers for the home screen or all screens, and a home search that finds brands, models and tools inside the tiles. It runs on a phone; the translations are not reviewed.", "draft", "Draft"),
 ]
 def status_legend():
     return '<div class="legend"><span class="st">Ready</span><span class="st test">In field testing</span><span class="st draft">Draft</span><span class="st plan">Planned</span></div>'
@@ -225,64 +244,59 @@ def tested_links():
     return "".join(f'<li><a href="/equipment/{d["slug"]}.html">{d["name"]}</a></li>' for d in DEVICES if d.get("st") == "T")
 
 def home():
-    body = hero() + strip() + DIAGRAM + GALLERY + JOB + f"""
+    body = hero() + f"""
 <section><div class="wrap">
   <h2>Tested on real drives</h2>
-  <p class="intro">These drives have been read, backed up and written on live equipment. Every other drive is listed on the Equipment page with an honest status.</p>
+  <p class="intro">These drives have been read, backed up and written on live equipment. Every other drive is listed on the <a href="/equipment.html">Drives page</a> with an honest status.</p>
   <ul class="facts" style="margin-top:22px">{tested_links()}</ul>
-  <p class="intro" style="margin-top:22px"><a href="/equipment.html">All supported drives</a></p>
+</div></section>
+""" + JOB + HOME_GALLERY + f"""
+<section><div class="wrap split">
+  <div>
+    <h2>What you need</h2>
+    <p class="intro">An Android 7.0 or newer phone with USB host (OTG). The rest depends on the drive.</p>
+  </div>
+  <div class="stack">
+    <ul>
+      <li>Drives with RS-485: a USB-RS485 adapter (FTDI, CP210x, CH34x or CH343 chip), or the ServMod Box.</li>
+      <li>Drives with a USB port, such as the Hitachi WL200 and Danfoss FC 280: a USB cable and an OTG adapter.</li>
+    </ul>
+    <div class="actions"><a class="btn ghost" href="/connect.html">Cables and wiring diagrams</a></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <h2>Free to use, Pro to write</h2>
+    <p class="intro">Free needs no account and no code: connect, read, back up, compare, fault codes, wiring and the field tools. Pro, &pound;40 once, unlocks writing, restore, manual control and resets. An optional &pound;20 a year Subscription adds modules and drive brands released after you buy.</p>
+  </div>
+  <div class="stack">
+    <div class="actions"><a class="btn" data-dl href="/download.html">__ICON__ Download free for Android</a><a class="btn ghost" href="/pricing.html">See plans and prices</a></div>
+    <p class="hint">Pay by card or PayPal. Each licence is tied to your email, so a lost phone does not cost you the licence.</p>
+  </div>
 </div></section>
 
 <section><div class="wrap">
-  <h2>And a whole toolbox beside the drives</h2>
-  <p class="intro">{len(MODULES)} tools in one app, so one phone covers the service bag. Each tool carries an honest status; the full list with statuses is on the <a href="/features.html">Modules page</a>.</p>
-  <div class="rules" style="margin-top:28px">
-    <div><h3>More drive work</h3><p>Setup and drive converter, EzSQ programs, Bilwinco boards, Siemens OP17 panels, the ServMod Box for RS-485, RS-232, CAN and Ethernet. <span class="st test">In field testing</span> and <span class="st draft">Draft</span></p></div>
-    <div><h3>Printers and labels</h3><p>Honeywell PM45 and ICE (Zodiac) printers: lists, settings, cable check. <span class="st test">In field testing</span></p></div>
-    <div><h3>Machine health and network</h3><p>Vibration and sound checks with history, Wi-Fi and Ethernet analysis with ping, port scan and Modbus TCP read, read-only PLC. <span class="st test">In field testing</span></p></div>
-    <div><h3>Phone sensor tools</h3><p>Spirit level, magnet meter, tachometer, slow motion for fast machines, loupe, strobe, leak finder, ruler, Nameplate reader. <span class="st test">In field testing</span></p></div>
-    <div><h3>Daily office</h3><p>Calc for power, cable size, resistor colours and Ethernet pinouts; Access for encrypted passwords; Notes with annotated photos; Parts search. <span class="st ready">Ready</span></p></div>
-    <div><h3>Boards, sticks and cars</h3><p>ESP32 Loader (<span class="st ready">Ready</span>), USB stick tools, NFC and barcode labels, OBD2 scanner, stepper test panel. <span class="st draft">Draft</span> where not yet tried on live equipment.</p></div>
-  </div>
-  <p class="intro" style="margin-top:22px"><a href="/features.html">All {len(MODULES)} tools with statuses</a></p>
+  <h2>More than drives</h2>
+  <p class="intro">The same app holds {len(MODULES)} tools for the service bag: printers and labels, Wi-Fi and Ethernet checks, vibration and sound, phone-sensor tools, calculators, notes, encrypted passwords, an ESP32 loader and an OBD2 scanner. Each tool carries an honest status. <a href="/features.html">All tools with statuses</a></p>
 </div></section>
 
 <section><div class="wrap">
   <h2>Careful by design</h2>
   <div class="rules">
-    <div><h3>Offline by default</h3><p>Backups, printer lists, notes and passwords stay on the phone. Two optional features go online, and only when you choose them: the encrypted Backup copy to your own cloud folder, and Nameplate, which sends a photo of a motor plate to Google Gemini with your own key. The app otherwise only checks for a new version.</p></div>
+    <div><h3>Offline by default</h3><p>Backups, notes and passwords stay on the phone. Only two optional features go online, when you choose them: the encrypted Backup copy to your own cloud folder, and Nameplate, which sends a photo of a motor plate to Google Gemini with your own key.</p></div>
     <div><h3>The PLC module only reads</h3><p>It has no write function at all, so you can look at a running controller without risking a change.</p></div>
-    <div><h3>Passwords stay encrypted</h3><p>The Access vault uses AES-GCM through the Android keystore, hides itself from screenshots, and clears the clipboard after 30 seconds.</p></div>
     <div><h3>Manual names, not nicknames</h3><p>Parameters keep the codes and names from the manufacturer's manual, so what you read on screen matches the paper.</p></div>
   </div>
-</div></section>
-
-<section><div class="wrap split">
-  <div>
-    <h2>Start with the free version</h2>
-    <p class="intro">The Free plan needs no account and no code. Pro, bought once, unlocks writing to a drive. It is one tap away in the app.</p>
-  </div>
-  <div><p><a class="btn" data-dl href="/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download free for Android</a></p><p class="hint" style="margin-top:10px">Android 7.0 or newer.</p></div>
-</div></section>
-
-<section><div class="wrap split">
-  <div>
-    <h2>Ordering</h2>
-    <p class="intro">Free to use. Pro (one-time) unlocks writing, and it is one tap away in the app.</p>
-  </div>
-  <div class="stack">
-    <p style="margin:0;color:#d4d4d4">Buy Pro once, from the app or from the pricing page. Pro owners can add the yearly Subscription for later updates. Pay by card or PayPal and the app activates by itself. Each licence is tied to your email, so a lost or replaced phone does not cost you the licence.</p>
-    <div class="actions"><a class="btn" href="/pricing.html">See plans and prices</a><a class="btn ghost" href="/support.html">Ask a question</a></div>
-  </div>
-</div></section>"""
+</div></section>""".replace("__ICON__", ICON_SVG)
     return page("home", "ServMod - VFD and frequency inverter backup, parameters and fault codes on Android",
         "Back up, compare and write the parameters of VFDs, frequency inverters and AC drives from an Android phone (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, plus fault codes, wiring diagrams and 25+ service tools. Works offline.", body, "/")
 
 def features():
     cards = [
-     ("Inverters", "Hitachi WL200, WJ200 and WJ-C1, Allen-Bradley PowerFlex 520 and 525 (also through the ServMod Box), Danfoss FC 280 and VLT 2800 and Lenze 8400 are tested on real drives, and Danfoss FC 51 partly (read, backup, compare and write). Omron MX2, Mitsubishi FR-D700, Schneider ATV320, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500 and Yaskawa GA500 are new and not yet tried on a drive. Hitachi WL200, WJ-C1 and Danfoss FC 280 also work over their USB cable. Also Danfoss FC 302 (USB, RS-485 and the ServMod Box), Mitsubishi FR-E800 and Hitachi SJ200 (RS-485). Also: Allen-Bradley PowerFlex 40 (all 150 parameters read on a drive over a USB-RS485 adapter and the Box), Siemens MM420 over USS (control and factory reset checked on a bench drive), Siemens SIMOVERT P 6SE21 and Danfoss iC2-Micro (not yet tried on a drive).", [
+     ("Inverters", "Tested on real drives: Hitachi WL200 and WJ-C1, Allen-Bradley PowerFlex 525 (also through the ServMod Box), Danfoss FC 280 and VLT 2800, Lenze 8400 and Mitsubishi FR-E800. Partly tested: Hitachi WJ200, Danfoss FC 51 and FC 302, PowerFlex 40, Siemens MM420, Schneider ATV320. Built from the manuals and not yet tried on a drive: Omron MX2, Mitsubishi FR-D700, Siemens V20 and SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200.", [
         "Read all parameters and keep the backup on the phone", "Restore a backup to the drive", "Compare a backup with the drive, or the drive with factory settings",
-        "Edit a single parameter", "Run the motor manually from the Control screen", "Faults screen with causes and reset notes from the manual (Hitachi WJ200)", "The original control source is restored when you leave Control, and the model can be Auto or chosen by hand"]),
+        "Edit a single parameter", "Run the motor manually from the Control screen; the original control source is put back when you leave it", "Faults screen with causes and reset notes from the manual", "The model can be left on Auto or chosen by hand; the PDF report marks values that depend on the drive size", "A Terminals button on a saved backup draws a wiring sketch of the old drive (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); not yet checked on every drive"]),
      ("Setup and drive converter", "A guided way to set up a drive from the motor nameplate. Draft: not yet used on a production drive.", [
         "Motor, brand, drive and layout in four steps; sizes and currents are checked against the nameplate", "Layouts for start/stop, preset speeds, 4-20 mA, second ramp, PID, Modbus and more, with notes from the manual highlighted", "Result is a backup file you write with Restore, or keep as your own saved setup", "Drive converter: replace a drive with another brand from the old drive's backup and see which parameters have no equivalent", "Nameplate (in Tools): photo of the motor plate read by AI with your own Gemini key"]),
      ("EzSQ programs on Hitachi drives", "The small built-in programs of Hitachi WL200 and WJ-C1.", [
@@ -316,13 +330,14 @@ def features():
      ("Condition, Network and My Stuff", "Vibration and sound checks with history, Wi-Fi, Ethernet and Bluetooth analysis with ping, port scan and Modbus TCP read, and your own manuals kept offline.", ["In field testing"]),
     ]
     sec = "".join(f'<section class="tight"><div class="wrap split"><div><h2 style="font-size:1.8rem">{t}</h2><p class="intro">{d}</p></div><ul class="rules" style="display:block;border:0;margin:0;padding:0;list-style:none">' + "".join(f'<li style="padding:12px 0;border-bottom:1px solid var(--line)">{x}</li>' for x in items) + "</ul></div></section>" for t, d, items in cards)
-    body = f'<div class="wrap page" style="padding-bottom:0"><h1>Modules</h1><p class="intro">What each part of ServMod does today ({len(MODULES)} tools). Status labels are honest: release {APP_VERSION} is in testing, and modules marked draft have not been tried on live equipment yet.</p><div style="margin-top:26px">{status_legend()}</div><div class="scroll" style="margin-top:22px"><table class="tbl mods"><thead><tr><th>Module</th><th>What it does</th><th>Status</th></tr></thead><tbody>{module_rows()}</tbody></table></div></div>' + sec
-    return page("features", "Modules", "Everything ServMod does: inverters, printers, phone-sensor tools, USB stick tools, NFC and barcode labels, read-only PLC, calculators, encrypted passwords, notes, parts search and an ESP32 loader.", body, "/features.html")
+    body = f'<div class="wrap page" style="padding-bottom:0"><h1>Tools and modules</h1><p class="intro">What each part of ServMod does today ({len(MODULES)} tools). Status labels are honest: release {APP_VERSION} is in testing, and modules marked draft have not been tried on live equipment yet.</p><div style="margin-top:26px">{status_legend()}</div><div class="scroll" style="margin-top:22px"><table class="tbl mods"><thead><tr><th>Module</th><th>What it does</th><th>Status</th></tr></thead><tbody>{module_rows()}</tbody></table></div></div>' + GALLERY + sec
+    return page("features", "Tools and modules", "Everything ServMod does: inverters, printers, phone-sensor tools, USB stick tools, NFC and barcode labels, read-only PLC, calculators, encrypted passwords, notes, parts search and an ESP32 loader.", body, "/features.html")
 
 def equipment():
     T, N = "Tested on a drive", "Not yet tried on a drive"
     drives = [("Hitachi WL200", "USB cable (mini-USB) or USB-RS485 adapter", T),
-              ("Hitachi WJ200 / WJ-C1", "USB-RS485 adapter on the RS-485 terminals, USB through the ServMod Box, or the phone's own USB port (WJ-C1)", T),
+              ("Hitachi WJ-C1", "USB-RS485 adapter on terminals SP and SN, or USB through the ServMod Box. The phone's own USB port does not work with the WJ-C1.", T),
+              ("Hitachi WJ200", "USB-RS485 adapter on terminals SP and SN, the mini-USB port, or the ServMod Box. Same parameter list as the WJ-C1.", "Partly tested"),
               ("Hitachi SJ200", "RS-485: USB-RS485 adapter or the ServMod Box. Register map from the manual.", N),
               ("Allen-Bradley PowerFlex 520 / 525", "USB-RS485 adapter on the DSI port, or the ServMod Box", T + " (525)"),
               ("Allen-Bradley PowerFlex 40", "USB-RS485 adapter or the ServMod Box on the DSI port (node 100 by default). All 150 parameters read on a drive; control, auto-detection and restore not yet checked.", "Partly tested"),
@@ -334,7 +349,7 @@ def equipment():
               ("Omron 3G3MX2 (MX2-V2)", "USB-RS485 adapter", N),
               ("Mitsubishi FR-D700", "RS-485 adapter", N),
               ("Mitsubishi FR-E800", "PU port RJ45 through an RS-485 adapter or the ServMod Box", T),
-              ("Schneider ATV320", "RS-485 adapter, Modbus RTU", N),
+              ("Schneider ATV320", "RS-485 adapter, Modbus RTU. Read and run, stop, speed and fault reset checked on a bench drive; full backup and restore not yet.", "Partly tested"),
               ("Siemens SINAMICS V20", "RS-485 adapter on terminals P+ and N- (6 and 7)", N),
               ("Siemens MICROMASTER 420 (MM420)", "RS-485 adapter, USS protocol. Control and factory reset checked on a bench drive; the rest not yet.", "Partly tested"),
               ("Siemens SIMOVERT P 6SE21", "RS-485 adapter, USS protocol. Parameters, faults and control from the manual.", N),
@@ -346,6 +361,7 @@ def equipment():
     body = f"""<div class="wrap page">
 <h1>Supported equipment</h1>
 <p class="intro">Every drive uses the same screens: Backup, Parameters, Control, Settings and Faults. Reading, backup and compare are free. Writing, restore and manual control are part of the Pro plan.</p>
+<p class="hint"><b>Tested on a drive:</b> read, written and restored on live equipment. <b>Partly tested:</b> some functions checked on a drive, the rest not yet. <b>Not yet tried on a drive:</b> built from the manufacturer's manual only.</p>
 <h2 style="margin-top:48px;font-size:1.6rem">Inverters</h2>
 <div class="scroll" style="margin-top:16px"><table class="tbl"><thead><tr><th>Drive</th><th>Connection</th><th>Status</th></tr></thead><tbody>{rows}</tbody></table></div>
 <p class="intro" style="margin-top:16px">More models and brands will follow. Tell us which drive you need on the <a href="/requests.html">requests page</a>.</p>
@@ -372,62 +388,30 @@ def equipment():
 <li><b>CAN:</b> through the ServMod Box. Lenze 8400 is tested this way.</li></ul></div>
 <h2 style="margin-top:56px;font-size:1.6rem">Device pages</h2>
 <div class="prose"><ul>{dev_list}</ul></div>
-<p class="intro" style="margin-top:20px">Wiring for each drive is on the <a href="/wiring.html">wiring diagrams</a> and the <a href="/guides.html">connection guides</a>.</p>
+<p class="intro" style="margin-top:20px">Wiring for each drive and the cables you need are on the <a href="/connect.html">Connect page</a>.</p>
 </div>"""
     return page("equipment", "Supported equipment", "Inverters, PLCs and printers ServMod works with, plus the USB-RS485 and Ethernet adapters you need.", body, "/equipment.html")
 
 HITACHI_PH = _ph("wl200-usb-port.jpg", "Close-up of the mini-USB port and RJ45 socket on the front of a Hitachi WL200 inverter", "WL200: mini-USB port above the RJ45", 900, 1125) + _ph("wl200-terminals.jpg", "Close-up of the control terminals of a Hitachi WL200 inverter", "WL200 control terminals", 900, 1125)
 DANFOSS_PH = _ph("danfoss-terminals-68-69.jpg", "Two wires connected to terminals 68 and 69 of a Danfoss VLT FC 280", "FC 280: wires on terminals 68 (P) and 69 (N)", 900, 1125) + _ph("rs485-adapter.jpg", "A USB-RS485 adapter plugged into the phone, with two wires on its screw terminal", "USB-RS485 adapter with two wires", 900, 1125)
 
-def guides():
-    body = f"""<div class="wrap page"><div class="prose" style="max-width:48em">
-<h1>Connection guides</h1>
-<p class="intro">Wire the drive to the phone with a USB-RS485 adapter. Bench-test before you touch a production machine.</p>
-<p><a class="btn" href="/wiring.html">Wiring diagrams for every drive</a> <a class="btn" href="/modbox.html">Build your own Box (Pro)</a></p>
-<h2>Cables and adapters</h2>
-<p>What the connections in the guides below are made of. Most phones need the OTG adapter first, then the cable or adapter for the drive.</p>
-<div class="photos adapters"><figure class="photo"><img src="/assets/adapters/otg-usbc-usba.jpg" width="900" height="675" loading="lazy" alt="A white USB-C OTG adapter with a USB-C plug and a USB-A socket"><figcaption><b>USB-C OTG adapter</b><br>USB-C plug on the phone, USB-A socket for the cable or adapter. Most connections start here.</figcaption></figure><figure class="photo"><img src="/assets/adapters/cable-usba-mini.jpg" width="900" height="675" loading="lazy" alt="A black USB-A to mini-USB cable"><figcaption><b>USB-A to mini-USB cable</b><br>For drives with a mini-B service port, such as the Hitachi WL200 keypad port.</figcaption></figure><figure class="photo"><img src="/assets/adapters/cable-usba-micro.jpg" width="900" height="675" loading="lazy" alt="A black USB-A to micro-USB cable"><figcaption><b>USB-A to micro-USB cable</b><br>For drives with a micro-USB service port.</figcaption></figure><figure class="photo"><img src="/assets/adapters/cable-usbc-usbb.jpg" width="900" height="675" loading="lazy" alt="A braided USB-C to USB-B cable"><figcaption><b>USB-C to USB-B cable</b><br>Square USB-B port, for example the Danfoss VLT FC 280. Goes straight into a USB-C phone.</figcaption></figure><figure class="photo"><img src="/assets/adapters/usb-rs232.jpg" width="900" height="675" loading="lazy" alt="A USB to RS-232 adapter with a USB-A plug and a 9-pin D-sub plug"><figcaption><b>USB to RS-232 adapter</b><br>USB-A plug, 9-pin D-sub plug. Used with an OTG adapter.</figcaption></figure></div>
-<h2>Omron 3G3MX2 over USB-RS485</h2>
-<dl class="kv"><dt>Adapter A (D+)</dt><dd>to RS+ on the control terminals</dd><dt>Adapter B (D-)</dt><dd>to RS- on the control terminals</dd><dt>Defaults</dt><dd>Slave 1, 9600 baud, 8-N-1</dd><dt>Termination</dt><dd>Switch on the 120 ohm termination on the last drive</dd></dl>
-<p>The RJ45 is for the remote operator only, not for ServMod. Changes to C071 to C075 apply after a power cycle.</p>
-<h2>Hitachi WJ200 and WL200</h2>
-<div class="photos">{HITACHI_PH}</div>
-<dl class="kv"><dt>WL200</dt><dd>USB cable (mini-USB) from the inverter, or a USB-RS485 adapter on the RS-485 terminals</dd><dt>WJ200</dt><dd>USB-RS485 adapter on the RS-485 terminals. The USB cable of the WJ200 does not work with ServMod yet.</dd><dt>Defaults</dt><dd>Slave 1, 9600 baud, 8-N-1</dd></dl>
-<h2>Danfoss VLT FC 280</h2>
-<div class="photos">{DANFOSS_PH}</div>
-<dl class="kv"><dt>Adapter A (D+)</dt><dd>to terminal 68 (P)</dd><dt>Adapter B (D-)</dt><dd>to terminal 69 (N)</dd><dt>Defaults</dt><dd>Address 1, 9600 baud, 8 data bits, even parity, 1 stop bit (8-E-1)</dd></dl>
-<p>Use an isolated adapter if you can, and check the drive's bus parameters (group 8) if it does not answer.</p>
-<h2>Allen-Bradley PowerFlex 520 and 525</h2>
-<dl class="kv"><dt>Connection</dt><dd>USB-RS485 adapter on the DSI RJ45, pins 4 (TxRxD+) and 5 (TxRxD-)</dd><dt>Defaults</dt><dd>Node 100, 9600 baud, 8-N-1</dd></dl>
-<p>The left RJ45 is EtherNet/IP and the right one is DSI.</p>
-<h2>If the phone does not see the adapter</h2>
-<ul><li>Use a data cable, not a charge-only cable, and an adapter with an FTDI, CP210x, CH34x or CH343 chip.</li>
-<li>Confirm the USB permission prompt when it appears.</li>
-<li>Check that slave number, baud rate and format in ServMod match the drive. A mismatch looks like no answer.</li>
-<li>Swap A and B if the drive still does not answer. Labelling differs between adapters.</li></ul>
-<p>Still stuck? Send the drive model and what the screen says through the <a href="/support.html">support form</a>.</p>
-</div></div>"""
-    return page("guides", "Connection guides", "How to wire Omron MX2, Hitachi WJ200/WL200, Danfoss FC 280 and Allen-Bradley PowerFlex 520/525 drives to the phone with a USB-RS485 adapter.", body, "/guides.html")
+CABLES = '''<div class="photos adapters"><figure class="photo"><img src="/assets/adapters/otg-usbc-usba.jpg" width="900" height="675" loading="lazy" alt="A white USB-C OTG adapter with a USB-C plug and a USB-A socket"><figcaption><b>USB-C OTG adapter</b><br>USB-C plug on the phone, USB-A socket for the cable or adapter. Most connections start here.</figcaption></figure><figure class="photo"><img src="/assets/adapters/cable-usba-mini.jpg" width="900" height="675" loading="lazy" alt="A black USB-A to mini-USB cable"><figcaption><b>USB-A to mini-USB cable</b><br>For drives with a mini-B service port, such as the Hitachi WL200 keypad port.</figcaption></figure><figure class="photo"><img src="/assets/adapters/cable-usba-micro.jpg" width="900" height="675" loading="lazy" alt="A black USB-A to micro-USB cable"><figcaption><b>USB-A to micro-USB cable</b><br>For drives with a micro-USB service port.</figcaption></figure><figure class="photo"><img src="/assets/adapters/cable-usbc-usbb.jpg" width="900" height="675" loading="lazy" alt="A braided USB-C to USB-B cable"><figcaption><b>USB-C to USB-B cable</b><br>Square USB-B port, for example the Danfoss VLT FC 280. Goes straight into a USB-C phone.</figcaption></figure><figure class="photo"><img src="/assets/adapters/usb-rs232.jpg" width="900" height="675" loading="lazy" alt="A USB to RS-232 adapter with a USB-A plug and a 9-pin D-sub plug"><figcaption><b>USB to RS-232 adapter</b><br>USB-A plug, 9-pin D-sub plug. Used with an OTG adapter.</figcaption></figure></div>'''
 
 def pricing():
     body = """<div class="wrap page"><div class="split"><div>
 <h1>Pricing</h1>
 <p class="intro">Use ServMod free as long as you like. Pro is a one-time purchase that unlocks writing to a drive. Pay by card or PayPal, here or in the app.</p>
 <div class="actions" style="margin-top:28px"><a class="btn" data-dl href="/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download free</a><a class="btn ghost" href="/support.html">Ask before you buy</a></div>
-<table class="plans"><thead><tr><th></th><th>Free</th><th>Pro<br><small>&pound;40 once</small></th><th>Subscription<br><small>&pound;20 / year<br>add-on for Pro owners</small></th></tr></thead><tbody><tr><th scope="row">Connect, read and monitor drives</th><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Fault history</th><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Backup to a file and compare</th><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Cable, wiring and fault-code cheat sheets, field tools</th><td class="y">&#10003;</td><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Write parameters to a drive</th><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="n">&ndash;</td></tr><tr><th scope="row">Restore a backup to a drive</th><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="n">&ndash;</td></tr><tr><th scope="row">Manual control (run the motor)</th><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="n">&ndash;</td></tr><tr><th scope="row">Fault reset and factory reset</th><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="n">&ndash;</td></tr><tr><th scope="row">Unlock writes on the ServMod Box</th><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="n">&ndash;</td></tr><tr><th scope="row">Wiring drawings and firmware to <a href="/modbox.html">build your own Box</a></th><td class="n">&ndash;</td><td class="y">&#10003;</td><td class="n">&ndash;</td></tr><tr><th scope="row">Modules and drive brands released after you buy</th><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Updates of parameter lists and profiles</th><td class="n">&ndash;</td><td class="n">&ndash;</td><td class="y">&#10003;</td></tr></tbody></table>
-<p class="hint">Pro stays with the version you own. The Subscription is an optional add-on for Pro owners: it cannot be bought without Pro. Free needs no code.</p>
+<table class="plans"><thead><tr><th></th><th>Free</th><th>Pro<br><small>&pound;40 once</small></th></tr></thead><tbody><tr><th scope="row">Connect, read and monitor drives</th><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Fault history</th><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Backup to a file and compare</th><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Cable, wiring and fault-code cheat sheets, field tools</th><td class="y">&#10003;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Write parameters to a drive</th><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Restore a backup to a drive</th><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Manual control (run the motor)</th><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Fault reset and factory reset</th><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Unlock writes on the ServMod Box</th><td class="n">&ndash;</td><td class="y">&#10003;</td></tr><tr><th scope="row">Wiring drawings and firmware to <a href="/modbox.html">build your own Box</a></th><td class="n">&ndash;</td><td class="y">&#10003;</td></tr></tbody></table>
+<p class="hint"><b>Subscription, &pound;20 a year (optional).</b> An add-on for Pro owners: modules and drive brands released after you buy, and updated parameter lists and profiles. It cannot be bought without Pro. Pro stays with the version you own, and Free needs no code.</p>
 </div><div class="prose">
 <h2 style="margin-top:0">How a licence works</h2>
 <ol>
-<li>In the app open Settings, Subscription, and tap Buy (or buy here on this page). The Subscription is offered once you own Pro.</li>
+<li>Buy Pro in the app (Settings, Subscription, Buy) or on this page. The optional Subscription is offered once you own Pro.</li>
 <li>Pay by card or PayPal on the payment provider's secure page.</li>
-<li>Go back to the app. It activates by itself in a few seconds.</li>
+<li>If you paid in the app, go back to it: it activates by itself in a few seconds. If you paid on this page, enter your Device ID (app: Settings, Subscription) and the activation code is emailed at once and shown on your account page.</li>
 <li>A receipt arrives by email. If you lose or replace your phone, sign in with that email and move the licence to the new Device ID.</li></ol>
 <p>The code is checked inside the app, so ServMod keeps working with no internet connection.</p>
-<h2>The plans</h2>
-<ul><li><b>Free:</b> connect, read, monitor, fault history, backup to a file, compare, and all the field tools. No code needed.</li>
-<li><b>Pro:</b> a one-time purchase that adds writing parameters, restore, manual control, fault and factory reset, unlocking writes on the ServMod Box, and the <a href="/modbox.html">wiring drawings and firmware to build your own Box</a>. It stays with the version you own.</li>
-<li><b>Subscription:</b> an optional yearly add-on for Pro owners (it cannot be bought without Pro), for modules and drive brands released after you buy, and for updates of parameter lists and profiles.</li></ul>
 <p>Stop always works, in every plan. Prices include all taxes; we are not VAT registered.</p>
 <div id="shop" hidden></div>
 <h2>What stays the same</h2>
@@ -438,7 +422,7 @@ def pricing():
 FAQ = [
  ("Do I need internet to use ServMod?", "No. Drive work, backups, wiring and fault codes all work offline. The app goes online only when you choose it: Check for updates, the optional cloud Backup folder, or Nameplate (Read with AI)."),
  ("Which phone do I need?", "An Android 7.0 or newer phone or tablet with USB host (OTG). Most phones from the last several years have it."),
- ("Which cable or adapter do I need?", "For drives, a USB-RS485 adapter with an FTDI, CP210x, CH34x or CH343 chip. For printers, a USB-C Ethernet adapter. See the connection guides."),
+ ("Which cable or adapter do I need?", "For drives, a USB-RS485 adapter with an FTDI, CP210x, CH34x or CH343 chip. For printers, a USB-C Ethernet adapter. See Connect: cables and wiring."),
  ("Can it damage my equipment?", "Writing parameters or running a motor can make machinery move or stop unexpectedly. Back up first, check every written value and test on the bench before a production machine. Read the terms of use."),
  ("Does it work on iPhone?", "No. ServMod is Android only."),
  ("Will it support my drive or PLC?", "More models are planned. Tell us what you need through the support form. Tell us the exact model and the protocol, if you know it."),
@@ -449,7 +433,10 @@ def about():
 <h1>About</h1>
 <p class="intro">ServMod is made by Dariusz Grabowski, a maintenance engineer in the United Kingdom.</p>
 <p>Dariusz Grabowski has worked in maintenance for about 30 years: injection moulding, petrochemicals and refineries, robotics, car systems, food production with fast packing lines, and solar panels. Every module in ServMod exists because a job needed it, and it is tested on real equipment before it is called ready.</p>
-<p>Questions and faults that are not in the guides are welcome on the <a href="/support.html">support page</a>. A drive or protocol you would like supported goes on the <a href="/requests.html">requests page</a>.</p>
+<h2>How the status labels work</h2>
+<p>Every drive and every tool carries a label that says how far it has been checked. <b>Tested on a drive</b> means read, written and restored on live equipment. <b>Partly tested</b> means some functions were checked on a drive and the rest not yet. <b>Not yet tried on a drive</b> and <b>Draft</b> mean it was built from the manufacturer's manual or tested on a bench only. <b>In field testing</b> and <b>Ready</b> describe the tools of the app. If a label here ever looks wrong, tell us.</p>
+<h2>Contact</h2>
+<p>Write to <a href="mailto:support@servmod.com">support@servmod.com</a> or use the <a href="/support.html">support page</a>. A drive or protocol you would like supported goes on the <a href="/requests.html">requests page</a>.</p>
 </div></div>"""
     return page("about", "About", "Who builds ServMod: a maintenance engineer with about 30 years of experience across industry.", body, "/about.html")
 
@@ -457,7 +444,7 @@ def support():
     faq = "".join(f'<details><summary>{q}</summary><div class="a"><p>{a}</p></div></details>' for q, a in FAQ)
     body = f"""<div class="wrap page"><div class="split rev"><div>
 <h1>Support</h1>
-<p class="intro">Tell us what you were doing, which drive or printer it was and what the screen said. A short answer from you saves a long exchange.</p>
+<p class="intro">Tell us what you were doing, which drive or printer it was and what the screen said. A short answer from you saves a long exchange. Want a drive or feature added? Use the <a href="/requests.html">requests page</a>.</p>
 <form class="f" id="support-form" data-endpoint="/api/support" novalidate style="margin-top:30px">
   <div class="row"><div><label for="name">Name</label><input id="name" name="name" autocomplete="name" required></div>
   <div><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email" required></div></div>
@@ -518,7 +505,7 @@ def download():
 <h2 id="install" style="margin-top:0">How to install</h2>
 <p class="hint">Android shows a few warnings, because ServMod is not on Google Play yet. They appear for every app installed from outside the store. In every screenshot below, the orange frame marks what to tap.</p>
 <ol class="isteps">
-<li class="istep"><span class="inum" aria-hidden="true">1</span><div><h3>Download the file</h3><p>Tap <b>Download free version</b> and wait for the file (about 22 MB). Chrome says the file might be harmful, as it does for every APK. Tap <b>Download anyway</b>. If you downloaded it before, Chrome asks "Download file again?": tap <b>Download again</b>.</p><div class="ishots"><figure class="instshot"><img src="/assets/install/s1-chrome.jpg" width="560" height="1213" loading="lazy" alt="Chrome: tap Download anyway"><figcaption>Chrome: tap Download anyway</figcaption></figure></div></div></li>
+<li class="istep"><span class="inum" aria-hidden="true">1</span><div><h3>Download the file</h3><p>Tap <b>Download free version</b> and wait for the file. Chrome says the file might be harmful, as it does for every APK. Tap <b>Download anyway</b>. If you downloaded it before, Chrome asks "Download file again?": tap <b>Download again</b>.</p><div class="ishots"><figure class="instshot"><img src="/assets/install/s1-chrome.jpg" width="560" height="1213" loading="lazy" alt="Chrome: tap Download anyway"><figcaption>Chrome: tap Download anyway</figcaption></figure></div></div></li>
 <li class="istep"><span class="inum" aria-hidden="true">2</span><div><h3>Open the file</h3><p>When the download finishes, tap <b>Open</b> on the "File downloaded" message. You can also open the file from your Downloads folder. If Android asks, allow your browser or Files app to install apps from this source.</p><div class="ishots"><figure class="instshot"><img src="/assets/install/s2-open.jpg" width="560" height="1213" loading="lazy" alt="Tap Open"><figcaption>Tap Open</figcaption></figure></div></div></li>
 <li class="istep"><span class="inum" aria-hidden="true">3</span><div><h3>Tap Install</h3><p>Android asks "Do you want to install this app?". Tap <b>Install</b>.</p><div class="ishots"><figure class="instshot"><img src="/assets/install/s3-install.jpg" width="560" height="487" loading="lazy" alt="Android: tap Install"><figcaption>Android: tap Install</figcaption></figure></div></div></li>
 <li class="istep"><span class="inum" aria-hidden="true">4</span><div><h3>Play Protect: continue the installation</h3><p>Google Play Protect has not seen the app before, so it asks about a security check. Your phone shows one of these two screens. On the first, tap <b>Don't send</b>: nothing is uploaded and the installation continues. (<b>Send this time</b> uploads only the ServMod app file to Google for a check; it is up to you.) On the second, tap <b>More details</b>, then <b>Install without scanning</b>. Do not tap <b>Don't install app</b>.</p><div class="ishots"><figure class="instshot"><img src="/assets/install/s4a-playprotect.jpg" width="560" height="1213" loading="lazy" alt="Screen A: tap Don't send"><figcaption>Screen A: tap Don't send</figcaption></figure><figure class="instshot"><img src="/assets/install/s4b-details.jpg" width="560" height="1213" loading="lazy" alt="Screen B: tap More details"><figcaption>Screen B: tap More details</figcaption></figure><figure class="instshot"><img src="/assets/install/s4c-without-scan.jpg" width="560" height="1213" loading="lazy" alt="Screen B: tap Install without scanning"><figcaption>Screen B: tap Install without scanning</figcaption></figure></div></div></li>
@@ -529,7 +516,7 @@ def download():
 <p>See <a href="/whats-new.html">what is new</a> in each version. The app checks this site for a new version and tells you. It downloads only a small version file. Nothing else is sent.</p>
 <h2>Check the file</h2>
 <p class="hint">SHA-256 of the current file, to compare after the download:</p><p id="dl-sha" class="mono" style="word-break:break-all;font-size:.85rem"></p>
-<p>Questions? See the <a href="/guides.html">connection guides</a> or <a href="/support.html">support</a>.</p>
+<p>Questions? See <a href="/connect.html">Connect: cables and wiring</a> or <a href="/support.html">support</a>.</p>
 </div></div></div>""".replace("__ICON__", ICON_SVG)
     return page("", "Download", "Download the free version of ServMod for Android: parameter backup and compare for inverters, with cable and wiring cheat sheets.", body, "/download.html")
 
@@ -686,15 +673,15 @@ def not_found():
 WIRING = [
  ("hitachi-wl200", "Hitachi WL200", "T", ["hitachi_wl200_1_usb_direct", "hitachi_wl200_2_box_usb", "hitachi_wl200_3_adapter_rs485", "hitachi_wl200_4_box_rs485"]),
  ("hitachi-wjc1", "Hitachi WJ C1", "T", ["hitachi_wjc1_1_box_usb", "hitachi_wjc1_2_adapter_rs485", "hitachi_wjc1_3_box_rs485", "hitachi_wjc1_4_usb_direct"]),
- ("hitachi-wj200", "Hitachi WJ200", "N", ["hitachi_wj200_1_usb_direct", "hitachi_wj200_2_box_usb", "hitachi_wj200_3_adapter_rs485", "hitachi_wj200_4_box_rs485"]),
+ ("hitachi-wj200", "Hitachi WJ200", "P", ["hitachi_wj200_1_usb_direct", "hitachi_wj200_2_box_usb", "hitachi_wj200_3_adapter_rs485", "hitachi_wj200_4_box_rs485"]),
  ("pf525", "Allen-Bradley PowerFlex 525", "T", ["pf525_1_adapter_rs485", "pf525_2_box_rs485"]),
  ("danfoss-fc280", "Danfoss VLT FC 280", "T", ["danfoss_fc280_1_usb_direct", "danfoss_fc280_2_adapter_rs485", "danfoss_fc280_3_box_rs485"]),
  ("danfoss-2800", "Danfoss VLT 2800", "T", ["danfoss_vlt2800_1_adapter_rs485", "danfoss_vlt2800_2_box_rs485", "danfoss_vlt2800_3_adapter_db9", "danfoss_vlt2800_4_box_db9"]),
- ("danfoss-fc51", "Danfoss VLT Micro Drive FC 51", "T", ["danfoss_fc51_1_adapter_rs485", "danfoss_fc51_2_box_rs485"]),
+ ("danfoss-fc51", "Danfoss VLT Micro Drive FC 51", "P", ["danfoss_fc51_1_adapter_rs485", "danfoss_fc51_2_box_rs485"]),
  ("lenze8400", "Lenze 8400 (CAN)", "T", ["lenze8400_1_box_can"]),
  ("omron-mx2", "Omron MX2", "N", ["omron_mx2_1_adapter_rs485", "omron_mx2_2_box_rs485"]),
  ("mitsubishi", "Mitsubishi FR-D700", "N", ["mitsubishi_frd700_1_adapter_rs485", "mitsubishi_frd700_2_box_rs485"]),
- ("atv320", "Schneider ATV320", "N", ["atv320_1_adapter_rs485", "atv320_2_box_rs485"]),
+ ("atv320", "Schneider ATV320", "P", ["atv320_1_adapter_rs485", "atv320_2_box_rs485"]),
  ("v20", "Siemens SINAMICS V20", "N", ["siemens_v20_1_adapter_rs485", "siemens_v20_2_box_rs485"]),
  ("delta", "Delta MS300", "N", ["delta_ms300_1_adapter_rs485", "delta_ms300_2_box_rs485"]),
  ("invt", "INVT GD200A", "N", ["invt_gd200a_1_adapter_rs485", "invt_gd200a_2_box_rs485"]),
@@ -706,8 +693,14 @@ WIRING = [
  ("cj1m", "Omron CJ1M PLC", "N", ["omron_cj1m_1_adapter_rs232", "omron_cj1m_2_box_ftdi_rs232"]),
  ("op17", "Siemens OP17 operator panel", "D", ["op17_1_adapter_rs232", "op17_2_box_ftdi_rs232"]),
 ]
-def wiring_page():
-    badge = {"T": '<span class="st test">Tested on a drive</span>', "N": '<span class="st draft">Not yet tried on a drive</span>', "D": '<span class="st draft">Draft, spare panels only</span>'}
+PBADGE = {"T": '<span class="st test">Tested on a drive</span>', "P": '<span class="st test">Partly tested</span>', "N": '<span class="st draft">Not yet tried on a drive</span>', "D": '<span class="st draft">Draft, spare panels only</span>'}
+CONNECT_EXTRA = {
+ "hitachi-wl200": '<div class="photos">' + HITACHI_PH + '</div><dl class="kv"><dt>WL200</dt><dd>USB cable (mini-USB) from the drive, or a USB-RS485 adapter on the RS-485 terminals</dd><dt>WJ200</dt><dd>USB-RS485 adapter on the RS-485 terminals, or the mini-USB port. If the phone cannot power the drive over USB, use the ServMod Box USB host or RS-485.</dd><dt>Defaults</dt><dd>Slave 1, 9600 baud, 8-N-1</dd></dl>',
+ "danfoss-fc280": '<div class="photos">' + DANFOSS_PH + '</div><dl class="kv"><dt>Adapter A (D+)</dt><dd>to terminal 68 (P)</dd><dt>Adapter B (D-)</dt><dd>to terminal 69 (N)</dd><dt>Defaults</dt><dd>Address 1, 9600 baud, 8 data bits, even parity, 1 stop bit (8-E-1)</dd></dl><p>Use an isolated adapter if you can, and check the drive\'s bus parameters (group 8) if it does not answer.</p>',
+ "omron-mx2": '<dl class="kv"><dt>Adapter A (D+)</dt><dd>to RS+ on the control terminals</dd><dt>Adapter B (D-)</dt><dd>to RS- on the control terminals</dd><dt>Defaults</dt><dd>Slave 1, 9600 baud, 8-N-1</dd><dt>Termination</dt><dd>Switch on the 120 ohm termination on the last drive</dd></dl><p>The RJ45 is for the remote operator only, not for ServMod. Changes to C071 to C075 apply after a power cycle.</p>',
+ "pf525": '<dl class="kv"><dt>Connection</dt><dd>USB-RS485 adapter on the DSI RJ45, pins 4 (TxRxD+) and 5 (TxRxD-)</dd><dt>Defaults</dt><dd>Node 100, 9600 baud, 8-N-1</dd></dl><p>The left RJ45 is EtherNet/IP and the right one is DSI.</p>',
+}
+def connect_page():
     chips = "".join(f'<a href="#{k}">{n}</a>' for k, n, _, _ in WIRING)
     secs = ""
     for k, n, st, fs in WIRING:
@@ -717,22 +710,36 @@ def wiring_page():
             figs += f'<a class="wd" href="/assets/wiring/{f}.webp" target="_blank" rel="noopener"><img src="/assets/wiring/{f}.webp" width="{w}" height="{h}" loading="lazy" alt="Wiring diagram: {n}, {f.split("_",2)[-1].replace("_", " ")}"></a>'
         dev = next((x["slug"] for x in DEVICES if x["wiring"] == k), None)
         more = f' <a class="btn ghost" style="font-size:.85rem;padding:6px 12px" href="/equipment/{dev}.html">Device page</a>' if dev else ""
-        secs += f'<section id="{k}" class="wsec"><h2>{n} {badge[st]}{more}</h2><div class="wgrid">{figs}</div></section>\n'
-    body = f"""<div class="wrap page"><div class="prose" style="max-width:none">
-<h1>Wiring diagrams</h1>
-<p class="intro">The same diagrams that are inside the app: how to connect each drive, controller or panel to the phone. Tap a diagram to open it full size.</p>
-<p>Every drive has one diagram per way of connecting: a USB-RS485 adapter on the phone, the ServMod Box (wireless to the phone), or a direct USB cable where the drive has a USB port. Terminal names differ between production batches, so check the names printed on your unit before you wire anything. Bench-test first, and do not work on a production machine before you have tried it on a bench. <a href="/guides.html">Cables and adapters</a> shows what each connection is made of.</p>
+        secs += f'<section id="{k}" class="wsec"><h2>{n} {PBADGE[st]}{more}</h2>{CONNECT_EXTRA.get(k, "")}<div class="wgrid">{figs}</div></section>\n'
+    body = f"""<div class="wrap page"><div class="prose" style="max-width:48em">
+<h1>Connect: cables and wiring</h1>
+<p class="intro">Your phone is the tool. A USB-RS485 adapter, a USB cable or the ServMod Box links it to the drive. Bench-test before you touch a production machine.</p>
+<p><a class="btn" href="#cables">Cables and adapters</a> <a class="btn ghost" href="#diagrams">Wiring diagram for your drive</a> <a class="btn ghost" href="/modbox.html">Build your own Box (Pro)</a></p>
+</div></div>
+{DIAGRAM}
+<div class="wrap page" style="padding-top:0"><div class="prose" style="max-width:none">
+<h2 id="cables">Cables and adapters</h2>
+<p>What the connections below are made of. Most phones need the OTG adapter first, then the cable or adapter for the drive.</p>
+{CABLES}
+<h2 id="diagrams" style="margin-top:44px">Wiring diagrams</h2>
+<p class="intro">The same diagrams that are inside the app. Every drive has one diagram per way of connecting: a USB-RS485 adapter on the phone, the ServMod Box (wireless to the phone), or a direct USB cable where the drive has a USB port. Tap a diagram to open it full size.</p>
+<p>Terminal names differ between production batches, so check the names printed on your unit before you wire anything. Do not work on a production machine before you have tried it on a bench.</p>
 <p class="chips">{chips}</p>
 {secs}
-<p>Missing your drive? <a href="/requests.html">Tell us what you need</a>.</p>
+<h2>If the phone does not see the adapter</h2>
+<ul><li>Use a data cable, not a charge-only cable, and an adapter with an FTDI, CP210x, CH34x or CH343 chip.</li>
+<li>Confirm the USB permission prompt when it appears.</li>
+<li>Check that slave number, baud rate and format in ServMod match the drive. A mismatch looks like no answer.</li>
+<li>Swap A and B if the drive still does not answer. Labelling differs between adapters.</li></ul>
+<p>Still stuck? Send the drive model and what the screen says through the <a href="/support.html">support form</a>. Missing your drive? <a href="/requests.html">Tell us what you need</a>.</p>
 </div></div>"""
-    return page("guides", "Wiring diagrams", "Wiring diagrams for connecting Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens and other drives, PLCs and panels to the ServMod app with a USB-RS485 adapter or the ServMod Box.", body, "/wiring.html")
+    return page("connect", "Connect: cables and wiring diagrams", "How to connect Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens and other drives, PLCs and panels to the ServMod app: cables, USB-RS485 adapters, the ServMod Box and wiring diagrams.", body, "/connect.html")
 
 from devices import DEVICES
 import faults as FAULTS
 def device_pages():
     out = {}
-    badge = {"T": '<span class="st test">Tested on a drive</span>', "N": '<span class="st draft">Not yet tried on a drive</span>', "D": '<span class="st draft">Draft</span>'}
+    badge = {**PBADGE, "D": '<span class="st draft">Draft</span>'}
     kindword = {"drive": "drive", "thermo": "controller", "panel": "panel"}
     for d in DEVICES:
         n, kw = d["name"], kindword[d["kind"]]
@@ -763,7 +770,7 @@ def device_pages():
 <h1>{title}</h1>
 <p class="intro">{intro}</p>
 <p>{badge[d["st"]]} {d["note"]}</p>
-<p class="actions"><a class="btn" data-dl href="/download.html">{ICON_SVG} Download free for Android</a><a class="btn ghost" href="/wiring.html#{d["wiring"]}">All wiring diagrams</a></p>
+<p class="actions"><a class="btn" data-dl href="/download.html">{ICON_SVG} Download free for Android</a><a class="btn ghost" href="/connect.html#{d["wiring"]}">All wiring diagrams</a></p>
 <h2>How to connect it</h2>
 <ul>{ways}</ul>
 <p class="hint">Terminal names differ between production batches. Check the names printed on your unit before you wire anything, and bench-test before you touch a production machine.</p>
@@ -773,7 +780,7 @@ def device_pages():
 <h2>Good to know</h2>
 <ul>{facts}<li>ServMod is an independent tool. It is not made, approved or supported by {d["brand"]}.</li></ul>
 {rel}{flink}
-<p>Using a different {kw}? <a href="/requests.html">Tell us which one you need</a>. See also the <a href="/guides.html">cables and adapters</a> you need.</p>
+<p>Using a different {kw}? <a href="/requests.html">Tell us which one you need</a>. See also the <a href="/connect.html#cables">cables and adapters</a> you need.</p>
 </div></div>"""
         ld = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "ServMod", "item": DOMAIN + "/"},
@@ -787,7 +794,7 @@ def whatsnew():
     body = """<div class="wrap page"><div class="prose" style="max-width:48em">
 <h1>What's new</h1>
 <p class="intro">What changed in the latest version of ServMod. <a href="/download.html">Download it</a>.</p>
-<div id="rel"><p>The notes of the latest version load here. If nothing appears, see the <a href="/download.html">Download page</a>.</p></div>
+<div id="rel"><p>The notes of the latest version load here. If nothing appears, see the <a href="/download.html">Download page</a>.</p><noscript><p>Turn on JavaScript to see the notes.</p></noscript></div>
 <p class="hint">Something missing? <a href="/requests.html">Tell us</a>.</p>
 </div></div>"""
     return page("", "What's new", "What changed in the latest version of the ServMod Android app.", body, "/whats-new.html")
@@ -826,7 +833,7 @@ def modbox():
     return page("", "Build your own ServMod Box", "Pro users: wiring drawings and ready-to-flash firmware for the ServMod Box (ESP32-S3), with step-by-step flashing from your phone.", body, "/modbox.html", extra_head='<script src="/modbox.js" defer></script>')
 
 PAGES = {
- "index.html": home(), "features.html": features(), "equipment.html": equipment(), "guides.html": guides(), "wiring.html": wiring_page(), "whats-new.html": whatsnew(), **device_pages(),
+ "index.html": home(), "features.html": features(), "equipment.html": equipment(), "connect.html": connect_page(), "whats-new.html": whatsnew(), **device_pages(),
  "pricing.html": pricing(), "support.html": support(), "requests.html": requests_page(), "about.html": about(),
  "terms.html": doc("", "Terms of use", "Terms of use and safety disclaimer for ServMod.", "/terms.html", TERMS, draft=False),
  "modbox.html": modbox(), "download.html": download(),
@@ -903,11 +910,11 @@ def _build_i18n(bust):
         miss = [0]
         def tr_of(t, cache=cache, miss=miss):
             e = cache.get(T.key_of(t))
-            if e and e.get("rule") != 1: return e["tr"]
+            if e and e.get("rule") != 1: return T.clean(t, e["tr"], lang)
             r = T.rule(t, lang)               # hand corrections and templates win, and cover new text without a model run
             if r: return T.clean(t, r, lang)
             if not e: miss[0] += 1; return None
-            return e["tr"]
+            return T.clean(t, e["tr"], lang)
         for up, h in pages.items():
             res = add_menu(T.localize(h, up, lang, paths, tr_of), up, lang)
             res = res.replace("</footer>", switcher(up, lang) + "</footer>", 1) if "</footer>" in res else res
@@ -947,7 +954,7 @@ def main():
         h = re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", h, flags=re.S); h = re.sub(r"<[^>]+>", " ", h)
         return " ".join(html.unescape(h).split())[:n]
     import devices as _dv
-    _st = {"T": "tested on a real drive", "N": "not yet tried on a real drive", "D": "draft"}
+    _st = {"T": "tested on a real drive", "P": "partly tested on a real drive", "N": "not yet tried on a real drive", "D": "draft"}
     parts = ["TOOLS IN THE APP (status in brackets):"]
     for m in MODULES: parts.append(f"- {m[0]} [{m[3]}]: {m[1][:230]}")
     parts.append("DEVICES AND HOW THEY CONNECT:")
@@ -956,7 +963,7 @@ def main():
     for q, a in FAQ: parts.append(f"Q: {q} A: {a}")
     for nm, lim in (("pricing.html", 2800), ("refunds.html", 1800), ("licence.html", 1800), ("download.html", 900)):
         if nm in PAGES: parts.append(f"PAGE /{nm}: " + _txt(PAGES[nm].split("<main", 1)[-1], lim))
-    parts.append(f"Current app version: {APP_VERSION}. Site pages: /features.html (modules), /equipment.html, /wiring.html, /guides.html, /fault-codes/, /support.html, /download.html, /pricing.html.")
+    parts.append(f"Current app version: {APP_VERSION}. Site pages: /features.html (tools and modules), /equipment.html (drives), /connect.html (cables and wiring diagrams), /fault-codes/, /support.html, /download.html, /pricing.html.")
     flt = {}
     for md in ms:
         flt[md["id"]] = [dict(drive=md["title"], code=str(f["code"]), name=f["name"], meaning=f["meaning"], checks=f.get("checks", []), page=f.get("page")) for f in md["faults"]]

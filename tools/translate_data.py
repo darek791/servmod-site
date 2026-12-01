@@ -196,6 +196,11 @@ OVERRIDES.update({
 
 # regex fixes applied to every translation of a language: (pattern, replacement)
 FIXES = {
+    "pl": [(r"falownika i inwertera częstotliwości", "falownika (przemiennika częstotliwości)"), (r"\binwerterów\b", "falowników"), (r"\binwertery\b", "falowniki"), (r"\binwertera\b", "falownika"), (r"\binwerter\b", "falownik"),
+           (r"Ładowarka ESP32", "Programator ESP32"), (r"Ładowarka USB dla plików", "Programator USB plików"), (r"Szafka dostępu", "Sejf haseł"), (r"Sygnalizator Światełny", "Sygnalizator świetlny"),
+           (r"Arkusz oszust", "Ściągawka"), (r"\bkontroler(?=[aeouyiów]|\b)", "sterownik"), (r"\bKontroler", "Sterownik"),
+           (r"\bPlan Free", "Plan darmowy"), (r"\bplanie Free", "planie darmowym"), (r"\bwersji Free", "wersji darmowej"), (r"\bwersją Free", "wersją darmową"), (r"\bwersja Free", "wersja darmowa"), (r"\bWersja Free", "Wersja darmowa"), (r"\bFree\.", "Za darmo."),
+           (r"kody błędów", "kody awarii"), (r"historię błędów", "historię awarii")],
     "es": [(r"\bla ServMod Box", "el ServMod Box"), (r"\bLa ServMod Box", "El ServMod Box")],
     "fr": [(r"\ble ServMod Box", "la ServMod Box"), (r"\bLe ServMod Box", "La ServMod Box"), (r"\bToutes les (\d+) paramètres", r"Les \1 paramètres")],
     "pt": [(r"\ba ServMod Box", "o ServMod Box"), (r"\bA ServMod Box", "O ServMod Box")],
@@ -227,4 +232,11 @@ OVERRIDES.update({
     '[1]Lenze 8400 (CAN)[/1]': {'pl': '[1]Lenze 8400 (CAN)[/1]', 'de': '[1]Lenze 8400 (CAN)[/1]', 'es': '[1]Lenze 8400 (CAN)[/1]', 'pt': '[1]Lenze 8400 (CAN)[/1]', 'fr': '[1]Lenze 8400 (CAN)[/1]', 'it': '[1]Lenze 8400 (CAN)[/1]'},
     '[1]Omron MX2[/1]': {'pl': '[1]Omron MX2[/1]', 'de': '[1]Omron MX2[/1]', 'es': '[1]Omron MX2[/1]', 'pt': '[1]Omron MX2[/1]', 'fr': '[1]Omron MX2[/1]', 'it': '[1]Omron MX2[/1]'},
     '[1]Omron CJ1M PLC[/1]': {'pl': '[1]Omron CJ1M PLC[/1]', 'de': '[1]Omron CJ1M PLC[/1]', 'es': '[1]Omron CJ1M PLC[/1]', 'pt': '[1]Omron CJ1M PLC[/1]', 'fr': '[1]Omron CJ1M PLC[/1]', 'it': '[1]Omron CJ1M PLC[/1]'},
+})
+
+# navigation after the 2026-12-01 restructure (menu: Drives, Tools, Connect, Fault codes, Pricing)
+OVERRIDES.update({
+    '[1]Drives[/1]': {'pl': '[1]Falowniki[/1]', 'de': '[1]Antriebe[/1]', 'es': '[1]Variadores[/1]', 'pt': '[1]Inversores[/1]', 'fr': '[1]Variateurs[/1]', 'it': '[1]Inverter[/1]'},
+    '[1]Tools[/1]': {'pl': '[1]Narzędzia[/1]', 'de': '[1]Werkzeuge[/1]', 'es': '[1]Herramientas[/1]', 'pt': '[1]Ferramentas[/1]', 'fr': '[1]Outils[/1]', 'it': '[1]Strumenti[/1]'},
+    '[1]Connect[/1]': {'pl': '[1]Połączenie[/1]', 'de': '[1]Anschluss[/1]', 'es': '[1]Conexión[/1]', 'pt': '[1]Conexão[/1]', 'fr': '[1]Raccordement[/1]', 'it': '[1]Collegamento[/1]'},
 })
