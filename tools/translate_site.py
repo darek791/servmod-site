@@ -179,12 +179,12 @@ def rule(en, lang):
     P = D.PHRASES[lang]
     m = re.match(r"^(.+?) parameter backup and restore from an Android phone( - ServMod)?$", en)
     if m: return P["backup"].format(m.group(1)) + (m.group(2) or "")
-    m = re.match(r"^Wiring diagram: (.+?), (?:(\d) )?(box|adapter|usb)(?: (\w+))?$", en)
+    m = re.match(r"^Wiring diagram: (.+?), (?:(\d) )?(box|adapter|usb)(?: ([\w ]+))?$", en)
     if m:
         name, n, kind, proto = m.groups()
         kt = {"box": "ServMod Box", "adapter": P["adapter"], "usb": "USB"}[kind]
         pt = ""
-        if proto: pt = P["direct"] if proto == "direct" else {"rs485": "RS-485", "usb": "USB", "can": "CAN", "db9": "DB9"}.get(proto, proto)
+        if proto: pt = P["direct"] if proto == "direct" else " ".join({"rs485": "RS-485", "rs232": "RS-232", "usb": "USB", "can": "CAN", "db9": "DB9", "ftdi": "FTDI"}.get(w, w) for w in proto.split())
         return "%s: %s, %s" % (P["wd"], name, " ".join(x for x in (n, kt, pt) if x))
     m = re.match(r"^\[1\]Supported equipment\[/1\] / (.+)$", en)
     if m: return "[1]%s[/1] / %s" % (P["se"], m.group(1))
