@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Builds the ServMod static site: python build.py  ->  ../site (or OUT env)."""
-import sys, glob, json, os, shutil, datetime, html
+import re, sys, glob, json, os, shutil, datetime, html
 from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get("OUT", os.path.join(HERE, "..", "site"))
@@ -786,15 +786,11 @@ def device_pages():
 def whatsnew():
     body = """<div class="wrap page"><div class="prose" style="max-width:48em">
 <h1>What's new</h1>
-<p class="intro">Every public version of ServMod and what changed in it. <a href="/download.html">Download the latest version</a>.</p>
-<div id="rel"><article class="rel"><h2>0.76.3 <small>26 October 2026</small></h2><ul>
-<li>First public release</li>
-<li>Free plan: read, save and compare drive parameters, faults, cable and wiring cheat sheets</li>
-<li>Pro adds writing, restore and manual control (bought in the app); the yearly Subscription is an add-on for Pro owners</li>
-<li>Some drives and modules are not yet verified on hardware</li></ul></article></div>
+<p class="intro">What changed in the latest version of ServMod. <a href="/download.html">Download it</a>.</p>
+<div id="rel"><p>The notes of the latest version load here. If nothing appears, see the <a href="/download.html">Download page</a>.</p></div>
 <p class="hint">Something missing? <a href="/requests.html">Tell us</a>.</p>
 </div></div>"""
-    return page("", "What's new", "Release notes for every public version of the ServMod Android app: new drives, modules and fixes.", body, "/whats-new.html")
+    return page("", "What's new", "What changed in the latest version of the ServMod Android app.", body, "/whats-new.html")
 
 def modbox():
     body = """<div class="wrap page" id="mb"><h1>Build your own ServMod Box</h1>
@@ -845,6 +841,17 @@ PAGES = {
  "404.html": not_found(),
 }
 
+FLAG = {"en": "gb", "pl": "pl", "de": "de", "es": "es", "pt": "br", "fr": "fr", "it": "it"}
+FLAG_SVG = {
+    "gb": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30"><clipPath id="s"><path d="M0,0v30h60V0z"/></clipPath><clipPath id="t"><path d="M30,15h30v15zv15h-30zh-30v-15zv-15h30z"/></clipPath><g clip-path="url(#s)"><path d="M0,0v30h60V0z" fill="#012169"/><path d="M0,0L60,30M60,0L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0L60,30M60,0L0,30" clip-path="url(#t)" stroke="#C8102E" stroke-width="4"/><path d="M30,0v30M0,15h60" stroke="#fff" stroke-width="10"/><path d="M30,0v30M0,15h60" stroke="#C8102E" stroke-width="6"/></g></svg>',
+    "pl": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20"><rect width="30" height="10" fill="#fff"/><rect y="10" width="30" height="10" fill="#dc143c"/></svg>',
+    "de": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20"><rect width="30" height="7" fill="#000"/><rect y="7" width="30" height="6.5" fill="#dd0000"/><rect y="13.5" width="30" height="6.5" fill="#ffce00"/></svg>',
+    "es": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20"><rect width="30" height="20" fill="#aa151b"/><rect y="5" width="30" height="10" fill="#f1bf00"/></svg>',
+    "br": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20"><rect width="30" height="20" fill="#009739"/><path d="M15 2L27.5 10L15 18L2.5 10z" fill="#fedd00"/><circle cx="15" cy="10" r="4.4" fill="#012169"/><path d="M10.8 9.2Q15 8 19.2 11.2" stroke="#fff" stroke-width=".9" fill="none"/></svg>',
+    "fr": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20"><rect width="10" height="20" fill="#0055a4"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ef4135"/></svg>',
+    "it": '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20"><rect width="10" height="20" fill="#009246"/><rect x="10" width="10" height="20" fill="#fff"/><rect x="20" width="10" height="20" fill="#ce2b37"/></svg>',
+}
+
 LANG_NAME = {"en": "English", "pl": "Polski", "de": "Deutsch", "es": "Español", "pt": "Português (Brasil)", "fr": "Français", "it": "Italiano"}
 LANG_WORD = {"en": "Language", "pl": "Język", "de": "Sprache", "es": "Idioma", "pt": "Idioma", "fr": "Langue", "it": "Lingua"}
 
@@ -853,6 +860,8 @@ def _build_i18n(bust):
     """Writes /<lang>/... copies of the translatable pages from the caches in i18n/ and returns the extra sitemap entries."""
     cdir = os.path.join(HERE, "..", "i18n")
     if not os.path.isdir(cdir): return []
+    os.makedirs(os.path.join(OUT, "assets", "flags"), exist_ok=True)
+    for k, v in FLAG_SVG.items(): open(os.path.join(OUT, "assets", "flags", k + ".svg"), "w", encoding="utf-8").write(v)
     sys.path.insert(0, os.path.join(HERE, "..", "tools"))
     import translate_site as T
     def urlpath(n): return "/" + ("" if n == "index.html" else n[:-10] + "/" if n.endswith("/index.html") else n)
@@ -873,10 +882,11 @@ def _build_i18n(bust):
         items = []
         for l in ["en"] + langs:
             href = path if l == "en" else "/" + l + (path if path != "/" else "/")
-            items.append("<strong>%s</strong>" % LANG_NAME[l] if l == cur else '<a href="%s" hreflang="%s" lang="%s">%s</a>' % (href, l, l, LANG_NAME[l]))
-        return '<details class="lang"><summary aria-label="%s">%s</summary><div>%s</div></details>' % (LANG_WORD[cur], cur.upper(), "".join(items))
+            img = '<img src="/assets/flags/%s.svg" width="22" height="15" alt="">' % FLAG[l]
+            items.append("<strong>%s%s</strong>" % (img, LANG_NAME[l]) if l == cur else '<a href="%s" hreflang="%s" lang="%s">%s%s</a>' % (href, l, l, img, LANG_NAME[l]))
+        return '<details class="lang"><summary aria-label="%s"><img src="/assets/flags/%s.svg" width="22" height="15" alt=""></summary><div>%s</div></details>' % (LANG_WORD[cur], FLAG[cur], "".join(items))
     def add_menu(html_, path, cur):
-        return html_.replace("</nav>", langmenu(path, cur) + "</nav>", 1)
+        return re.sub(r'(<a class="acct" id="acct-link"[^>]*>.*?</a>)', lambda m: m.group(1) + langmenu(path, cur), html_, count=1, flags=re.S)
     def alts(path):
         a = "".join('<link rel="alternate" hreflang="%s" href="%s/%s%s">' % (l, DOMAIN, l, path if path != "/" else "/") for l in langs)
         return a + '<link rel="alternate" hreflang="en" href="%s%s"><link rel="alternate" hreflang="x-default" href="%s%s">' % (DOMAIN, path, DOMAIN, path)
