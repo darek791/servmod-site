@@ -321,7 +321,8 @@
 "09fc96ba02ae666a": {
 "en": "[1]Tools[/1]",
 "tr": "[1]Narzędzia[/1]",
-"v": 3
+"v": 3,
+"rule": 1
 },
 "621139756fb879e8": {
 "en": "[1]Ready[/1]",
@@ -2619,7 +2620,7 @@
 },
 "391a66da6b54e5a4": {
 "en": "Compare a backup with a drive and see every difference. Free.",
-"tr": "Porównaj kopię zapasową z falownikiem i zobacz każdą różnicę. Free.",
+"tr": "Porównaj kopię zapasową z falownikiem i zobacz każdą różnicę. Za darmo.",
 "v": 3,
 "rule": 1
 },
@@ -4651,6 +4652,4212 @@
 "b3d97f35d03bf585": {
 "en": "USB-RS485 adapter on terminals 68 (P/+) and 69 (N/-). 9600 baud, 8E1, slave 1. Swap the two wires if there is no answer.",
 "tr": "Adapter USB-RS485 na zaciskach 68 (P/+) i 69 (N/-). Prędkość transmisji 9600 bodów, 8E1, urządzenie podrzędne 1. Zamień dwa przewody jeśli nie ma odpowiedzi.",
+"v": 3
+},
+"8e72a9e65ace978f": {
+"en": "[1]About[/1]",
+"tr": "[1]O nas[/1]",
+"v": 3,
+"rule": 1
+},
+"d7c674ce6d8dee17": {
+"en": "[1]Drives[/1]",
+"tr": "[1]Falowniki[/1]",
+"v": 3,
+"rule": 1
+},
+"14f465426fed870d": {
+"en": "[1]Connect[/1]",
+"tr": "[1]Połączenie[/1]",
+"v": 3,
+"rule": 1
+},
+"4224cb87d8af8b38": {
+"en": "[1]Omron MX2[/1]",
+"tr": "[1]Omron MX2[/1]",
+"v": 3,
+"rule": 1
+},
+"739a62de94e8e576": {
+"en": "[1]Fault codes[/1]",
+"tr": "[1]Kody awarii[/1]",
+"v": 3,
+"rule": 1
+},
+"b86cf76651892044": {
+"en": "[1][s1] Download[/1]",
+"tr": "[1][s1] Pobierz[/1]",
+"v": 3,
+"rule": 1
+},
+"bca754979a860ce0": {
+"en": "[1]Omron CJ1M PLC[/1]",
+"tr": "[1]Omron CJ1M PLC[/1]",
+"v": 3,
+"rule": 1
+},
+"b7e307d2a72cd2bb": {
+"en": "[1]Lenze 8400 (CAN)[/1]",
+"tr": "[1]Lenze 8400 (CAN)[/1]",
+"v": 3,
+"rule": 1
+},
+"42860399001ef6a4": {
+"en": "[1]See how a job goes[/1]",
+"tr": "[1]Zobacz, jak wygląda praca[/1]",
+"v": 3,
+"rule": 1
+},
+"1a381e1c2a37c3c6": {
+"en": "[1][s1] Download free[/1]",
+"tr": "[1][s1] Pobierz za darmo[/1]",
+"v": 3,
+"rule": 1
+},
+"57bb5c6d03e4b9fe": {
+"en": "[1]Ask before you buy[/1]",
+"tr": "[1]Zapytaj przed zakupem[/1]",
+"v": 3,
+"rule": 1
+},
+"f06813cd354e3bfb": {
+"en": "[1]All wiring diagrams[/1]",
+"tr": "[1]Wszystkie schematy podłączeń[/1]",
+"v": 3,
+"rule": 1
+},
+"30c24b05d5db3847": {
+"en": "[1]See plans and prices[/1]",
+"tr": "[1]Zobacz plany i ceny[/1]",
+"v": 3,
+"rule": 1
+},
+"895d5f0c5da51bfa": {
+"en": "[1]Omron SMARTSTEP A servo[/1]",
+"tr": "[1]Serwonapęd Omron SMARTSTEP A[/1]",
+"v": 3,
+"rule": 1
+},
+"4ceb6fbc58bb7316": {
+"en": "[1][s1] Download free version[/1]",
+"tr": "[1][s1] Pobierz wersję darmową[/1]",
+"v": 3,
+"rule": 1
+},
+"d1c985c22978b9d2": {
+"en": "[1][s1] Download free for Android[/1]",
+"tr": "[1][s1] Pobierz za darmo na Androida[/1]",
+"v": 3,
+"rule": 1
+},
+"962ba48b171d16fb": {
+"en": "[1]Supported equipment[/1] / Mitsubishi FR-D700 / FR-E700",
+"tr": "[1]Obsługiwane urządzenia[/1] / Mitsubishi FR-D700 / FR-E700",
+"v": 3,
+"rule": 1
+},
+"31fdee0328e29cc5": {
+"en": "Wiring diagram: Mitsubishi FR-D700 / FR-E700, 2 box rs485",
+"tr": "Schemat podłączenia: Mitsubishi FR-D700 / FR-E700, 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"d17d8207ab1a739c": {
+"en": "Wiring diagram: Mitsubishi FR-D700 / FR-E700, 1 adapter rs485",
+"tr": "Schemat podłączenia: Mitsubishi FR-D700 / FR-E700, 1 adapter RS-485",
+"v": 3,
+"rule": 1
+},
+"f6d181b5647b4816": {
+"en": "Mitsubishi FR-D700 / FR-E700 parameter backup and restore from an Android phone",
+"tr": "Kopia zapasowa i przywracanie parametrów Mitsubishi FR-D700 / FR-E700 z telefonu z Androidem",
+"v": 3,
+"rule": 1
+},
+"9a1ae82f8dee6c69": {
+"en": "Mitsubishi FR-D700 / FR-E700 parameter backup and restore from an Android phone - ServMod",
+"tr": "Kopia zapasowa i przywracanie parametrów Mitsubishi FR-D700 / FR-E700 z telefonu z Androidem - ServMod",
+"v": 3,
+"rule": 1
+},
+"7ff20370c8e04428": {
+"en": "Nom",
+"tr": "Nazwa",
+"v": 3
+},
+"5ee44aa86c6865f8": {
+"en": "Kod",
+"tr": "Kod",
+"v": 3
+},
+"0ebbd1b8c8aeaa4e": {
+"en": "Menü",
+"tr": "Menu",
+"v": 3
+},
+"17ea0a188c6ec18b": {
+"en": "Menú",
+"tr": "Menu",
+"v": 3
+},
+"40a1dd8272b48953": {
+"en": "Aide",
+"tr": "Pomoc",
+"v": 3
+},
+"2c924e3088204ee7": {
+"en": "Note",
+"tr": "Uwaga",
+"v": 3
+},
+"13030dd962f46308": {
+"en": "Nome",
+"tr": "Nazwa",
+"v": 3
+},
+"b74af50bb9c6ec4a": {
+"en": "Hilfe",
+"tr": "Pomoc",
+"v": 3
+},
+"945d2bcd535c53f1": {
+"en": "Gerät",
+"tr": "Urządzenie",
+"v": 3
+},
+"7182982745ee8c8b": {
+"en": "Modul",
+"tr": "Moduł",
+"v": 3
+},
+"e5bd065ceca283aa": {
+"en": "Ayuda",
+"tr": "Pomoc",
+"v": 3
+},
+"73035e47f79392d5": {
+"en": "Notas",
+"tr": "Notatki",
+"v": 3
+},
+"264bbb8c82a769d5": {
+"en": "Légal",
+"tr": "Legalne",
+"v": 3
+},
+"3df4de1dddbf97cf": {
+"en": "Aiuto",
+"tr": "Pomoc",
+"v": 3
+},
+"148c60ecba84c6bd": {
+"en": "Stato",
+"tr": "Status",
+"v": 3
+},
+"f5a26557e993799f": {
+"en": "Pomoc",
+"tr": "Pomoc",
+"v": 3
+},
+"cc6205e5156143f6": {
+"en": "Uwagi",
+"tr": "Uwagi",
+"v": 3
+},
+"de0f52ede7d8ecb9": {
+"en": "Moduł",
+"tr": "Moduł",
+"v": 3
+},
+"a094537b64bf3f96": {
+"en": "Nazwa",
+"tr": "Nazwa",
+"v": 3
+},
+"0085ce04a077398f": {
+"en": "Ajuda",
+"tr": "Pomoc",
+"v": 3
+},
+"23930282a19c1202": {
+"en": "Sobre",
+"tr": "O programie",
+"v": 3
+},
+"9eeffe4b7b6e5e1e": {
+"en": "E-Mail",
+"tr": "E-mail",
+"v": 3
+},
+"c355102341eae99e": {
+"en": "Código",
+"tr": "Kod",
+"v": 3
+},
+"87cf2a843e2e43a0": {
+"en": "Estado",
+"tr": "Stan",
+"v": 3
+},
+"49dbba48e4c39650": {
+"en": "Módulo",
+"tr": "Moduł",
+"v": 3
+},
+"00f5fed35ab96340": {
+"en": "Gratis",
+"tr": "Free",
+"v": 3
+},
+"e68491e91c7c6450": {
+"en": "Nombre",
+"tr": "Nazwa",
+"v": 3
+},
+"659499f38a5647a0": {
+"en": "Statut",
+"tr": "Status",
+"v": 3
+},
+"e1fe47dbacbc4437": {
+"en": "Outils",
+"tr": "Narzędzia",
+"v": 3
+},
+"b8e3be7a18e159cc": {
+"en": "Tarifs",
+"tr": "Cennik",
+"v": 3
+},
+"45885c1833c84e03": {
+"en": "Codice",
+"tr": "Kod",
+"v": 3
+},
+"d83e86e3a876c049": {
+"en": "Legale",
+"tr": "Prawo",
+"v": 3
+},
+"87a40520b4026078": {
+"en": "Modulo",
+"tr": "Modulo",
+"v": 3
+},
+"5c86a906b619be9e": {
+"en": "Prezzi",
+"tr": "Ceny",
+"v": 3
+},
+"57bd89245b99a603": {
+"en": "Główna",
+"tr": "Główna",
+"v": 3
+},
+"153f32276086a153": {
+"en": "Prawne",
+"tr": "Prawne",
+"v": 3
+},
+"3fabff3c46a949da": {
+"en": "Cennik",
+"tr": "Cennik",
+"v": 3
+},
+"0d01e2e86669e984": {
+"en": "E-mail",
+"tr": "E-mail",
+"v": 3
+},
+"f63ebaab6dd0349e": {
+"en": "Preços",
+"tr": "Ceny",
+"v": 3
+},
+"b37456c4530be810": {
+"en": "Contact",
+"tr": "Kontakt",
+"v": 3
+},
+"e75621ded20b1c9b": {
+"en": "5,0 kHz",
+"tr": "5,0 kHz",
+"v": 3
+},
+"bd8abdd1812b3cdb": {
+"en": "8,0 kHz",
+"tr": "8,0 kHz",
+"v": 3
+},
+"97fd551c8e4b0b7a": {
+"en": "Produkt",
+"tr": "Produkt",
+"v": 3
+},
+"7e458d013900c8a6": {
+"en": "Notizen",
+"tr": "Notatki",
+"v": 3
+},
+"4b3d7598d31db098": {
+"en": "Drucker",
+"tr": "Drukarka",
+"v": 3
+},
+"e6b4616c0b930c12": {
+"en": "Adapter",
+"tr": "Adapter",
+"v": 3
+},
+"628c066b5b03c9c9": {
+"en": "Precios",
+"tr": "Ceny",
+"v": 3
+},
+"1fa1184349695944": {
+"en": "Soporte",
+"tr": "Pomoc techniczna",
+"v": 3
+},
+"eb9e23efc494419b": {
+"en": "Mensaje",
+"tr": "Wiadomości",
+"v": 3
+},
+"ff673dc28e899181": {
+"en": "Produit",
+"tr": "Produkt",
+"v": 3
+},
+"705667eefc65c731": {
+"en": "Gratuit",
+"tr": "Free",
+"v": 3
+},
+"b45029f61f2f0086": {
+"en": "Darmowy",
+"tr": "Darmowy",
+"v": 3
+},
+"95ccdcf7e66863d9": {
+"en": "Produto",
+"tr": "Produto",
+"v": 3
+},
+"8694d73295e56ad8": {
+"en": "Padrões",
+"tr": "Ustawienia domyślne",
+"v": 3
+},
+"ef46fe6e2c0c5387": {
+"en": "Conexão",
+"tr": "Połączenie",
+"v": 3
+},
+"27f6ecfdfc34209e": {
+"en": "Suporte",
+"tr": "Pomoc techniczna",
+"v": 3
+},
+"3c8c7b740f1fb79b": {
+"en": "Über uns",
+"tr": "O nas",
+"v": 3
+},
+"caeb7b147b1645b2": {
+"en": "Loslegen",
+"tr": "Rozpocznij",
+"v": 3
+},
+"29c802f6cefe8f2d": {
+"en": "Anfragen",
+"tr": "Zapytania",
+"v": 3
+},
+"7765ef2d0c69c55e": {
+"en": "Conectar",
+"tr": "Połącz",
+"v": 3
+},
+"a48666d681e54608": {
+"en": "Comparar",
+"tr": "Porównaj",
+"v": 3
+},
+"a0a53812b8fdc51b": {
+"en": "Variador",
+"tr": "Falownik",
+"v": 3
+},
+"9d2d6bed5d607779": {
+"en": "Producto",
+"tr": "Produkt",
+"v": 3
+},
+"d70cf09dfb277c7c": {
+"en": "Conexión",
+"tr": "Połączenie",
+"v": 3
+},
+"86ef57e7d35bc70f": {
+"en": "Qué hace",
+"tr": "Co to robi",
+"v": 3
+},
+"f46f64f4d067acf7": {
+"en": "Algo más",
+"tr": "Więcej informacji",
+"v": 3
+},
+"8fc94e4f5b71cece": {
+"en": "Comparer",
+"tr": "Porównaj",
+"v": 3
+},
+"5345add5aa49ce20": {
+"en": "À propos",
+"tr": "O programie",
+"v": 3
+},
+"8215b728106aaa67": {
+"en": "Appareil",
+"tr": "Urządzenie",
+"v": 3
+},
+"f7e84b8672e625a3": {
+"en": "À savoir",
+"tr": "Do wiedzy",
+"v": 3
+},
+"2cabc53a65092855": {
+"en": "Demandes",
+"tr": "Zapytania",
+"v": 3
+},
+"ecb875f1e79b5ab6": {
+"en": "Courriel",
+"tr": "E-mail",
+"v": 3
+},
+"136c9ce3234f7436": {
+"en": "Connetti",
+"tr": "Połącz",
+"v": 3
+},
+"e429b527abcbe214": {
+"en": "Inverter",
+"tr": "Falownik",
+"v": 3
+},
+"300e29a5c9ade86c": {
+"en": "Nell'app",
+"tr": "W aplikacji",
+"v": 3
+},
+"f905f82525531050": {
+"en": "Prodotto",
+"tr": "Produkt",
+"v": 3
+},
+"cf74879100e7651a": {
+"en": "Porównaj",
+"tr": "Porównaj",
+"v": 3
+},
+"2eaee278b3cedfa6": {
+"en": "Parametr",
+"tr": "Parametr",
+"v": 3
+},
+"68618dc0a5e99ddf": {
+"en": "Falownik",
+"tr": "Falownik",
+"v": 3
+},
+"7dbf854903990b62": {
+"en": "Protokół",
+"tr": "Protokół",
+"v": 3
+},
+"a14b7b55fac0e4f9": {
+"en": "Adaptery",
+"tr": "Adaptery",
+"v": 3
+},
+"eaffb6306dc5b5cb": {
+"en": "Mensagem",
+"tr": "Wiadomość",
+"v": 3
+},
+"ea68bf588cdef46d": {
+"en": "Hauptmenü",
+"tr": "Główne menu",
+"v": 3
+},
+"cd3336ed3e0ef5ff": {
+"en": "Verbinden",
+"tr": "Połącz",
+"v": 3
+},
+"aea7b978f0523da7": {
+"en": "Sicherung",
+"tr": "Bezpiecznik",
+"v": 3
+},
+"7f2d284f16aef584": {
+"en": "Abschluss",
+"tr": "Terminacja",
+"v": 3
+},
+"df45351331c191b4": {
+"en": "Steuerung",
+"tr": "Sterowanie",
+"v": 3
+},
+"440c156b24095d08": {
+"en": "Protokoll",
+"tr": "Protokół",
+"v": 3
+},
+"6b11a2f9d0aa8d5a": {
+"en": "Werkzeuge",
+"tr": "Narzędzia",
+"v": 3
+},
+"0c3d1ee04539b59e": {
+"en": "USB-Tools",
+"tr": "Narzędzia USB",
+"v": 3
+},
+"008af7abd89af6da": {
+"en": "Nachricht",
+"tr": "Wiadomość",
+"v": 3
+},
+"f3b86b13dbbc1f25": {
+"en": "Principal",
+"tr": "Główny",
+"v": 3
+},
+"d7b780359b58d6ee": {
+"en": "Parámetro",
+"tr": "Parametr",
+"v": 3
+},
+"251cc312c5118729": {
+"en": "En la app",
+"tr": "W aplikacji",
+"v": 3
+},
+"8669f0380c89977e": {
+"en": "Acerca de",
+"tr": "O programie",
+"v": 3
+},
+"dd77aceafb55c062": {
+"en": "Protocolo",
+"tr": "Protokół",
+"v": 3
+},
+"ca28e250b90c056e": {
+"en": "Connecter",
+"tr": "Złącze",
+"v": 3
+},
+"83ba65ff1196008c": {
+"en": "Paramètre",
+"tr": "Parametr",
+"v": 3
+},
+"10c395869e41bc5d": {
+"en": "Variateur",
+"tr": "Falownik",
+"v": 3
+},
+"a33c58f5ec51e3c4": {
+"en": "Connexion",
+"tr": "Połączenie",
+"v": 3
+},
+"2817b91e037b2c60": {
+"en": "Protocole",
+"tr": "Protokół",
+"v": 3
+},
+"002d41441e4447ca": {
+"en": "Confronta",
+"tr": "Porównaj",
+"v": 3
+},
+"ee7daf4bb1218ecd": {
+"en": "Parametro",
+"tr": "Parametro",
+"v": 3
+},
+"7a6f53d1e487536c": {
+"en": "Stampanti",
+"tr": "Drukarki",
+"v": 3
+},
+"31781e834fdfa246": {
+"en": "Da sapere",
+"tr": "Do wiedzy",
+"v": 3
+},
+"bdcc29159ec2d069": {
+"en": "Strumenti",
+"tr": "Narzędzia",
+"v": 3
+},
+"dce6de456fe44dfc": {
+"en": "Richieste",
+"tr": "Zapytania",
+"v": 3
+},
+"1567b9a78fb20a5c": {
+"en": "Messaggio",
+"tr": "Wiadomość",
+"v": 3
+},
+"e2aeddd92968fdf7": {
+"en": "O ServMod",
+"tr": "O ServMod",
+"v": 3
+},
+"cc3b5e06dd9ecfc7": {
+"en": "Falowniki",
+"tr": "Falowniki",
+"v": 3
+},
+"66b56d6fdf9472fe": {
+"en": "Sterownik",
+"tr": "Sterownik",
+"v": 3
+},
+"81519dded07eb29f": {
+"en": "Narzędzia",
+"tr": "Narzędzia",
+"v": 3
+},
+"75530766612643c4": {
+"en": "Zapytania",
+"tr": "Zapytania",
+"v": 3
+},
+"c3161f9e712f33db": {
+"en": "Wiadomość",
+"tr": "Wiadomość",
+"v": 3
+},
+"7f7eb1f901e2fdae": {
+"en": "Parâmetro",
+"tr": "Parametr",
+"v": 3
+},
+"55fe6d4a2d397727": {
+"en": "Bom saber",
+"tr": "Dobrze wiedzieć",
+"v": 3
+},
+"690968f87bd2244f": {
+"en": "O que faz",
+"tr": "Co to robi",
+"v": 3
+},
+"ced10ce479e81a36": {
+"en": "Algo mais",
+"tr": "Coś więcej",
+"v": 3
+},
+"204b793e744698cb": {
+"en": "In der App",
+"tr": "W aplikacji",
+"v": 3
+},
+"5fbdf271e2415ae0": {
+"en": "Verbindung",
+"tr": "Połączenie",
+"v": 3
+},
+"7f344fcf44def510": {
+"en": "Toca Abrir",
+"tr": "Otwórz",
+"v": 3
+},
+"73636428ca71ed0d": {
+"en": "Variadores",
+"tr": "Falowniki",
+"v": 3
+},
+"3a9d933d124b55db": {
+"en": "Impresoras",
+"tr": "Drukarki",
+"v": 3
+},
+"5a1ca62c19c03097": {
+"en": "[1]Red[/1]",
+"tr": "[1]Sieć[/1]",
+"v": 3
+},
+"2306f5e8796a68dd": {
+"en": "Sauvegarde",
+"tr": "Kopia zapasowa",
+"v": 3
+},
+"73c91c00532ce4a5": {
+"en": "Variateurs",
+"tr": "Falowniki",
+"v": 3
+},
+"82057d3c87c6a75a": {
+"en": "Contrôleur",
+"tr": "Regulator",
+"v": 3
+},
+"81ee7840a6247e3e": {
+"en": "[1]IHM[/1]",
+"tr": "[1]HMI[/1]",
+"v": 3
+},
+"d232e421f977ffc5": {
+"en": "Outils USB",
+"tr": "Narzędzia USB",
+"v": 3
+},
+"be6b37bac29a3d3e": {
+"en": "Assistance",
+"tr": "Pomoc techniczna",
+"v": 3
+},
+"26ce0fdfcf5869c2": {
+"en": "Principale",
+"tr": "Główna",
+"v": 3
+},
+"a2ff74fa00da9b5e": {
+"en": "Tocca Apri",
+"tr": "Dotknij Otwórz",
+"v": 3
+},
+"a665abd7d171e3c4": {
+"en": "Protocollo",
+"tr": "Protokół",
+"v": 3
+},
+"1add49e914ca1624": {
+"en": "Adattatori",
+"tr": "Adaptery",
+"v": 3
+},
+"a03e69ed50869178": {
+"en": "Se lo sai.",
+"tr": "Jeśli wiesz.",
+"v": 3
+},
+"73e96e420b06f50c": {
+"en": "Assistenza",
+"tr": "Pomoc techniczna",
+"v": 3
+},
+"afc1948e60942a9e": {
+"en": "Zrób kopię",
+"tr": "Zrób kopię",
+"v": 3
+},
+"f1762f7a52decbf3": {
+"en": "Połączenie",
+"tr": "Połączenie",
+"v": 3
+},
+"f51528c8875982d1": {
+"en": "Terminacja",
+"tr": "Terminacja",
+"v": 3
+},
+"f627b323ce4cff66": {
+"en": "Urządzenie",
+"tr": "Urządzenie",
+"v": 3
+},
+"99e2b58594857c4f": {
+"en": "Co to robi",
+"tr": "Co to robi",
+"v": 3
+},
+"ed8fb0c59042f6dd": {
+"en": "Coś innego",
+"tr": "Coś innego",
+"v": 3
+},
+"cb940978dbef69e0": {
+"en": "Terminação",
+"tr": "Terminacja",
+"v": 3
+},
+"fbdbcbc0dc569690": {
+"en": "Vergleichen",
+"tr": "Porównaj",
+"v": 3
+},
+"3eec16d64e78c1f0": {
+"en": "Rechtliches",
+"tr": "Informacje prawne",
+"v": 3
+},
+"85a7224fb5d92db9": {
+"en": "Omron 3G3JX",
+"tr": "Omron 3G3JX",
+"v": 3
+},
+"d55336267146a1d1": {
+"en": "Im Feldtest",
+"tr": "W testach w terenie",
+"v": 3
+},
+"f5275fbde640c4f2": {
+"en": "Leer lassen",
+"tr": "Pozostaw puste",
+"v": 3
+},
+"d056941557fe44fd": {
+"en": "Terminación",
+"tr": "Terminacja",
+"v": 3
+},
+"33f68194dd8ce73c": {
+"en": "Controlador",
+"tr": "Regulator",
+"v": 3
+},
+"bf8bd2d12ee774da": {
+"en": "Dispositivo",
+"tr": "Urządzenie",
+"v": 3
+},
+"9a9a958656a38bc6": {
+"en": "Adaptadores",
+"tr": "Adaptery",
+"v": 3
+},
+"853f77ae27c12f0a": {
+"en": "Solicitudes",
+"tr": "Zapytania",
+"v": 3
+},
+"965dc860e0536032": {
+"en": "Dejar vacío",
+"tr": "Pozostaw puste",
+"v": 3
+},
+"9ada14395d664faa": {
+"en": "Sauvegarder",
+"tr": "Zapisz",
+"v": 3
+},
+"9dc3ea75054182c7": {
+"en": "Terminaison",
+"tr": "Terminacja",
+"v": 3
+},
+"bac173fa4d778c37": {
+"en": "Imprimantes",
+"tr": "Drukarki",
+"v": 3
+},
+"9ead80cf71aa2962": {
+"en": "Adaptateurs",
+"tr": "Adaptery",
+"v": 3
+},
+"f1195b31d85709b4": {
+"en": "[1]État[/1]",
+"tr": "[1]Status[/1]",
+"v": 3
+},
+"738f6cba9cd78b41": {
+"en": "Autre chose",
+"tr": "Inne",
+"v": 3
+},
+"ad29bd8e017ded53": {
+"en": "Connessione",
+"tr": "Połączenie",
+"v": 3
+},
+"2df382fe6abb6ff5": {
+"en": "Controllore",
+"tr": "Sterownik",
+"v": 3
+},
+"71faab788b2f2947": {
+"en": "[1]Rete[/1]",
+"tr": "[1]Sieć[/1]",
+"v": 3
+},
+"eba077577b270398": {
+"en": "[1]Note[/1]",
+"tr": "[1]Uwagi[/1]",
+"v": 3
+},
+"2a9a1bb3f1381745": {
+"en": "W aplikacji",
+"tr": "W aplikacji",
+"v": 3
+},
+"0b509237016c36c3": {
+"en": "O programie",
+"tr": "O programie",
+"v": 3
+},
+"ac8e7d8f0d9e7d1a": {
+"en": "Otwórz plik",
+"tr": "Otwórz plik",
+"v": 3
+},
+"ec799553529fc70b": {
+"en": "Protokół MC",
+"tr": "Protokół MC",
+"v": 3
+},
+"f958dab07f8e6ef3": {
+"en": "[1]Stan[/1]",
+"tr": "[1]Status[/1]",
+"v": 3
+},
+"2ca4cab4738412aa": {
+"en": "[1]Sieć[/1]",
+"tr": "[1]Sieć[/1]",
+"v": 3
+},
+"1288864fca423dc1": {
+"en": "Impressoras",
+"tr": "Drukarki",
+"v": 3
+},
+"43b137ffd6226853": {
+"en": "[1]Rede[/1]",
+"tr": "[1]Sieć[/1]",
+"v": 3
+},
+"1edaef474dd31c26": {
+"en": "Ferramentas",
+"tr": "Narzędzia",
+"v": 3
+},
+"65ceb9acd778175d": {
+"en": "Über ServMod",
+"tr": "O ServMod",
+"v": 3
+},
+"c81b79df3c6448ea": {
+"en": "Installation",
+"tr": "Instalacja",
+"v": 3
+},
+"c36941094d44c75a": {
+"en": "Datei öffnen",
+"tr": "Otwórz plik",
+"v": 3
+},
+"eda6befc374d42e1": {
+"en": "Datei prüfen",
+"tr": "Sprawdź plik",
+"v": 3
+},
+"cc92b4f058b35078": {
+"en": "MC-Protokoll",
+"tr": "Protokół MC",
+"v": 3
+},
+"cca0d8afe77e74a2": {
+"en": "Geräteseiten",
+"tr": "Strony urządzenia",
+"v": 3
+},
+"a5abb956df5fcbbc": {
+"en": "Protocolo MC",
+"tr": "Protocolo MC",
+"v": 3
+},
+"ac527ea532a08c01": {
+"en": "[1]Listo[/1]",
+"tr": "[1]Gotowe[/1]",
+"v": 3
+},
+"d8966409d0ea373e": {
+"en": "[1]Notas[/1]",
+"tr": "[1]Uwagi[/1]",
+"v": 3
+},
+"3f19f9e58e837b39": {
+"en": "Herramientas",
+"tr": "Narzędzia",
+"v": 3
+},
+"444f09b8367041d8": {
+"en": "Si lo sabes.",
+"tr": "Jeśli wiesz.",
+"v": 3
+},
+"8e32a07ce9d01ddd": {
+"en": "Mises à jour",
+"tr": "Aktualizacje",
+"v": 3
+},
+"3ad72ea654cde276": {
+"en": "Protocole MC",
+"tr": "Protokół MC",
+"v": 3
+},
+"213be0f9aefc1818": {
+"en": "Laisser vide",
+"tr": "Pozostaw puste",
+"v": 3
+},
+"689e852ea8e4a4d1": {
+"en": "Informazioni",
+"tr": "Informacje",
+"v": 3
+},
+"a80de2b27dfb2891": {
+"en": "Terminazione",
+"tr": "Terminacja",
+"v": 3
+},
+"c6069bd5b195210b": {
+"en": "Apri il file",
+"tr": "Otwórz plik",
+"v": 3
+},
+"91d3873314191da2": {
+"en": "Funzionalità",
+"tr": "Funkcjonalności",
+"v": 3
+},
+"01fad456bf29e743": {
+"en": "[1]Bozza[/1]",
+"tr": "[1]Wersja robocza[/1]",
+"v": 3
+},
+"429e0b9d7f824496": {
+"en": "[1]O nas[/1]",
+"tr": "[1]O nas[/1]",
+"v": 3
+},
+"1736bb9c65aa82ac": {
+"en": "Pobierz plik",
+"tr": "Pobierz plik",
+"v": 3
+},
+"a2d93ad318930360": {
+"en": "Aktualizacje",
+"tr": "Aktualizacje",
+"v": 3
+},
+"5ca95eef8bc82b48": {
+"en": "Sprawdź plik",
+"tr": "Sprawdź plik",
+"v": 3
+},
+"0cb7dd64f5d96a46": {
+"en": "[1]Uwagi[/1]",
+"tr": "[1]Uwagi[/1]",
+"v": 3
+},
+"f66bd4261d663a4b": {
+"en": "O co pytasz?",
+"tr": "O co pytasz?",
+"v": 3
+},
+"3cb7c57333ec4f21": {
+"en": "Nowa funkcja",
+"tr": "Nowa funkcja",
+"v": 3
+},
+"e83bd22590f2fd9a": {
+"en": "[1]Sobre[/1]",
+"tr": "[1]Sobre[/1]",
+"v": 3
+},
+"cfeb11c07f77c579": {
+"en": "Atualizações",
+"tr": "Aktualizacje",
+"v": 3
+},
+"935a50b1a5dbaf50": {
+"en": "Solicitações",
+"tr": "Żądania",
+"v": 3
+},
+"dcb3862b3c297f78": {
+"en": "Novo recurso",
+"tr": "Nowa funkcja",
+"v": 3
+},
+"45068d47b96bfbd4": {
+"en": "Sobre o quê?",
+"tr": "O co chodzi?",
+"v": 3
+},
+"f92a011fd18fad6a": {
+"en": "What you need",
+"tr": "Czego potrzebujesz",
+"v": 3
+},
+"1af137cad0f1ec43": {
+"en": "Abbremszeit 1",
+"tr": "Czas hamowania 1",
+"v": 3
+},
+"11854861a43879dc": {
+"en": "[1]Lizenz[/1]",
+"tr": "[1]Licencja[/1]",
+"v": 3
+},
+"ba3dbdf49e4c192c": {
+"en": "Hitachi WJ-C1",
+"tr": "Hitachi WJ-C1",
+"v": 3
+},
+"243e2185fd9231ed": {
+"en": "Hitachi WJ200",
+"tr": "Hitachi WJ200",
+"v": 3
+},
+"ee2ceb20df92f310": {
+"en": "Gut zu wissen",
+"tr": "Warto wiedzieć",
+"v": 3
+},
+"4360f467eaa12638": {
+"en": "[1]Fertig[/1]",
+"tr": "[1]Gotowe[/1]",
+"v": 3
+},
+"cc41cebc314b615d": {
+"en": "Etwas anderes",
+"tr": "Coś innego",
+"v": 3
+},
+"7f219f57c8f22bea": {
+"en": "Cómo instalar",
+"tr": "Jak zainstalować",
+"v": 3
+},
+"2b94c67c8068949a": {
+"en": "Toca Instalar",
+"tr": "Dotknij Zainstaluj",
+"v": 3
+},
+"e50a1d42273965d6": {
+"en": "Es útil saber",
+"tr": "Przydatne informacje",
+"v": 3
+},
+"80f6bf12165a77a3": {
+"en": "[1]Estado[/1]",
+"tr": "[1]Status[/1]",
+"v": 3
+},
+"b9acb9c736f00216": {
+"en": "[1]Piezas[/1]",
+"tr": "[1]Części[/1]",
+"v": 3
+},
+"9014d60f005a9972": {
+"en": "[1]Outils[/1]",
+"tr": "[1]Narzędzia[/1]",
+"v": 3
+},
+"cc060359a3b61286": {
+"en": "[1]Tarifs[/1]",
+"tr": "[1]Cennik[/1]",
+"v": 3
+},
+"e83672f75a45d31a": {
+"en": "[1]Réseau[/1]",
+"tr": "[1]Sieć[/1]",
+"v": 3
+},
+"a4a086e000d85d28": {
+"en": "[1]Pièces[/1]",
+"tr": "[1]Elementy[/1]",
+"v": 3
+},
+"a6b522fdd1203e18": {
+"en": "[1]Prezzi[/1]",
+"tr": "[1]Prezzi[/1]",
+"v": 3
+},
+"1924ef6baf6051b8": {
+"en": "[1]Novità[/1]",
+"tr": "[1]Nowości[/1]",
+"v": 3
+},
+"9b340fb0f880325d": {
+"en": "Aggiornamenti",
+"tr": "Aktualizacje",
+"v": 3
+},
+"96eeecc73158a3bf": {
+"en": "Protocollo MC",
+"tr": "Protokół MC",
+"v": 3
+},
+"f62c442b4dc77c9d": {
+"en": "[1]Pronto[/1]",
+"tr": "[1]Gotowe[/1]",
+"v": 3
+},
+"49820278ceca368e": {
+"en": "[1]Accedi[/1]",
+"tr": "[1]Zaloguj się[/1]",
+"v": 3
+},
+"1f6743ab56629f99": {
+"en": "Strumenti USB",
+"tr": "Narzędzia USB",
+"v": 3
+},
+"ce5ea702b583b562": {
+"en": "Qualcos'altro",
+"tr": "Coś innego",
+"v": 3
+},
+"bf1e4dcdaf68f721": {
+"en": "[1]Cennik[/1]",
+"tr": "[1]Cennik[/1]",
+"v": 3
+},
+"b5bb136e0983c62e": {
+"en": "[1]Zwroty[/1]",
+"tr": "[1]Zwroty[/1]",
+"v": 3
+},
+"4cfafed337b2c26d": {
+"en": "[1]Gotowe[/1]",
+"tr": "[1]Gotowe[/1]",
+"v": 3
+},
+"4093bd4778f94a38": {
+"en": "[1]Dostęp[/1]",
+"tr": "[1]Dostęp[/1]",
+"v": 3
+},
+"6f818dee3609f076": {
+"en": "[1]Wygląd[/1]",
+"tr": "[1]Wygląd[/1]",
+"v": 3
+},
+"588f72bf112ecca3": {
+"en": "Narzędzia USB",
+"tr": "Narzędzia USB",
+"v": 3
+},
+"490d96ae33d5009e": {
+"en": "[1]Preços[/1]",
+"tr": "[1]Ceny[/1]",
+"v": 3
+},
+"709c999aa7bb32db": {
+"en": "[1]Entrar[/1]",
+"tr": "[1]Zaloguj się[/1]",
+"v": 3
+},
+"9d4952c7cf6bf384": {
+"en": "No aplicativo",
+"tr": "W aplikacji",
+"v": 3
+},
+"efb9ad8a8509897b": {
+"en": "[1]Baixar[/1]",
+"tr": "[1]Pobierz[/1]",
+"v": 3
+},
+"6f9115cf91763db4": {
+"en": "Como instalar",
+"tr": "Jak zainstalować",
+"v": 3
+},
+"82957bcd8a2371c1": {
+"en": "Comece a usar",
+"tr": "Rozpocznij korzystanie",
+"v": 3
+},
+"da487d6af6e5439f": {
+"en": "Trägerfrequenz",
+"tr": "Częstotliwość nośna",
+"v": 3
+},
+"7739e5f0a1db1cb7": {
+"en": "Anschlusspläne",
+"tr": "Schematy połączeń",
+"v": 3
+},
+"e8e70d2c74336b21": {
+"en": "SPS, nur lesen",
+"tr": "PLC, tylko do odczytu",
+"v": 3
+},
+"6a0c82bca92de761": {
+"en": "Funktionsweise",
+"tr": "Działanie",
+"v": 3
+},
+"5c64ada93352926d": {
+"en": "[1]Drucker[/1]",
+"tr": "[1]Drukarka[/1]",
+"v": 3
+},
+"516430978245dd87": {
+"en": "[1]Entwurf[/1]",
+"tr": "[1]Wersja robocza[/1]",
+"v": 3
+},
+"27ce290c45a8695b": {
+"en": "[1]Zustand[/1]",
+"tr": "[1]Status[/1]",
+"v": 3
+},
+"0f488dddf9ce6c4d": {
+"en": "[1]Zugriff[/1]",
+"tr": "[1]Dostęp[/1]",
+"v": 3
+},
+"fe0989254db09bea": {
+"en": "Anfrage senden",
+"tr": "Wyślij zapytanie",
+"v": 3
+},
+"b1654f25a69e8573": {
+"en": "Worum geht es?",
+"tr": "O co chodzi?",
+"v": 3
+},
+"acdcf6e64b9b2802": {
+"en": "[1]Precios[/1]",
+"tr": "[1]Ceny[/1]",
+"v": 3
+},
+"65d67aab64183599": {
+"en": "[1]Soporte[/1]",
+"tr": "[1]Pomoc techniczna[/1]",
+"v": 3
+},
+"4a14bbf41f932b7c": {
+"en": "[1]Acceder[/1]",
+"tr": "[1]Zaloguj się[/1]",
+"v": 3
+},
+"af1d58450c3c4d8e": {
+"en": "Cargador ESP32",
+"tr": "Programator ESP32",
+"v": 3
+},
+"b25cabb5448882fd": {
+"en": "Enviar mensaje",
+"tr": "Wyślij wiadomość",
+"v": 3
+},
+"77ec374e834da823": {
+"en": "Pages appareil",
+"tr": "Strony urządzenia",
+"v": 3
+},
+"181a99d68ae07f4c": {
+"en": "Fonctionnement",
+"tr": "Działanie",
+"v": 3
+},
+"badc000395d34bbc": {
+"en": "[1]Accéder[/1]",
+"tr": "[1]Dostęp[/1]",
+"v": 3
+},
+"2bc27f3a450ce977": {
+"en": "Chargeur ESP32",
+"tr": "Programator ESP32",
+"v": 3
+},
+"faa56802e1fd50ba": {
+"en": "[1]Scarica[/1]",
+"tr": "[1]Pobierz[/1]",
+"v": 3
+},
+"4bf7e69138c6c335": {
+"en": "[1]Licenza[/1]",
+"tr": "[1]Licencja[/1]",
+"v": 3
+},
+"1eab76b7e08e8411": {
+"en": "Tocca Installa",
+"tr": "Dotknij Zainstaluj",
+"v": 3
+},
+"edc2ad4af79779ad": {
+"en": "[1]Calcola[/1]",
+"tr": "[1]Oblicz[/1]",
+"v": 3
+},
+"2c82754ba04df106": {
+"en": "[1]Aspetto[/1]",
+"tr": "[1]Aspetto[/1]",
+"v": 3
+},
+"959d189b24e492ab": {
+"en": "Storico guasti",
+"tr": "Storico guasti",
+"v": 3
+},
+"bdfafed9270bae95": {
+"en": "Lasciare vuoto",
+"tr": "Lasciare vuoto",
+"v": 3
+},
+"1ab6fcdf6b1d568c": {
+"en": "Kopia zapasowa",
+"tr": "Kopia zapasowa",
+"v": 3
+},
+"af01965cdf88b8de": {
+"en": "Czas rozgonu 1",
+"tr": "Czas rozgonu 1",
+"v": 3
+},
+"7a76750e15c16743": {
+"en": "[1]Pobierz[/1]",
+"tr": "[1]Pobierz[/1]",
+"v": 3
+},
+"e0485f5c312b4043": {
+"en": "Dotknij Otwórz",
+"tr": "Dotknij Otwórz",
+"v": 3
+},
+"a2db955309e76375": {
+"en": "Warto wiedzieć",
+"tr": "Warto wiedzieć",
+"v": 3
+},
+"a0867b3aeb9f2866": {
+"en": "Pozostaw puste",
+"tr": "Pozostaw puste",
+"v": 3
+},
+"064804847c3a2347": {
+"en": "Warto dołączyć",
+"tr": "Warto dołączyć",
+"v": 3
+},
+"5591e1b4f78e6cdf": {
+"en": "[1]Conexão[/1]",
+"tr": "[1]Połączenie[/1]",
+"v": 3
+},
+"7b4ea1b217c963db": {
+"en": "[1]Suporte[/1]",
+"tr": "[1]Pomoc techniczna[/1]",
+"v": 3
+},
+"5141ed2b191ac1f4": {
+"en": "[1]Licença[/1]",
+"tr": "[1]Licencja[/1]",
+"v": 3
+},
+"2195189fe74874d7": {
+"en": "Baixar ServMod",
+"tr": "Pobierz ServMod",
+"v": 3
+},
+"59c9e325da5ec211": {
+"en": "Toque em Abrir",
+"tr": "Dotknij Otwórz",
+"v": 3
+},
+"b55576dda85a00d1": {
+"en": "[1]Acessar[/1]",
+"tr": "[1]Dostęp[/1]",
+"v": 3
+},
+"24a82df06aa84c14": {
+"en": "[1]Antriebe[/1]",
+"tr": "[1]Napędy[/1]",
+"v": 3
+},
+"fda3892b93e6cf1a": {
+"en": "[1]Anmelden[/1]",
+"tr": "[1]Zaloguj się[/1]",
+"v": 3
+},
+"c0801c5b1874053b": {
+"en": "[1]Anfragen[/1]",
+"tr": "[1]Zapytania[/1]",
+"v": 3
+},
+"7c9147a262ad12b7": {
+"en": "[1]Über uns[/1]",
+"tr": "[1]O nas[/1]",
+"v": 3
+},
+"35fb3e744b41941e": {
+"en": "[1]Netzwerk[/1]",
+"tr": "[1]Sieć[/1]",
+"v": 3
+},
+"90bd0341d53f5421": {
+"en": "[1]Hinweise[/1]",
+"tr": "[1]Wskazówki[/1]",
+"v": 3
+},
+"637c169c1848a9df": {
+"en": "[1]Aussehen[/1]",
+"tr": "[1]Wygląd[/1]",
+"v": 3
+},
+"04b59ee3781d1336": {
+"en": "Preisgestaltung",
+"tr": "Cennik",
+"v": 3
+},
+"39f06e80f473ca02": {
+"en": "[1]Conexión[/1]",
+"tr": "[1]Połączenie[/1]",
+"v": 3
+},
+"57e7dcd436ad9ce0": {
+"en": "[1]Licencia[/1]",
+"tr": "[1]Licencja[/1]",
+"v": 3
+},
+"d42a705b76b83baa": {
+"en": "Cómo se conecta",
+"tr": "Jak się podłączyć",
+"v": 3
+},
+"90b5afe954338b1a": {
+"en": "al borne 68 (P)",
+"tr": "do zacisku 68 (P)",
+"v": 3
+},
+"8abc5ddb894f4576": {
+"en": "al borne 69 (N)",
+"tr": "do zacisku 69 (N)",
+"v": 3
+},
+"e48d6440f565d325": {
+"en": "Actualizaciones",
+"tr": "Aktualizacje",
+"v": 3
+},
+"2c3c4d4e261d1647": {
+"en": "Cómo conectarlo",
+"tr": "Jak to podłączyć",
+"v": 3
+},
+"2d5b5feff66ae8de": {
+"en": "[1]Borrador[/1]",
+"tr": "[1]Wersja robocza[/1]",
+"v": 3
+},
+"c2e38b6f4f8388a3": {
+"en": "[1]Cargador[/1]",
+"tr": "[1]Ładowarka[/1]",
+"v": 3
+},
+"fb6585c1fe585e56": {
+"en": "Conçu avec soin",
+"tr": "Starannie zaprojektowane",
+"v": 3
+},
+"92bc75b984e22722": {
+"en": "[1]Demandes[/1]",
+"tr": "[1]Zapytania[/1]",
+"v": 3
+},
+"9ba16cef42ac66e8": {
+"en": "[1]À propos[/1]",
+"tr": "[1]O nas[/1]",
+"v": 3
+},
+"cc99eddc9e5b6adf": {
+"en": "En test terrain",
+"tr": "W testach w terenie",
+"v": 3
+},
+"34634ee80bef3bd3": {
+"en": "Utile d'inclure",
+"tr": "Przydatne do uwzględnienia",
+"v": 3
+},
+"0faa6e2bce57dbd1": {
+"en": "[1]Inverter[/1]",
+"tr": "[1]Falownik[/1]",
+"v": 3
+},
+"b56e8af8d3c93cf2": {
+"en": "[1]Rimborsi[/1]",
+"tr": "[1]Zwroty[/1]",
+"v": 3
+},
+"b1bec792171077ce": {
+"en": "Scarica ServMod",
+"tr": "Pobierz ServMod",
+"v": 3
+},
+"5353431a012bf4a3": {
+"en": "Come installare",
+"tr": "Jak zainstalować",
+"v": 3
+},
+"b1e2150ac555657b": {
+"en": "Scarica il file",
+"tr": "Pobierz plik",
+"v": 3
+},
+"ae4db36402153353": {
+"en": "Inizia a usarlo",
+"tr": "Zacznij używać",
+"v": 3
+},
+"66e1509b0b416bf9": {
+"en": "Come collegarlo",
+"tr": "Jak podłączyć",
+"v": 3
+},
+"92f1b71e3899a616": {
+"en": "Invia richiesta",
+"tr": "Wyślij zapytanie",
+"v": 3
+},
+"e8512d3be7ad3666": {
+"en": "Utile includere",
+"tr": "Warto dołączyć",
+"v": 3
+},
+"465f9da1ce593f20": {
+"en": "Invia messaggio",
+"tr": "Wyślij wiadomość",
+"v": 3
+},
+"cc60920c0ac72104": {
+"en": "[1]Licencja[/1]",
+"tr": "[1]Licencja[/1]",
+"v": 3
+},
+"c4617143b16126ab": {
+"en": "Pobierz ServMod",
+"tr": "Pobierz ServMod",
+"v": 3
+},
+"ab54e5a50fc7200b": {
+"en": "[1]Drukarki[/1]",
+"tr": "[1]Drukarki[/1]",
+"v": 3
+},
+"4d49f10109ba9c05": {
+"en": "Historia awarii",
+"tr": "Historia błędów",
+"v": 3
+},
+"6f642f7c82292069": {
+"en": "Jeśli to wiesz.",
+"tr": "Jeśli to wiesz.",
+"v": 3
+},
+"ad5ad93fd543c52d": {
+"en": "Sobre - ServMod",
+"tr": "O programie - ServMod",
+"v": 3
+},
+"986c31f13a0807f4": {
+"en": "Como se conecta",
+"tr": "Jak się podłącza",
+"v": 3
+},
+"aeaa1a2139d098b5": {
+"en": "ao borne 68 (P)",
+"tr": "do zacisku 68 (P)",
+"v": 3
+},
+"21c4ddfa37948cac": {
+"en": "ao borne 69 (N)",
+"tr": "ao borne 69 (N)",
+"v": 3
+},
+"c4df6efea2244205": {
+"en": "Baixe o arquivo",
+"tr": "Pobierz plik",
+"v": 3
+},
+"52e8c64f29124c67": {
+"en": "Abrir o arquivo",
+"tr": "Otwórz plik",
+"v": 3
+},
+"c8a6bbe413aa6193": {
+"en": "Como conectá-lo",
+"tr": "Jak go podłączyć",
+"v": 3
+},
+"5adbd40363b99f6c": {
+"en": "[1]Rascunho[/1]",
+"tr": "[1]Wersja robocza[/1]",
+"v": 3
+},
+"9ef1da5a8720b66f": {
+"en": "[1]Condição[/1]",
+"tr": "[1]Stan[/1]",
+"v": 3
+},
+"19ec8c8b0c2d8165": {
+"en": "Ferramentas USB",
+"tr": "Narzędzia USB",
+"v": 3
+},
+"a71bcbdfc0c15d05": {
+"en": "Se você souber.",
+"tr": "Jeśli wiesz.",
+"v": 3
+},
+"87ae45ef76014bd7": {
+"en": "Enviar mensagem",
+"tr": "Wyślij wiadomość",
+"v": 3
+},
+"0b7b3d4a776ce333": {
+"en": "More than drives",
+"tr": "Więcej niż falowniki",
+"v": 3
+},
+"fe432d8194a512aa": {
+"en": "[1]Werkzeuge[/1]",
+"tr": "[1]Narzędzia[/1]",
+"v": 3
+},
+"0d4ac22554cc0a73": {
+"en": "[1]Anschluss[/1]",
+"tr": "[1]Podłączenie[/1]",
+"v": 3
+},
+"9d8f89f13f4d1711": {
+"en": "Voreinstellungen",
+"tr": "Ustawienia domyślne",
+"v": 3
+},
+"782f4cbdacbb67dd": {
+"en": "zu Klemme 68 (P)",
+"tr": "do zacisku 68 (P)",
+"v": 3
+},
+"2ce0a644416e150b": {
+"en": "zu Klemme 69 (N)",
+"tr": "do zacisku 69 (N)",
+"v": 3
+},
+"f0b1c2c51b353284": {
+"en": "Aktualisierungen",
+"tr": "Aktualizacje",
+"v": 3
+},
+"df4227e922cb995b": {
+"en": "[1]Umrichter[/1]",
+"tr": "[1]Falownik[/1]",
+"v": 3
+},
+"156f267b6ff6f666": {
+"en": "[1]USB-Tools[/1]",
+"tr": "[1]Narzędzia USB[/1]",
+"v": 3
+},
+"c7ea3755742b1f24": {
+"en": "[1]Sicherung[/1]",
+"tr": "[1]Kopia zapasowa[/1]",
+"v": 3
+},
+"2ba69adbcacc2152": {
+"en": "[1]Berechnen[/1]",
+"tr": "[1]Oblicz[/1]",
+"v": 3
+},
+"0709c2e0cbef59ac": {
+"en": "[1]Ladegerät[/1]",
+"tr": "[1]Ładowarka[/1]",
+"v": 3
+},
+"01fef98e62d1deff": {
+"en": "Umrichter-Arbeit",
+"tr": "Praca falownika",
+"v": 3
+},
+"17ba0b59f01f679f": {
+"en": "Nachricht senden",
+"tr": "Wyślij wiadomość",
+"v": 3
+},
+"3bdf58171f3e3f10": {
+"en": "[1]Descargar[/1]",
+"tr": "[1]Pobierz[/1]",
+"v": 3
+},
+"59172e53f59cd1dd": {
+"en": "[1]Novedades[/1]",
+"tr": "[1]Nowości[/1]",
+"v": 3
+},
+"99f1518c4892eb10": {
+"en": "[1]Acerca de[/1]",
+"tr": "[1]O programie[/1]",
+"v": 3
+},
+"f2c301cf5706f2b5": {
+"en": "Adaptador A (D+)",
+"tr": "Adapter A (D+)",
+"v": 3
+},
+"89b5941bd492f014": {
+"en": "Adaptador B (D-)",
+"tr": "Adapter B (D-)",
+"v": 3
+},
+"e3da28c9fc44f85d": {
+"en": "Descarga ServMod",
+"tr": "Pobierz ServMod",
+"v": 3
+},
+"a33c5b1303a2e36b": {
+"en": "Abrir el archivo",
+"tr": "Otwórz plik",
+"v": 3
+},
+"bad8736b69d0d192": {
+"en": "Empieza a usarlo",
+"tr": "Rozpocznij korzystanie",
+"v": 3
+},
+"0a6799db2f83b2be": {
+"en": "Herramientas USB",
+"tr": "Narzędzia USB",
+"v": 3
+},
+"8fdc4bbe8b8df479": {
+"en": "Enviar solicitud",
+"tr": "Wyślij zapytanie",
+"v": 3
+},
+"18f1be8814db5d61": {
+"en": "[1]Brouillon[/1]",
+"tr": "[1]Wersja robocza[/1]",
+"v": 3
+},
+"5eaf23d47a143279": {
+"en": "[1]Apparence[/1]",
+"tr": "[1]Wygląd[/1]",
+"v": 3
+},
+"af11ec45d717db4b": {
+"en": "[1]Strumenti[/1]",
+"tr": "[1]Narzędzia[/1]",
+"v": 3
+},
+"f42b8da7a99661c6": {
+"en": "[1]Richieste[/1]",
+"tr": "[1]Zapytania[/1]",
+"v": 3
+},
+"39a5e96b57dd77dd": {
+"en": "[1]Chi siamo[/1]",
+"tr": "[1]O nas[/1]",
+"v": 3
+},
+"4665569b646614e8": {
+"en": "Come si connette",
+"tr": "Jak się podłączyć",
+"v": 3
+},
+"0fec3c2e6c08a18f": {
+"en": "Verifica il file",
+"tr": "Sprawdź plik",
+"v": 3
+},
+"90cfe198a79f912a": {
+"en": "[1]Stampanti[/1]",
+"tr": "[1]Drukarki[/1]",
+"v": 3
+},
+"6b6d6e1eee12d9cb": {
+"en": "Caricatore ESP32",
+"tr": "Programator ESP32",
+"v": 3
+},
+"802697cc9bd87778": {
+"en": "Prezzi - ServMod",
+"tr": "Ceny - ServMod",
+"v": 3
+},
+"327f622c4b96489c": {
+"en": "Cosa ne faresti?",
+"tr": "Do czego byś to wykorzystał?",
+"v": 3
+},
+"00009bbc13245615": {
+"en": "[1]Falowniki[/1]",
+"tr": "[1]Falowniki[/1]",
+"v": 3
+},
+"a9e83c07fe773afa": {
+"en": "[1]Narzędzia[/1]",
+"tr": "[1]Narzędzia[/1]",
+"v": 3
+},
+"6fc1b484bdf4ae6b": {
+"en": "Czas hamowania 1",
+"tr": "Czas hamowania 1",
+"v": 3
+},
+"99b621f6c5da4ffe": {
+"en": "Wybierz falownik",
+"tr": "Wybierz falownik",
+"v": 3
+},
+"1d5df1d12f42f9af": {
+"en": "[1]Co nowego[/1]",
+"tr": "[1]Co nowego[/1]",
+"v": 3
+},
+"4ab448a1a1d0821a": {
+"en": "[1]Zapytania[/1]",
+"tr": "[1]Zapytania[/1]",
+"v": 3
+},
+"407a5db0df8de33a": {
+"en": "[1]Usuń dane[/1]",
+"tr": "[1]Usuń dane[/1]",
+"v": 3
+},
+"1418ca53f09f69e1": {
+"en": "Jak się podłącza",
+"tr": "Jak się podłącza",
+"v": 3
+},
+"0d500552c63cb1b3": {
+"en": "Kable i adaptery",
+"tr": "Kable i adaptery",
+"v": 3
+},
+"4771b481df4ca3ab": {
+"en": "Jak zainstalować",
+"tr": "Jak zainstalować",
+"v": 3
+},
+"d04823537852e2c6": {
+"en": "Drukarki etykiet",
+"tr": "Drukarki etykiet",
+"v": 3
+},
+"d8a46283a8ee55ad": {
+"en": "Jak to podłączyć",
+"tr": "Jak to podłączyć",
+"v": 3
+},
+"f2214ac9a282259f": {
+"en": "[1]Ładowarka[/1]",
+"tr": "[1]Ładowarka[/1]",
+"v": 3
+},
+"64d67ff0fdda0194": {
+"en": "Cennik - ServMod",
+"tr": "Cennik - ServMod",
+"v": 3
+},
+"cc001b3227161675": {
+"en": "Wyślij zapytanie",
+"tr": "Wyślij zapytanie",
+"v": 3
+},
+"9a5be6f0c4eaae88": {
+"en": "Pomoc techniczna",
+"tr": "Pomoc techniczna",
+"v": 3
+},
+"843bbb176608f2d5": {
+"en": "Wyślij wiadomość",
+"tr": "Wyślij wiadomość",
+"v": 3
+},
+"7bf6fbcdf653872b": {
+"en": "[1]Anotações[/1]",
+"tr": "[1]Notatki[/1]",
+"v": 3
+},
+"4a2d63ef08d80099": {
+"en": "[1]Aparência[/1]",
+"tr": "[1]Wygląd[/1]",
+"v": 3
+},
+"f42cd34d7e3fe6be": {
+"en": "Carregador ESP32",
+"tr": "Programator ESP32",
+"v": 3
+},
+"3137cf9556e83e00": {
+"en": "Preços - ServMod",
+"tr": "Ceny - ServMod",
+"v": 3
+},
+"118506c30a2b1357": {
+"en": "Deixar em branco",
+"tr": "Pozostaw puste",
+"v": 3
+},
+"fceee6700afb123b": {
+"en": "Frequenzumrichter",
+"tr": "Falownik",
+"v": 3
+},
+"ed80b8a4c8f484d8": {
+"en": "Kabel und Adapter",
+"tr": "Kable i adaptery",
+"v": 3
+},
+"04da7f6289b824ed": {
+"en": "Zum Öffnen tippen",
+"tr": "Dotknij, aby otworzyć",
+"v": 3
+},
+"164d9b49b41afa91": {
+"en": "USB-RS485-Adapter",
+"tr": "Adapter USB-RS485",
+"v": 3
+},
+"c9fc8a67de1bc50e": {
+"en": "Tools and modules",
+"tr": "Narzędzia i moduły",
+"v": 3
+},
+"9c500f5ea73a3720": {
+"en": "Die Werkzeugkiste",
+"tr": "Zestaw narzędzi",
+"v": 3
+},
+"e6eca2fe07f402dd": {
+"en": "Was gleich bleibt",
+"tr": "Co się nie zmienia",
+"v": 3
+},
+"1e3e9c91463a9632": {
+"en": "E-Mail (optional)",
+"tr": "E-mail (opcjonalny)",
+"v": 3
+},
+"113dd0f34705745c": {
+"en": "[1]Variadores[/1]",
+"tr": "[1]Falowniki[/1]",
+"v": 3
+},
+"e05803d3caf565e2": {
+"en": "[1]Privacidad[/1]",
+"tr": "[1]Prywatność[/1]",
+"v": 3
+},
+"6996d90e1aa520f9": {
+"en": "[1]Reembolsos[/1]",
+"tr": "[1]Zwroty[/1]",
+"v": 3
+},
+"a58a635f81f103ae": {
+"en": "[1]Impresoras[/1]",
+"tr": "[1]Drukarki[/1]",
+"v": 3
+},
+"28b4d847331369a9": {
+"en": "[1]Apariencia[/1]",
+"tr": "[1]Wygląd[/1]",
+"v": 3
+},
+"3688dee9c01d2241": {
+"en": "PLC, solo lectura",
+"tr": "PLC, tylko do odczytu",
+"v": 3
+},
+"89301e26116a5fd9": {
+"en": "Precios - ServMod",
+"tr": "Ceny - ServMod",
+"v": 3
+},
+"71e73a4b1eccfe19": {
+"en": "Una nueva función",
+"tr": "Nowa funkcja",
+"v": 3
+},
+"7e57ec9b393d9310": {
+"en": "Útil para incluir",
+"tr": "Przydatne do uwzględnienia",
+"v": 3
+},
+"eafb831748ffa932": {
+"en": "Soporte - ServMod",
+"tr": "Pomoc techniczna - ServMod",
+"v": 3
+},
+"480810ad481112d8": {
+"en": "¿De qué se trata?",
+"tr": "O co chodzi?",
+"v": 3
+},
+"e9e4a6bb73bc07cd": {
+"en": "[1]Variateurs[/1]",
+"tr": "[1]Falowniki[/1]",
+"v": 3
+},
+"be067800c6326fd5": {
+"en": "[1]Nouveautés[/1]",
+"tr": "[1]Co nowego[/1]",
+"v": 3
+},
+"02037a48650bb20a": {
+"en": "[1]Assistance[/1]",
+"tr": "[1]Wsparcie[/1]",
+"v": 3
+},
+"d9ed8d7c2830066c": {
+"en": "Adaptateur A (D+)",
+"tr": "Adapter A (D+)",
+"v": 3
+},
+"2945f271b9ca5266": {
+"en": "à la borne 68 (P)",
+"tr": "do zacisku 68 (P)",
+"v": 3
+},
+"965ef841a5d93679": {
+"en": "Adaptateur B (D-)",
+"tr": "Adapter B (D-)",
+"v": 3
+},
+"34c5b68f1feda026": {
+"en": "à la borne 69 (N)",
+"tr": "do zacisku 69 (N)",
+"v": 3
+},
+"d30d10470c398474": {
+"en": "Comment installer",
+"tr": "Jak zainstalować",
+"v": 3
+},
+"c2a66b8464656123": {
+"en": "Ouvrir le fichier",
+"tr": "Otwórz plik",
+"v": 3
+},
+"b69d50ba074d0487": {
+"en": "[1]Outils USB[/1]",
+"tr": "[1]Narzędzia USB[/1]",
+"v": 3
+},
+"27205796ea743b7f": {
+"en": "[1]Sauvegarde[/1]",
+"tr": "[1]Kopia zapasowa[/1]",
+"v": 3
+},
+"deed9e3836f2e565": {
+"en": "La boîte à outils",
+"tr": "Zestaw narzędzi",
+"v": 3
+},
+"5dfc3c6ac4fc8150": {
+"en": "Si vous le savez.",
+"tr": "Jeśli wiesz.",
+"v": 3
+},
+"ea7c639e74072b7e": {
+"en": "Scrivi e verifica",
+"tr": "Napisz i sprawdź",
+"v": 3
+},
+"9fbabfae0253f18e": {
+"en": "Scegli l'inverter",
+"tr": "Wybierz falownik",
+"v": 3
+},
+"2737ef3a7e935bad": {
+"en": "[1]Assistenza[/1]",
+"tr": "[1]Pomoc techniczna[/1]",
+"v": 3
+},
+"8d6c43b077abfb97": {
+"en": "Cavi e adattatori",
+"tr": "Kable i adaptery",
+"v": 3
+},
+"16606a1d1330af84": {
+"en": "Adattatore A (D+)",
+"tr": "Adapter A (D+)",
+"v": 3
+},
+"0454a87f453b31d1": {
+"en": "Adattatore B (D-)",
+"tr": "Adapter B (D-)",
+"v": 3
+},
+"8b67668231aaf6d5": {
+"en": "Scarica - ServMod",
+"tr": "Pobierz - ServMod",
+"v": 3
+},
+"6b0d3dd741213224": {
+"en": "PLC, sola lettura",
+"tr": "PLC, tylko do odczytu",
+"v": 3
+},
+"70f740b28d62d746": {
+"en": "[1]Condizione[/1]",
+"tr": "[1]Stan[/1]",
+"v": 3
+},
+"5dae8137a1622924": {
+"en": "[1]Componenti[/1]",
+"tr": "[1]Komponenty[/1]",
+"v": 3
+},
+"4f5d54064938a3fe": {
+"en": "[1]Caricatore[/1]",
+"tr": "[1]Ładowarka[/1]",
+"v": 3
+},
+"c686c31e428768ff": {
+"en": "Email (opzionale)",
+"tr": "Email (opcjonalny)",
+"v": 3
+},
+"51b9fc85e9e45bd1": {
+"en": "Domande frequenti",
+"tr": "Najczęściej zadawane pytania",
+"v": 3
+},
+"93d9587adc3891d4": {
+"en": "[1]Połączenie[/1]",
+"tr": "[1]Połączenie[/1]",
+"v": 3
+},
+"7cb6b40dbf39e07f": {
+"en": "Domyślnie offline",
+"tr": "Domyślnie wyłączone",
+"v": 3
+},
+"9754cfa9d789be3e": {
+"en": "do zacisku 68 (P)",
+"tr": "do zacisku 68 (P)",
+"v": 3
+},
+"4f9061f2b0c5c2bb": {
+"en": "do zacisku 69 (N)",
+"tr": "do zacisku 69 (N)",
+"v": 3
+},
+"efb056c39127d840": {
+"en": "Pobierz - ServMod",
+"tr": "Pobierz - ServMod",
+"v": 3
+},
+"51ddad69aa117bf7": {
+"en": "Adapter USB-RS485",
+"tr": "Adapter USB-RS485",
+"v": 3
+},
+"f09ee22b50ccf92d": {
+"en": "PLC, tylko odczyt",
+"tr": "PLC, tylko odczyt",
+"v": 3
+},
+"19ccf5849769fd5b": {
+"en": "Strony urządzenia",
+"tr": "Strony urządzenia",
+"v": 3
+},
+"05669de9c0b3dc05": {
+"en": "[1]Kalkulator[/1]",
+"tr": "[1]Kalkulator[/1]",
+"v": 3
+},
+"c81781911a461fa6": {
+"en": "[1]Moje pliki[/1]",
+"tr": "[1]Moje pliki[/1]",
+"v": 3
+},
+"0adb2a7840865aaf": {
+"en": "Co z tym zrobisz?",
+"tr": "Co z tym zrobisz?",
+"v": 3
+},
+"9dc7bcbd7818bae6": {
+"en": "[1]Inversores[/1]",
+"tr": "[1]Falowniki[/1]",
+"v": 3
+},
+"0c27cb24e42c7fd1": {
+"en": "Toque em Instalar",
+"tr": "Dotknij Zainstaluj",
+"v": 3
+},
+"a389a17530b8419d": {
+"en": "Nó 1, 500 kbit/s.",
+"tr": "Nó 1, 500 kbit/s.",
+"v": 3
+},
+"8902949826b897ad": {
+"en": "[1]Carregador[/1]",
+"tr": "[1]Ładowarka[/1]",
+"v": 3
+},
+"a2b3fbcaa8d62534": {
+"en": "Em teste de campo",
+"tr": "W testach w terenie",
+"v": 3
+},
+"154832e3ed6857e8": {
+"en": "E-mail (opcional)",
+"tr": "E-mail (opcjonalnie)",
+"v": 3
+},
+"3e501667ea95e123": {
+"en": "Suporte - ServMod",
+"tr": "Pomoc techniczna - ServMod",
+"v": 3
+},
+"bdc1bd3739711ec5": {
+"en": "[1]Fehlercodes[/1]",
+"tr": "[1]Kody błędów[/1]",
+"v": 3
+},
+"ae619c45c83bcd3c": {
+"en": "Sorgfältig designt",
+"tr": "Starannie zaprojektowane",
+"v": 3
+},
+"2254f575a4e88774": {
+"en": "[1]Was ist neu[/1]",
+"tr": "[1]Co nowego[/1]",
+"v": 3
+},
+"d72f3b952fcdea00": {
+"en": "Teilweise getestet",
+"tr": "Częściowo przetestowane",
+"v": 3
+},
+"9f38af1d2c55cf6b": {
+"en": "[1]Im Feldtest[/1]",
+"tr": "[1]W testach w terenie[/1]",
+"v": 3
+},
+"6ae25d180f4c72f5": {
+"en": "[1]Einrichtung[/1]",
+"tr": "[1]Konfiguracja[/1]",
+"v": 3
+},
+"6918d11545143d58": {
+"en": "[1]Ersatzteile[/1]",
+"tr": "[1]Części zamienne[/1]",
+"v": 3
+},
+"52f2963bf4a16101": {
+"en": "[1]Meine Daten[/1]",
+"tr": "[1]Moje dane[/1]",
+"v": 3
+},
+"5325340c03fe416b": {
+"en": "Störungsgeschichte",
+"tr": "Historia awarii",
+"v": 3
+},
+"b4bb98037d40f591": {
+"en": "Anfragen - ServMod",
+"tr": "Zapytania - ServMod",
+"v": 3
+},
+"559ec50704f64e45": {
+"en": "Eine neue Funktion",
+"tr": "Nowa funkcja",
+"v": 3
+},
+"aad7136e1bb0064b": {
+"en": "Copia de seguridad",
+"tr": "kopia zapasowa",
+"v": 3
+},
+"b0eaad8fd94d4077": {
+"en": "[1]Solicitudes[/1]",
+"tr": "[1]Żądania[/1]",
+"v": 3
+},
+"b4fc694dd470462d": {
+"en": "Descarga - ServMod",
+"tr": "Pobieranie - ServMod",
+"v": 3
+},
+"d4d85d6cf4e4def2": {
+"en": "PLCs, solo lectura",
+"tr": "PLC, tylko do odczytu",
+"v": 3
+},
+"59a16700ff9cbd1b": {
+"en": "Correo electrónico",
+"tr": "Adres e-mail",
+"v": 3
+},
+"f15faff9ac47e593": {
+"en": "Écrire et vérifier",
+"tr": "Pisanie i weryfikacja",
+"v": 3
+},
+"c20ac88fc86ad5b4": {
+"en": "Dans l'application",
+"tr": "W aplikacji",
+"v": 3
+},
+"a1c6c2a6b27fc6df": {
+"en": "[1]Télécharger[/1]",
+"tr": "[1]Pobierz[/1]",
+"v": 3
+},
+"28f20472285d6ea2": {
+"en": "À propos - ServMod",
+"tr": "Informacje o ServMod",
+"v": 3
+},
+"248ac6e583cc5ece": {
+"en": "Schémas de câblage",
+"tr": "Schematy podłączenia",
+"v": 3
+},
+"34746a9c897decdc": {
+"en": "Valeurs par défaut",
+"tr": "Wartości domyślne",
+"v": 3
+},
+"b007beafb75c9118": {
+"en": "Appuyez sur Ouvrir",
+"tr": "Dotknij Otwórz",
+"v": 3
+},
+"d8cb0b5f686c3c12": {
+"en": "[1]Imprimantes[/1]",
+"tr": "[1]Drukarki[/1]",
+"v": 3
+},
+"922b34291bd00439": {
+"en": "NFC et code-barres",
+"tr": "NFC i kody kreskowe",
+"v": 3
+},
+"5653cc0e6f073346": {
+"en": "PLC, lecture seule",
+"tr": "PLC, tylko do odczytu",
+"v": 3
+},
+"071193aaef7cc988": {
+"en": "Demandes - ServMod",
+"tr": "Zapytania - ServMod",
+"v": 3
+},
+"df170501ad40a56d": {
+"en": "Email (facultatif)",
+"tr": "Email (opcjonalnie)",
+"v": 3
+},
+"4844932d6d1c0991": {
+"en": "Envoyer la requête",
+"tr": "Wyślij zapytanie",
+"v": 3
+},
+"64990849cc586b3e": {
+"en": "Envoyer le message",
+"tr": "Wyślij wiadomość",
+"v": 3
+},
+"956dc01c4e5ada7b": {
+"en": "al morsetto 68 (P)",
+"tr": "do zacisku 68 (P)",
+"v": 3
+},
+"585b8a7fd46b5ec4": {
+"en": "al morsetto 69 (N)",
+"tr": "do zacisku 69 (N)",
+"v": 3
+},
+"58e23e5588a9fa9c": {
+"en": "Pagine dispositivo",
+"tr": "Strony urządzenia",
+"v": 3
+},
+"5448a901a6a75d6c": {
+"en": "[1]Le mie cose[/1]",
+"tr": "[1]Moje rzeczy[/1]",
+"v": 3
+},
+"0a7aae9423b32609": {
+"en": "In prova sul campo",
+"tr": "W testach w terenie",
+"v": 3
+},
+"a32829ad4e571d85": {
+"en": "Di cosa si tratta?",
+"tr": "Na czym to polega?",
+"v": 3
+},
+"c76924877b28ff7d": {
+"en": "[1]Kody awarii[/1]",
+"tr": "[1]Kody błędów[/1]",
+"v": 3
+},
+"d59757f6d9213900": {
+"en": "[1]Zaloguj się[/1]",
+"tr": "[1]Zaloguj się[/1]",
+"v": 3
+},
+"6585b41b5166cb7e": {
+"en": "Schematy podłączeń",
+"tr": "Schematy podłączenia",
+"v": 3
+},
+"b9513a8edeb5399e": {
+"en": "Dotknij Zainstaluj",
+"tr": "Dotknij Zainstaluj",
+"v": 3
+},
+"85a9111b53981efb": {
+"en": "Obsługiwany sprzęt",
+"tr": "Obsługiwany sprzęt",
+"v": 3
+},
+"96fb5317582827bf": {
+"en": "[1]Skaner OBD2[/1]",
+"tr": "[1]Skaner OBD2[/1]",
+"v": 3
+},
+"097975f4a8752c86": {
+"en": "NFC & Kod kreskowy",
+"tr": "NFC i kod kreskowy",
+"v": 3
+},
+"f12d912719357c46": {
+"en": "Na czym to polega?",
+"tr": "Na czym to polega?",
+"v": 3
+},
+"c54c99fc8b4d9f19": {
+"en": "[1]Ferramentas[/1]",
+"tr": "[1]Ferramentas[/1]",
+"v": 3
+},
+"60f7d58eb1c6ef7c": {
+"en": "[1][s1] Baixar[/1]",
+"tr": "[1][s1] Pobierz[/1]",
+"v": 3
+},
+"2683ae0abc539fd9": {
+"en": "Offline por padrão",
+"tr": "Domyślnie offline",
+"v": 3
+},
+"5e92a4a848c3662c": {
+"en": "O módulo PLC só lê",
+"tr": "Moduł PLC tylko odczytuje",
+"v": 3
+},
+"f8984d2192abbc46": {
+"en": "[1]Privacidade[/1]",
+"tr": "[1]Prywatność[/1]",
+"v": 3
+},
+"76c967127e9b80a7": {
+"en": "[1]Impressoras[/1]",
+"tr": "[1]Drukarki[/1]",
+"v": 3
+},
+"d76d9c4019d44f74": {
+"en": "Enviar solicitação",
+"tr": "Wyślij zapytanie",
+"v": 3
+},
+"fe22365df2efcedb": {
+"en": "Sicherung erstellen",
+"tr": "Utwórz kopię zapasową",
+"v": 3
+},
+"aa319bd0f6088aea": {
+"en": "Datei herunterladen",
+"tr": "Pobierz plik",
+"v": 3
+},
+"db34f343927f3b45": {
+"en": "Installieren tippen",
+"tr": "Dotknij Zainstaluj",
+"v": 3
+},
+"2108dc2d3fa8722b": {
+"en": "Unterstützte Geräte",
+"tr": "Obsługiwane urządzenia",
+"v": 3
+},
+"f42c4aed3be94a52": {
+"en": "So verbinden Sie es",
+"tr": "Jak to podłączyć",
+"v": 3
+},
+"c1cfd8a931a81fab": {
+"en": "Wenn Sie es wissen.",
+"tr": "Jeśli wiesz.",
+"v": 3
+},
+"8edcd2d3a2d9c3b5": {
+"en": "Hilfreich anzugeben",
+"tr": "Przydatne do wskazania",
+"v": 3
+},
+"d8158361edc02546": {
+"en": "[1]Herramientas[/1]",
+"tr": "[1]Narzędzia[/1]",
+"v": 3
+},
+"e891b8402bfd0523": {
+"en": "Acerca de - ServMod",
+"tr": "O programie - ServMod",
+"v": 3
+},
+"312fcef48ac89972": {
+"en": "Equipos compatibles",
+"tr": "Kompatybilny sprzęt",
+"v": 3
+},
+"0d60257ddfbd97d2": {
+"en": "Adaptador USB-RS485",
+"tr": "Adapter USB-RS485",
+"v": 3
+},
+"b65fe851565e1550": {
+"en": "Nodo 1, 500 kbit/s.",
+"tr": "Węzeł 1, 500 kbit/s.",
+"v": 3
+},
+"e3ab826150111d99": {
+"en": "[1]Escáner OBD2[/1]",
+"tr": "[1]Skaner OBD2[/1]",
+"v": 3
+},
+"c5ff90887fd83073": {
+"en": "[1]Mis archivos[/1]",
+"tr": "[1]Moje pliki[/1]",
+"v": 3
+},
+"a240baadce64d2a5": {
+"en": "En pruebas de campo",
+"tr": "W testach w terenie",
+"v": 3
+},
+"f31e4e040a2aa154": {
+"en": "Historial de fallos",
+"tr": "Historia błędów",
+"v": 3
+},
+"8fb1839e6773727c": {
+"en": "Qué permanece igual",
+"tr": "Co pozostaje bez zmian",
+"v": 3
+},
+"7022c806a2c26600": {
+"en": "¿Qué harías con él?",
+"tr": "Co z tym zrobisz?",
+"v": 3
+},
+"e0ac9c98e09b8173": {
+"en": "[1]Raccordement[/1]",
+"tr": "[1]Podłączenie[/1]",
+"v": 3
+},
+"51aa473a3487ddd6": {
+"en": "[1]Se connecter[/1]",
+"tr": "[1]Połącz się[/1]",
+"v": 3
+},
+"849adb06dc0338b1": {
+"en": "Télécharger ServMod",
+"tr": "Pobierz ServMod",
+"v": 3
+},
+"6c4757c2d8e15088": {
+"en": "Vérifier le fichier",
+"tr": "Sprawdź plik",
+"v": 3
+},
+"8f544510f50b05cd": {
+"en": "Partiellement testé",
+"tr": "Częściowo przetestowane",
+"v": 3
+},
+"b95b35fb70280473": {
+"en": "Nœud 1, 500 kbit/s.",
+"tr": "Węzeł 1, 500 kbit/s.",
+"v": 3
+},
+"130f69fe9a613de7": {
+"en": "[1]Scanner OBD2[/1]",
+"tr": "[1]Skaner OBD2[/1]",
+"v": 3
+},
+"8d9609857af5532a": {
+"en": "[1]Mes éléments[/1]",
+"tr": "[1]Moje elementy[/1]",
+"v": 3
+},
+"b7d74e1ff52fcd2c": {
+"en": "Que demandez-vous ?",
+"tr": "O co pytasz?",
+"v": 3
+},
+"4cd5cd4b0bc21c7f": {
+"en": "De quoi s'agit-il ?",
+"tr": "Co to jest?",
+"v": 3
+},
+"660ae95af575af26": {
+"en": "Foire aux questions",
+"tr": "Najczęściej zadawane pytania",
+"v": 3
+},
+"dedc8d5cad82bc1b": {
+"en": "[1]Collegamento[/1]",
+"tr": "[1]Połączenie[/1]",
+"v": 3
+},
+"7ecbf7b6f3c6a1f8": {
+"en": "[1][s1] Scarica[/1]",
+"tr": "[1][s1] Ściągnij[/1]",
+"v": 3
+},
+"a2fb1e6c86bc83c6": {
+"en": "[1]Elimina dati[/1]",
+"tr": "[1]Usuń dane[/1]",
+"v": 3
+},
+"6c4aed0c52b8673e": {
+"en": "Richieste - ServMod",
+"tr": "Zapytania - ServMod",
+"v": 3
+},
+"c4385be9a5f277ed": {
+"en": "Funziona su iPhone?",
+"tr": "Działa na iPhone?",
+"v": 3
+},
+"ee31701cfe8c2f4f": {
+"en": "[1][s1] Pobierz[/1]",
+"tr": "[1][s1] Pobierz[/1]",
+"v": 3
+},
+"900ab7d7725e6273": {
+"en": "Zapis i sprawdzenie",
+"tr": "Zapis i weryfikacja",
+"v": 3
+},
+"ef71823d29852364": {
+"en": "Częstotliwość nośna",
+"tr": "Częstotliwość nośna",
+"v": 3
+},
+"b13ee434affdc74f": {
+"en": "Ustawienia domyślne",
+"tr": "Ustawienia domyślne",
+"v": 3
+},
+"ae167dc641849c72": {
+"en": "[1]Konfiguracja[/1]",
+"tr": "[1]Konfiguracja[/1]",
+"v": 3
+},
+"aa33718a021ab916": {
+"en": "Praca z falownikami",
+"tr": "Praca z falownikami",
+"v": 3
+},
+"02d57fc112453ba5": {
+"en": "W testach w terenie",
+"tr": "W testach w terenie",
+"v": 3
+},
+"787aca6d06387b04": {
+"en": "Jak działa licencja",
+"tr": "Jak działa licencja",
+"v": 3
+},
+"7c9c7eb15a95de3b": {
+"en": "Zapytania - ServMod",
+"tr": "Zapytania - ServMod",
+"v": 3
+},
+"e4ed5047a24105f8": {
+"en": "Najczęstsze pytania",
+"tr": "Najczęstsze pytania",
+"v": 3
+},
+"498e4c019aeca59c": {
+"en": "[1]Solicitações[/1]",
+"tr": "[1]Żądania[/1]",
+"v": 3
+},
+"172bbdbec2acd37e": {
+"en": "Cabos e adaptadores",
+"tr": "Kable i adaptery",
+"v": 3
+},
+"2631def965cbdc31": {
+"en": "Verifique o arquivo",
+"tr": "Sprawdź plik",
+"v": 3
+},
+"423df05bfe1c095e": {
+"en": "[1]Configuração[/1]",
+"tr": "[1]Konfiguracja[/1]",
+"v": 3
+},
+"5f30f380a29ac7d2": {
+"en": "Histórico de falhas",
+"tr": "Historia błędów",
+"v": 3
+},
+"93e11a888bb0eab8": {
+"en": "Funciona em iPhone?",
+"tr": "Działa na iPhone?",
+"v": 3
+},
+"9b134d65b2aab0af": {
+"en": "Schreiben und prüfen",
+"tr": "Zapisz i sprawdź",
+"v": 3
+},
+"59f4c70963eb4342": {
+"en": "[1]Herunterladen[/1]",
+"tr": "[1]Pobierz[/1]",
+"v": 3
+},
+"e89e710f736f4dfa": {
+"en": "[1]Daten löschen[/1]",
+"tr": "[1]Usuń dane[/1]",
+"v": 3
+},
+"51e97e56ae7a3c52": {
+"en": "Widerstandsfarbcodes",
+"tr": "Kody kolorów rezystorów",
+"v": 3
+},
+"6556eba5b9d46c71": {
+"en": "Umrichter einrichten",
+"tr": "Konfiguracja falownika",
+"v": 3
+},
+"f2a9413a3c23258f": {
+"en": "ICE Drucker (Zodiac)",
+"tr": "Drukarka ICE (Zodiac)",
+"v": 3
+},
+"c16f3792c1c9d9df": {
+"en": "[1]Cómo instalar[/1]",
+"tr": "[1]Jak zainstalować[/1]",
+"v": 3
+},
+"740f3617fd13ea82": {
+"en": "Escribir y verificar",
+"tr": "Zapisz i zweryfikuj",
+"v": 3
+},
+"3577b48d6bd754dc": {
+"en": "Frecuencia portadora",
+"tr": "Częstotliwość nośna",
+"v": 3
+},
+"4b7963e8414124a9": {
+"en": "Diseñado con cuidado",
+"tr": "Starannie zaprojektowane",
+"v": 3
+},
+"dfa39f7d00c00f5b": {
+"en": "Cables y adaptadores",
+"tr": "Kable i adaptery",
+"v": 3
+},
+"1b9626f43aaf9035": {
+"en": "Esquemas de conexión",
+"tr": "Schematy podłączenia",
+"v": 3
+},
+"63527643d692322d": {
+"en": "Descargar el archivo",
+"tr": "Pobierz plik",
+"v": 3
+},
+"b8c76a7a0fbe10eb": {
+"en": "Comprueba el archivo",
+"tr": "Sprawdź plik",
+"v": 3
+},
+"f81ae3c23e34ed1c": {
+"en": "Parcialmente probado",
+"tr": "Częściowo przetestowane",
+"v": 3
+},
+"c14b3a6a772e0a7a": {
+"en": "[1]Configuración[/1]",
+"tr": "[1]Konfiguracja[/1]",
+"v": 3
+},
+"f2070542d85ac20a": {
+"en": "Trabajo del variador",
+"tr": "Praca falownika",
+"v": 3
+},
+"a4d114c5a916c176": {
+"en": "Preguntas frecuentes",
+"tr": "Najczęściej zadawane pytania",
+"v": 3
+},
+"2a58b62bee40afab": {
+"en": "¿Funciona en iPhone?",
+"tr": "¿Czy działa na iPhone?",
+"v": 3
+},
+"af52acefbd263aae": {
+"en": "Fréquence de porteur",
+"tr": "Częstotliwość nośna",
+"v": 3
+},
+"1610b5ad5e1a1cfe": {
+"en": "Choisir le variateur",
+"tr": "Wybierz falownik",
+"v": 3
+},
+"9da67d66e696f08b": {
+"en": "Adaptateur USB-RS485",
+"tr": "Adapter USB-RS485",
+"v": 3
+},
+"f9ecefeb2ba1eff6": {
+"en": "Comment le connecter",
+"tr": "Jak go podłączyć",
+"v": 3
+},
+"cf33bbbc7ab5e461": {
+"en": "[1]Configuration[/1]",
+"tr": "[1]Konfiguracja[/1]",
+"v": 3
+},
+"ae599bbc48a5ae00": {
+"en": "Assistance - ServMod",
+"tr": "Pomoc techniczna - ServMod",
+"v": 3
+},
+"5557ac3fdcefb272": {
+"en": "Parzialmente testato",
+"tr": "Częściowo testowane",
+"v": 3
+},
+"61fb6135172fb445": {
+"en": "Adattatore USB-RS485",
+"tr": "Adapter USB-RS485",
+"v": 3
+},
+"2e1063814a88560c": {
+"en": "[1]Strumenti USB[/1]",
+"tr": "[1]Narzędzia USB[/1]",
+"v": 3
+},
+"30ad77e9142bb08b": {
+"en": "NFC e Codice a Barre",
+"tr": "NFC i kod kreskowy",
+"v": 3
+},
+"1015599cf1832756": {
+"en": "Cosa stai chiedendo?",
+"tr": "O co pytasz?",
+"v": 3
+},
+"1813267def37e6c1": {
+"en": "Assistenza - ServMod",
+"tr": "Pomoc techniczna - ServMod",
+"v": 3
+},
+"8871e62d88db0e32": {
+"en": "Opzionale, ma utile.",
+"tr": "Opcjonalne, ale przydatne.",
+"v": 3
+},
+"db2e7252e5443229": {
+"en": "Ekran główny ServMod",
+"tr": "Ekran główny ServMod",
+"v": 3
+},
+"09efe60033d5db0e": {
+"en": "Węzeł 1, 500 kbit/s.",
+"tr": "Węzeł 1, 500 kbit/s.",
+"v": 3
+},
+"ca043c1d9e4b8f8f": {
+"en": "[1]Programy EzSQ[/1]",
+"tr": "[1]Programy EzSQ[/1]",
+"v": 3
+},
+"70f3f8d0385ad91a": {
+"en": "[1]Narzędzia USB[/1]",
+"tr": "[1]Narzędzia USB[/1]",
+"v": 3
+},
+"06b9143910f905c2": {
+"en": "Skrzynka narzędziowa",
+"tr": "Skrzynka narzędziowa",
+"v": 3
+},
+"0fc8b230e929e345": {
+"en": "[1]Como instalar[/1]",
+"tr": "[1]Como instalar[/1]",
+"v": 3
+},
+"e30b268c637a08c9": {
+"en": "Escrever e verificar",
+"tr": "Zapisywanie i weryfikacja",
+"v": 3
+},
+"f43d4fb5413734c7": {
+"en": "[1]Termos de uso[/1]",
+"tr": "[1]Warunki użytkowania[/1]",
+"v": 3
+},
+"cd376da6caaa4417": {
+"en": "[1]Excluir dados[/1]",
+"tr": "[1]Usuń dane[/1]",
+"v": 3
+},
+"43998c3394c42fb0": {
+"en": "Diagramas de ligação",
+"tr": "Schematy podłączenia",
+"v": 3
+},
+"e34e944357039dd2": {
+"en": "Tela inicial ServMod",
+"tr": "Ekran główny ServMod",
+"v": 3
+},
+"469fe956704335fb": {
+"en": "Parcialmente testado",
+"tr": "Częściowo przetestowane",
+"v": 3
+},
+"29e511bce15dd663": {
+"en": "[1]Meus arquivos[/1]",
+"tr": "[1]Moje pliki[/1]",
+"v": 3
+},
+"cccad60108c7e6b3": {
+"en": "Operação do inversor",
+"tr": "Praca falownika",
+"v": 3
+},
+"66e1040a9caf3ffe": {
+"en": "CLP, somente leitura",
+"tr": "PLC, tylko do odczytu",
+"v": 3
+},
+"559a9db01abcb6df": {
+"en": "Opcional, mas ajuda.",
+"tr": "Opcjonalne, ale pomocne.",
+"v": 3
+},
+"7231a3bb4377b181": {
+"en": "Perguntas frequentes",
+"tr": "Najczęściej zadawane pytania",
+"v": 3
+},
+"f052e482674d3057": {
+"en": "Beschleunigungszeit 1",
+"tr": "Czas przyspieszania 1",
+"v": 3
+},
+"1e30d92b0b0505b3": {
+"en": "Standardmäßig offline",
+"tr": "Domyślnie offline",
+"v": 3
+},
+"e648abf00425cac9": {
+"en": "Wie es verbunden wird",
+"tr": "Jak się podłącza",
+"v": 3
+},
+"6c2566f779a571c3": {
+"en": "ServMod herunterladen",
+"tr": "Pobierz ServMod",
+"v": 3
+},
+"2bf2df91d87a6032": {
+"en": "Knoten 1, 500 kbit/s.",
+"tr": "Węzeł 1, 500 kbit/s.",
+"v": 3
+},
+"a0fd17865ea463b4": {
+"en": "[1]EzSQ-Programme[/1]",
+"tr": "[1]Programy EzSQ[/1]",
+"v": 3
+},
+"9aaa92848c930df9": {
+"en": "[1]Schrittmotoren[/1]",
+"tr": "[1]Silniki krokowe[/1]",
+"v": 3
+},
+"e38952720c8e9a27": {
+"en": "Entwurf: nur Testbank",
+"tr": "Wersja robocza: tylko stanowisko testowe",
+"v": 3
+},
+"7ab277020033e196": {
+"en": "[1][s1] Descargar[/1]",
+"tr": "[1][s1] Pobierz[/1]",
+"v": 3
+},
+"9b5f84e6cc90ce2c": {
+"en": "[1]Iniciar sesión[/1]",
+"tr": "[1]Zaloguj się[/1]",
+"v": 3
+},
+"969318ad80f93dda": {
+"en": "[1]Eliminar datos[/1]",
+"tr": "[1]Usuń dane[/1]",
+"v": 3
+},
+"e3773111ad2e4abb": {
+"en": "[1]Programas EzSQ[/1]",
+"tr": "[1]Programy EzSQ[/1]",
+"v": 3
+},
+"786c866abd5ea0d9": {
+"en": "[1]Cargador ESP32[/1]",
+"tr": "[1]Programator ESP32[/1]",
+"v": 3
+},
+"9549d33af988f4af": {
+"en": "Solicitudes - ServMod",
+"tr": "Żądania - ServMod",
+"v": 3
+},
+"a006d75acd4be871": {
+"en": "Opcional, pero ayuda.",
+"tr": "Opcjonalne, ale pomaga.",
+"v": 3
+},
+"0df40d719e035a88": {
+"en": "Hors ligne par défaut",
+"tr": "Domyślnie tryb offline",
+"v": 3
+},
+"83f0c6908886ba07": {
+"en": "[1]Remboursements[/1]",
+"tr": "[1]Zwroty[/1]",
+"v": 3
+},
+"13493780e37b5ef4": {
+"en": "Câbles et adaptateurs",
+"tr": "Kable i adaptery",
+"v": 3
+},
+"7a7a878f5d48b6f6": {
+"en": "Appuyez sur Installer",
+"tr": "Dotknij Zainstaluj",
+"v": 3
+},
+"6d4dcdbf25cc96da": {
+"en": "[1]Chargeur ESP32[/1]",
+"tr": "[1]Programator ESP32[/1]",
+"v": 3
+},
+"f8850b5f22c60a85": {
+"en": "Ce qui reste inchangé",
+"tr": "Co pozostaje niezmienione",
+"v": 3
+},
+"51e1d568c4920910": {
+"en": "[1]Configurazione[/1]",
+"tr": "[1]Konfiguracja[/1]",
+"v": 3
+},
+"03d8f8449001d280": {
+"en": "[1]Programmi EzSQ[/1]",
+"tr": "[1]Programy EzSQ[/1]",
+"v": 3
+},
+"3f98d93ad879a96b": {
+"en": "Cosa rimane invariato",
+"tr": "Co pozostaje niezmienione",
+"v": 3
+},
+"7b3ec1da9842988d": {
+"en": "[1]Wersja robocza[/1]",
+"tr": "[1]Wersja robocza[/1]",
+"v": 3
+},
+"38e0b2ee6b62e5c1": {
+"en": "[1]Kopia zapasowa[/1]",
+"tr": "[1]Kopia zapasowa[/1]",
+"v": 3
+},
+"787afd3d6a49d132": {
+"en": "Ściągawka z podłączeń",
+"tr": "Schemat podłączenia",
+"v": 3
+},
+"7316e1b34168535f": {
+"en": "Drukarki ICE (Zodiac)",
+"tr": "Drukarki ICE (Zodiac)",
+"v": 3
+},
+"6ea50850112560e7": {
+"en": "Pytanie przed zakupem",
+"tr": "Pytanie przed zakupem",
+"v": 3
+},
+"488657619783e6c6": {
+"en": "Czy działa na iPhone?",
+"tr": "Czy działa na iPhone?",
+"v": 3
+},
+"a7601c2ca45617c8": {
+"en": "Tempo de aceleração 1",
+"tr": "Tempo de aceleração 1",
+"v": 3
+},
+"8816b891975380fd": {
+"en": "Projetado com cuidado",
+"tr": "Starannie zaprojektowane",
+"v": 3
+},
+"a9a5e7ac2d3c298b": {
+"en": "CLPs, somente leitura",
+"tr": "CLPs, tylko do odczytu",
+"v": 3
+},
+"4136706d03ce5a04": {
+"en": "O que permanece igual",
+"tr": "Co pozostaje bez zmian",
+"v": 3
+},
+"8b75a8854d9191f2": {
+"en": "[1]Preisgestaltung[/1]",
+"tr": "[1]Cennik[/1]",
+"v": 3
+},
+"b9c404f38aec2462": {
+"en": "Android 7.0 oder neuer",
+"tr": "Android 7.0 lub nowszy",
+"v": 3
+},
+"b5a0bad32966b0e1": {
+"en": "Android 7.0 o superior",
+"tr": "Android 7.0 o superior",
+"v": 3
+},
+"6ffb5bd6762a2ff5": {
+"en": "Selecciona el variador",
+"tr": "Wybierz falownik",
+"v": 3
+},
+"1aec2dfec3072934": {
+"en": "El módulo PLC solo lee",
+"tr": "Moduł PLC jest tylko do odczytu",
+"v": 3
+},
+"04934b0d5cbb8fed": {
+"en": "[1]Términos de uso[/1]",
+"tr": "[1]Warunki użytkowania[/1]",
+"v": 3
+},
+"8f59f437f2b2510e": {
+"en": "Android: toca Instalar",
+"tr": "Android: dotknij Zainstaluj",
+"v": 3
+},
+"b1e56d84180ca73a": {
+"en": "Probado en un variador",
+"tr": "Przetestowane na falowniku",
+"v": 3
+},
+"0a9d40f5935d3081": {
+"en": "Páginas de dispositivo",
+"tr": "Strony urządzenia",
+"v": 3
+},
+"14385cd14fca618b": {
+"en": "[1]Placas Bilwinco[/1]",
+"tr": "[1]Płytki Bilwinco[/1]",
+"v": 3
+},
+"c8b090b5c2fda5a8": {
+"en": "NFC y código de barras",
+"tr": "NFC i kod kreskowy",
+"v": 3
+},
+"2a2ab4cb3c37884f": {
+"en": "[1]Codes de défaut[/1]",
+"tr": "[1]Kody błędów[/1]",
+"v": 3
+},
+"8038ef47bac64f55": {
+"en": "Temps d'accélération 1",
+"tr": "Czas przyspieszenia 1",
+"v": 3
+},
+"8f39b45e319c4e53": {
+"en": "[1]Confidentialité[/1]",
+"tr": "[1]Prywatność[/1]",
+"v": 3
+},
+"ff57a840cdaf7ed7": {
+"en": "Comment ça se connecte",
+"tr": "Jak się podłącza",
+"v": 3
+},
+"8b67be1c73b31a0e": {
+"en": "Télécharger le fichier",
+"tr": "Pobierz plik",
+"v": 3
+},
+"9413a689fcde5b80": {
+"en": "Commencer à l'utiliser",
+"tr": "Rozpocznij korzystanie",
+"v": 3
+},
+"74bb725fcdf216a8": {
+"en": "Testé sur un variateur",
+"tr": "Przetestowane na falowniku",
+"v": 3
+},
+"7aee043b32870f74": {
+"en": "[1]En test terrain[/1]",
+"tr": "[1]W testach w terenie[/1]",
+"v": 3
+},
+"3d80007af12c93ab": {
+"en": "[1]Programmes EzSQ[/1]",
+"tr": "[1]Programy EzSQ[/1]",
+"v": 3
+},
+"a0c9db132122c73d": {
+"en": "[1]Cartes Bilwinco[/1]",
+"tr": "[1]Karty Bilwinco[/1]",
+"v": 3
+},
+"22a29d87f62bb2e3": {
+"en": "Tarification - ServMod",
+"tr": "Cennik - ServMod",
+"v": 3
+},
+"620e3fb5400fbd4f": {
+"en": "Historique des défauts",
+"tr": "Historia błędów",
+"v": 3
+},
+"bc63dd23cf4acf4f": {
+"en": "Que feriez-vous avec ?",
+"tr": "Co byś z tym zrobił?",
+"v": 3
+},
+"565bebcc9c983a18": {
+"en": "[1]Come installare[/1]",
+"tr": "[1]Jak zainstalować[/1]",
+"v": 3
+},
+"d1056f081440592d": {
+"en": "Frequenza del portante",
+"tr": "Częstotliwość nośna",
+"v": 3
+},
+"5c467d805c0fce66": {
+"en": "Informazioni - ServMod",
+"tr": "Informacje - ServMod",
+"v": 3
+},
+"a798d98110fd8384": {
+"en": "Schema di collegamento",
+"tr": "Schemat podłączenia",
+"v": 3
+},
+"fb7cea535e977797": {
+"en": "Testato su un inverter",
+"tr": "Testowane na falowniku",
+"v": 3
+},
+"82b2585b38009901": {
+"en": "[1]Schede Bilwinco[/1]",
+"tr": "[1]Płytki Bilwinco[/1]",
+"v": 3
+},
+"d28b778b70b29c32": {
+"en": "Funzionamento inverter",
+"tr": "Działanie falownika",
+"v": 3
+},
+"10b711571e6f3590": {
+"en": "Stampanti ICE (Zodiac)",
+"tr": "Drukarki ICE (Zodiac)",
+"v": 3
+},
+"b6c21215430ee8c5": {
+"en": "Termoregolatori e OBD2",
+"tr": "Regulatory temperatury i OBD2",
+"v": 3
+},
+"695bb40ead078dfe": {
+"en": "Una nuova funzionalità",
+"tr": "Nowa funkcja",
+"v": 3
+},
+"0f75980e90612a3f": {
+"en": "Android 7.0 lub nowszy",
+"tr": "Android 7.0 lub nowszy",
+"v": 3
+},
+"6bf0d94f271fd714": {
+"en": "Ostrożność w projekcie",
+"tr": "Ostrożność w projekcie",
+"v": 3
+},
+"57dcfe07b9f49538": {
+"en": "[1]Płytki Bilwinco[/1]",
+"tr": "[1]Płytki Bilwinco[/1]",
+"v": 3
+},
+"69e2ad9bde66fc9f": {
+"en": "[1]Silniki krokowe[/1]",
+"tr": "[1]Silniki krokowe[/1]",
+"v": 3
+},
+"0e9f36cbfd304d3b": {
+"en": "Co pozostaje bez zmian",
+"tr": "Co pozostaje bez zmian",
+"v": 3
+},
+"ee3dacb1a9e8c5b7": {
+"en": "Protokół komunikacyjny",
+"tr": "Protokół komunikacyjny",
+"v": 3
+},
+"bc1316791483321f": {
+"en": "Inversor de frequência",
+"tr": "Falownik",
+"v": 3
+},
+"65bcf8be87e605db": {
+"en": "Páginas do dispositivo",
+"tr": "Strony urządzenia",
+"v": 3
+},
+"380496fe80536e6a": {
+"en": "[1]Ferramentas USB[/1]",
+"tr": "[1]Narzędzia USB[/1]",
+"v": 3
+},
+"a418ecbde6c311f9": {
+"en": "A caixa de ferramentas",
+"tr": "Zestaw narzędzi",
+"v": 3
+},
+"51e1697316394001": {
+"en": "Guia rápido de ligação",
+"tr": "Szybki przewodnik podłączeń",
+"v": 3
+},
+"b9e244eb954c6161": {
+"en": "NFC e Código de Barras",
+"tr": "NFC i Kod kreskowy",
+"v": 3
+},
+"326ebf87d3573355": {
+"en": "Solicitações - ServMod",
+"tr": "Zapytania - ServMod",
+"v": 3
+},
+"73d2fe66758bb27a": {
+"en": "Qual telefone preciso?",
+"tr": "Jaki numer telefonu potrzebuję?",
+"v": 3
+},
+"253049c0320470cd": {
+"en": "Das SPS-Modul liest nur",
+"tr": "Moduł PLC odczytuje tylko",
+"v": 3
+},
+"ea5dec746b0f740e": {
+"en": "[1]Rückerstattungen[/1]",
+"tr": "[1]Zwroty[/1]",
+"v": 3
+},
+"a8576c8819ac42df": {
+"en": "Steuerklemmen des WL200",
+"tr": "Klemki sterujące WL200",
+"v": 3
+},
+"e2e6f56efeb1d50b": {
+"en": "ServMod Startbildschirm",
+"tr": "Ekran startowy ServMod",
+"v": 3
+},
+"4a4aac56c2cc9def": {
+"en": "EtherNet/IP, Port 44818",
+"tr": "EtherNet/IP, port 44818",
+"v": 3
+},
+"fb2d731cbd91824d": {
+"en": "Siemens OP17 Bedienfeld",
+"tr": "Panel operatorski Siemens OP17",
+"v": 3
+},
+"c54874abab67bdbf": {
+"en": "[1]Temperaturregler[/1]",
+"tr": "[1]Regulator temperatury[/1]",
+"v": 3
+},
+"a3ee6da589a482d1": {
+"en": "Schaltplan-Kurzreferenz",
+"tr": "Krótka instrukcja schematu",
+"v": 3
+},
+"ec8fdb222ba8697f": {
+"en": "Was möchten Sie wissen?",
+"tr": "Co chcesz wiedzieć?",
+"v": 3
+},
+"b3cb9d323a818cb7": {
+"en": "Eine Frage vor dem Kauf",
+"tr": "Pytanie przed zakupem",
+"v": 3
+},
+"1d146c29ba83ed62": {
+"en": "Häufig gestellte Fragen",
+"tr": "Najczęściej zadawane pytania",
+"v": 3
+},
+"0ef94f274561d5ac": {
+"en": "[1]Códigos de fallo[/1]",
+"tr": "[1]Kody błędów[/1]",
+"v": 3
+},
+"be9d4d1761ee34cf": {
+"en": "Tiempo de aceleración 1",
+"tr": "Czas rozbiegu 1",
+"v": 3
+},
+"ba33bbbe1e949c68": {
+"en": "Bornes de control WL200",
+"tr": "Zaciski sterownicze WL200",
+"v": 3
+},
+"e9903b1d1ed32d3a": {
+"en": "Valores predeterminados",
+"tr": "Wartości domyślne",
+"v": 3
+},
+"933090ed5530cd52": {
+"en": "Lee los 412 parámetros.",
+"tr": "Odczytaj 412 parametrów.",
+"v": 3
+},
+"9d25dde80c695bc1": {
+"en": "[1]Herramientas USB[/1]",
+"tr": "[1]Narzędzia USB[/1]",
+"v": 3
+},
+"044d863e2382e457": {
+"en": "La caja de herramientas",
+"tr": "ServMod Box",
+"v": 3
+},
+"c6c37365eaf717ef": {
+"en": "Guía rápida de cableado",
+"tr": "Szybki schemat podłączenia",
+"v": 3
+},
+"92e2b245c6a6341b": {
+"en": "Impresoras ICE (Zodiac)",
+"tr": "Drukarki ICE (Zodiac)",
+"v": 3
+},
+"1900dfd57c6a8967": {
+"en": "Borrador: solo en banco",
+"tr": "Wersja robocza: tylko na stole",
+"v": 3
+},
+"bc40d30fa6136c38": {
+"en": "Estado, Red y Mis datos",
+"tr": "Status, Sieć i Moje dane",
+"v": 3
+},
+"acb30d426d782c83": {
+"en": "¿Qué estás preguntando?",
+"tr": "O co pytasz?",
+"v": 3
+},
+"f9b442fb2d61788c": {
+"en": "¿Qué teléfono necesito?",
+"tr": "Jaki telefon jest mi potrzebny?",
+"v": 3
+},
+"1811863c8a64accd": {
+"en": "¿Puede dañar mi equipo?",
+"tr": "Czy może uszkodzić mój sprzęt?",
+"v": 3
+},
+"27c05499d83407cc": {
+"en": "[1][s1] Télécharger[/1]",
+"tr": "[1][s1]Pobierz[/1]",
+"v": 3
+},
+"3aec9ca9dd106f2c": {
+"en": "Temps de décélération 1",
+"tr": "Czas hamowania 1",
+"v": 3
+},
+"65ebecf40ff9846c": {
+"en": "Écran d'accueil ServMod",
+"tr": "Ekran główny ServMod",
+"v": 3
+},
+"d82d51818424e40e": {
+"en": "FINS sur UDP, port 9600",
+"tr": "FINS przez UDP, port 9600",
+"v": 3
+},
+"ac763a429b5cfc7b": {
+"en": "[1]Codici di guasto[/1]",
+"tr": "[1]Kody błędów[/1]",
+"v": 3
+},
+"609b80d115d506bf": {
+"en": "[1]Privacy dell'app[/1]",
+"tr": "[1]Polityka prywatności aplikacji[/1]",
+"v": 3
+},
+"1681ee244bda9ebb": {
+"en": "Android: tocca Installa",
+"tr": "Android: dotknij Zainstaluj",
+"v": 3
+},
+"05016857eebd4dcd": {
+"en": "FINS su UDP, porta 9600",
+"tr": "FINS przez UDP, port 9600",
+"v": 3
+},
+"cdb7ac94ed09d22c": {
+"en": "[1]Caricatore ESP32[/1]",
+"tr": "[1]Programator ESP32[/1]",
+"v": 3
+},
+"3fd85dd962722632": {
+"en": "Codici colore resistori",
+"tr": "Kody kolorów rezystorów",
+"v": 3
+},
+"3d956f63e7c0b23a": {
+"en": "[1]Jak zainstalować[/1]",
+"tr": "[1]Jak zainstalować[/1]",
+"v": 3
+},
+"39fb2873dbc20048": {
+"en": "[1]Pomoc techniczna[/1]",
+"tr": "[1]Pomoc techniczna[/1]",
+"v": 3
+},
+"dacd280548530f9e": {
+"en": "Częściowo przetestowane",
+"tr": "Częściowo przetestowane",
+"v": 3
+},
+"56131a9d6bb27abe": {
+"en": "Kody kolorów rezystorów",
+"tr": "Kody kolorów rezystorów",
+"v": 3
+},
+"9c9ddef8fd0c8a14": {
+"en": "Opcjonalne, ale pomaga.",
+"tr": "Opcjonalne, ale pomaga.",
+"v": 3
+},
+"fd685a9d800d746b": {
+"en": "[1]Códigos de falha[/1]",
+"tr": "[1]Kody błędów[/1]",
+"v": 3
+},
+"935ed05a97d0c7af": {
+"en": "Frequência da portadora",
+"tr": "Częstotliwość nośna",
+"v": 3
+},
+"128e525aa99a727f": {
+"en": "[1]O que há de novo[/1]",
+"tr": "[1]Co nowego[/1]",
+"v": 3
+},
+"0aaafde38d92872a": {
+"en": "O que a versão Free faz",
+"tr": "Funkcje wersji darmowej",
+"v": 3
+},
+"47e3c912c68a4527": {
+"en": "Equipamentos suportados",
+"tr": "Obsługiwany sprzęt",
+"v": 3
+},
+"be4e25b82b241e1c": {
+"en": "[1]Motores de passo[/1]",
+"tr": "[1]Silniki krokowe[/1]",
+"v": 3
+},
+"22f3f074e297891b": {
+"en": "[1]Carregador ESP32[/1]",
+"tr": "[1]Programator ESP32[/1]",
+"v": 3
+},
+"df952572981e04ae": {
+"en": "[1]Tools and modules[/1]",
+"tr": "[1]Narzędzia i moduły[/1]",
+"v": 3
+},
+"6fa65c4720f39f19": {
+"en": "FINS über UDP, Port 9600",
+"tr": "FINS przez UDP, port 9600",
+"v": 3
+},
+"00aaacde1267500e": {
+"en": "[1]Bilwinco Platinen[/1]",
+"tr": "[1]Płytki Bilwinco[/1]",
+"v": 3
+},
+"7815168ea81042e9": {
+"en": "Sin conexión por defecto",
+"tr": "Brak połączenia domyślnie",
+"v": 3
+},
+"148fdcb358d8934d": {
+"en": "Qué hace la versión Free",
+"tr": "Co oferuje wersja darmowa",
+"v": 3
+},
+"284b928630d91b83": {
+"en": "Configuración y variador",
+"tr": "Konfiguracja i falownik",
+"v": 3
+},
+"5e27e2611968d264": {
+"en": "[1]Passer au contenu[/1]",
+"tr": "[1]Przejdź do treści[/1]",
+"v": 3
+},
+"e08430026937ca29": {
+"en": "[1]Comment installer[/1]",
+"tr": "[1]Jak zainstalować[/1]",
+"v": 3
+},
+"9e7322d90ab75bf0": {
+"en": "Bornes de commande WL200",
+"tr": "Zaciski sterownicze WL200",
+"v": 3
+},
+"2db62e7ad8f7e01b": {
+"en": "Téléchargement - ServMod",
+"tr": "Pobieranie - ServMod",
+"v": 3
+},
+"deadfc9aa8920184": {
+"en": "[1]Moteurs pas à pas[/1]",
+"tr": "[1]Silniki krokowe[/1]",
+"v": 3
+},
+"e1b86b55ad4c2c8d": {
+"en": "Imprimantes ICE (Zodiac)",
+"tr": "Drukarki ICE (Zodiac)",
+"v": 3
+},
+"7a95b3aaf376ca4d": {
+"en": "[1]Effettua il login[/1]",
+"tr": "[1]Zaloguj się[/1]",
+"v": 3
+},
+"c1f275654b6bfb70": {
+"en": "Android 7.0 o successivo",
+"tr": "Android 7.0 lub nowszy",
+"v": 3
+},
+"cd2f535d70e13214": {
+"en": "Tempo di accelerazione 1",
+"tr": "Czas przyspieszania 1",
+"v": 3
+},
+"0e3cf4661235f03d": {
+"en": "Tempo di decelerazione 1",
+"tr": "Czas hamowania 1",
+"v": 3
+},
+"2730e573c5603040": {
+"en": "Il modulo PLC legge solo",
+"tr": "Moduł PLC odczytuje tylko",
+"v": 3
+},
+"8e1a22fecf07403a": {
+"en": "Impostazioni predefinite",
+"tr": "Ustawienia domyślne",
+"v": 3
+},
+"ac7e8540602d775f": {
+"en": "EtherNet/IP, porta 44818",
+"tr": "EtherNet/IP, port 44818",
+"v": 3
+},
+"5af52435da1b2ff3": {
+"en": "Quale telefono mi serve?",
+"tr": "Jaki telefon mi potrzebny?",
+"v": 3
+},
+"c7a213b0c06a622d": {
+"en": "[1]Przejdź do treści[/1]",
+"tr": "[1]Przejdź do treści[/1]",
+"v": 3
+},
+"3fe303168728a313": {
+"en": "[1]Programator ESP32[/1]",
+"tr": "[1]Programator ESP32[/1]",
+"v": 3
+},
+"d4c89d9d2638892e": {
+"en": "Stan, Sieć i Moje rzeczy",
+"tr": "Stan, Sieć i Moje rzeczy",
+"v": 3
+},
+"9be9c82d6a061996": {
+"en": "Co jeśli zgubię telefon?",
+"tr": "Co jeśli zgubię telefon?",
+"v": 3
+},
+"4a023a8bb50a19c5": {
+"en": "Tempo de desaceleração 1",
+"tr": "Czas wyhamowania 1",
+"v": 3
+},
+"b8e13642eff9e39e": {
+"en": "Bornes de controle WL200",
+"tr": "Zaciski sterownicze WL200",
+"v": 3
+},
+"1cb5ce06dc54b80b": {
+"en": "Nó 100, 9600 baud, 8-N-1",
+"tr": "Węzeł 100, 9600 baud, 8-N-1",
+"v": 3
+},
+"9afe81ba3e48816a": {
+"en": "Inversores de frequência",
+"tr": "Falowniki",
+"v": 3
+},
+"fe9ea98c26a91654": {
+"en": "FINS via UDP, porta 9600",
+"tr": "FINS przez UDP, port 9600",
+"v": 3
+},
+"0dc2d5d2a68fbd88": {
+"en": "[1]Em teste de campo[/1]",
+"tr": "[1]W testach w terenie[/1]",
+"v": 3
+},
+"2fb339fe8977621b": {
+"en": "Impressoras ICE (Zodiac)",
+"tr": "Drukarki ICE (Zodiac)",
+"v": 3
+},
+"73e1a4859dbda79b": {
+"en": "Free to use, Pro to write",
+"tr": "Free do użycia, Pro do zapisu",
+"v": 3
+},
+"206db1196e2d8db5": {
+"en": "[1][s1] Herunterladen[/1]",
+"tr": "[1][s1]Pobierz[/1]",
+"v": 3
+},
+"70d7f9db29acaaf8": {
+"en": "Slave 1, 9600 Baud, 8-N-1",
+"tr": "Urządzenie 1, 9600 Baud, 8-N-1",
+"v": 3
+},
+"59b9995dc481a5d5": {
+"en": "Liest alle 412 Parameter.",
+"tr": "Odczytuje wszystkie 412 parametrów.",
+"v": 3
+},
+"b8115fd597fb59c7": {
+"en": "Layout, language and OBD2",
+"tr": "Układ, język i OBD2",
+"v": 3
+},
+"fc1e490745fdb313": {
+"en": "Temperaturregler und OBD2",
+"tr": "Regulator temperatury i OBD2",
+"v": 3
+},
+"fc7ebcd9de7fefc5": {
+"en": "Preisgestaltung - ServMod",
+"tr": "Cennik - ServMod",
+"v": 3
+},
+"6641ea3e511bf3dd": {
+"en": "EtherNet/IP, puerto 44818",
+"tr": "EtherNet/IP, port 44818",
+"v": 3
+},
+"9b39c3afa7ad08b8": {
+"en": "[1]Copia de seguridad[/1]",
+"tr": "[1]Kopia zapasowa[/1]",
+"v": 3
+},
+"17cc1399c0c9c27a": {
+"en": "Editar un único parámetro",
+"tr": "Edytuj pojedynczy parametr",
+"v": 3
+},
+"1a28ecbbcd534f03": {
+"en": "Pro[br][1]£40 una vez[/1]",
+"tr": "Pro[br][1]£40 jednorazowo[/1]",
+"v": 3
+},
+"5d1ec00f340f98b0": {
+"en": "Équipement pris en charge",
+"tr": "Obsługiwany sprzęt",
+"v": 3
+},
+"af66f04d18a03920": {
+"en": "Thermorégulateurs et OBD2",
+"tr": "Regulatory temperatury i OBD2",
+"v": 3
+},
+"a932ee4bf973b15a": {
+"en": "[1]Passa al contenuto[/1]",
+"tr": "[1]Przejdź do treści[/1]",
+"v": 3
+},
+"61055a8901e26ac6": {
+"en": "Testato su inverter reali",
+"tr": "Testowane na rzeczywistych falownikach",
+"v": 3
+},
+"5ba976b4f668b316": {
+"en": "Progettato con attenzione",
+"tr": "Starannie zaprojektowane",
+"v": 3
+},
+"a191daaa6125b764": {
+"en": "Morsetti di comando WL200",
+"tr": "Zaciski sterownicze WL200",
+"v": 3
+},
+"de9efa28f98374e7": {
+"en": "[1]In prova sul campo[/1]",
+"tr": "[1]W testach w terenie[/1]",
+"v": 3
+},
+"67eb51727d7a5085": {
+"en": "[1]Motori passo-passo[/1]",
+"tr": "[1]Silniki krokowe[/1]",
+"v": 3
+},
+"a6543877d7fcd850": {
+"en": "Configurazione e inverter",
+"tr": "Konfiguracja i falownik",
+"v": 3
+},
+"adab3a2322119f98": {
+"en": "Come funziona una licenza",
+"tr": "Jak działa licencja",
+"v": 3
+},
+"27cba53b8b2c5e09": {
+"en": "Zaciski sterownicze WL200",
+"tr": "Zaciski sterownicze WL200",
+"v": 3
+},
+"1e5f9f5de5b1d63f": {
+"en": "FINS przez UDP, port 9600",
+"tr": "FINS przez UDP, port 9600",
+"v": 3
+},
+"14f42bd459bd2790": {
+"en": "Adres e-mail (opcjonalny)",
+"tr": "Adres e-mail (opcjonalny)",
+"v": 3
+},
+"f08d9354626a4d38": {
+"en": "Editar um único parâmetro",
+"tr": "Edycja pojedynczego parametru",
+"v": 3
+},
+"0b64b98f2ae14a71": {
+"en": "[1][s1] Baixar grátis[/1]",
+"tr": "[1][s1]Pobierz za darmo[/1]",
+"v": 3
+},
+"9ff77ac2fb9995a0": {
+"en": "Pro[br][1]£40 uma vez[/1]",
+"tr": "Pro[br][1]£40 jednorazowo[/1]",
+"v": 3
+},
+"bd0c1e0ca9496bb3": {
+"en": "Como funciona uma licença",
+"tr": "Jak działa licencja",
+"v": 3
+},
+"3a9f820faeae069a": {
+"en": "How the status labels work",
+"tr": "Jak działają etykiety statusu",
+"v": 3
+},
+"60c162d2f1b66466": {
+"en": "Connect: cables and wiring",
+"tr": "Podłącz: kable i okablowanie",
+"v": 3
+},
+"0f7e27b896b09f7b": {
+"en": "[1]Nutzungsbedingungen[/1]",
+"tr": "[1]Warunki użytkowania[/1]",
+"v": 3
+},
+"96509d9744b33694": {
+"en": "[1]Datenschutz der App[/1]",
+"tr": "[1]Polityka prywatności aplikacji[/1]",
+"v": 3
+},
+"d64044dff9cf7b67": {
+"en": "RS-485 Adapter, Modbus RTU",
+"tr": "Adapter RS-485, Modbus RTU",
+"v": 3
+},
+"2bd8f4cdc23660e0": {
+"en": "Steuerplatinen und -panels",
+"tr": "Płytki i panele sterujące",
+"v": 3
+},
+"ec4e2346d6109afc": {
+"en": "Bilwinco Q20 Steuerplatine",
+"tr": "Płytka sterująca Bilwinco Q20",
+"v": 3
+},
+"492d02683f8ae4d2": {
+"en": "[1]Alle Anschlusspläne[/1]",
+"tr": "[1]Wszystkie schematy podłączenia[/1]",
+"v": 3
+},
+"103f82f1ad7f1a31": {
+"en": "Calc, Access, Notes, Teile",
+"tr": "Calc, Access, Notes, Części",
+"v": 3
+},
+"623063a68d3fdc61": {
+"en": "[1]Vor dem Kauf fragen[/1]",
+"tr": "[1]Zapytaj przed zakupem[/1]",
+"v": 3
+},
+"4fd121e72ea63093": {
+"en": "Pro[br][1]£40 einmalig[/1]",
+"tr": "Pro[br][1]£40 jednorazowo[/1]",
+"v": 3
+},
+"e9fa04e275ffe977": {
+"en": "[1]Saltar al contenido[/1]",
+"tr": "[1]Przejdź do treści[/1]",
+"v": 3
+},
+"e154a3aaab75c977": {
+"en": "Tiempo de desaceleración 1",
+"tr": "Czas wyhamowania 1",
+"v": 3
+},
+"e02b296cba8319f5": {
+"en": "Pantalla A: toca No enviar",
+"tr": "Ekran A: dotknij Nie wysyłaj",
+"v": 3
+},
+"b7bf7fa80ea2cb1b": {
+"en": "[1]En pruebas de campo[/1]",
+"tr": "[1]W testach w terenie[/1]",
+"v": 3
+},
+"ac002ce28e5abea7": {
+"en": "[1]Motores paso a paso[/1]",
+"tr": "[1]Silniki krokowe[/1]",
+"v": 3
+},
+"a528f959f07a60ce": {
+"en": "Cómo funciona una licencia",
+"tr": "Jak działa licencja",
+"v": 3
+},
+"43c1132a4553e041": {
+"en": "Android 7.0 ou plus récent",
+"tr": "Android 7.0 lub nowszy",
+"v": 3
+},
+"850ef7b4e785521d": {
+"en": "[1]NFC et codes-barres[/1]",
+"tr": "[1]NFC i kody kreskowe[/1]",
+"v": 3
+},
+"62e9947ca08bb9bf": {
+"en": "Modifier un seul paramètre",
+"tr": "Modyfikacja pojedynczego parametru",
+"v": 3
+},
+"c7f44588d0660a1d": {
+"en": "Configuration et variateur",
+"tr": "Konfiguracja i falownik",
+"v": 3
+},
+"5746a922d8342aa9": {
+"en": "Pro[br][1]£40 une fois[/1]",
+"tr": "Pro[br][1]£40 jednorazowo[/1]",
+"v": 3
+},
+"44196822343aff08": {
+"en": "[1]Vedi piani e prezzi[/1]",
+"tr": "[1]Zobacz plany i ceny[/1]",
+"v": 3
+},
+"ce0fce3d1ea303a0": {
+"en": "[1]Termini di utilizzo[/1]",
+"tr": "[1]Warunki użytkowania[/1]",
+"v": 3
+},
+"8cafb5262a2aff49": {
+"en": "Nodo 100, 9600 baud, 8-N-1",
+"tr": "Węzeł 100, 9600 baud, 8-N-1",
+"v": 3
+},
+"60160aa132a51747": {
+"en": "Schermata iniziale ServMod",
+"tr": "Ekran startowy ServMod",
+"v": 3
+},
+"723423de57778695": {
+"en": "Apparecchiature supportate",
+"tr": "Obsługiwane urządzenia",
+"v": 3
+},
+"144d4ade39cab7b2": {
+"en": "Cosa puoi fare con ServMod",
+"tr": "Co możesz zrobić z ServMod",
+"v": 3
+},
+"ae7ee1403b704498": {
+"en": "La cassetta degli attrezzi",
+"tr": "Zestaw narzędzi",
 "v": 3
 }
 }
