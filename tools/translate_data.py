@@ -240,3 +240,9 @@ OVERRIDES.update({
     '[1]Tools[/1]': {'pl': '[1]Narzędzia[/1]', 'de': '[1]Werkzeuge[/1]', 'es': '[1]Herramientas[/1]', 'pt': '[1]Ferramentas[/1]', 'fr': '[1]Outils[/1]', 'it': '[1]Strumenti[/1]'},
     '[1]Connect[/1]': {'pl': '[1]Połączenie[/1]', 'de': '[1]Anschluss[/1]', 'es': '[1]Conexión[/1]', 'pt': '[1]Conexão[/1]', 'fr': '[1]Raccordement[/1]', 'it': '[1]Collegamento[/1]'},
 })
+
+OVERRIDES.update({
+    'Menu': {'pl': 'Menu', 'de': 'Menü', 'es': 'Menú', 'pt': 'Menu', 'fr': 'Menu', 'it': 'Menu'},
+    'Sign in': {'pl': 'Zaloguj się', 'de': 'Anmelden', 'es': 'Iniciar sesión', 'pt': 'Entrar', 'fr': 'Se connecter', 'it': 'Accedi'},
+    'My account': {'pl': 'Moje konto', 'de': 'Mein Konto', 'es': 'Mi cuenta', 'pt': 'Minha conta', 'fr': 'Mon compte', 'it': 'Il mio account'},
+})
