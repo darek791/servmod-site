@@ -4116,7 +4116,7 @@
 },
 "1040475b25d5cc38": {
 "en": "USB-RS485 adapter or the ServMod Box on the DSI port (node 100 by default). All 150 parameters read on a drive; control, auto-detection and restore not yet checked.",
-"tr": "Adaptateur USB-RS485 ou la ServMod Box sur le port DSI (nœud 100 par défaut). Toutes les 150 paramètres lus sur un variateur ; contrôle, détection automatique et restauration non encore vérifiés.",
+"tr": "Adaptateur USB-RS485 ou la ServMod Box sur le port DSI (nœud 100 par défaut). Les 150 paramètres lus sur un variateur ; contrôle, détection automatique et restauration non encore vérifiés.",
 "v": 3
 },
 "3f352bd12c11688b": {
@@ -4411,7 +4411,7 @@
 },
 "4a7163115d083e66": {
 "en": "[1]Tested on a drive[/1] Partly tested on a real drive (2026-11-20): read, backup, compare and write work over a USB-RS485 adapter. Start/stop, Setup (8 layouts) and use through the ServMod Box are not yet tried, so those are in field testing.",
-"tr": "[1]Testé sur un variateur[/1] Partiellement testé sur un variateur réel (2026-11-20) : la lecture, la sauvegarde, la comparaison et l'écriture fonctionnent via un adaptateur USB-RS485. Le démarrage/arrêt, la configuration (8 mises en page) et l'utilisation via le ServMod Box n'ont pas encore été testés, ils sont donc en test terrain.",
+"tr": "[1]Testé sur un variateur[/1] Partiellement testé sur un variateur réel (2026-11-20) : la lecture, la sauvegarde, la comparaison et l'écriture fonctionnent via un adaptateur USB-RS485. Le démarrage/arrêt, la configuration (8 mises en page) et l'utilisation via la ServMod Box n'ont pas encore été testés, ils sont donc en test terrain.",
 "v": 3
 },
 "45dffafcb79e5928": {
@@ -4426,7 +4426,7 @@
 },
 "154490122e01f5b0": {
 "en": "[1]Pro:[/1] a one-time purchase that adds writing parameters, restore, manual control, fault and factory reset, unlocking writes on the ServMod Box, and the [2]wiring drawings and firmware to build your own Box[/2]. It stays with the version you own.",
-"tr": "[1]Pro :[/1] un achat unique qui ajoute l'écriture des paramètres, la restauration, le contrôle manuel, la réinitialisation des défauts et d'usine, le déverrouillage des écritures sur le ServMod Box, ainsi que les [2]schémas de câblage et le firmware pour construire votre propre Box[/2]. Cela reste avec la version que vous possédez.",
+"tr": "[1]Pro :[/1] un achat unique qui ajoute l'écriture des paramètres, la restauration, le contrôle manuel, la réinitialisation des défauts et d'usine, le déverrouillage des écritures sur la ServMod Box, ainsi que les [2]schémas de câblage et le firmware pour construire votre propre Box[/2]. Cela reste avec la version que vous possédez.",
 "v": 3
 },
 "a34102659023095c": {
@@ -4541,7 +4541,7 @@
 },
 "c440770f94add3e0": {
 "en": "Hitachi WL200, WJ200 and WJ-C1, Allen-Bradley PowerFlex 520 and 525 (also through the ServMod Box), Danfoss FC 280 and VLT 2800 and Lenze 8400 are tested on real drives, and Danfoss FC 51 partly (read, backup, compare and write). Omron MX2, Mitsubishi FR-D700, Schneider ATV320, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500 and Yaskawa GA500 are new and not yet tried on a drive. Hitachi WL200, WJ-C1 and Danfoss FC 280 also work over their USB cable. Also Danfoss FC 302 (USB, RS-485 and the ServMod Box), Mitsubishi FR-E800 and Hitachi SJ200 (RS-485). Also: Allen-Bradley PowerFlex 40 (all 150 parameters read on a drive over a USB-RS485 adapter and the Box), Siemens MM420 over USS (control and factory reset checked on a bench drive), Siemens SIMOVERT P 6SE21 and Danfoss iC2-Micro (not yet tried on a drive).",
-"tr": "Hitachi WL200, WJ200 et WJ-C1, Allen-Bradley PowerFlex 520 et 525 (également via le ServMod Box), Danfoss FC 280 et VLT 2800 et Lenze 8400 ont été testés sur de vrais variateurs, et Danfoss FC 51 partiellement (lecture, sauvegarde, comparaison et écriture). Omron MX2, Mitsubishi FR-D700, Schneider ATV320, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500 et Yaskawa GA500 sont nouveaux et n'ont pas encore été essayés sur un variateur. Hitachi WL200, WJ-C1 et Danfoss FC 280 fonctionnent également via leur câble USB. Également Danfoss FC 302 (USB, RS-485 et le ServMod Box), Mitsubishi FR-E800 et Hitachi SJ200 (RS-485). Aussi : Allen-Bradley PowerFlex 40 (tous les 150 paramètres lus sur un variateur via un adaptateur USB-RS485 et la Box), Siemens MM420 via USS (commande et réinitialisation d'usine vérifiés sur un banc de test), Siemens SIMOVERT P 6SE21 et Danfoss iC2-Micro (pas encore essayé sur un variateur).",
+"tr": "Hitachi WL200, WJ200 et WJ-C1, Allen-Bradley PowerFlex 520 et 525 (également via la ServMod Box), Danfoss FC 280 et VLT 2800 et Lenze 8400 ont été testés sur de vrais variateurs, et Danfoss FC 51 partiellement (lecture, sauvegarde, comparaison et écriture). Omron MX2, Mitsubishi FR-D700, Schneider ATV320, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500 et Yaskawa GA500 sont nouveaux et n'ont pas encore été essayés sur un variateur. Hitachi WL200, WJ-C1 et Danfoss FC 280 fonctionnent également via leur câble USB. Également Danfoss FC 302 (USB, RS-485 et la ServMod Box), Mitsubishi FR-E800 et Hitachi SJ200 (RS-485). Aussi : Allen-Bradley PowerFlex 40 (tous les 150 paramètres lus sur un variateur via un adaptateur USB-RS485 et la Box), Siemens MM420 via USS (commande et réinitialisation d'usine vérifiés sur un banc de test), Siemens SIMOVERT P 6SE21 et Danfoss iC2-Micro (pas encore essayé sur un variateur).",
 "v": 3
 },
 "5281dbf9e8023396": {

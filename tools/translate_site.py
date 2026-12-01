@@ -161,7 +161,7 @@ def _attr(val, cb):
 
 
 # ---------------------------------------------------------------- translation
-def clean(src, tr):
+def clean(src, tr, lang=None):
     """small mechanical fixes of typical model slips"""
     tr = tr.strip()
     if not re.search(r"\[\d+\] ", src): tr = re.sub(r"(\[\d+\]) +", r"\1", tr)
@@ -169,6 +169,7 @@ def clean(src, tr):
     for ch in "{}":
         if ch not in src: tr = tr.replace(ch, "")
     tr = re.sub(r"(\d+(?:[.,]\d+)?) ?£", r"£\1", tr)
+    for a, b in D.FIXES.get(lang, []): tr = re.sub(a, b, tr)
     return re.sub(r"  +", " ", tr)
 
 
@@ -218,7 +219,7 @@ def translate_batch(segs, lang):
             obj = json.loads(raw)
             for i, s in enumerate(segs):
                 t = obj.get(str(i + 1))
-                if isinstance(t, str) and valid(s, clean(s, t), lang): res[s] = clean(s, t)
+                if isinstance(t, str) and valid(s, clean(s, t, lang), lang): res[s] = clean(s, t, lang)
         except Exception as e:
             print("   batch failed (%s), going one by one" % e)
     for s in segs:
@@ -228,7 +229,7 @@ def translate_batch(segs, lang):
                 t = ollama([{"role": "system", "content": sysmsg}, {"role": "user", "content": s}]).strip().strip('"')
             except Exception as e:
                 print("   single failed: %s" % e); time.sleep(2); continue
-            t = clean(s, t)
+            t = clean(s, t, lang)
             if valid(s, t, lang): res[s] = t; break
         else:
             print("   kept in English: %s" % s[:70])
@@ -345,7 +346,7 @@ def main():
         for s in order:                      # hand-made fixes and templates always win
             r = rule(s, lang)
             if r:
-                cache[key_of(s)] = {"en": s, "tr": clean(s, r), "v": PV, "rule": 1}; nrule += 1
+                cache[key_of(s)] = {"en": s, "tr": clean(s, r, lang), "v": PV, "rule": 1}; nrule += 1
         todo = [s for s in order if key_of(s) not in cache or cache[key_of(s)].get("v") != PV]
         if a.limit: todo = todo[:a.limit]
         print("== %s: %d cached, %d by rules/overrides, %d to translate" % (lang, len(cache), nrule, len(todo)))

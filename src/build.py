@@ -885,6 +885,9 @@ def _build_i18n(bust):
         miss = [0]
         def tr_of(t, cache=cache, miss=miss):
             e = cache.get(T.key_of(t))
+            if e and e.get("rule") != 1: return e["tr"]
+            r = T.rule(t, lang)               # hand corrections and templates win, and cover new text without a model run
+            if r: return T.clean(t, r, lang)
             if not e: miss[0] += 1; return None
             return e["tr"]
         for up, h in pages.items():

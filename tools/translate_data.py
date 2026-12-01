@@ -193,3 +193,18 @@ OVERRIDES.update({
     "Wiring diagrams for connecting Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens and other drives, PLCs and panels to the ServMod app with a USB-RS485 adapter or the ServMod Box.": {"pl": "Schematy podłączenia Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens i innych falowników, PLC i paneli do aplikacji ServMod przez adapter USB-RS485 lub ServMod Box."},
     "[1]Pro:[/1] a one-time purchase that adds writing parameters, restore, manual control, fault and factory reset, unlocking writes on the ServMod Box, and the [2]wiring drawings and firmware to build your own Box[/2]. It stays with the version you own.": {"pl": "[1]Pro:[/1] jednorazowy zakup, który dodaje zapis parametrów, przywracanie, sterowanie ręczne, reset awarii i reset fabryczny, odblokowanie zapisu w ServMod Box oraz [2]rysunki połączeń i firmware do zbudowania własnego Boxa[/2]. Zostaje z wersją, którą posiadasz."},
 })
+
+# regex fixes applied to every translation of a language: (pattern, replacement)
+FIXES = {
+    "es": [(r"\bla ServMod Box", "el ServMod Box"), (r"\bLa ServMod Box", "El ServMod Box")],
+    "fr": [(r"\ble ServMod Box", "la ServMod Box"), (r"\bLe ServMod Box", "La ServMod Box"), (r"\bToutes les (\d+) paramètres", r"Les \1 paramètres")],
+    "pt": [(r"\ba ServMod Box", "o ServMod Box"), (r"\bA ServMod Box", "O ServMod Box")],
+}
+OVERRIDES["The download is not available right now. Please try again later or write to [1]support@servmod.com[/1]."] = {
+    "pl": "Pobieranie jest teraz niedostępne. Spróbuj ponownie później lub napisz na [1]support@servmod.com[/1].",
+    "de": "Der Download ist derzeit nicht verfügbar. Bitte versuchen Sie es später erneut oder schreiben Sie an [1]support@servmod.com[/1].",
+    "es": "La descarga no está disponible en este momento. Inténtalo de nuevo más tarde o escribe a [1]support@servmod.com[/1].",
+    "pt": "O download não está disponível no momento. Tente novamente mais tarde ou escreva para [1]support@servmod.com[/1].",
+    "fr": "Le téléchargement n'est pas disponible pour le moment. Réessayez plus tard ou écrivez à [1]support@servmod.com[/1].",
+    "it": "Il download non è disponibile al momento. Riprova più tardi o scrivi a [1]support@servmod.com[/1].",
+}
