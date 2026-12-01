@@ -237,3 +237,6 @@ All POST/DELETE need header `X-Requested-With: servmod` and same-origin. SQLite 
 - Pricing: two columns (Free, Pro £40) and one Subscription line; licence steps describe both app and website purchase. About: status label explanation and contact. What's new: notes glued with ";" are split.
 - i18n: `clean()` also runs on cached translations, strips glossary words echoed in brackets, Polish FIXES (falownik, Programator ESP32, Sejf haseł, Ściągawka, sterownik, darmowy). New/changed English text stays English in translations until `translate_all_langs.cmd` is run on the PC.
 - Not changed: thin device pages for untried drives remain indexed (owner decision pending); install-step screenshots still show an old version.
+
+## 2026-12-01 – Sitemap
+- `sitemap.xml` (389 URLs, old /guides.html and /wiring.html gone): `lastmod` is now the day the page text last changed (hashes in `lastmod.json`, committed with the site), not the build day; translated pages carry `xhtml:link` hreflang alternates (en, pl, de, es, pt, fr, it, x-default). `priority` dropped (Google ignores it). Re-submit in Search Console after deploy.

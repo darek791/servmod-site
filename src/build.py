@@ -980,7 +980,35 @@ def main():
     # ---- translated copies of the pages (machine translation made on the owner's PC, cache in i18n/<lang>.json)
     i18n_urls = _build_i18n(_bust)
     urls = [("/", "1.0")] + [(f"/{n}".replace("index.html", ""), "0.7") for n in PAGES if n not in ("index.html", "404.html", "account/index.html")]
-    open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{DOMAIN}{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n" for u, p in urls + i18n_urls) + "</urlset>\n")
+    # lastmod = the day the page text last changed (hash of the built file without cache-busting versions), not the build day
+    sp = os.path.join(HERE, "..", "lastmod.json")
+    state = json.load(open(sp)) if os.path.exists(sp) else {}
+    def _file(u): return os.path.join(OUT, u.lstrip("/"), "index.html") if u.endswith("/") else os.path.join(OUT, u.lstrip("/"))
+    def _lastmod(u):
+        try: h = hashlib.sha1(re.sub(r"\?v=\w+", "", open(_file(u), encoding="utf-8").read()).encode()).hexdigest()[:12]
+        except OSError: return TODAY
+        if state.get(u, {}).get("h") != h: state[u] = {"h": h, "d": TODAY}
+        return state[u]["d"]
+    langs_ = sorted({u.split("/")[1] for u, _ in i18n_urls})
+    alt = {}
+    for u, _ in i18n_urls:
+        l = u.split("/")[1]; en = u[len(l) + 1:] or "/"
+        alt.setdefault(en, {})[l] = u
+    def _entry(u, p):
+        a = ""
+        if u in alt:
+            a = f'<xhtml:link rel="alternate" hreflang="en" href="{DOMAIN}{u}"/>' + "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{DOMAIN}{alt[u][l]}"/>' for l in langs_ if l in alt[u]) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{DOMAIN}{u}"/>'
+        else:
+            for l in langs_:
+                if u.startswith("/" + l + "/") or u == "/" + l + "/":
+                    en = u[len(l) + 1:] or "/"
+                    if en in alt:
+                        a = f'<xhtml:link rel="alternate" hreflang="en" href="{DOMAIN}{en}"/>' + "".join(f'<xhtml:link rel="alternate" hreflang="{k}" href="{DOMAIN}{alt[en][k]}"/>' for k in langs_ if k in alt[en]) + f'<xhtml:link rel="alternate" hreflang="x-default" href="{DOMAIN}{en}"/>'
+                    break
+        return f"<url><loc>{DOMAIN}{u}</loc><lastmod>{_lastmod(u)}</lastmod>{a}</url>\n"
+    body = "".join(_entry(u, p) for u, p in urls + i18n_urls)
+    json.dump(state, open(sp, "w"), indent=0, sort_keys=True)
+    open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + body + "</urlset>\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /servmod/\nDisallow: /account/\nDisallow: /api/\nSitemap: {DOMAIN}/sitemap.xml\n")
     print("built", len(PAGES), "pages ->", OUT)
 main()
