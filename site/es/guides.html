@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guías de conexión - ServMod</title>
+<meta name="description" content="Cómo cablear variadores Omron MX2, Hitachi WJ200/WL200, Danfoss FC 280 y Allen-Bradley PowerFlex 520/525 al teléfono con un adaptador USB-RS485.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://servmod.com/es/guides.html">
+<link rel="icon" href="/assets/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
+<meta property="og:title" content="Guías de conexión - ServMod"><meta property="og:description" content="Cómo cablear variadores Omron MX2, Hitachi WJ200/WL200, Danfoss FC 280 y Allen-Bradley PowerFlex 520/525 al teléfono con un adaptador USB-RS485.">
+<meta property="og:url" content="https://servmod.com/guides.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="/fonts/saira-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=af240c78">
+<link rel="alternate" hreflang="pl" href="https://servmod.com/pl/guides.html"><link rel="alternate" hreflang="de" href="https://servmod.com/de/guides.html"><link rel="alternate" hreflang="es" href="https://servmod.com/es/guides.html"><link rel="alternate" hreflang="pt" href="https://servmod.com/pt/guides.html"><link rel="alternate" hreflang="fr" href="https://servmod.com/fr/guides.html"><link rel="alternate" hreflang="it" href="https://servmod.com/it/guides.html"><link rel="alternate" hreflang="en" href="https://servmod.com/guides.html"><link rel="alternate" hreflang="x-default" href="https://servmod.com/guides.html"></head>
+<body><p class="fine" style="text-align:center;padding:8px 12px;margin:0">Esta página está traducida automáticamente. Prevalece la versión en inglés. <a href="/guides.html">Versión en inglés</a></p> <a class="skip" href="#main">Saltar al contenido</a> <header class="top"><div class="wrap">
+  <a class="brand" href="/es/" aria-label="ServMod home"><img src="/assets/logo-wide.png" srcset="/assets/logo-wide.png 1x,/assets/logo-wide@2x.png 2x" width="172" height="30" alt="ServMod"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+  <nav class="nav" id="nav" aria-label="Principal"><a href="/es/features.html">Modules</a><a href="/es/equipment.html">Equipment</a><a href="/es/guides.html" aria-current=page>Connection guides</a><a href="/fault-codes/">Fault codes</a><a href="/es/pricing.html">Pricing</a><a href="/es/about.html">About</a><a href="/es/support.html">Support</a><a class="btn" data-dl href="/es/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download</a></nav> <a class="acct" id="acct-link" href="/account/">Iniciar sesión</a> </div></header>
+<main id="main">
+<div class="wrap page"><div class="prose" style="max-width:48em">
+<h1>Guías de conexión</h1>
+<p class="intro">Conecta el variador al teléfono con un adaptador USB-RS485. Prueba en banco antes de tocar una máquina de producción.</p>
+<p><a class="btn" href="/es/wiring.html">Esquemas de conexión para cada variador</a> <a class="btn" href="/modbox.html">Construye tu propia ServMod Box (Pro)</a></p>
+<h2>Cables y adaptadores</h2>
+<p>¿De qué están hechos las conexiones en las guías que se muestran a continuación? La mayoría de los teléfonos necesitan primero el adaptador OTG, luego el cable o adaptador para el variador.</p>
+<div class="photos adapters"><figure class="photo"><img src="/assets/adapters/otg-usbc-usba.jpg" width="900" height="675" loading="lazy" alt="Un adaptador USB-C OTG blanco con un enchufe USB-C y un conector USB-A"><figcaption><b>Adaptador USB-C OTG</b><br>Conector USB-C en el teléfono, conector USB-A para el cable o adaptador. La mayoría de las conexiones comienzan aquí.</figcaption></figure><figure class="photo"><img src="/assets/adapters/cable-usba-mini.jpg" width="900" height="675" loading="lazy" alt="Un cable USB-A a mini-USB negro"><figcaption><b>Cable USB-A a mini-USB</b><br>Para variadores con un puerto de servicio mini-B, como el puerto del teclado Hitachi WL200.</figcaption></figure><figure class="photo"><img src="/assets/adapters/cable-usba-micro.jpg" width="900" height="675" loading="lazy" alt="Un cable USB-A a micro-USB negro"><figcaption><b>Cable USB-A a micro-USB</b><br>Para variadores con un puerto de servicio micro-USB.</figcaption></figure><figure class="photo"><img src="/assets/adapters/cable-usbc-usbb.jpg" width="900" height="675" loading="lazy" alt="Un cable USB-C a USB-B trenzado"><figcaption><b>Cable USB-C a USB-B</b><br>Puerto USB-B cuadrado, por ejemplo el Danfoss VLT FC 280. Se conecta directamente a un teléfono USB-C.</figcaption></figure><figure class="photo"><img src="/assets/adapters/usb-rs232.jpg" width="900" height="675" loading="lazy" alt="Un adaptador de USB a RS-232 con un conector USB-A y un conector D-sub de 9 pines."><figcaption><b>Adaptador USB a RS-232</b><br>Conector USB-A, conector D-sub de 9 pines. Se utiliza con un adaptador OTG.</figcaption></figure></div>
+<h2>Omron 3G3MX2 por USB-RS485</h2>
+<dl class="kv"><dt>Adaptador A (D+)</dt><dd>a RS+ en los bornes de control</dd><dt>Adaptador B (D-)</dt><dd>a RS- en los bornes de control</dd><dt>Valores predeterminados</dt><dd>Esclavo 1, 9600 baudios, 8-N-1</dd><dt>Terminación</dt><dd>Activa la terminación de 120 ohmios en el último variador</dd></dl>
+<p>El RJ45 es solo para el operador remoto, no para ServMod. Los cambios en C071 a C075 se aplican después de un ciclo de encendido.</p>
+<h2>Hitachi WJ200 y WL200</h2>
+<div class="photos"><figure class="photo"><img src="/assets/photos/wl200-usb-port.jpg" width="900" height="1125" loading="lazy" alt="Primer plano del puerto mini-USB y el conector RJ45 en la parte frontal de un variador Hitachi WL200"><figcaption>WL200: puerto mini-USB encima del RJ45</figcaption></figure><figure class="photo"><img src="/assets/photos/wl200-terminals.jpg" width="900" height="1125" loading="lazy" alt="Primer plano de los bornes de control de un variador Hitachi WL200"><figcaption>Bornes de control WL200</figcaption></figure></div>
+<dl class="kv"><dt>WL200</dt><dd>Cable USB (mini-USB) desde el variador, o un adaptador USB-RS485 en los bornes RS-485</dd><dt>WJ200</dt><dd>Adaptador USB-RS485 en los bornes RS-485. El cable USB del WJ200 no funciona con ServMod todavía.</dd><dt>Valores predeterminados</dt><dd>Esclavo 1, 9600 baudios, 8-N-1</dd></dl>
+<h2>Danfoss VLT FC 280</h2>
+<div class="photos"><figure class="photo"><img src="/assets/photos/danfoss-terminals-68-69.jpg" width="900" height="1125" loading="lazy" alt="Dos cables conectados a los bornes 68 y 69 de un Danfoss VLT FC 280"><figcaption>FC 280: cables en los bornes 68 (P) y 69 (N)</figcaption></figure><figure class="photo"><img src="/assets/photos/rs485-adapter.jpg" width="900" height="1125" loading="lazy" alt="Un adaptador USB-RS485 conectado al teléfono, con dos cables en su borne de conexión"><figcaption>Adaptador USB-RS485 con dos cables</figcaption></figure></div>
+<dl class="kv"><dt>Adaptador A (D+)</dt><dd>al borne 68 (P)</dd><dt>Adaptador B (D-)</dt><dd>al borne 69 (N)</dd><dt>Valores predeterminados</dt><dd>Dirección 1, 9600 baudios, 8 bits de datos, paridad par, 1 bit de parada (8-E-1)</dd></dl>
+<p>Utilice un adaptador aislado si es posible y compruebe los parámetros del bus del variador (grupo 8) si no responde.</p>
+<h2>Allen-Bradley PowerFlex 520 y 525</h2>
+<dl class="kv"><dt>Conexión</dt><dd>Adaptador USB-RS485 en el RJ45 DSI, pines 4 (TxRxD+) y 5 (TxRxD-).</dd><dt>Valores predeterminados</dt><dd>Nodo 100, 9600 baudios, 8-N-1</dd></dl>
+<p>El RJ45 izquierdo es EtherNet/IP y el derecho es DSI.</p>
+<h2>Si el teléfono no ve el adaptador</h2>
+<ul><li>Utilice un cable de datos, no solo un cable de carga, y un adaptador con un chip FTDI, CP210x, CH34x o CH343.</li>
+<li>Confirma el aviso de permiso USB cuando aparezca.</li>
+<li>Compruebe que el número de esclavo, la velocidad de transmisión y el formato en ServMod coincidan con los del variador. Una discrepancia se manifiesta como falta de respuesta.</li>
+<li>Intercambie A y B si el variador aún no responde. El etiquetado difiere entre adaptadores.</li></ul>
+<p>¿Sigue atascado? Envíe el modelo del variador y lo que muestra la pantalla a través del <a href="/es/support.html">formulario de soporte</a>.</p>
+</div></div>
+</main>
+<footer><div class="wrap">
+  <div class="block">
+    <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Caja de herramientas de servicio para Android, diseñada para ingenieros de mantenimiento.</p></div>
+    <div><h4>Producto</h4><ul><li><a href="/es/features.html">Módulos</a></li><li><a href="/es/equipment.html">Equipos soportados</a></li><li><a href="/es/guides.html">Guías de conexión</a></li><li><a href="/es/wiring.html">Esquemas de conexión</a></li><li><a href="/modbox.html">Construye tu propia ServMod Box (Pro)</a></li><li><a href="/es/pricing.html">Precios</a></li><li><a href="/es/download.html">Descargar</a></li><li><a href="/whats-new.html">Novedades</a></li></ul></div>
+    <div><h4>Ayuda</h4><ul><li><a href="/es/support.html">Soporte</a></li><li><a href="/es/support.html#faq">Preguntas frecuentes</a></li><li><a href="/es/requests.html">Solicitudes</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="/terms.html">Términos de uso</a></li><li><a href="/privacy.html">Privacidad</a></li><li><a href="/app-privacy.html">Privacidad de la aplicación</a></li><li><a href="/delete-data.html">Eliminar datos</a></li><li><a href="/refunds.html">Reembolsos</a></li><li><a href="/licence.html">Licencia</a></li></ul></div>
+  </div>
+  <p class="fine">ServMod es una herramienta independiente. No está fabricada, aprobada o soportada por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni ningún otro fabricante. Los nombres de productos y empresas pertenecen a sus respectivos propietarios. Úselo bajo su propio riesgo y pruébelo en un banco de pruebas antes de trabajar con equipos de producción; no es una función de seguridad ni un paro de emergencia. Versión de la aplicación 0.99.296, en pruebas. Creado por Dariusz Grabowski, Reino Unido.</p>
+</div><p class="fine langs" style="text-align:center">Idioma: <a href="/guides.html" hreflang="en" lang="en">English</a> · <a href="/pl/guides.html" hreflang="pl" lang="pl">Polski</a> · <a href="/de/guides.html" hreflang="de" lang="de">Deutsch</a> · <strong>Español</strong> · <a href="/pt/guides.html" hreflang="pt" lang="pt">Português (Brasil)</a> · <a href="/fr/guides.html" hreflang="fr" lang="fr">Français</a> · <a href="/it/guides.html" hreflang="it" lang="it">Italiano</a></p></footer>
+<script src="/site.js?v=b163706b" defer></script>
+</body>
+</html>

@@ -845,6 +845,58 @@ PAGES = {
  "404.html": not_found(),
 }
 
+LANG_NAME = {"en": "English", "pl": "Polski", "de": "Deutsch", "es": "Español", "pt": "Português (Brasil)", "fr": "Français", "it": "Italiano"}
+LANG_WORD = {"en": "Language", "pl": "Język", "de": "Sprache", "es": "Idioma", "pt": "Idioma", "fr": "Langue", "it": "Lingua"}
+
+
+def _build_i18n(bust):
+    """Writes /<lang>/... copies of the translatable pages from the caches in i18n/ and returns the extra sitemap entries."""
+    cdir = os.path.join(HERE, "..", "i18n")
+    if not os.path.isdir(cdir): return []
+    sys.path.insert(0, os.path.join(HERE, "..", "tools"))
+    import translate_site as T
+    def urlpath(n): return "/" + ("" if n == "index.html" else n[:-10] + "/" if n.endswith("/index.html") else n)
+    pages = {}
+    for n, c in PAGES.items():
+        up = urlpath(n)
+        if not n.endswith(".html") or any(x in up for x in T.NEVER) or any(b in up for b in T.BIG): continue
+        pages[up] = bust(c)
+    paths = set(pages)
+    langs = [l for l in T.LANGS if os.path.exists(os.path.join(cdir, l + ".json"))]
+    def switcher(path, cur):
+        links = []
+        for l in ["en"] + langs:
+            href = path if l == "en" else "/" + l + (path if path != "/" else "/")
+            links.append("<strong>%s</strong>" % LANG_NAME[l] if l == cur else '<a href="%s" hreflang="%s" lang="%s">%s</a>' % (href, l, l, LANG_NAME[l]))
+        return '<p class="fine langs" style="text-align:center">%s: %s</p>' % (LANG_WORD[cur], " · ".join(links))
+    def alts(path):
+        a = "".join('<link rel="alternate" hreflang="%s" href="%s/%s%s">' % (l, DOMAIN, l, path if path != "/" else "/") for l in langs)
+        return a + '<link rel="alternate" hreflang="en" href="%s%s"><link rel="alternate" hreflang="x-default" href="%s%s">' % (DOMAIN, path, DOMAIN, path)
+    # English pages: hreflang + language links
+    for up, h in pages.items():
+        h2 = h.replace("</head>", alts(up) + "</head>", 1)
+        h2 = h2.replace("</footer>", switcher(up, "en") + "</footer>", 1) if "</footer>" in h2 else h2
+        f = T.out_file(OUT, "", up)
+        open(f, "w", encoding="utf-8").write(h2)
+    urls = []
+    for lang in langs:
+        cache = json.load(open(os.path.join(cdir, lang + ".json"), encoding="utf-8"))
+        shutil.rmtree(os.path.join(OUT, lang), ignore_errors=True)
+        miss = [0]
+        def tr_of(t, cache=cache, miss=miss):
+            e = cache.get(T.key_of(t))
+            if not e: miss[0] += 1; return None
+            return e["tr"]
+        for up, h in pages.items():
+            res = T.localize(h, up, lang, paths, tr_of)
+            res = res.replace("</footer>", switcher(up, lang) + "</footer>", 1) if "</footer>" in res else res
+            f = T.out_file(OUT, lang, up); os.makedirs(os.path.dirname(f), exist_ok=True)
+            open(f, "w", encoding="utf-8").write(res)
+            urls.append(("/" + lang + (up if up != "/" else "/"), "0.5"))
+        print("  i18n %s: %d pages, %d segments missing (stay English)" % (lang, len(pages), miss[0]))
+    return urls
+
+
 def main():
     # build into OUT, keep the update feed dir untouched (server side)
     os.makedirs(OUT, exist_ok=True)
@@ -893,8 +945,10 @@ def main():
     shutil.copy(os.path.join(HERE, "modbox.js"), os.path.join(OUT, "modbox.js"))
     shutil.copy(os.path.join(HERE, "manuals.js"), os.path.join(OUT, "manuals.js"))
     open(os.path.join(OUT, "site.js"), "w", encoding="utf-8").write(open(os.path.join(HERE, "site.js"), encoding="utf-8").read().replace("__CHATV__", VERS["chat.js"]))
+    # ---- translated copies of the pages (machine translation made on the owner's PC, cache in i18n/<lang>.json)
+    i18n_urls = _build_i18n(_bust)
     urls = [("/", "1.0")] + [(f"/{n}".replace("index.html", ""), "0.7") for n in PAGES if n not in ("index.html", "404.html", "account/index.html")]
-    open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{DOMAIN}{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n" for u, p in urls) + "</urlset>\n")
+    open(os.path.join(OUT, "sitemap.xml"), "w").write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "".join(f"<url><loc>{DOMAIN}{u}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n" for u, p in urls + i18n_urls) + "</urlset>\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(f"User-agent: *\nAllow: /\nDisallow: /servmod/\nDisallow: /account/\nDisallow: /api/\nSitemap: {DOMAIN}/sitemap.xml\n")
     print("built", len(PAGES), "pages ->", OUT)
 main()

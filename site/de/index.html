@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ServMod – Frequenzumrichter Sicherung, Parameter und Störungscodes auf Android</title>
+<meta name="description" content="Sichern, vergleichen und schreiben Sie die Parameter von Frequenzumrichtern, Wechselstromantrieben und Umrichtern von einem Android-Telefon (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, plus Fehlercodes, Anschlusspläne und über 25 Service-Tools. Funktioniert offline.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://servmod.com/de/">
+<link rel="icon" href="/assets/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
+<meta property="og:title" content="ServMod – Frequenzumrichter Sicherung, Parameter und Störungscodes auf Android"><meta property="og:description" content="Sichern, vergleichen und schreiben Sie die Parameter von Frequenzumrichtern, Wechselstromantrieben und Umrichtern von einem Android-Telefon (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, plus Fehlercodes, Anschlusspläne und über 25 Service-Tools. Funktioniert offline.">
+<meta property="og:url" content="https://servmod.com/"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="/fonts/saira-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=af240c78">
+<link rel="alternate" hreflang="pl" href="https://servmod.com/pl/"><link rel="alternate" hreflang="de" href="https://servmod.com/de/"><link rel="alternate" hreflang="es" href="https://servmod.com/es/"><link rel="alternate" hreflang="pt" href="https://servmod.com/pt/"><link rel="alternate" hreflang="fr" href="https://servmod.com/fr/"><link rel="alternate" hreflang="it" href="https://servmod.com/it/"><link rel="alternate" hreflang="en" href="https://servmod.com/"><link rel="alternate" hreflang="x-default" href="https://servmod.com/"></head>
+<body><p class="fine" style="text-align:center;padding:8px 12px;margin:0">Diese Seite wurde automatisch übersetzt. Maßgeblich ist die englische Fassung. <a href="/">Englische Version</a></p> <a class="skip" href="#main">Direkt zum Inhalt springen</a> <header class="top"><div class="wrap">
+  <a class="brand" href="/de/" aria-label="ServMod home"><img src="/assets/logo-wide.png" srcset="/assets/logo-wide.png 1x,/assets/logo-wide@2x.png 2x" width="172" height="30" alt="ServMod"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menü</button>
+  <nav class="nav" id="nav" aria-label="Hauptmenü"><a href="/de/features.html">Modules</a><a href="/de/equipment.html">Equipment</a><a href="/de/guides.html">Connection guides</a><a href="/fault-codes/">Fault codes</a><a href="/de/pricing.html">Pricing</a><a href="/de/about.html">About</a><a href="/de/support.html">Support</a><a class="btn" data-dl href="/de/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download</a></nav> <a class="acct" id="acct-link" href="/account/">Anmelden</a> </div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Schneller beheben. Die App merkt sich das für Sie.</h1>
+    <p class="lead">Speichern Sie die Einstellungen jedes Umrichters auf Ihrem Telefon, dann tauschen Sie einen defekten in Minuten aus: lesen, speichern, schreiben Sie ihn auf den neuen Umrichter. Verdrahtung und Fehlercodes sind ebenfalls in der App enthalten, sodass weniger nachgeschlagen werden muss. Kein Laptop, kein mobiles Signal, keine Software, die auf einem PC installiert werden muss.</p>
+    <div class="actions"><a class="btn" data-dl href="/de/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download free for Android</a><a class="btn ghost" href="#job">See how a job goes</a></div>
+    <ul class="facts"><li>Funktioniert offline, kein Konto erforderlich</li><li><a href="/de/download.html#install">Installationsanleitung</a></li><li>Android 7.0 oder neuer</li><li>Hitachi, Allen-Bradley, Danfoss, Lenze und mehr</li></ul>
+  </div>
+  <figure class="heroimg"><p class="herobadge"><b>Eine App.</b> 28 Werkzeuge.</p><img src="/assets/app/hero-app.jpg" width="1600" height="1000" fetchpriority="high" alt="Drei Android-Telefone zeigen ServMod: Die Liste der unterstützten Umrichter, den Startbildschirm des Tools und den Bildschirm zur Parametersicherung vor einem Schaltschrank."></figure>
+</div></section><div class="strip"><div class="wrap"><div><b>Hitachi</b><span>WJ200, WL200</span></div><div><b>Allen-Bradley</b><span>PowerFlex 520, 525</span></div><div><b>Danfoss</b><span>VLT FC 280, VLT 2800</span></div><div><b>Lenze</b><span>8400 über CAN</span></div><div><b>Und mehr</b><span>Omron, Siemens, Schneider, ABB, Delta</span></div><div><b>Etikettendrucker</b><span>Honeywell PM45</span></div></div></div><section id="how"><div class="wrap">
+<h2>Wie es verbunden wird</h2>
+<p class="sub">Ihr Telefon ist das Werkzeug. Ein kleiner Adapter oder die ServMod Box verbindet es mit der Anlage.</p>
+<div class="flow">
+ <div class="fcol"><div class="fnode main"><b>Ihr Android-Telefon</b><span>ServMod App</span><small>Funktioniert offline. Sicherungen, Parameter, manuelle Steuerung, Störungscodes, Anschlusspläne und Feldwerkzeuge.</small></div></div>
+ <div class="farrow" aria-hidden="true"></div>
+ <div class="fcol links">
+  <div class="fnode"><b>USB-RS485-Adapter</b><small>OTG-Kabel zum Telefon, RS-485 zur Anlage</small></div>
+  <div class="fnode"><b>ServMod Box</b><small>RS-485, RS-232, CAN, USB-Host, Ethernet. Erreichbar über Wi-Fi oder Bluetooth</small></div>
+  <div class="fnode"><b>USB-Kabel</b><small>Direkt an Frequenzumrichter mit USB-Anschluss, ESP32-Platinen und USB-Sticks</small></div>
+  <div class="fnode"><b>Wi-Fi, Ethernet, Bluetooth</b><small>Netzwerkgeräte, Drucker, SPS und Kfz-OBD2-Adapter</small></div>
+ </div>
+ <div class="farrow" aria-hidden="true"></div>
+ <div class="fcol targets">
+  <div class="fnode"><b>Frequenzumrichter</b><small>Hitachi, Allen-Bradley, Danfoss, Lenze und mehr</small></div>
+  <div class="fnode"><b>Temperaturregler</b><small>Omron E5CN</small></div>
+  <div class="fnode"><b>SPS und Panels</b><small>Omron, Allen-Bradley, Siemens OP17</small></div>
+  <div class="fnode"><b>Drucker und Netzwerke</b><small>Honeywell PM45, Zodiac, jede Wi-Fi- oder Ethernet-Verbindung</small></div>
+  <div class="fnode"><b>Autos und Platinen</b><small>OBD2-Diagnose, ESP32-Programmierung</small></div>
+ </div>
+</div>
+<p class="hint" style="margin-top:14px">Die eigenen Sensoren und die Kamera des Telefons funktionieren auch ohne Verbindung: Neigungsmesser, Magnetfeldsensor, Drehzahlmesser, Zeitlupe, Lupe, Stroboskop, Leckagesucher und mehr. Sehen Sie sich die <a href="/de/wiring.html">Anschlusspläne</a> für jeden Umrichter und die <a href="/de/guides.html">Verbindungsanleitungen</a> für Kabel an.</p>
+</div></section>
+<section id="app"><div class="wrap">
+  <h2>In der App</h2>
+  <p class="intro">Echte Bildschirme von ServMod auf einem Telefon: zuerst funktioniert der Umrichter, dann das Werkzeug drumherum.</p>
+  <h3 class="gal">Umrichter-Arbeit</h3>
+  <div class="shots appshots">
+    <figure class="appshot"><img src="/assets/app/card-inv.jpg" width="900" height="1125" loading="lazy" alt="ServMod Liste der unterstützten Umrichter: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi, Delta, INVT, ABB, Inovance"><figcaption>Frequenzumrichter auswählen</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-backup.jpg" width="900" height="1125" loading="lazy" alt="ServMod Sicherungsbildschirm mit &#x27;Sicherung erstellen&#x27;, &#x27;CSV importieren&#x27; und einer Liste der gespeicherten Sicherungen"><figcaption>Einstellungen speichern, Umrichter tauschen</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-lenze.jpg" width="900" height="1125" loading="lazy" alt="ServMod Vergleichen- und Schreibdialog, der drei Unterschiede zwischen einer Sicherung und dem Umrichter auflistet, jeweils mit einem Kontrollkästchen"><figcaption>Vergleichen Sie, dann schreiben Sie nur, was Sie aktivieren</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-converter.jpg" width="900" height="1125" loading="lazy" alt="ServMod Umrichterkonverter: wählen Sie die Sicherung des alten Umrichters aus, dann die neue Umrichtermarke, mit einer Liste der Umrichter, bei denen alles gefunden wurde."><figcaption>Umrichterkonverter: alte Sicherung auf einen neuen Umrichter (Entwurf)</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-setup.jpg" width="900" height="1125" loading="lazy" alt="ServMod Setup Bildschirm mit gewähltem Motor, Umrichter und Layout, einem Start/Stopp plus Auf/Ab Anschlussplan und Speichern-Datei und Schreiben-zum-Umrichter Buttons"><figcaption>Einrichtung: Layout auswählen, Anschlussplan erhalten (Entwurf)</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-nameplate.jpg" width="900" height="1125" loading="lazy" alt="ServMod Typenschildbildschirm mit Motorwerten wie Leistung, Frequenz, Spannung, Strom, Drehzahl und Polen, ausgefüllt anhand eines Fotos"><figcaption>Namensschild: optionale KI-gestützte Fotoauswertung, Werte immer überprüfen</figcaption></figure>
+  </div>
+  <h3 class="gal">Die Werkzeugkiste</h3>
+  <div class="shots appshots">
+    <figure class="appshot"><img src="/assets/app/card-home.jpg" width="900" height="1125" loading="lazy" alt="ServMod Startbildschirm mit einem Raster von Tools: Umrichter, Temperaturregler, Drucker, Zustand, Netzwerk, Berechnung, Zugriff, Notizen, Teile, SPS, HMI, Handbücher und mehr"><figcaption>Eine App für das gesamte Werkzeugset</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-tools.jpg" width="900" height="1125" loading="lazy" alt="ServMod Tools Raster: Level, Magnet, Tacho, Zeitlupe, Lupe, Strobe, Leckage, Lineal, Bild, Höhe, Farbe, Solar, Vibration, Rohr/Kabel und IR"><figcaption>Handy-Sensorwerkzeuge, keine Verbindung erforderlich</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-solar.jpg" width="900" height="1125" loading="lazy" alt="ServMod Solar Tool zeigt ein Sonnenverlaufdiagramm und die Neigung und Richtung zum Ausrichten eines Solarmoduls."><figcaption>Ausrichtung von Solarmodulen</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-plc.jpg" width="900" height="1125" loading="lazy" alt="ServMod Demo Verpackungslinien-Emulator mit simulierten Eingängen und Ausgängen und dem Hinweis, dass keine SPS angeschlossen ist"><figcaption>SPS-Emulator: simulierte Daten, nicht an Hardware getestet (Entwurf)</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-nfc.jpg" width="900" height="1125" loading="lazy" alt="ServMod NFC- und Barcodeschirm mit einer QR-Code-Aufklebervorschau und einem Button zum Drucken von zwölf Aufklebern."><figcaption>Etiketten: QR-Aufkleber für Sicherungen und Werkzeuge (Entwurf)</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-wiring.jpg" width="900" height="1125" loading="lazy" alt="ServMod-Schaltplan mit den T568B Ethernet-Verdrahtungsfarben und Pin-Funktionen"><figcaption>Schaltplan-Kurzreferenz</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-resistor.jpg" width="900" height="1125" loading="lazy" alt="ServMod-Widerstandsfarbcode-Rechner mit 4,7 Kilohm und 5 Prozent Toleranz"><figcaption>Widerstandsfarbcodes</figcaption></figure>
+  </div>
+</div></section><section id="job"><div class="wrap split">
+  <div>
+    <h2>Eine Aufgabe, vom Kabel bis zur geprüften Schreiboperation.</h2>
+    <p class="intro">Die Bildschirme sind für jeden unterstützten Umrichter gleich, sodass Sie die Routine einmal lernen.</p>
+    <ol class="steps">
+      <li><h3>Verbinden</h3><p>Stecken Sie den USB-RS485-Adapter in das Telefon und verbinden Sie A und B mit dem Umrichter. ServMod findet den Adapter und fragt einmalig nach der Erlaubnis.</p></li>
+      <li><h3>Sicherung erstellen</h3><p>Lesen Sie jeden Parameter und speichern Sie die Sicherung auf dem Telefon. Sie können sie als Datei teilen oder als Referenz für die Maschine aufbewahren.</p></li>
+      <li><h3>Vergleichen</h3><p>Setzen Sie eine beliebige Sicherung gegen den Umrichter, oder den Umrichter gegen die Werkseinstellungen, und sehen Sie nur, was sich unterscheidet.</p></li>
+      <li><h3>Schreiben und prüfen</h3><p>Ändern Sie einen Wert, schreiben Sie ihn und lesen Sie den Umrichter erneut aus, bevor Sie die Maschine verlassen.</p></li>
+    </ol>
+  </div>
+  <div class="panel scroll">
+    <div class="cap">Beispiel: Sicherung gegen den Umrichter, nur Unterschiede</div>
+    <table class="tbl diff"><thead><tr><th>Code</th><th>Parameter</th><th class="r">Sicherung</th><th class="r">Frequenzumrichter</th></tr></thead>
+    <tbody>
+    <tr><td><code>F002</code></td><td>Beschleunigungszeit 1</td><td class="r">10.00 s</td><td class="r chg">15.00 s</td></tr>
+    <tr><td><code>F003</code></td><td>Abbremszeit 1</td><td class="r">10.00 s</td><td class="r chg">20.00 s</td></tr>
+    <tr><td><code>b083</code></td><td>Trägerfrequenz</td><td class="r">5,0 kHz</td><td class="r chg">8,0 kHz</td></tr>
+    </tbody></table>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <h2>An echten Umrichtern getestet</h2>
+  <p class="intro">Diese Frequenzumrichter wurden ausgelesen, gesichert und auf Betriebsanlagen geschrieben. Jeder andere Umrichter ist mit seinem ehrlichen Status auf der Seite Geräte aufgelistet.</p>
+  <ul class="facts" style="margin-top:22px"><li><a href="/de/equipment/hitachi-wl200.html">Hitachi WL200</a></li><li><a href="/de/equipment/hitachi-wj-c1.html">Hitachi WJ C1</a></li><li><a href="/de/equipment/allen-bradley-powerflex-525.html">Allen-Bradley PowerFlex 525</a></li><li><a href="/de/equipment/danfoss-fc-280.html">Danfoss VLT FC 280</a></li><li><a href="/de/equipment/danfoss-vlt-2800.html">Danfoss VLT 2800</a></li><li><a href="/de/equipment/danfoss-fc-51.html">Danfoss VLT Micro Drive FC 51</a></li><li><a href="/de/equipment/lenze-8400.html">Lenze 8400 StateLine C</a></li></ul>
+  <p class="intro" style="margin-top:22px"><a href="/de/equipment.html">Alle unterstützten Umrichter</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Und ein ganzes Werkzeugset neben den Umrichtern</h2>
+  <p class="intro">28 Tools in einer App, sodass ein Telefon den gesamten Service abdeckt. Jedes Tool hat einen ehrlichen Status; die vollständige Liste mit Status finden Sie auf der Seite <a href="/de/features.html">Module</a>.</p>
+  <div class="rules" style="margin-top:28px">
+    <div><h3>Weitere Arbeiten am Umrichter</h3><p>Einrichtung und Frequenzumrichter, EzSQ-Programme, Bilwinco-Platinen, Siemens OP17 Panels, die ServMod Box für RS-485, RS-232, CAN und Ethernet. <span class="st test">Im Feldtest</span> und <span class="st draft">Entwurf</span></p></div>
+    <div><h3>Drucker und Etiketten</h3><p>Honeywell PM45 und ICE (Zodiac) Drucker: Listen, Einstellungen, Kabelprüfung. <span class="st test">Im Feldtest</span></p></div>
+    <div><h3>Maschinenzustand und Netzwerk</h3><p>Schwingungs- und Schallprüfungen mit Historie, Wi-Fi- und Ethernet-Analyse mit Ping, Portscan und Modbus TCP-Auslesen, schreibgeschütztes SPS. <span class="st test">Im Feldtest</span></p></div>
+    <div><h3>Sensortools für Smartphones</h3><p>Wasserwaage, Magnetfeldmesser, Drehzahlmesser, Zeitlupe für schnelle Maschinen, Lupe, Stroboskop, Leckagesucher, Lineal, Typenschildleser. <span class="st test">Im Feldtest</span></p></div>
+    <div><h3>Tägliche Büroarbeit</h3><p>Berechnung für Leistung, Kabelgröße, Widerstandsfarben und Ethernet-Pinbelegung; Zugriff für verschlüsselte Passwörter; Notizen mit kommentierten Fotos; Teile suchen. <span class="st ready">Fertig</span></p></div>
+    <div><h3>Platinen, USB-Sticks und Fahrzeuge</h3><p>ESP32 Loader (<span class="st ready">Fertig</span>), USB-Stick-Tools, NFC- und Barcode-Etiketten, OBD2-Scanner, Schrittmotortestpanel. <span class="st draft">Entwurf</span>, wenn noch nicht an realer Hardware getestet.</p></div>
+  </div>
+  <p class="intro" style="margin-top:22px"><a href="/de/features.html">Alle 28 Tools mit Status</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Sorgfältig designt</h2>
+  <div class="rules">
+    <div><h3>Standardmäßig offline</h3><p>Sicherungen, Druckerlisten, Notizen und Passwörter bleiben auf dem Telefon. Zwei optionale Funktionen gehen online, und nur wenn Sie sie auswählen: die verschlüsselte Sicherungskopie in Ihren eigenen Cloud-Ordner und Nameplate, das ein Foto einer Motortafel an Google Gemini mit Ihrem eigenen Schlüssel sendet. Die App prüft andernfalls nur auf eine neue Version.</p></div>
+    <div><h3>Das SPS-Modul liest nur</h3><p>Es hat keine Schreibfunktion, sodass Sie einen laufenden Controller betrachten können, ohne eine Änderung zu riskieren.</p></div>
+    <div><h3>Passwörter bleiben verschlüsselt</h3><p>Das Access Vault verwendet AES-GCM über den Android Keystore, blendet sich vor Screenshots aus und löscht die Zwischenablage nach 30 Sekunden.</p></div>
+    <div><h3>Manuelle Bezeichnungen, keine Spitznamen</h3><p>Die Parameter behalten die Codes und Namen aus der Bedienungsanleitung des Herstellers bei, sodass das, was Sie auf dem Bildschirm sehen, mit dem Papier übereinstimmt.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <h2>Beginnen Sie mit der Free Version</h2>
+    <p class="intro">Der Free Plan benötigt kein Konto und keinen Code. Pro, einmal gekauft, ermöglicht das Schreiben an einen Umrichter. Es ist nur ein Tippen in der App entfernt.</p>
+  </div>
+  <div><p><a class="btn" data-dl href="/de/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download free for Android</a></p><p class="hint" style="margin-top:10px">Android 7.0 oder neuer.</p></div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <h2>Bestellung</h2>
+    <p class="intro">Kostenlos nutzbar. Pro (einmalig) schaltet das Schreiben frei, und es ist nur ein Tippen in der App entfernt.</p>
+  </div>
+  <div class="stack">
+    <p style="margin:0;color:#d4d4d4">Kaufen Sie Pro einmalig im App oder auf der Preisübersichtsseite. Pro-Besitzer können später ein jährliches Abonnement für Updates hinzufügen. Bezahlen Sie mit Karte oder PayPal und die App aktiviert sich automatisch. Jede Lizenz ist an Ihre E-Mail-Adresse gebunden, sodass ein verlorenes oder ausgetauschtes Handy Sie keine Lizenz kostet.</p>
+    <div class="actions"><a class="btn" href="/de/pricing.html">Pläne und Preise anzeigen</a><a class="btn ghost" href="/de/support.html">Frage stellen</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="block">
+    <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Service-Toolbox für Android, entwickelt für Wartungsingenieure.</p></div>
+    <div><h4>Produkt</h4><ul><li><a href="/de/features.html">Module</a></li><li><a href="/de/equipment.html">Unterstützte Geräte</a></li><li><a href="/de/guides.html">Verbindungsanleitungen</a></li><li><a href="/de/wiring.html">Anschlusspläne</a></li><li><a href="/modbox.html">Erstelle deine eigene ServMod Box (Pro)</a></li><li><a href="/de/pricing.html">Preisgestaltung</a></li><li><a href="/de/download.html">Herunterladen</a></li><li><a href="/whats-new.html">Was ist neu</a></li></ul></div>
+    <div><h4>Hilfe</h4><ul><li><a href="/de/support.html">Support</a></li><li><a href="/de/support.html#faq">FAQ</a></li><li><a href="/de/requests.html">Anfragen</a></li></ul></div>
+    <div><h4>Rechtliches</h4><ul><li><a href="/terms.html">Nutzungsbedingungen</a></li><li><a href="/privacy.html">Datenschutzbestimmungen</a></li><li><a href="/app-privacy.html">Datenschutz der App</a></li><li><a href="/delete-data.html">Daten löschen</a></li><li><a href="/refunds.html">Rückerstattungen</a></li><li><a href="/licence.html">Lizenz</a></li></ul></div>
+  </div>
+  <p class="fine">ServMod ist ein unabhängiges Werkzeug. Es wird nicht von Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell oder einem anderen Hersteller hergestellt, unterstützt oder genehmigt. Produkt- und Firmennamen gehören ihren jeweiligen Eigentümern. Verwenden Sie es auf eigenes Risiko und testen Sie es an einer Prüfbank, bevor Sie an Produktionsanlagen arbeiten; es ist keine Sicherheitsfunktion und kein Not-Aus. App-Version 0.99.296, in der Testphase. Erstellt von Dariusz Grabowski, Vereinigtes Königreich.</p>
+</div><p class="fine langs" style="text-align:center">Sprache: <a href="/" hreflang="en" lang="en">English</a> · <a href="/pl/" hreflang="pl" lang="pl">Polski</a> · <strong>Deutsch</strong> · <a href="/es/" hreflang="es" lang="es">Español</a> · <a href="/pt/" hreflang="pt" lang="pt">Português (Brasil)</a> · <a href="/fr/" hreflang="fr" lang="fr">Français</a> · <a href="/it/" hreflang="it" lang="it">Italiano</a></p></footer>
+<script src="/site.js?v=b163706b" defer></script>
+</body>
+</html>

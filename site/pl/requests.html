@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zapytania - ServMod</title>
+<meta name="description" content="Poinformuj ServMod, jakich falowników, protokołów i funkcji potrzebujesz dalej.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://servmod.com/pl/requests.html">
+<link rel="icon" href="/assets/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
+<meta property="og:title" content="Zapytania - ServMod"><meta property="og:description" content="Poinformuj ServMod, jakich falowników, protokołów i funkcji potrzebujesz dalej.">
+<meta property="og:url" content="https://servmod.com/requests.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="/fonts/saira-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=af240c78">
+<link rel="alternate" hreflang="pl" href="https://servmod.com/pl/requests.html"><link rel="alternate" hreflang="de" href="https://servmod.com/de/requests.html"><link rel="alternate" hreflang="es" href="https://servmod.com/es/requests.html"><link rel="alternate" hreflang="pt" href="https://servmod.com/pt/requests.html"><link rel="alternate" hreflang="fr" href="https://servmod.com/fr/requests.html"><link rel="alternate" hreflang="it" href="https://servmod.com/it/requests.html"><link rel="alternate" hreflang="en" href="https://servmod.com/requests.html"><link rel="alternate" hreflang="x-default" href="https://servmod.com/requests.html"></head>
+<body><p class="fine" style="text-align:center;padding:8px 12px;margin:0">Ta strona została przetłumaczona automatycznie. Obowiązująca jest wersja angielska. <a href="/requests.html">Wersja angielska</a></p> <a class="skip" href="#main">Przejdź do treści</a> <header class="top"><div class="wrap">
+  <a class="brand" href="/pl/" aria-label="ServMod home"><img src="/assets/logo-wide.png" srcset="/assets/logo-wide.png 1x,/assets/logo-wide@2x.png 2x" width="172" height="30" alt="ServMod"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Główna"><a href="/pl/features.html">Modules</a><a href="/pl/equipment.html">Equipment</a><a href="/pl/guides.html">Connection guides</a><a href="/fault-codes/">Fault codes</a><a href="/pl/pricing.html">Pricing</a><a href="/pl/about.html">About</a><a href="/pl/support.html">Support</a><a class="btn" data-dl href="/pl/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download</a></nav> <a class="acct" id="acct-link" href="/account/">Zaloguj się</a> </div></header>
+<main id="main">
+<div class="wrap page"><div class="split rev"><div>
+<h1>Zapytania</h1>
+<p class="intro">Powiedz nam, jakiego falownika, protokołu lub funkcji potrzebujesz. Przeglądamy zgłoszenia i wykorzystujemy je do określenia, czego ServMod ma się nauczyć dalej. Zgłoszenie nie jest obietnicą dodania modelu.</p>
+<form class="f" id="request-form" novalidate style="margin-top:30px">
+  <div><label for="r-kind">O co pytasz?</label><select id="r-kind" name="kind"><option value="device">Falownik lub urządzenie do obsługi</option><option value="protocol">Protokół komunikacyjny</option><option value="feature">Nowa funkcja</option><option value="other">Coś innego</option></select></div>
+  <div><label for="r-device">Falownik, urządzenie lub funkcja</label><input id="r-device" name="device" maxlength="120" placeholder="Na przykład: Siemens G120, Schneider ATV320" required></div>
+  <div class="row"><div><label for="r-protocol">Protokół</label><input id="r-protocol" name="protocol" maxlength="120" placeholder="Modbus RTU, CAN, USS"><div class="hint">Jeśli to wiesz.</div></div>
+  <div><label for="r-conn">Jak się podłącza</label><input id="r-conn" name="connection" maxlength="120" placeholder="RS-485, USB, RJ45, Bluetooth..."><div class="hint">Jeśli to wiesz.</div></div></div>
+  <div><label for="r-details">Co z tym zrobisz?</label><textarea id="r-details" name="details" maxlength="3000" placeholder="For example: back up and compare parameters on 20 drives in a plant"></textarea></div>
+  <div><label for="r-email">Adres e-mail (opcjonalny)</label><input id="r-email" name="email" type="email" autocomplete="email"><div class="hint">Tylko jeśli chcesz otrzymać odpowiedź lub być powiadomionym o dodaniu. Nie dodajemy Cię do żadnej listy.</div></div>
+  <div class="hp" aria-hidden="true"><label>Pozostaw puste<input name="website" tabindex="-1" autocomplete="off"></label></div>
+  <div><button class="btn" type="submit">Wyślij zapytanie</button></div>
+  <div class="msg" id="form-msg" role="status"></div>
+</form>
+</div><div>
+<h2 style="font-size:1.6rem;margin-bottom:18px">Warto dołączyć</h2>
+<ul>
+<li>Dokładny model i seria, na przykład VLT FC 280 zamiast tylko Danfoss.</li>
+<li>Używany port: zaciski RS-485, RJ45, USB, CAN.</li>
+<li>Link do instrukcji komunikacji, jeśli ją posiadasz.</li>
+<li>Niezależnie od tego, czy potrzebujesz odczytać parametry, zapisać je, uruchomić falownik lub odczytać błędy.</li>
+</ul>
+<p>Potrzebujesz pomocy z falownikiem, który jest już obsługiwany? Skorzystaj ze <a href="/pl/support.html">strony wsparcia</a>.</p>
+</div></div></div>
+</main>
+<footer><div class="wrap">
+  <div class="block">
+    <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Zestaw narzędzi serwisowych dla Androida, przeznaczony dla inżynierów utrzymania ruchu.</p></div>
+    <div><h4>Produkt</h4><ul><li><a href="/pl/features.html">Moduły</a></li><li><a href="/pl/equipment.html">Obsługiwany sprzęt</a></li><li><a href="/pl/guides.html">Instrukcje połączeń</a></li><li><a href="/pl/wiring.html">Schematy podłączeń</a></li><li><a href="/modbox.html">Zbuduj własny Box (Pro)</a></li><li><a href="/pl/pricing.html">Cennik</a></li><li><a href="/pl/download.html">Pobierz</a></li><li><a href="/whats-new.html">Co nowego</a></li></ul></div>
+    <div><h4>Pomoc</h4><ul><li><a href="/pl/support.html">Pomoc techniczna</a></li><li><a href="/pl/support.html#faq">FAQ</a></li><li><a href="/pl/requests.html">Zapytania</a></li></ul></div>
+    <div><h4>Prawne</h4><ul><li><a href="/terms.html">Warunki użytkowania</a></li><li><a href="/privacy.html">Polityka prywatności</a></li><li><a href="/app-privacy.html">Polityka prywatności aplikacji</a></li><li><a href="/delete-data.html">Usuń dane</a></li><li><a href="/refunds.html">Zwroty</a></li><li><a href="/licence.html">Licencja</a></li></ul></div>
+  </div>
+  <p class="fine">ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, w testach. Utworzone przez Dariusz Grabowski, Wielka Brytania.</p>
+</div><p class="fine langs" style="text-align:center">Język: <a href="/requests.html" hreflang="en" lang="en">English</a> · <strong>Polski</strong> · <a href="/de/requests.html" hreflang="de" lang="de">Deutsch</a> · <a href="/es/requests.html" hreflang="es" lang="es">Español</a> · <a href="/pt/requests.html" hreflang="pt" lang="pt">Português (Brasil)</a> · <a href="/fr/requests.html" hreflang="fr" lang="fr">Français</a> · <a href="/it/requests.html" hreflang="it" lang="it">Italiano</a></p></footer>
+<script src="/site.js?v=b163706b" defer></script>
+</body>
+</html>

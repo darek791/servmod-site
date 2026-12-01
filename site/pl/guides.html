@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instrukcje połączeń - ServMod</title>
+<meta name="description" content="Jak podłączyć falowniki Omron MX2, Hitachi WJ200/WL200, Danfoss FC 280 i Allen-Bradley PowerFlex 520/525 do telefonu za pomocą adaptera USB-RS485.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://servmod.com/pl/guides.html">
+<link rel="icon" href="/assets/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
+<meta property="og:title" content="Instrukcje połączeń - ServMod"><meta property="og:description" content="Jak podłączyć falowniki Omron MX2, Hitachi WJ200/WL200, Danfoss FC 280 i Allen-Bradley PowerFlex 520/525 do telefonu za pomocą adaptera USB-RS485.">
+<meta property="og:url" content="https://servmod.com/guides.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="/fonts/saira-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=af240c78">
+<link rel="alternate" hreflang="pl" href="https://servmod.com/pl/guides.html"><link rel="alternate" hreflang="de" href="https://servmod.com/de/guides.html"><link rel="alternate" hreflang="es" href="https://servmod.com/es/guides.html"><link rel="alternate" hreflang="pt" href="https://servmod.com/pt/guides.html"><link rel="alternate" hreflang="fr" href="https://servmod.com/fr/guides.html"><link rel="alternate" hreflang="it" href="https://servmod.com/it/guides.html"><link rel="alternate" hreflang="en" href="https://servmod.com/guides.html"><link rel="alternate" hreflang="x-default" href="https://servmod.com/guides.html"></head>
+<body><p class="fine" style="text-align:center;padding:8px 12px;margin:0">Ta strona została przetłumaczona automatycznie. Obowiązująca jest wersja angielska. <a href="/guides.html">Wersja angielska</a></p> <a class="skip" href="#main">Przejdź do treści</a> <header class="top"><div class="wrap">
+  <a class="brand" href="/pl/" aria-label="ServMod home"><img src="/assets/logo-wide.png" srcset="/assets/logo-wide.png 1x,/assets/logo-wide@2x.png 2x" width="172" height="30" alt="ServMod"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Główna"><a href="/pl/features.html">Modules</a><a href="/pl/equipment.html">Equipment</a><a href="/pl/guides.html" aria-current=page>Connection guides</a><a href="/fault-codes/">Fault codes</a><a href="/pl/pricing.html">Pricing</a><a href="/pl/about.html">About</a><a href="/pl/support.html">Support</a><a class="btn" data-dl href="/pl/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download</a></nav> <a class="acct" id="acct-link" href="/account/">Zaloguj się</a> </div></header>
+<main id="main">
+<div class="wrap page"><div class="prose" style="max-width:48em">
+<h1>Instrukcje połączeń</h1>
+<p class="intro">Podłącz falownik do telefonu za pomocą adaptera USB-RS485. Przeprowadź testy na ławce przed dotknięciem maszyny produkcyjnej.</p>
+<p><a class="btn" href="/pl/wiring.html">Schematy podłączeń dla każdego falownika</a> <a class="btn" href="/modbox.html">Zbuduj własny Box (Pro)</a></p>
+<h2>Kable i adaptery</h2>
+<p>Z czego wykonane są połączenia w poniższych instrukcjach. Większość telefonów potrzebuje najpierw adaptera OTG, a następnie kabla lub adaptera dla falownika.</p>
+<div class="photos adapters"><figure class="photo"><img src="/assets/adapters/otg-usbc-usba.jpg" width="900" height="675" loading="lazy" alt="Biały adapter USB-C OTG z wtyczką USB-C i gniazdem USB-A"><figcaption><b>Adapter USB-C OTG</b><br>Wtyczka USB-C do telefonu, gniazdo USB-A na kabel lub adapter. Większość połączeń zaczyna się tutaj.</figcaption></figure><figure class="photo"><img src="/assets/adapters/cable-usba-mini.jpg" width="900" height="675" loading="lazy" alt="Czarny kabel USB-A do mini-USB"><figcaption><b>Kabel USB-A do mini-USB</b><br>Dla falowników z portem serwisowym mini-B, takim jak port panelu sterowania Hitachi WL200.</figcaption></figure><figure class="photo"><img src="/assets/adapters/cable-usba-micro.jpg" width="900" height="675" loading="lazy" alt="Czarny kabel USB-A do micro-USB"><figcaption><b>Kabel USB-A do micro-USB</b><br>Do falowników z portem serwisowym micro-USB.</figcaption></figure><figure class="photo"><img src="/assets/adapters/cable-usbc-usbb.jpg" width="900" height="675" loading="lazy" alt="Pleciony kabel USB-C do USB-B"><figcaption><b>Kabel USB-C do USB-B</b><br>Kwadratowy port USB-B, na przykład w falowniku Danfoss VLT FC 280. Podłączany bezpośrednio do telefonu z USB-C.</figcaption></figure><figure class="photo"><img src="/assets/adapters/usb-rs232.jpg" width="900" height="675" loading="lazy" alt="Adapter USB–RS-232 z wtyczką USB-A i 9-pinową wtyczką D-sub"><figcaption><b>Adapter USB do RS-232</b><br>Wtyk USB-A, wtyk D-sub 9-pinowy. Używany z adapterem OTG.</figcaption></figure></div>
+<h2>Omron 3G3MX2 przez USB-RS485</h2>
+<dl class="kv"><dt>Adapter A (D+)</dt><dd>do RS+ na zaciskach sterowniczych</dd><dt>Adapter B (D-)</dt><dd>do RS- na zaciskach sterowniczych</dd><dt>Ustawienia domyślne</dt><dd>Urządzenie 1, 9600 bodów, 8-N-1</dd><dt>Terminacja</dt><dd>Włącz terminator 120 Ω na ostatnim falowniku</dd></dl>
+<p>Złącze RJ45 jest przeznaczone tylko dla zdalnego operatora, a nie dla ServMod. Zmiany w parametrach C071 do C075 będą obowiązywać po cyklu zasilania.</p>
+<h2>Hitachi WJ200 i WL200</h2>
+<div class="photos"><figure class="photo"><img src="/assets/photos/wl200-usb-port.jpg" width="900" height="1125" loading="lazy" alt="Zbliżenie na port mini-USB i gniazdo RJ45 z przodu falownika Hitachi WL200"><figcaption>WL200: port mini-USB nad RJ45</figcaption></figure><figure class="photo"><img src="/assets/photos/wl200-terminals.jpg" width="900" height="1125" loading="lazy" alt="Zbliżenie na zaciski sterownicze falownika Hitachi WL200."><figcaption>Zaciski sterownicze WL200</figcaption></figure></div>
+<dl class="kv"><dt>WL200</dt><dd>Kabel USB (mini-USB) z falownika, lub adapter USB-RS485 do zacisków RS-485</dd><dt>WJ200</dt><dd>Adapter USB-RS485 na zaciskach RS-485. Kabel USB WJ200 nie współpracuje jeszcze z ServMod.</dd><dt>Ustawienia domyślne</dt><dd>Urządzenie 1, 9600 bodów, 8-N-1</dd></dl>
+<h2>Danfoss VLT FC 280</h2>
+<div class="photos"><figure class="photo"><img src="/assets/photos/danfoss-terminals-68-69.jpg" width="900" height="1125" loading="lazy" alt="Dwa przewody podłączone do zacisków 68 i 69 falownika Danfoss VLT FC 280"><figcaption>FC 280: przewody na zaciskach 68 (P) i 69 (N)</figcaption></figure><figure class="photo"><img src="/assets/photos/rs485-adapter.jpg" width="900" height="1125" loading="lazy" alt="Adapter USB-RS485 podłączony do telefonu, z dwoma przewodami na zaciskach śrubowych"><figcaption>Adapter USB-RS485 z dwoma przewodami</figcaption></figure></div>
+<dl class="kv"><dt>Adapter A (D+)</dt><dd>do zacisku 68 (P)</dd><dt>Adapter B (D-)</dt><dd>do zacisku 69 (N)</dd><dt>Ustawienia domyślne</dt><dd>Adres 1, 9600 baud, 8 bitów danych, parzystość (even), 1 bit stopu (8-E-1)</dd></dl>
+<p>Użyj izolowanego adaptera, jeśli to możliwe, i sprawdź parametry magistrali falownika (grupa 8), jeśli nie odpowiada.</p>
+<h2>Allen-Bradley PowerFlex 520 i 525</h2>
+<dl class="kv"><dt>Połączenie</dt><dd>Adapter USB-RS485 na gnieździe DSI RJ45, piny 4 (TxRxD+) i 5 (TxRxD-)</dd><dt>Ustawienia domyślne</dt><dd>Węzeł 100, 9600 baud, 8-N-1</dd></dl>
+<p>Lewy port RJ45 to EtherNet/IP, a prawy to DSI.</p>
+<h2>Jeśli telefon nie widzi adaptera</h2>
+<ul><li>Użyj kabla danych, a nie tylko do ładowania, oraz adaptera z układem FTDI, CP210x, CH34x lub CH343.</li>
+<li>Potwierdź uprawnienie USB po wyświetleniu monitu.</li>
+<li>Sprawdź, czy numer urządzenia, prędkość transmisji i format w ServMod zgadzają się z ustawieniami falownika. Niezgodność może objawiać się brakiem odpowiedzi.</li>
+<li>Zamień A i B, jeśli falownik nadal nie odpowiada. Oznaczenia różnią się w zależności od adaptera.</li></ul>
+<p>Nadal utknąłeś? Wyślij model falownika i to, co wyświetla ekran przez <a href="/pl/support.html">formularz pomocy technicznej</a>.</p>
+</div></div>
+</main>
+<footer><div class="wrap">
+  <div class="block">
+    <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Zestaw narzędzi serwisowych dla Androida, przeznaczony dla inżynierów utrzymania ruchu.</p></div>
+    <div><h4>Produkt</h4><ul><li><a href="/pl/features.html">Moduły</a></li><li><a href="/pl/equipment.html">Obsługiwany sprzęt</a></li><li><a href="/pl/guides.html">Instrukcje połączeń</a></li><li><a href="/pl/wiring.html">Schematy podłączeń</a></li><li><a href="/modbox.html">Zbuduj własny Box (Pro)</a></li><li><a href="/pl/pricing.html">Cennik</a></li><li><a href="/pl/download.html">Pobierz</a></li><li><a href="/whats-new.html">Co nowego</a></li></ul></div>
+    <div><h4>Pomoc</h4><ul><li><a href="/pl/support.html">Pomoc techniczna</a></li><li><a href="/pl/support.html#faq">FAQ</a></li><li><a href="/pl/requests.html">Zapytania</a></li></ul></div>
+    <div><h4>Prawne</h4><ul><li><a href="/terms.html">Warunki użytkowania</a></li><li><a href="/privacy.html">Polityka prywatności</a></li><li><a href="/app-privacy.html">Polityka prywatności aplikacji</a></li><li><a href="/delete-data.html">Usuń dane</a></li><li><a href="/refunds.html">Zwroty</a></li><li><a href="/licence.html">Licencja</a></li></ul></div>
+  </div>
+  <p class="fine">ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, w testach. Utworzone przez Dariusz Grabowski, Wielka Brytania.</p>
+</div><p class="fine langs" style="text-align:center">Język: <a href="/guides.html" hreflang="en" lang="en">English</a> · <strong>Polski</strong> · <a href="/de/guides.html" hreflang="de" lang="de">Deutsch</a> · <a href="/es/guides.html" hreflang="es" lang="es">Español</a> · <a href="/pt/guides.html" hreflang="pt" lang="pt">Português (Brasil)</a> · <a href="/fr/guides.html" hreflang="fr" lang="fr">Français</a> · <a href="/it/guides.html" hreflang="it" lang="it">Italiano</a></p></footer>
+<script src="/site.js?v=b163706b" defer></script>
+</body>
+</html>

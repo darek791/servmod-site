@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ServMod - Backup de inversor de frequência e parâmetros, códigos de falha no Android</title>
+<meta name="description" content="Faça backup, compare e escreva os parâmetros de inversores de frequência, variadores de frequência e drives AC a partir de um telefone Android (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, além de códigos de falha, diagramas de ligação e mais de 25 ferramentas de serviço. Funciona offline.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://servmod.com/pt/">
+<link rel="icon" href="/assets/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
+<meta property="og:title" content="ServMod - Backup de inversor de frequência e parâmetros, códigos de falha no Android"><meta property="og:description" content="Faça backup, compare e escreva os parâmetros de inversores de frequência, variadores de frequência e drives AC a partir de um telefone Android (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, além de códigos de falha, diagramas de ligação e mais de 25 ferramentas de serviço. Funciona offline.">
+<meta property="og:url" content="https://servmod.com/"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="/fonts/saira-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=af240c78">
+<link rel="alternate" hreflang="pl" href="https://servmod.com/pl/"><link rel="alternate" hreflang="de" href="https://servmod.com/de/"><link rel="alternate" hreflang="es" href="https://servmod.com/es/"><link rel="alternate" hreflang="pt" href="https://servmod.com/pt/"><link rel="alternate" hreflang="fr" href="https://servmod.com/fr/"><link rel="alternate" hreflang="it" href="https://servmod.com/it/"><link rel="alternate" hreflang="en" href="https://servmod.com/"><link rel="alternate" hreflang="x-default" href="https://servmod.com/"></head>
+<body><p class="fine" style="text-align:center;padding:8px 12px;margin:0">Esta página foi traduzida automaticamente. Vale a versão em inglês. <a href="/">Versão em inglês</a></p> <a class="skip" href="#main">Pular para o conteúdo</a> <header class="top"><div class="wrap">
+  <a class="brand" href="/pt/" aria-label="ServMod home"><img src="/assets/logo-wide.png" srcset="/assets/logo-wide.png 1x,/assets/logo-wide@2x.png 2x" width="172" height="30" alt="ServMod"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Principal"><a href="/pt/features.html">Modules</a><a href="/pt/equipment.html">Equipment</a><a href="/pt/guides.html">Connection guides</a><a href="/fault-codes/">Fault codes</a><a href="/pt/pricing.html">Pricing</a><a href="/pt/about.html">About</a><a href="/pt/support.html">Support</a><a class="btn" data-dl href="/pt/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download</a></nav> <a class="acct" id="acct-link" href="/account/">Entrar</a> </div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Corrija mais rápido. O aplicativo lembra para você.</h1>
+    <p class="lead">Salve as configurações de cada inversor de frequência em seu telefone e troque um defeituoso em minutos: leia, armazene, escreva no novo inversor. Diagramas de ligação e códigos de falha também estão no aplicativo, então há menos para pesquisar. Sem laptop, sem sinal de celular, sem software para instalar no PC.</p>
+    <div class="actions"><a class="btn" data-dl href="/pt/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download free for Android</a><a class="btn ghost" href="#job">See how a job goes</a></div>
+    <ul class="facts"><li>Funciona offline, sem necessidade de conta</li><li><a href="/pt/download.html#install">Como instalar</a></li><li>Android 7.0 ou mais recente</li><li>Hitachi, Allen-Bradley, Danfoss, Lenze e mais</li></ul>
+  </div>
+  <figure class="heroimg"><p class="herobadge"><b>Um aplicativo.</b> 28 ferramentas.</p><img src="/assets/app/hero-app.jpg" width="1600" height="1000" fetchpriority="high" alt="Três telefones Android mostrando ServMod: a lista de inversores suportados, a tela inicial das ferramentas e a tela de backup de parâmetros, em frente a um quadro de controle elétrico"></figure>
+</div></section><div class="strip"><div class="wrap"><div><b>Hitachi</b><span>WJ200, WL200</span></div><div><b>Allen-Bradley</b><span>PowerFlex 520, 525</span></div><div><b>Danfoss</b><span>VLT FC 280, VLT 2800</span></div><div><b>Lenze</b><span>8400 via CAN</span></div><div><b>E mais</b><span>Omron, Siemens, Schneider, ABB, Delta</span></div><div><b>Impressoras de etiquetas</b><span>Honeywell PM45</span></div></div></div><section id="how"><div class="wrap">
+<h2>Como se conecta</h2>
+<p class="sub">Seu telefone é a ferramenta. Um pequeno adaptador ou o ServMod Box o conecta ao equipamento.</p>
+<div class="flow">
+ <div class="fcol"><div class="fnode main"><b>Seu telefone Android</b><span>Aplicativo ServMod</span><small>Funciona offline. Backups, parâmetros, controle manual, códigos de falha, diagramas de ligação e ferramentas de campo.</small></div></div>
+ <div class="farrow" aria-hidden="true"></div>
+ <div class="fcol links">
+  <div class="fnode"><b>Adaptador USB-RS485</b><small>Cabo OTG para o telefone, RS-485 para o equipamento</small></div>
+  <div class="fnode"><b>ServMod Box</b><small>RS-485, RS-232, CAN, host USB, Ethernet. Acessível via Wi-Fi ou Bluetooth</small></div>
+  <div class="fnode"><b>Cabo USB</b><small>Diretamente para inversores com porta USB, placas ESP32 e pen drives</small></div>
+  <div class="fnode"><b>Wi-Fi, Ethernet, Bluetooth</b><small>Equipamentos de rede, impressoras, CLPs e adaptadores OBD2 de carro</small></div>
+ </div>
+ <div class="farrow" aria-hidden="true"></div>
+ <div class="fcol targets">
+  <div class="fnode"><b>Inversores de frequência</b><small>Hitachi, Allen-Bradley, Danfoss, Lenze e mais</small></div>
+  <div class="fnode"><b>Controladores de temperatura</b><small>Omron E5CN</small></div>
+  <div class="fnode"><b>CLPs e painéis</b><small>Omron, Allen-Bradley, Siemens OP17</small></div>
+  <div class="fnode"><b>Impressoras e redes</b><small>Honeywell PM45, Zodiac, qualquer link Wi-Fi ou Ethernet</small></div>
+  <div class="fnode"><b>Carros e placas</b><small>Diagnóstico OBD2, programação ESP32</small></div>
+ </div>
+</div>
+<p class="hint" style="margin-top:14px">Os sensores e a câmera do seu telefone também funcionam sem nenhuma conexão: nível, magnetômetro, tacômetro, câmera lenta, lupa, estroboscópio, detector de vazamentos e muito mais. Veja os <a href="/pt/wiring.html">diagramas de ligação</a> para cada inversor de frequência e os <a href="/pt/guides.html">guias de conexão</a> para cabos.</p>
+</div></section>
+<section id="app"><div class="wrap">
+  <h2>No aplicativo</h2>
+  <p class="intro">Capturas de tela reais do ServMod em um telefone: o inversor de frequência funciona primeiro, depois as ferramentas ao seu redor.</p>
+  <h3 class="gal">Operação do inversor</h3>
+  <div class="shots appshots">
+    <figure class="appshot"><img src="/assets/app/card-inv.jpg" width="900" height="1125" loading="lazy" alt="Lista de inversores suportados pelo ServMod: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi, Delta, INVT, ABB, Inovance"><figcaption>Escolha o inversor de frequência</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-backup.jpg" width="900" height="1125" loading="lazy" alt="Tela de backup do ServMod com Criar backup, Importar CSV e uma lista de backups salvos"><figcaption>Salve as configurações, troque o inversor de frequência</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-lenze.jpg" width="900" height="1125" loading="lazy" alt="Diálogo ServMod Compare e grave listando três diferenças entre um backup e o inversor, cada um com uma caixa de seleção."><figcaption>Compare, depois escreva apenas o que você marcar</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-converter.jpg" width="900" height="1125" loading="lazy" alt="Conversor ServMod Drive: escolha o backup do inversor antigo, depois a marca do novo inversor, com uma lista de inversores marcando tudo que foi encontrado"><figcaption>Conversor de inversor: backup antigo para um novo inversor (Rascunho)</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-setup.jpg" width="900" height="1125" loading="lazy" alt="Tela de configuração do ServMod com motor, inversor de frequência e layout escolhidos, um diagrama de ligação Start/Stop mais Up/Down e botões Salvar arquivo e Escrever no inversor"><figcaption>Configuração: escolha o layout, obtenha o diagrama de ligação (Rascunho)</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-nameplate.jpg" width="900" height="1125" loading="lazy" alt="Tela ServMod Placa de identificação com valores do motor como potência, frequência, tensão, corrente, velocidade e polos preenchidos a partir de uma foto"><figcaption>Placa de identificação: leitura opcional de fotos com IA, sempre verifique os valores</figcaption></figure>
+  </div>
+  <h3 class="gal">A caixa de ferramentas</h3>
+  <div class="shots appshots">
+    <figure class="appshot"><img src="/assets/app/card-home.jpg" width="900" height="1125" loading="lazy" alt="Tela inicial ServMod com uma grade de ferramentas: Inversores de frequência, Controladores de temperatura, Impressoras, Condição, Rede, Calc, Access, Notes, Peças, PLC, IHM, Manuais e mais"><figcaption>Um aplicativo para toda a caixa de ferramentas</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-tools.jpg" width="900" height="1125" loading="lazy" alt="Grade ServMod Tools: Nível, Magneto, Tacômetro, Câmera Lenta, Lupa, Estroboscópio, Vazamento, Régua, Imagem, Altura, Cor, Solar, Vibração, Tubo/Cabo e IR"><figcaption>Ferramentas do sensor do telefone, sem conexão necessária</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-solar.jpg" width="900" height="1125" loading="lazy" alt="Ferramenta ServMod Solar mostrando um gráfico do percurso solar e a inclinação e direção para apontar um painel solar"><figcaption>Apontamento de painel solar</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-plc.jpg" width="900" height="1125" loading="lazy" alt="Emulador de linha de embalagem ServMod demo com entradas e saídas simuladas e uma observação de que nenhum CLP está conectado"><figcaption>Emulador de PLC: dados simulados, não testado em hardware (Rascunho)</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-nfc.jpg" width="900" height="1125" loading="lazy" alt="ServMod NFC e tela de código de barras com visualização prévia do adesivo QR code e um botão para imprimir doze etiquetas."><figcaption>Etiquetas: adesivos QR para backups e ferramentas (Rascunho)</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-wiring.jpg" width="900" height="1125" loading="lazy" alt="Folha de dicas ServMod mostrando as cores e funções dos pinos da fiação Ethernet T568B"><figcaption>Guia rápido de ligação</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-resistor.jpg" width="900" height="1125" loading="lazy" alt="Calculadora de faixas de cor de resistores ServMod mostrando 4,7 kilohm com tolerância de 5 por cento"><figcaption>Códigos de cores dos resistores</figcaption></figure>
+  </div>
+</div></section><section id="job"><div class="wrap split">
+  <div>
+    <h2>Uma tarefa, do cabo à gravação verificada</h2>
+    <p class="intro">As telas são as mesmas para todos os inversores suportados, então você aprende a rotina uma vez.</p>
+    <ol class="steps">
+      <li><h3>Conectar</h3><p>Conecte o adaptador USB-RS485 ao telefone e ligue A e B ao inversor de frequência. O ServMod encontra o adaptador e solicita permissão uma vez.</p></li>
+      <li><h3>Backup</h3><p>Leia cada parâmetro e salve o backup no telefone. Você pode compartilhá-lo como um arquivo ou mantê-lo como referência para a máquina.</p></li>
+      <li><h3>Comparar</h3><p>Defina qualquer backup contra o inversor, ou o inversor contra as configurações de fábrica, e veja apenas o que difere.</p></li>
+      <li><h3>Escrever e verificar</h3><p>Altere um valor, escreva-o e leia o inversor de frequência novamente antes de sair da máquina.</p></li>
+    </ol>
+  </div>
+  <div class="panel scroll">
+    <div class="cap">Exemplo: backup contra o inversor, apenas as diferenças</div>
+    <table class="tbl diff"><thead><tr><th>Código</th><th>Parâmetro</th><th class="r">Backup</th><th class="r">Inversor de frequência</th></tr></thead>
+    <tbody>
+    <tr><td><code>F002</code></td><td>Tempo de aceleração 1</td><td class="r">10.00 s</td><td class="r chg">15.00 s</td></tr>
+    <tr><td><code>F003</code></td><td>Tempo de desaceleração 1</td><td class="r">10.00 s</td><td class="r chg">20.00 s</td></tr>
+    <tr><td><code>b083</code></td><td>Frequência da portadora</td><td class="r">5,0 kHz</td><td class="r chg">8,0 kHz</td></tr>
+    </tbody></table>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <h2>Testado em inversores reais</h2>
+  <p class="intro">Estes inversores de frequência foram lidos, teve o backup feito e gravados em equipamentos ativos. Todos os outros estão listados na página de Equipamentos com o status real.</p>
+  <ul class="facts" style="margin-top:22px"><li><a href="/pt/equipment/hitachi-wl200.html">Hitachi WL200</a></li><li><a href="/pt/equipment/hitachi-wj-c1.html">Hitachi WJ C1</a></li><li><a href="/pt/equipment/allen-bradley-powerflex-525.html">Allen-Bradley PowerFlex 525</a></li><li><a href="/pt/equipment/danfoss-fc-280.html">Danfoss VLT FC 280</a></li><li><a href="/pt/equipment/danfoss-vlt-2800.html">Danfoss VLT 2800</a></li><li><a href="/pt/equipment/danfoss-fc-51.html">Danfoss VLT Micro Drive FC 51</a></li><li><a href="/pt/equipment/lenze-8400.html">Lenze 8400 StateLine C</a></li></ul>
+  <p class="intro" style="margin-top:22px"><a href="/pt/equipment.html">Todos os inversores suportados</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>E uma caixa de ferramentas completa ao lado dos inversores de frequência</h2>
+  <p class="intro">28 ferramentas em um único app, então um telefone cobre todo o kit de serviço. Cada ferramenta carrega um status honesto; a lista completa com os statuses está na página <a href="/pt/features.html">Módulos</a>.</p>
+  <div class="rules" style="margin-top:28px">
+    <div><h3>Mais trabalho com o inversor de frequência</h3><p>Configuração do inversor de frequência e conversor, programas EzSQ, placas Bilwinco, painéis Siemens OP17, o ServMod Box para RS-485, RS-232, CAN e Ethernet. <span class="st test">Em teste de campo</span> e <span class="st draft">Rascunho</span></p></div>
+    <div><h3>Impressoras e etiquetas</h3><p>Impressoras Honeywell PM45 e ICE (Zodiac): listas, configurações, verificação de cabo. <span class="st test">Em teste de campo</span></p></div>
+    <div><h3>Saúde da máquina e rede</h3><p>Verificações de vibração e som com histórico, análise Wi-Fi e Ethernet com ping, varredura de porta e leitura Modbus TCP, PLC somente leitura. <span class="st test">Em teste de campo</span></p></div>
+    <div><h3>Ferramentas de sensor do telefone</h3><p>Nível de bolha, medidor de magnetismo, tacômetro, câmera lenta para máquinas rápidas, lupa, estroboscópio, detector de vazamentos, régua, Leitor de placa de identificação. <span class="st test">Em teste de campo</span></p></div>
+    <div><h3>Rotina diária do escritório</h3><p>Calc para potência, tamanho do cabo, cores de resistores e pinagens Ethernet; Access para senhas criptografadas; Notes com fotos anotadas; Busca de peças. <span class="st ready">Pronto</span></p></div>
+    <div><h3>Placas, pen drives e carros</h3><p>Carregador ESP32 (<span class="st ready">Pronto</span>), ferramentas pen drive, etiquetas NFC e código de barras, scanner OBD2, painel de teste motor de passo. <span class="st draft">Rascunho</span> onde ainda não foi testado em equipamentos reais.</p></div>
+  </div>
+  <p class="intro" style="margin-top:22px"><a href="/pt/features.html">Todas as 28 ferramentas com seus status</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Projetado com cuidado</h2>
+  <div class="rules">
+    <div><h3>Offline por padrão</h3><p>Backups, listas da impressora, notas e senhas permanecem no telefone. Dois recursos opcionais acessam a internet, e somente quando você os escolher: a cópia de backup criptografada para sua própria pasta na nuvem e Nameplate, que envia uma foto de uma placa do motor para o Google Gemini com sua própria chave. O aplicativo, caso contrário, apenas verifica se há uma nova versão.</p></div>
+    <div><h3>O módulo PLC só lê</h3><p>Não possui função de escrita alguma, permitindo visualizar um controlador em funcionamento sem risco de alterações.</p></div>
+    <div><h3>As senhas permanecem criptografadas</h3><p>O cofre de acesso usa AES-GCM através do keystore Android, oculta-se de capturas de tela e limpa a área de transferência após 30 segundos.</p></div>
+    <div><h3>Nomes manuais, não apelidos</h3><p>Os parâmetros mantêm os códigos e nomes do manual do fabricante, então o que você lê na tela corresponde ao impresso.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <h2>Comece com a versão Free</h2>
+    <p class="intro">O plano Free não precisa de conta nem de código. O Pro, comprado uma vez, desbloqueia a escrita em um inversor de frequência. Está a um toque no aplicativo.</p>
+  </div>
+  <div><p><a class="btn" data-dl href="/pt/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download free for Android</a></p><p class="hint" style="margin-top:10px">Android 7.0 ou superior.</p></div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <h2>Pedidos</h2>
+    <p class="intro">Gratuito para usar. Pro (única vez) desbloqueia a escrita, e está a um toque no aplicativo.</p>
+  </div>
+  <div class="stack">
+    <p style="margin:0;color:#d4d4d4">Compre Pro uma vez, pelo aplicativo ou pela página de preços. Proprietários do Pro podem adicionar a Assinatura anual para atualizações posteriores. Pague com cartão ou PayPal e o aplicativo é ativado automaticamente. Cada licença está vinculada ao seu e-mail, então um telefone perdido ou substituído não custa a você a licença.</p>
+    <div class="actions"><a class="btn" href="/pt/pricing.html">Veja os planos e preços</a><a class="btn ghost" href="/pt/support.html">Faça uma pergunta</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="block">
+    <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Caixa de ferramentas de serviço para Android, feita para engenheiros de manutenção.</p></div>
+    <div><h4>Produto</h4><ul><li><a href="/pt/features.html">Módulos</a></li><li><a href="/pt/equipment.html">Equipamentos suportados</a></li><li><a href="/pt/guides.html">Guias de conexão</a></li><li><a href="/pt/wiring.html">Diagramas de ligação</a></li><li><a href="/modbox.html">Construa sua própria ServMod Box (Pro)</a></li><li><a href="/pt/pricing.html">Preços</a></li><li><a href="/pt/download.html">Baixar</a></li><li><a href="/whats-new.html">O que há de novo</a></li></ul></div>
+    <div><h4>Ajuda</h4><ul><li><a href="/pt/support.html">Suporte</a></li><li><a href="/pt/support.html#faq">FAQ</a></li><li><a href="/pt/requests.html">Solicitações</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="/terms.html">Termos de uso</a></li><li><a href="/privacy.html">Privacidade</a></li><li><a href="/app-privacy.html">Privacidade do aplicativo</a></li><li><a href="/delete-data.html">Excluir dados</a></li><li><a href="/refunds.html">Reembolsos</a></li><li><a href="/licence.html">Licença</a></li></ul></div>
+  </div>
+  <p class="fine">ServMod é uma ferramenta independente. Não é fabricado, aprovado ou suportado por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ou qualquer outro fabricante. Nomes de produtos e empresas pertencem a seus respectivos proprietários. Use por sua conta e risco e teste em bancada antes de trabalhar em equipamentos de produção; não é uma função de segurança nem um desligamento de emergência. Versão do aplicativo 0.99.296, em teste. Criado por Dariusz Grabowski, Reino Unido.</p>
+</div><p class="fine langs" style="text-align:center">Idioma: <a href="/" hreflang="en" lang="en">English</a> · <a href="/pl/" hreflang="pl" lang="pl">Polski</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a> · <a href="/es/" hreflang="es" lang="es">Español</a> · <strong>Português (Brasil)</strong> · <a href="/fr/" hreflang="fr" lang="fr">Français</a> · <a href="/it/" hreflang="it" lang="it">Italiano</a></p></footer>
+<script src="/site.js?v=b163706b" defer></script>
+</body>
+</html>

@@ -1,0 +1,4552 @@
+{
+"57f5f5efbc5990f5": {
+"en": "Menu",
+"tr": "Menú",
+"v": 3
+},
+"62bce9422ff2d14f": {
+"en": "Main",
+"tr": "Principal",
+"v": 3
+},
+"adac69379a626c24": {
+"en": "Code",
+"tr": "Código",
+"v": 3
+},
+"c47ae15370cfe1ed": {
+"en": "Help",
+"tr": "Ayuda",
+"v": 3
+},
+"75f527181b574f84": {
+"en": "Free",
+"tr": "Gratis",
+"v": 3
+},
+"709a23220f2c3d64": {
+"en": "Name",
+"tr": "Nombre",
+"v": 3
+},
+"a02bb459379343ae": {
+"en": "Drive",
+"tr": "Variador",
+"v": 3
+},
+"902c91d94e0fd512": {
+"en": "Legal",
+"tr": "Legal",
+"v": 3
+},
+"6b21fb791ac05170": {
+"en": "About",
+"tr": "Acerca de",
+"v": 3
+},
+"70440046a3dc2e07": {
+"en": "Notes",
+"tr": "Notas",
+"v": 3
+},
+"dc1b746a52f8e0cb": {
+"en": "Omron",
+"tr": "Omron",
+"v": 3
+},
+"4fa8cc860c52b268": {
+"en": "Tools",
+"tr": "Herramientas",
+"v": 3
+},
+"84add5b295278758": {
+"en": "Email",
+"tr": "Correo electrónico",
+"v": 3
+},
+"dd96994d01e723dd": {
+"en": "Backup",
+"tr": "Copia de seguridad",
+"v": 3
+},
+"bae7d5be70820ed5": {
+"en": "Status",
+"tr": "Estado",
+"v": 3
+},
+"a5a74a6df09278b8": {
+"en": "Device",
+"tr": "Dispositivo",
+"v": 3
+},
+"b8ff02892916ff59": {
+"en": "Module",
+"tr": "Módulo",
+"v": 3
+},
+"ec24a2f1d08ddba5": {
+"en": "ServMod",
+"tr": "ServMod",
+"v": 3
+},
+"b65463cb6a42a17d": {
+"en": "Connect",
+"tr": "Conectar",
+"v": 3
+},
+"8fbfcf2e7c03777d": {
+"en": "Back up",
+"tr": "Copia de seguridad",
+"v": 3
+},
+"8d105cf44d392628": {
+"en": "Compare",
+"tr": "Comparar",
+"v": 3
+},
+"847539041b02726a": {
+"en": "5.0 kHz",
+"tr": "5,0 kHz",
+"v": 3
+},
+"f3607366446a31b3": {
+"en": "8.0 kHz",
+"tr": "8,0 kHz",
+"v": 3
+},
+"dd3b86d1ef21b9fb": {
+"en": "Product",
+"tr": "Producto",
+"v": 3
+},
+"c76d18079a076ee3": {
+"en": "Updates",
+"tr": "Actualizaciones",
+"v": 3
+},
+"04e9462c0ff02bb9": {
+"en": "Modules",
+"tr": "Módulos",
+"v": 3
+},
+"a0d9bbad5f932ea5": {
+"en": "Pricing",
+"tr": "Precios",
+"v": 3
+},
+"f32d5a3b17e61429": {
+"en": "Support",
+"tr": "Soporte",
+"v": 3
+},
+"68f4145fee7dde76": {
+"en": "Message",
+"tr": "Mensaje",
+"v": 3
+},
+"d3ed86c1334d74f0": {
+"en": "Ordering",
+"tr": "Pedidos",
+"v": 3
+},
+"6361c9ccc5e10ff6": {
+"en": "Tap Open",
+"tr": "Toca Abrir",
+"v": 3
+},
+"1ed77c3f7ffc41a3": {
+"en": "Protocol",
+"tr": "Protocolo",
+"v": 3
+},
+"eb6e4c3f155a5adf": {
+"en": "Printers",
+"tr": "Impresoras",
+"v": 3
+},
+"e07a4acdd5cdd3ab": {
+"en": "Adapters",
+"tr": "Adaptadores",
+"v": 3
+},
+"428819bf9e83cebd": {
+"en": "Defaults",
+"tr": "Valores predeterminados",
+"v": 3
+},
+"f7194e6a0d0b8383": {
+"en": "Requests",
+"tr": "Solicitudes",
+"v": 3
+},
+"f699f295e5ae4ac6": {
+"en": "Parameter",
+"tr": "Parámetro",
+"v": 3
+},
+"c9f7d120d8e5cda8": {
+"en": "Inverters",
+"tr": "Variadores",
+"v": 3
+},
+"c3e52e148e27a543": {
+"en": "USB Tools",
+"tr": "Herramientas USB",
+"v": 3
+},
+"6923c8c7754cab9d": {
+"en": "The plans",
+"tr": "Los planes",
+"v": 3
+},
+"31aa22ec3db6d300": {
+"en": "In the app",
+"tr": "En la app",
+"v": 3
+},
+"e19aa7fdc455b34a": {
+"en": "Drive work",
+"tr": "Trabajo del variador",
+"v": 3
+},
+"676c38a23b0b8a3c": {
+"en": "[1]FAQ[/1]",
+"tr": "[1]Preguntas frecuentes[/1]",
+"v": 3
+},
+"6512ee1541e9a6c5": {
+"en": "Connection",
+"tr": "Conexión",
+"v": 3
+},
+"a36a5ffa6e0dcfb6": {
+"en": "Controller",
+"tr": "Controlador",
+"v": 3
+},
+"ff11cc5c30ae28b4": {
+"en": "Mitsubishi",
+"tr": "Mitsubishi",
+"v": 3
+},
+"3017e10d3e9d5e97": {
+"en": "[1]HMI[/1]",
+"tr": "[1]HMI[/1]",
+"v": 3
+},
+"a1b5aa1b4109e8db": {
+"en": "[1]PLC[/1]",
+"tr": "[1]PLC[/1]",
+"v": 3
+},
+"7fe2234e3a217878": {
+"en": "The toolbox",
+"tr": "La caja de herramientas",
+"v": 3
+},
+"5795a762e18b0597": {
+"en": "Tap Install",
+"tr": "Toca Instalar",
+"v": 3
+},
+"562537e692e54a57": {
+"en": "MC protocol",
+"tr": "Protocolo MC",
+"v": 3
+},
+"170304a14af4b140": {
+"en": "Modbus RTU.",
+"tr": "Modbus RTU.",
+"v": 3
+},
+"b6d38815d60972ee": {
+"en": "[1]Calc[/1]",
+"tr": "[1]Calc[/1]",
+"v": 3
+},
+"2ee85218866a19e0": {
+"en": "Termination",
+"tr": "Terminación",
+"v": 3
+},
+"ba5639a0c96c2040": {
+"en": "Leave empty",
+"tr": "Dejar vacío",
+"v": 3
+},
+"c9c32bf4ce48b8f6": {
+"en": "Daily office",
+"tr": "Oficina diaria",
+"v": 3
+},
+"fec8dff69372cf1c": {
+"en": "Device pages",
+"tr": "Páginas de dispositivo",
+"v": 3
+},
+"79fc372dc790a026": {
+"en": "Good to know",
+"tr": "Es útil saber",
+"v": 3
+},
+"ca032b5844df22ed": {
+"en": "What it does",
+"tr": "Qué hace",
+"v": 3
+},
+"4268d7e5079ff530": {
+"en": "[1]Setup[/1]",
+"tr": "[1]Configuración[/1]",
+"v": 3
+},
+"56b4a308e5c05345": {
+"en": "[1]Draft[/1]",
+"tr": "[1]Borrador[/1]",
+"v": 3,
+"rule": 1
+},
+"09fc96ba02ae666a": {
+"en": "[1]Tools[/1]",
+"tr": "[1]Herramientas[/1]",
+"v": 3
+},
+"621139756fb879e8": {
+"en": "[1]Ready[/1]",
+"tr": "[1]Listo[/1]",
+"v": 3,
+"rule": 1
+},
+"aa7bfc5f03be0acd": {
+"en": "[1]Notes[/1]",
+"tr": "[1]Notas[/1]",
+"v": 3
+},
+"c549841bdec24ade": {
+"en": "[1]Parts[/1]",
+"tr": "[1]Piezas[/1]",
+"v": 3
+},
+"ea72a75b0dd49fa5": {
+"en": "[1]Werma[/1]",
+"tr": "[1]Werma[/1]",
+"v": 3
+},
+"51d37b92c214053b": {
+"en": "ESP32 Loader",
+"tr": "Cargador ESP32",
+"v": 3
+},
+"a89d64179469a9dc": {
+"en": "Send request",
+"tr": "Enviar solicitud",
+"v": 3
+},
+"c70a890d1411098b": {
+"en": "Send message",
+"tr": "Enviar mensaje",
+"v": 3
+},
+"0494f2d6fb16e5b4": {
+"en": "Open the file",
+"tr": "Abrir el archivo",
+"v": 3
+},
+"726e21e2d10e8cc7": {
+"en": "Hitachi WL200",
+"tr": "Hitachi WL200",
+"v": 3
+},
+"e6be4810c7f47144": {
+"en": "Hitachi SJ200",
+"tr": "Hitachi SJ200",
+"v": 3
+},
+"bda5d34383870058": {
+"en": "Partly tested",
+"tr": "Parcialmente probado",
+"v": 3
+},
+"331f4600ab8c0d5f": {
+"en": "[1]Backup[/1]",
+"tr": "[1]Copia de seguridad[/1]",
+"v": 3
+},
+"962d03e70dd621c9": {
+"en": "[1]Access[/1]",
+"tr": "[1]Acceder[/1]",
+"v": 3
+},
+"f8d94682db6788da": {
+"en": "NFC & Barcode",
+"tr": "NFC y código de barras",
+"v": 3
+},
+"f87b4474267a0ad7": {
+"en": "Fault history",
+"tr": "Historial de fallos",
+"v": 3
+},
+"9b806b001ba3efe9": {
+"en": "A new feature",
+"tr": "Una nueva función",
+"v": 3
+},
+"3d85402b55b06bc2": {
+"en": "[1]Sign in[/1]",
+"tr": "[1]Iniciar sesión[/1]",
+"v": 3
+},
+"77c1ee19ca7f29cf": {
+"en": "[1]Modules[/1]",
+"tr": "[1]Módulos[/1]",
+"v": 3
+},
+"32f9ebfee4fe2096": {
+"en": "[1]Pricing[/1]",
+"tr": "[1]Precios[/1]",
+"v": 3
+},
+"a555077b2a276290": {
+"en": "[1]Support[/1]",
+"tr": "[1]Soporte[/1]",
+"v": 3
+},
+"6bafafab79cf75a1": {
+"en": "[1]Privacy[/1]",
+"tr": "[1]Privacidad[/1]",
+"v": 3
+},
+"d4c9b2511a5ea802": {
+"en": "[1]Refunds[/1]",
+"tr": "[1]Reembolsos[/1]",
+"v": 3
+},
+"a75e11a278283a4f": {
+"en": "[1]Licence[/1]",
+"tr": "[1]Licencia[/1]",
+"v": 3
+},
+"940eef8972465d47": {
+"en": "How to install",
+"tr": "Cómo instalar",
+"v": 3
+},
+"6417e2406bfe6f52": {
+"en": "Start using it",
+"tr": "Empieza a usarlo",
+"v": 3
+},
+"7238882019c9ef84": {
+"en": "Check the file",
+"tr": "Comprueba el archivo",
+"v": 3
+},
+"104b4095e8a7da87": {
+"en": "RS-485 adapter",
+"tr": "Adaptador RS-485",
+"v": 3
+},
+"1dfcad598dad522c": {
+"en": "[1]Network[/1]",
+"tr": "[1]Red[/1]",
+"v": 3
+},
+"874f5d6e0d053eed": {
+"en": "[1]Charger[/1]",
+"tr": "[1]Cargador[/1]",
+"v": 3
+},
+"a29c51ace1087e38": {
+"en": "PLC, read only",
+"tr": "PLC, solo lectura",
+"v": 3
+},
+"44300a077cc26315": {
+"en": "Adapter A (D+)",
+"tr": "Adaptador A (D+)",
+"v": 3
+},
+"c1ad6bf63409e787": {
+"en": "Adapter B (D-)",
+"tr": "Adaptador B (D-)",
+"v": 3
+},
+"48f88ac322a06676": {
+"en": "Something else",
+"tr": "Algo más",
+"v": 3
+},
+"37e53e04548f0c26": {
+"en": "How it connects",
+"tr": "Cómo se conecta",
+"v": 3
+},
+"90b7f8a5657bd341": {
+"en": "Write and check",
+"tr": "Escribir y verificar",
+"v": 3
+},
+"e5edabf034c0857e": {
+"en": "More drive work",
+"tr": "Más trabajo con el variador",
+"v": 3
+},
+"e32ccb6bff195425": {
+"en": "[1]Download[/1]",
+"tr": "[1]Descargar[/1]",
+"v": 3
+},
+"07e1aa71c543f299": {
+"en": "[1]Requests[/1]",
+"tr": "[1]Solicitudes[/1]",
+"v": 3
+},
+"73314a7eb1a5f17a": {
+"en": "About - ServMod",
+"tr": "Acerca de - ServMod",
+"v": 3
+},
+"925bc0ffe4ae08ba": {
+"en": "PLCs, read only",
+"tr": "PLCs, solo lectura",
+"v": 3
+},
+"1b8821b743e03c68": {
+"en": "[1]Printers[/1]",
+"tr": "[1]Impresoras[/1]",
+"v": 3
+},
+"da593c7b04e16d2d": {
+"en": "[1]Steppers[/1]",
+"tr": "[1]Motores paso a paso[/1]",
+"v": 3
+},
+"268807abd42e377f": {
+"en": "[1]My Stuff[/1]",
+"tr": "[1]Mis archivos[/1]",
+"v": 3
+},
+"96a7d21af80ece94": {
+"en": "If you know it.",
+"tr": "Si lo sabes.",
+"v": 3
+},
+"5f335fca2e3d7b09": {
+"en": "Wiring diagrams",
+"tr": "Esquemas de conexión",
+"v": 3
+},
+"63aeeb175b68b868": {
+"en": "Choose the drive",
+"tr": "Selecciona el variador",
+"v": 3
+},
+"dc463f5907a0084f": {
+"en": "Download ServMod",
+"tr": "Descarga ServMod",
+"v": 3
+},
+"27638cf456291eaa": {
+"en": "Danfoss VLT 2800",
+"tr": "Danfoss VLT 2800",
+"v": 3
+},
+"9a1b281e6d9f61a7": {
+"en": "Schneider ATV320",
+"tr": "Schneider ATV320",
+"v": 3
+},
+"f29c39df8eb2b568": {
+"en": "[1]Inverters[/1]",
+"tr": "[1]Variadores[/1]",
+"v": 3
+},
+"5382dcc88229b30d": {
+"en": "[1]USB Tools[/1]",
+"tr": "[1]Herramientas USB[/1]",
+"v": 3
+},
+"4431166fbbf3cd64": {
+"en": "[1]Condition[/1]",
+"tr": "[1]Estado[/1]",
+"v": 3
+},
+"0f7f511b0465be1d": {
+"en": "In field testing",
+"tr": "En pruebas de campo",
+"v": 3
+},
+"5c10b588a954d2f5": {
+"en": "Email (optional)",
+"tr": "Correo electrónico (opcional)",
+"v": 3
+},
+"f07ac22a9e938c66": {
+"en": "Common questions",
+"tr": "Preguntas frecuentes",
+"v": 3
+},
+"b7837eb0655474cb": {
+"en": "Carrier frequency",
+"tr": "Frecuencia portadora",
+"v": 3
+},
+"cfcfb477137c32f2": {
+"en": "Careful by design",
+"tr": "Diseñado con cuidado",
+"v": 3
+},
+"ebb232ee6ac4ac0f": {
+"en": "[1]What's new[/1]",
+"tr": "[1]Novedades[/1]",
+"v": 3
+},
+"a89c4189a0dd9390": {
+"en": "Download the file",
+"tr": "Descargar el archivo",
+"v": 3
+},
+"a6dae59a1e8b6b7f": {
+"en": "Tested on a drive",
+"tr": "Probado en un variador",
+"v": 3
+},
+"333cb3c42d2dfaa4": {
+"en": "USB-RS485 adapter",
+"tr": "Adaptador USB-RS485",
+"v": 3
+},
+"2f8c9bb11b0c12a3": {
+"en": "Danfoss iC2-Micro",
+"tr": "Danfoss iC2-Micro",
+"v": 3
+},
+"0428dcdf085d586d": {
+"en": "[1]ABB ACS355[/1]",
+"tr": "[1]ABB ACS355[/1]",
+"v": 3
+},
+"d90728449e438f5f": {
+"en": "How to connect it",
+"tr": "Cómo conectarlo",
+"v": 3
+},
+"4aa162ded8cb8b46": {
+"en": "Modules - ServMod",
+"tr": "Módulos - ServMod",
+"v": 3
+},
+"094c76a63fdd94b6": {
+"en": "[1]Appearance[/1]",
+"tr": "[1]Apariencia[/1]",
+"v": 3
+},
+"e431cf8c1d9b69bb": {
+"en": "Draft: bench only",
+"tr": "Borrador: solo en banco",
+"v": 3
+},
+"1509234062efad27": {
+"en": "Connection guides",
+"tr": "Guías de conexión",
+"v": 3
+},
+"3b5520a2ca73007e": {
+"en": "Pricing - ServMod",
+"tr": "Precios - ServMod",
+"v": 3
+},
+"d4f0666f4cc9fea8": {
+"en": "Support - ServMod",
+"tr": "Soporte - ServMod",
+"v": 3
+},
+"23a5beebc5e3122a": {
+"en": "What is it about?",
+"tr": "¿De qué se trata?",
+"v": 3
+},
+"d3497764ae2de117": {
+"en": "Solar panel aiming",
+"tr": "Alineación de paneles solares",
+"v": 3
+},
+"323cdd7c5749e51e": {
+"en": "Wiring cheat sheet",
+"tr": "Guía rápida de cableado",
+"v": 3
+},
+"dee54612330a8406": {
+"en": "Phone sensor tools",
+"tr": "Herramientas de sensores para teléfono",
+"v": 3
+},
+"8ef7f87ea5e8c814": {
+"en": "Offline by default",
+"tr": "Sin conexión por defecto",
+"v": 3
+},
+"099bb53510315c66": {
+"en": "[1]App privacy[/1]",
+"tr": "[1]Privacidad de la aplicación[/1]",
+"v": 3
+},
+"d6b8d2469d61590a": {
+"en": "[1]Delete data[/1]",
+"tr": "[1]Eliminar datos[/1]",
+"v": 3
+},
+"6cc2e763f3f14f92": {
+"en": "Download - ServMod",
+"tr": "Descarga - ServMod",
+"v": 3
+},
+"2abc4ed0b6a413fc": {
+"en": "Danfoss VLT FC 280",
+"tr": "Danfoss VLT FC 280",
+"v": 3
+},
+"f3ae82375c4c7051": {
+"en": "Danfoss VLT FC 302",
+"tr": "Danfoss VLT FC 302",
+"v": 3
+},
+"4f2f688477acbdf2": {
+"en": "Mitsubishi FR-D700",
+"tr": "Mitsubishi FR-D700",
+"v": 3
+},
+"60ee27844bddbd76": {
+"en": "Mitsubishi FR-E800",
+"tr": "Mitsubishi FR-E800",
+"v": 3
+},
+"e90322946b752936": {
+"en": "[1]Delta MS300[/1]",
+"tr": "[1]Delta MS300[/1]",
+"v": 3
+},
+"f163f6f51f31c77f": {
+"en": "[1]INVT GD200A[/1]",
+"tr": "[1]INVT GD200A[/1]",
+"v": 3
+},
+"8a60c97998472a2f": {
+"en": "[1]ServMod Box[/1]",
+"tr": "[1]ServMod Box[/1]",
+"v": 3
+},
+"ab72e110a73b6f9b": {
+"en": "to terminal 68 (P)",
+"tr": "al borne 68 (P)",
+"v": 3
+},
+"e7eadea68974d5f7": {
+"en": "to terminal 69 (N)",
+"tr": "al borne 69 (N)",
+"v": 3
+},
+"a3e294b9b26036c1": {
+"en": "Requests - ServMod",
+"tr": "Solicitudes - ServMod",
+"v": 3
+},
+"f1ab30df0c90f88e": {
+"en": "Helpful to include",
+"tr": "Útil para incluir",
+"v": 3
+},
+"0908b51c5b632cee": {
+"en": "Acceleration time 1",
+"tr": "Tiempo de aceleración 1",
+"v": 3
+},
+"7676baa1391e742b": {
+"en": "Deceleration time 1",
+"tr": "Tiempo de desaceleración 1",
+"v": 3
+},
+"5d4031161ac10a19": {
+"en": "Printers and labels",
+"tr": "Impresoras y etiquetas",
+"v": 3
+},
+"65179f7d26995ed4": {
+"en": "[1]Terms of use[/1]",
+"tr": "[1]Términos de uso[/1]",
+"v": 3
+},
+"b62780c0783c77f1": {
+"en": "ServMod home screen",
+"tr": "Pantalla principal de ServMod",
+"v": 3
+},
+"9f25317b2f6a50a6": {
+"en": "Supported equipment",
+"tr": "Equipos compatibles",
+"v": 3
+},
+"4147f6c100d57eed": {
+"en": "Node 1, 500 kbit/s.",
+"tr": "Nodo 1, 500 kbit/s.",
+"v": 3
+},
+"be1e69ca3808bd20": {
+"en": "[1]OBD2 Scanner[/1]",
+"tr": "[1]Escáner OBD2[/1]",
+"v": 3
+},
+"13e75de9bdf3f70e": {
+"en": "[1]Siemens OP17[/1]",
+"tr": "[1]Siemens OP17[/1]",
+"v": 3
+},
+"df620bfa6b680a2b": {
+"en": "[1]ESP32 Loader[/1]",
+"tr": "[1]Cargador ESP32[/1]",
+"v": 3
+},
+"f5f3f1f2d9b41ae2": {
+"en": "Cables and adapters",
+"tr": "Cables y adaptadores",
+"v": 3
+},
+"e1f67f983ad6ed0f": {
+"en": "How a licence works",
+"tr": "Cómo funciona una licencia",
+"v": 3
+},
+"f3fc2c5365823b8f": {
+"en": "What stays the same",
+"tr": "Qué permanece igual",
+"v": 3
+},
+"c1ec9161e1d66a47": {
+"en": "Android 7.0 or newer",
+"tr": "Android 7.0 o superior",
+"v": 3
+},
+"8882512744136d79": {
+"en": "[1]Hitachi WL200[/1]",
+"tr": "[1]Hitachi WL200[/1]",
+"v": 3
+},
+"8d0d7069b9fa14ec": {
+"en": "[1]Hitachi WJ C1[/1]",
+"tr": "[1]Hitachi WJ C1[/1]",
+"v": 3
+},
+"89cc304135aacb72": {
+"en": "Android: tap Install",
+"tr": "Android: toca Instalar",
+"v": 3
+},
+"b29db204bd6fa89f": {
+"en": "Siemens SINAMICS V20",
+"tr": "Siemens SINAMICS V20",
+"v": 3
+},
+"7003b8324ec78608": {
+"en": "[1]Hitachi WJ200[/1]",
+"tr": "[1]Hitachi WJ200[/1]",
+"v": 3
+},
+"0373bcd4f9d46829": {
+"en": "[1]Yaskawa GA500[/1]",
+"tr": "[1]Yaskawa GA500[/1]",
+"v": 3
+},
+"175aa316475f74a5": {
+"en": "[1]EzSQ programs[/1]",
+"tr": "[1]Programas EzSQ[/1]",
+"v": 3
+},
+"41c3bc779c433bd6": {
+"en": "[1]NFC & Barcode[/1]",
+"tr": "[1]NFC y Código de Barras[/1]",
+"v": 3
+},
+"df2104e55cef2c88": {
+"en": "Modbus RTU, CAN, USS",
+"tr": "Modbus RTU, CAN, USS",
+"v": 3
+},
+"dff6cc58c399b2d3": {
+"en": "[1]How to install[/1]",
+"tr": "[1]Cómo instalar[/1]",
+"v": 3
+},
+"9a076648fc07acef": {
+"en": "Resistor colour codes",
+"tr": "Códigos de colores de resistencias",
+"v": 3
+},
+"30079c5f2faadc00": {
+"en": "Tested on real drives",
+"tr": "Probado en variadores reales",
+"v": 3
+},
+"8374708cb179a080": {
+"en": "Android 7.0 or newer.",
+"tr": "Android 7.0 o superior.",
+"v": 3
+},
+"c9b6246cf3c5bedc": {
+"en": "Hitachi WJ200 / WJ-C1",
+"tr": "Hitachi WJ200 / WJ-C1",
+"v": 3
+},
+"f4f00bd5412fd3a2": {
+"en": "Omron 3G3MX2 (MX2-V2)",
+"tr": "Omron 3G3MX2 (MX2-V2)",
+"v": 3
+},
+"5cdb5b321b65901a": {
+"en": "[1]Inovance MD500[/1]",
+"tr": "[1]Inovance MD500[/1]",
+"v": 3
+},
+"1548972bd6ee29c3": {
+"en": "ICE printers (Zodiac)",
+"tr": "Impresoras ICE (Zodiac)",
+"v": 3
+},
+"5d4bb74a63ba6395": {
+"en": "[1]Skip to content[/1]",
+"tr": "[1]Saltar al contenido[/1]",
+"v": 3
+},
+"5c4ebcd7573cb98c": {
+"en": "[1]Wiring diagrams[/1]",
+"tr": "[1]Esquemas de conexión[/1]",
+"v": 3
+},
+"21a022acf4c84332": {
+"en": "Lenze 8400 StateLine C",
+"tr": "Lenze 8400 StateLine C",
+"v": 3
+},
+"950673b7122b723c": {
+"en": "[1]Bilwinco boards[/1]",
+"tr": "[1]Placas Bilwinco[/1]",
+"v": 3
+},
+"52870c60fdc18c72": {
+"en": "Pro[br][1]£40 once[/1]",
+"tr": "Pro[br][1]£40 una vez[/1]",
+"v": 3
+},
+"c6fe2d7cec758c9f": {
+"en": "Which phone do I need?",
+"tr": "¿Qué teléfono necesito?",
+"v": 3
+},
+"6c721b6c1b17df13": {
+"en": "[1]Danfoss VLT 2800[/1]",
+"tr": "[1]Danfoss VLT 2800[/1]",
+"v": 3
+},
+"2b7b11cae1aee82d": {
+"en": "Boards, sticks and cars",
+"tr": "Placas, memorias USB y coches",
+"v": 3
+},
+"e58385b219f03798": {
+"en": "Tested on a drive (525)",
+"tr": "Probado en un variador (525)",
+"v": 3
+},
+"ce6989fdddba51e3": {
+"en": "EtherNet/IP, port 44818",
+"tr": "EtherNet/IP, puerto 44818",
+"v": 3
+},
+"eb3f9f8b3bbb872a": {
+"en": "[1]Schneider ATV320[/1]",
+"tr": "[1]Schneider ATV320[/1]",
+"v": 3
+},
+"5f4529375c9d6832": {
+"en": "[1]In field testing[/1]",
+"tr": "[1]En pruebas de campo[/1]",
+"v": 3,
+"rule": 1
+},
+"b608fc66a41cbafa": {
+"en": "Edit a single parameter",
+"tr": "Editar un único parámetro",
+"v": 3
+},
+"55ae87ea6faa2580": {
+"en": "Hitachi WJ200 and WL200",
+"tr": "Hitachi WJ200 y WL200",
+"v": 3
+},
+"ffebd7a6ee105a16": {
+"en": "WL200 control terminals",
+"tr": "Bornes de control WL200",
+"v": 3
+},
+"c038ce0290c3e58c": {
+"en": "Optional, but it helps.",
+"tr": "Opcional, pero ayuda.",
+"v": 3
+},
+"eeb49f3a506939d9": {
+"en": "Does it work on iPhone?",
+"tr": "¿Funciona en iPhone?",
+"v": 3
+},
+"33d1dcd955370a4f": {
+"en": "Passwords stay encrypted",
+"tr": "Las contraseñas permanecen cifradas",
+"v": 3
+},
+"1cb710782af736ae": {
+"en": "[1]Connection guides[/1]",
+"tr": "[1]Guías de conexión[/1]",
+"v": 3
+},
+"e2690c500eef80ce": {
+"en": "Screen A: tap Don't send",
+"tr": "Pantalla A: toca No enviar",
+"v": 3
+},
+"60d869cbf38fbf89": {
+"en": "Not yet tried on a drive",
+"tr": "Aún no probado en un variador",
+"v": 3
+},
+"de647bebbf019e0b": {
+"en": "Siemens SIMOVERT P 6SE21",
+"tr": "Siemens SIMOVERT P 6SE21",
+"v": 3
+},
+"0f963f6bada58d0f": {
+"en": "FINS over UDP, port 9600",
+"tr": "FINS a través de UDP, puerto 9600",
+"v": 3
+},
+"57265246d6498ea6": {
+"en": "[1]Thermocontrollers[/1]",
+"tr": "[1]Controladores de temperatura[/1]",
+"v": 3
+},
+"c6a28fe2d4df295b": {
+"en": "[1]Draft, bench only[/1]",
+"tr": "[1]Borrador, solo en banco[/1]",
+"v": 3
+},
+"7b6b47789f798985": {
+"en": "ServMod Box and Steppers",
+"tr": "ServMod Box y motores paso a paso",
+"v": 3
+},
+"f46766b280b2f367": {
+"en": "What are you asking for?",
+"tr": "¿Qué estás preguntando?",
+"v": 3
+},
+"27e188d2ca678025": {
+"en": "A communication protocol",
+"tr": "Un protocolo de comunicación",
+"v": 3
+},
+"c5d7ff9794e41874": {
+"en": "Drive, device or feature",
+"tr": "Variador, dispositivo o función",
+"v": 3
+},
+"e6ce5503dd905954": {
+"en": "A question before buying",
+"tr": "Una pregunta antes de comprar",
+"v": 3
+},
+"d9aa4faf06545082": {
+"en": "What if I lose my phone?",
+"tr": "¿Qué pasa si pierdo mi teléfono?",
+"v": 3
+},
+"9d78a18238851cba": {
+"en": "[1]One app.[/1] 28 tools.",
+"tr": "[1]Una app.[/1] 28 herramientas.",
+"v": 3
+},
+"ee84c8f25502ee26": {
+"en": "[1]Danfoss VLT FC 280[/1]",
+"tr": "[1]Danfoss VLT FC 280[/1]",
+"v": 3
+},
+"2a7d9a035597a34b": {
+"en": "The PLC module only reads",
+"tr": "El módulo PLC solo lee",
+"v": 3
+},
+"f79ca629395d4db8": {
+"en": "Control boards and panels",
+"tr": "Placas y paneles de control",
+"v": 3
+},
+"84dbeb3264bba05d": {
+"en": "[1]Omron 3G3MX2 (MX2)[/1]",
+"tr": "[1]Omron 3G3MX2 (MX2)[/1]",
+"v": 3
+},
+"ed22f25d6820ee4d": {
+"en": "[1]Mitsubishi FR-D700[/1]",
+"tr": "[1]Mitsubishi FR-D700[/1]",
+"v": 3
+},
+"ad2f0007a4881103": {
+"en": "Reads all 412 parameters.",
+"tr": "Lee los 412 parámetros.",
+"v": 3
+},
+"044fed7bfbee816b": {
+"en": "Setup and drive converter",
+"tr": "Configuración y variador",
+"v": 3
+},
+"9522fca9b91af041": {
+"en": "Slave 1, 9600 baud, 8-N-1",
+"tr": "Esclavo 1, 9600 baudios, 8-N-1",
+"v": 3
+},
+"513eb7c5cc803b9f": {
+"en": "Wiring diagrams - ServMod",
+"tr": "Esquemas de conexión - ServMod",
+"v": 3
+},
+"1777ad3c58b9c34b": {
+"en": "Machine health and network",
+"tr": "Salud de la máquina y red",
+"v": 3
+},
+"c10d83f0f4e786c0": {
+"en": "[1]Supported equipment[/1]",
+"tr": "[1]Equipos soportados[/1]",
+"v": 3
+},
+"fa72439d2ebbec13": {
+"en": "What the free version does",
+"tr": "Qué hace la versión Free",
+"v": 3
+},
+"19db1bc5c0871cd3": {
+"en": "Screen B: tap More details",
+"tr": "Pantalla B: toca Más detalles",
+"v": 3
+},
+"645a9854d383f03b": {
+"en": "Allen-Bradley PowerFlex 40",
+"tr": "Allen-Bradley PowerFlex 40",
+"v": 3
+},
+"22f79af2fbaa62fc": {
+"en": "RS-485 adapter, Modbus RTU",
+"tr": "Adaptador RS-485, Modbus RTU",
+"v": 3
+},
+"a366f2b706cb657f": {
+"en": "Bilwinco Q20 control board",
+"tr": "Placa de control Bilwinco Q20",
+"v": 3
+},
+"4c9516ba13448e51": {
+"en": "Thermocontrollers and OBD2",
+"tr": "Controladores de temperatura y OBD2",
+"v": 3
+},
+"95a520da6c9462a0": {
+"en": "Calc, Access, Notes, Parts",
+"tr": "Calc, Access, Notes, Parts",
+"v": 3
+},
+"886639c4cd74850e": {
+"en": "Node 100, 9600 baud, 8-N-1",
+"tr": "Nodo 100, 9600 baudios, 8-N-1",
+"v": 3
+},
+"4bc51dc9651ffb2b": {
+"en": "What would you do with it?",
+"tr": "¿Qué harías con él?",
+"v": 3
+},
+"ac1fca2e9b22fe68": {
+"en": "Activation code or licence",
+"tr": "Código de activación o licencia",
+"v": 3
+},
+"81f3e79fe60cc59e": {
+"en": "[1]All supported drives[/1]",
+"tr": "[1]Todos los variadores soportados[/1]",
+"v": 3
+},
+"1e4f5520a2511195": {
+"en": "Manual names, not nicknames",
+"tr": "Nombres manuales, no apodos",
+"v": 3
+},
+"23167e9934ad6bf7": {
+"en": "Start with the free version",
+"tr": "Empieza con la versión Free",
+"v": 3
+},
+"bc46e3a6202f30e6": {
+"en": "Chrome: tap Download anyway",
+"tr": "Chrome: toca Descargar de todos modos",
+"v": 3
+},
+"4f4afa36cfde560b": {
+"en": "Siemens OP17 operator panel",
+"tr": "Panel de operador Siemens OP17",
+"v": 3
+},
+"611f9f5265e972f7": {
+"en": "[1]Siemens SINAMICS V20[/1]",
+"tr": "[1]Siemens SINAMICS V20[/1]",
+"v": 3
+},
+"3e37c5f5fe41aad9": {
+"en": "Connection guides - ServMod",
+"tr": "Guías de conexión - ServMod",
+"v": 3
+},
+"44b8f59a5d396037": {
+"en": "Omron 3G3MX2 over USB-RS485",
+"tr": "Omron 3G3MX2 por USB-RS485",
+"v": 3
+},
+"a334d3f88e5abcd9": {
+"en": "Write parameters to a drive",
+"tr": "Escribir parámetros en un variador",
+"v": 3
+},
+"4a9e168df0bec9f5": {
+"en": "Restore a backup to a drive",
+"tr": "Restaurar una copia de seguridad en un variador",
+"v": 3
+},
+"0093a04188373259": {
+"en": "Can it damage my equipment?",
+"tr": "¿Puede dañar mi equipo?",
+"v": 3
+},
+"b4fda740ce84b813": {
+"en": "[1]ICE printers (Zodiac)[/1]",
+"tr": "[1]Impresoras ICE (Zodiac)[/1]",
+"v": 3
+},
+"36e7571168bbdbe1": {
+"en": "[1]Draft, simulator only[/1]",
+"tr": "[1]Borrador, solo simulador[/1]",
+"v": 3
+},
+"7acd25a561ee13c4": {
+"en": "No write function, by design",
+"tr": "Sin función de escritura, por diseño",
+"v": 3
+},
+"60297ab844b2c9bd": {
+"en": "Backup to a file and compare",
+"tr": "Copia de seguridad en un archivo y comparar",
+"v": 3
+},
+"a46e5cc35e4cb129": {
+"en": "A drive or device to support",
+"tr": "Un variador o dispositivo compatible",
+"v": 3
+},
+"0badf9fd85a95d9a": {
+"en": "No. ServMod is Android only.",
+"tr": "ServMod solo funciona con Android.",
+"v": 3
+},
+"f0c802f9276dbc72": {
+"en": "One app for the whole toolbox",
+"tr": "Una app para todo el conjunto de herramientas",
+"v": 3
+},
+"4b975371a078bd26": {
+"en": "[1]Lenze 8400 StateLine C[/1]",
+"tr": "[1]Lenze 8400 StateLine C[/1]",
+"v": 3
+},
+"fa2a118075d7a879": {
+"en": "Supported equipment - ServMod",
+"tr": "Equipamiento compatible - ServMod",
+"v": 3
+},
+"ed53e491e388bb38": {
+"en": "Danfoss VLT Micro Drive FC 51",
+"tr": "Danfoss VLT Micro Drive FC 51",
+"v": 3
+},
+"89816bd2145af379": {
+"en": "Write checked on spare panels",
+"tr": "Escribe comprobado en paneles de repuesto",
+"v": 3
+},
+"3a6536676462965d": {
+"en": "Restore a backup to the drive",
+"tr": "Restaurar una copia de seguridad al variador",
+"v": 3
+},
+"9615147eb8e8f0a7": {
+"en": "Fault reset and factory reset",
+"tr": "Reinicio de fallo y restablecimiento de fábrica",
+"v": 3
+},
+"d7b1545d3bfb0279": {
+"en": "Problem connecting to a drive",
+"tr": "Problema al conectar con un variador",
+"v": 3
+},
+"1e56deb29cf3766c": {
+"en": "Problem with a printer or PLC",
+"tr": "Problema con una impresora o PLC",
+"v": 3
+},
+"0e20252183046246": {
+"en": "Checking the latest version...",
+"tr": "Comprobando la última versión...",
+"v": 3
+},
+"40a5cb6bb96485db": {
+"en": "A braided USB-C to USB-B cable",
+"tr": "Un cable USB-C a USB-B trenzado",
+"v": 3
+},
+"14c594a69ed08ceb": {
+"en": "Manual control (run the motor)",
+"tr": "Control manual (hacer funcionar el motor)",
+"v": 3
+},
+"9962ab224fbf4ce6": {
+"en": "[1]Build your own Box (Pro)[/1]",
+"tr": "[1]Construye tu propia ServMod Box (Pro)[/1]",
+"v": 3
+},
+"4b52e5a50df1016c": {
+"en": "Siemens MICROMASTER 420 (MM420)",
+"tr": "Siemens MICROMASTER 420 (MM420)",
+"v": 3
+},
+"7c4508c4db770dd6": {
+"en": "EzSQ programs on Hitachi drives",
+"tr": "Programas EzSQ en variadores Hitachi",
+"v": 3
+},
+"8f152974b8fb9de2": {
+"en": "Two newer modules, both drafts.",
+"tr": "Dos módulos más recientes, ambos en Borrador.",
+"v": 3
+},
+"05451aed12c764dd": {
+"en": "MD5 verification and chip check",
+"tr": "Verificación MD5 y comprobación del chip",
+"v": 3
+},
+"1832b33d37d61543": {
+"en": "Condition, Network and My Stuff",
+"tr": "Estado, Red y Mis datos",
+"v": 3
+},
+"63bf014db5045d1d": {
+"en": "A black USB-A to mini-USB cable",
+"tr": "Un cable USB-A a mini-USB negro",
+"v": 3
+},
+"3617d6c8b9f3b6b2": {
+"en": "to RS+ on the control terminals",
+"tr": "a RS+ en los bornes de control",
+"v": 3
+},
+"61ea4a38e6cc08f1": {
+"en": "to RS- on the control terminals",
+"tr": "a RS- en los bornes de control",
+"v": 3
+},
+"9268a7290a0e174b": {
+"en": "RS-485, USB, RJ45, Bluetooth...",
+"tr": "RS-485, USB, RJ45, Bluetooth...",
+"v": 3
+},
+"e59806b8b960ff8b": {
+"en": "Drive or device and app version",
+"tr": "Variador o versión del dispositivo y la aplicación",
+"v": 3
+},
+"803f03bcdd074741": {
+"en": "Works offline, no account needed",
+"tr": "Funciona sin conexión, no se necesita cuenta",
+"v": 3
+},
+"ee802056cb6bfd82": {
+"en": "[1]Lenze[/1][2]8400 over CAN[/2]",
+"tr": "[1]Lenze[/1][2]8400 sobre CAN[/2]",
+"v": 3
+},
+"0a504da6c46f08bd": {
+"en": "Allen-Bradley Logix and Micro800",
+"tr": "Allen-Bradley Logix y Micro800",
+"v": 3
+},
+"49168121435550b7": {
+"en": "Bilwinco boards and Siemens OP17",
+"tr": "Placas Bilwinco y Siemens OP17",
+"v": 3
+},
+"5a7fe40e2e1c6eed": {
+"en": "A black USB-A to micro-USB cable",
+"tr": "Un cable USB-A a micro-USB negro",
+"v": 3
+},
+"4ec7754efe5ab79d": {
+"en": "USB-RS485 adapter with two wires",
+"tr": "Adaptador USB-RS485 con dos cables",
+"v": 3
+},
+"7a1ad2320e80d3b9": {
+"en": "Connect, read and monitor drives",
+"tr": "Conectar, leer y monitorizar variadores",
+"v": 3
+},
+"f92884c7898056ae": {
+"en": "Unlock writes on the ServMod Box",
+"tr": "Desbloquear escrituras en el ServMod Box",
+"v": 3
+},
+"e5163df8b9247aef": {
+"en": "For example: Omron MX2, app 0.26",
+"tr": "Por ejemplo: Omron MX2, app 0.26",
+"v": 3
+},
+"88dd07bbd382e3b7": {
+"en": "Will it support my drive or PLC?",
+"tr": "¿Soportará mi variador o PLC?",
+"v": 3
+},
+"c45f3288dd8e9439": {
+"en": "[1]Hitachi[/1][2]WJ200, WL200[/2]",
+"tr": "[1]Hitachi[/1][2]WJ200, WL200[/2]",
+"v": 3
+},
+"11f45196dece1ed9": {
+"en": "Save the settings, swap the drive",
+"tr": "Guarde la configuración, cambie el variador",
+"v": 3
+},
+"da4fa239fddc6254": {
+"en": "[1]All 28 tools with statuses[/1]",
+"tr": "[1]Las 28 herramientas con sus estados[/1]",
+"v": 3
+},
+"0abc9424b6bcd407": {
+"en": "Open ServMod and accept the terms",
+"tr": "Abra ServMod y acepte los términos",
+"v": 3
+},
+"a397f436eb4d56a8": {
+"en": "Allen-Bradley PowerFlex 520 / 525",
+"tr": "Allen-Bradley PowerFlex 520 / 525",
+"v": 3
+},
+"dea2a3db3eccb78b": {
+"en": "Checked on a real ESP32 CYD board",
+"tr": "Comprobado en una placa ESP32 CYD real",
+"v": 3
+},
+"40fd6c52858ed10a": {
+"en": "Which cable or adapter do I need?",
+"tr": "¿Qué cable o adaptador necesito?",
+"v": 3
+},
+"3de16ccd8981cab6": {
+"en": "[1]Allen-Bradley PowerFlex 525[/1]",
+"tr": "[1]Allen-Bradley PowerFlex 525[/1]",
+"v": 3
+},
+"2504c41ada1fb3c8": {
+"en": "[1]Siemens OP17 operator panel[/1]",
+"tr": "[1]Siemens OP17 operador panel[/1]",
+"v": 3
+},
+"97e664d389953c03": {
+"en": "What you can do with it in ServMod",
+"tr": "Lo que puedes hacer con ServMod",
+"v": 3
+},
+"1778d64f7b9acc99": {
+"en": "Reads 331 parameters, with tables.",
+"tr": "Lee 331 parámetros, con tablas.",
+"v": 3
+},
+"72d643ead4db767a": {
+"en": "List of value changes you can copy",
+"tr": "Lista de cambios de valor que puedes copiar",
+"v": 3
+},
+"36def263e9b5639b": {
+"en": "Do I need internet to use ServMod?",
+"tr": "¿Necesito internet para usar ServMod?",
+"v": 3
+},
+"1fcca2f6855b64c7": {
+"en": "USB mini-B cable to the phone (OTG)",
+"tr": "Cable USB mini-B al teléfono (OTG)",
+"v": 3
+},
+"ce1a03084c0720c1": {
+"en": "Draft: not yet tried on many phones",
+"tr": "Borrador: aún no probado en muchos teléfonos",
+"v": 3
+},
+"113ceaedd37eb628": {
+"en": "Access: encrypted machine passwords",
+"tr": "Acceso: contraseñas de máquina cifradas",
+"v": 3
+},
+"6b3a169236eba127": {
+"en": "WL200: mini-USB port above the RJ45",
+"tr": "WL200: puerto mini-USB encima del RJ45",
+"v": 3
+},
+"0617efbe8bb16401": {
+"en": "Allen-Bradley PowerFlex 520 and 525",
+"tr": "Allen-Bradley PowerFlex 520 y 525",
+"v": 3
+},
+"5c779e1440f157de": {
+"en": "The app has no ads and no tracking.",
+"tr": "La aplicación no tiene anuncios ni rastreo.",
+"v": 3
+},
+"fbf7424bd9ca727d": {
+"en": "[1]Danfoss VLT Micro Drive FC 51[/1]",
+"tr": "[1]Danfoss VLT Micro Drive FC 51[/1]",
+"v": 3
+},
+"e328e1553a36f0d1": {
+"en": "Experimental. Use spare panels only.",
+"tr": "Experimental. Utilice solo paneles de repuesto.",
+"v": 3
+},
+"38ab1ae123204dbd": {
+"en": "A drive or device you want supported",
+"tr": "Un variador o dispositivo que desea soportar",
+"v": 3
+},
+"22feb8a1cdbd6ae7": {
+"en": "And a whole toolbox beside the drives",
+"tr": "Y todo un juego de herramientas junto a los variadores",
+"v": 3
+},
+"d34abc9f9c177b08": {
+"en": "Backup and restore checked on a board",
+"tr": "Copia de seguridad y restauración comprobadas en una placa",
+"v": 3
+},
+"a66d6ea8ba3c355d": {
+"en": "Wiring diagram: ABB ACS355, box rs485",
+"tr": "Esquema de conexión: ABB ACS355, ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"3811d2f687242773": {
+"en": "Save the parameters as a backup file.",
+"tr": "Guarde los parámetros como un archivo de copia de seguridad.",
+"v": 3
+},
+"98b1cb5408b09c70": {
+"en": "Test the Ethernet port and test-print",
+"tr": "Pruebe el puerto Ethernet e imprima una prueba",
+"v": 3
+},
+"b444f014b8b8973e": {
+"en": "If the phone does not see the adapter",
+"tr": "Si el teléfono no ve el adaptador",
+"v": 3
+},
+"0ec8baaa02d7a6a6": {
+"en": "Compare, then write only what you tick",
+"tr": "Compare, luego escriba solo lo que marque",
+"v": 3
+},
+"153e8caaf4915334": {
+"en": "Screen B: tap Install without scanning",
+"tr": "Pantalla B: toca Instalar sin escanear",
+"v": 3
+},
+"54d14b6c3ff420dc": {
+"en": "Same brand: [1]Omron 3G3MX2 (MX2)[/1].",
+"tr": "Misma marca: [1]Omron 3G3MX2 (MX2)[/1].",
+"v": 3,
+"rule": 1
+},
+"a2b2454599f65a9a": {
+"en": "Scan and program NFC tags and barcodes",
+"tr": "Escanee y programe etiquetas NFC y códigos de barras",
+"v": 3
+},
+"de5c6543c987e225": {
+"en": "USB loader for .bin files with offsets",
+"tr": "Cargador USB para archivos .bin con desplazamientos",
+"v": 3
+},
+"044c25906a092ee6": {
+"en": "Wiring diagram: Omron MX2, 2 box rs485",
+"tr": "Esquema de conexión: Omron MX2, 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"dfec8d0008fb4d56": {
+"en": "Play Protect: continue the installation",
+"tr": "Play Protect: continúa la instalación",
+"v": 3
+},
+"311b277b60f71985": {
+"en": "[1]Supported equipment[/1] / ABB ACS355",
+"tr": "[1]Equipos compatibles[/1] / ABB ACS355",
+"v": 3,
+"rule": 1
+},
+"c1c4785f10d44dde": {
+"en": "ServMod Box USB host or RS-485 channel.",
+"tr": "ServMod Box host USB o canal RS-485.",
+"v": 3
+},
+"0e0e9cb876b3939f": {
+"en": "Label preview and compare of two clones",
+"tr": "Previsualización de etiquetas y comparación de dos clones",
+"v": 3
+},
+"d1a3f5723866cd57": {
+"en": "Four small tools for the daily routine.",
+"tr": "Cuatro herramientas pequeñas para el día a día.",
+"v": 3
+},
+"7698ac6164fb5bc1": {
+"en": "Updates of parameter lists and profiles",
+"tr": "Actualizaciones de listas de parámetros y perfiles",
+"v": 3
+},
+"a8d446ab36d711c8": {
+"en": "Phone-sensor tools, no connection needed",
+"tr": "Herramientas de sensor para teléfono, sin conexión necesaria",
+"v": 3
+},
+"0a9e3c5baa108b82": {
+"en": "[1]Omron E5CN temperature controller[/1]",
+"tr": "[1]Controlador de temperatura Omron E5CN[/1]",
+"v": 3
+},
+"3657d03b14a6d38d": {
+"en": "ServMod Box RS-485 channel to 68 and 69.",
+"tr": "Canal ServMod Box RS-485 a los bornes 68 y 69.",
+"v": 3
+},
+"df2f89c1ea0130ae": {
+"en": "RS-485 only: this drive has no USB port.",
+"tr": "Solo RS-485: este variador no tiene puerto USB.",
+"v": 3
+},
+"5503f5562fb7b630": {
+"en": "[1]Supported equipment[/1] / Delta MS300",
+"tr": "[1]Equipos compatibles[/1] / Delta MS300",
+"v": 3,
+"rule": 1
+},
+"000b52deb7033f53": {
+"en": "Wiring diagram: Delta MS300, 2 box rs485",
+"tr": "Esquema de conexión: Delta MS300, 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"d4afea9f9309db38": {
+"en": "Wiring diagram: Hitachi WJ C1, 1 box usb",
+"tr": "Esquema de conexión: Hitachi WJ C1, 1 ServMod Box USB",
+"v": 3,
+"rule": 1
+},
+"448e2ebebdc99e25": {
+"en": "Wiring diagram: Hitachi WJ200, 2 box usb",
+"tr": "Esquema de conexión: Hitachi WJ200, 2 ServMod Box USB",
+"v": 3,
+"rule": 1
+},
+"95f3b15890179adb": {
+"en": "Wiring diagram: Hitachi WL200, 2 box usb",
+"tr": "Esquema de conexión: Hitachi WL200, 2 ServMod Box USB",
+"v": 3,
+"rule": 1
+},
+"bf70fecd13ca1ce7": {
+"en": "[1]Supported equipment[/1] / INVT GD200A",
+"tr": "[1]Equipos compatibles[/1] / INVT GD200A",
+"v": 3,
+"rule": 1
+},
+"f5b3078f656d2805": {
+"en": "Wiring diagram: INVT GD200A, 2 box rs485",
+"tr": "Esquema de conexión: INVT GD200A, 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"625edf9ddc931264": {
+"en": "Same brand: [1]Siemens SINAMICS V20[/1].",
+"tr": "Misma marca: [1]Siemens SINAMICS V20[/1].",
+"v": 3,
+"rule": 1
+},
+"6f95b8cc5d1a579b": {
+"en": "ServMod Box RS-485 channel to D+ and D-.",
+"tr": "Canal ServMod Box RS-485 a D+ y D-.",
+"v": 3
+},
+"42ba7487b956e8af": {
+"en": "Fix it faster. The app remembers for you.",
+"tr": "Repáralo más rápido. La aplicación recuerda por ti.",
+"v": 3
+},
+"571cbded0b401fa7": {
+"en": "[1]Danfoss[/1][2]VLT FC 280, VLT 2800[/2]",
+"tr": "[1]Danfoss[/1][2]VLT FC 280, VLT 2800[/2]",
+"v": 3
+},
+"f6d37034b6772bf1": {
+"en": "USB cable (mini-USB) or USB-RS485 adapter",
+"tr": "Cable USB (mini-USB) o adaptador USB a RS485",
+"v": 3
+},
+"9123e0f3645362ae": {
+"en": "Wiring diagram: ABB ACS355, adapter rs485",
+"tr": "Esquema de conexión: ABB ACS355, adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"abfda0fec505f210": {
+"en": "Copy clones to a pendrive for the printer",
+"tr": "Copia los clones a una memoria USB para la impresora",
+"v": 3
+},
+"ec82e51b8dcbc477": {
+"en": "Wiring diagram: Lenze 8400 (CAN), box can",
+"tr": "Esquema de conexión: Lenze 8400 (CAN), ServMod Box CAN",
+"v": 3,
+"rule": 1
+},
+"8b28f380b575ab19": {
+"en": "[1]Label printers[/1][2]Honeywell PM45[/2]",
+"tr": "[1]Impresoras de etiquetas[/1][2]Honeywell PM45[/2]",
+"v": 3
+},
+"e844e370220f411b": {
+"en": "A job, from the cable to the checked write",
+"tr": "Un trabajo, desde el cable hasta la escritura verificada",
+"v": 3
+},
+"140399c8f5f634af": {
+"en": "[1]Supported equipment[/1] / Hitachi WJ C1",
+"tr": "[1]Equipos compatibles[/1] / Hitachi WJ C1",
+"v": 3,
+"rule": 1
+},
+"fbf5bcc115dfb348": {
+"en": "Wiring diagram: Hitachi WJ C1, 3 box rs485",
+"tr": "Esquema de conexión: Hitachi WJ C1, 3 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"ea023d4a29bad46b": {
+"en": "[1]Supported equipment[/1] / Hitachi WJ200",
+"tr": "[1]Equipos compatibles[/1] / Hitachi WJ200",
+"v": 3,
+"rule": 1
+},
+"46c8bf0198cfa82a": {
+"en": "Wiring diagram: Hitachi WJ200, 4 box rs485",
+"tr": "Esquema de conexión: Hitachi WJ200, 4 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"cf61c57034bae499": {
+"en": "[1]Supported equipment[/1] / Hitachi WL200",
+"tr": "[1]Equipos compatibles[/1] / Hitachi WL200",
+"v": 3,
+"rule": 1
+},
+"c68a813b43ea5a3e": {
+"en": "Wiring diagram: Hitachi WL200, 4 box rs485",
+"tr": "Esquema de conexión: Hitachi WL200, 4 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"09d6b3674ac24c92": {
+"en": "ServMod Box RS-485 channel to RS+ and RS-.",
+"tr": "Canal RS-485 del ServMod Box a RS+ y RS-.",
+"v": 3
+},
+"b21a4ad5338d4111": {
+"en": "Modbus RTU. Runs on a JSON device profile.",
+"tr": "Modbus RTU. Funciona con un perfil de dispositivo JSON.",
+"v": 3
+},
+"b42f4a7bc5800b42": {
+"en": "[1]Supported equipment[/1] / Yaskawa GA500",
+"tr": "[1]Equipos compatibles[/1] / Yaskawa GA500",
+"v": 3,
+"rule": 1
+},
+"0416f528ecc14d46": {
+"en": "Wiring diagram: Yaskawa GA500, 2 box rs485",
+"tr": "Esquema de conexión: Yaskawa GA500, 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"43fbbeb2bce1cf53": {
+"en": "[1]In field testing, spare panels only[/1]",
+"tr": "[1]En pruebas de campo, solo paneles de repuesto[/1]",
+"v": 3
+},
+"bb3d89e573698224": {
+"en": "Notes: service notes with annotated photos",
+"tr": "Notas: notas de servicio con fotos anotadas",
+"v": 3
+},
+"57fdbb5342bcc186": {
+"en": "Wiring diagram: Omron MX2, 1 adapter rs485",
+"tr": "Esquema de conexión: Omron MX2, 1 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"f43e192dfd15ff77": {
+"en": "PowerFlex 520 uses the same DSI connection.",
+"tr": "PowerFlex 520 utiliza la misma conexión DSI.",
+"v": 3
+},
+"97337f3e33f15e37": {
+"en": "Wiring diagram: Danfoss VLT 2800, 4 box db9",
+"tr": "Esquema de conexión: Danfoss VLT 2800, 4 ServMod Box DB9",
+"v": 3,
+"rule": 1
+},
+"fe3ea4c1e4267ad1": {
+"en": "Wiring diagram: Hitachi WJ C1, 4 usb direct",
+"tr": "Esquema de conexión: Hitachi WJ C1, 4 USB directo",
+"v": 3,
+"rule": 1
+},
+"2af6480c25256404": {
+"en": "Wiring diagram: Hitachi WJ200, 1 usb direct",
+"tr": "Esquema de conexión: Hitachi WJ200, 1 USB directo",
+"v": 3,
+"rule": 1
+},
+"8dd9469e0f55ae84": {
+"en": "Wiring diagram: Hitachi WL200, 1 usb direct",
+"tr": "Esquema de conexión: Hitachi WL200, 1 USB directo",
+"v": 3,
+"rule": 1
+},
+"49c0038214a512cc": {
+"en": "[1]Supported equipment[/1] / Inovance MD500",
+"tr": "[1]Equipos compatibles[/1] / Inovance MD500",
+"v": 3,
+"rule": 1
+},
+"0defa663b92c7066": {
+"en": "Wiring diagram: Inovance MD500, 2 box rs485",
+"tr": "Esquema de conexión: Inovance MD500, 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"122f5382c83245e6": {
+"en": "Wiring diagram: Schneider ATV320, box rs485",
+"tr": "Esquema de conexión: Schneider ATV320, ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"88ad33955a65bc2f": {
+"en": "For example: Siemens G120, Schneider ATV320",
+"tr": "Por ejemplo: Siemens G120, Schneider ATV320",
+"v": 3
+},
+"f00f8b17205fb7c6": {
+"en": "ServMod Box RS-485 channel to the same pins.",
+"tr": "Canal RS-485 del ServMod Box a los mismos pines.",
+"v": 3
+},
+"3af65f629341880f": {
+"en": "Wiring diagram: Delta MS300, 1 adapter rs485",
+"tr": "Esquema de conexión: Delta MS300, 1 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"1f8477d3f88f93f2": {
+"en": "Reads 546 parameters (WJ200 parameter list).",
+"tr": "Lee 546 parámetros (lista de parámetros WJ200).",
+"v": 3
+},
+"6665c47129a6e000": {
+"en": "Wiring diagram: INVT GD200A, 1 adapter rs485",
+"tr": "Esquema de conexión: INVT GD200A, 1 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"029301733cc95805": {
+"en": "FC 280: wires on terminals 68 (P) and 69 (N)",
+"tr": "FC 280: cables en los bornes 68 (P) y 69 (N)",
+"v": 3
+},
+"828e7a794dc8f2e6": {
+"en": "[1]Allen-Bradley[/1][2]PowerFlex 520, 525[/2]",
+"tr": "[1]Allen-Bradley[/1][2]PowerFlex 520, 525[/2]",
+"v": 3
+},
+"094dbb9376fb3eae": {
+"en": "[1]Supported equipment[/1] / Danfoss VLT 2800",
+"tr": "[1]Equipos compatibles[/1] / Danfoss VLT 2800",
+"v": 3,
+"rule": 1
+},
+"15102d35904484ff": {
+"en": "Wiring diagram: Danfoss VLT 2800, 2 box rs485",
+"tr": "Esquema de conexión: Danfoss VLT 2800, 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"f96a40be030ad97b": {
+"en": "USB cable to the mini-USB port on the keypad.",
+"tr": "Cable USB al puerto mini-USB del teclado (del variador).",
+"v": 3
+},
+"cdc901c929034445": {
+"en": "USB-RS485 adapter on terminals 485+ and 485-.",
+"tr": "Adaptador USB-RS485 en los bornes 485+ y 485-.",
+"v": 3
+},
+"adb39e0fe7017281": {
+"en": "[1]Supported equipment[/1] / Schneider ATV320",
+"tr": "[1]Equipos compatibles[/1] / Schneider ATV320",
+"v": 3,
+"rule": 1
+},
+"9aa128607906ec57": {
+"en": "Optional daily copy and a share-by-email copy",
+"tr": "Copia diaria opcional y copia para compartir por correo electrónico",
+"v": 3
+},
+"eaa9b7d91b6ef0dc": {
+"en": "Setup: pick the layout, get the wiring (Draft)",
+"tr": "Configuración: elige el diseño, obtén el esquema de conexión (Borrador)",
+"v": 3
+},
+"9d435b3b415115b6": {
+"en": "Wiring diagram: Hitachi WJ C1, 2 adapter rs485",
+"tr": "Esquema de conexión: Hitachi WJ C1, 2 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"95d9510458992fd4": {
+"en": "Wiring diagram: Hitachi WJ200, 3 adapter rs485",
+"tr": "Esquema de conexión: Hitachi WJ200, 3 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"ebbe0f65dfa629c4": {
+"en": "Wiring diagram: Hitachi WL200, 3 adapter rs485",
+"tr": "Esquema de conexión: Hitachi WL200, 3 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"60c830315b6053c5": {
+"en": "Wiring diagram: Yaskawa GA500, 1 adapter rs485",
+"tr": "Esquema de conexión: Yaskawa GA500, 1 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"1f2e562d69087af6": {
+"en": "Run the motor manually from the Control screen",
+"tr": "Ejecuta el motor manualmente desde la pantalla Control",
+"v": 3
+},
+"b9563207010b1ef9": {
+"en": "Keep your own printer list and test one or all",
+"tr": "Mantén tu propia lista de impresoras y prueba una o todas",
+"v": 3
+},
+"4cfa2310be2dc23f": {
+"en": "Omron CJ1M PLC [1]Not yet tried on a drive[/1]",
+"tr": "Omron CJ1M PLC [1]Aún no probado en un variador[/1]",
+"v": 3,
+"rule": 1
+},
+"f08522fdb3312e7c": {
+"en": "Hitachi, Allen-Bradley, Danfoss, Lenze and more",
+"tr": "Hitachi, Allen-Bradley, Danfoss, Lenze y más",
+"v": 3
+},
+"260ad6bdca7e724b": {
+"en": "[1]Temperature controllers[/1][2]Omron E5CN[/2]",
+"tr": "[1]Controladores de temperatura[/1][2]Omron E5CN[/2]",
+"v": 3
+},
+"957ec60ed5d118c3": {
+"en": "RS-485 adapter on terminals P+ and N- (6 and 7)",
+"tr": "Adaptador RS-485 en los bornes P+ y N- (6 y 7)",
+"v": 3
+},
+"b99017f8d6d6612a": {
+"en": "JUMO safetyM STB/STW 701150 temperature limiter",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150",
+"v": 3
+},
+"a88905d5b62ffe07": {
+"en": "Read, write and backup checked on a test module",
+"tr": "Lectura, escritura y copia de seguridad comprobadas en un módulo de prueba",
+"v": 3
+},
+"f7b390d5a9dad139": {
+"en": "[1]Supported equipment[/1] / Danfoss VLT FC 280",
+"tr": "[1]Equipos compatibles[/1] / Danfoss VLT FC 280",
+"v": 3,
+"rule": 1
+},
+"ecb0912c40f558cd": {
+"en": "Wiring diagram: Danfoss VLT FC 280, 3 box rs485",
+"tr": "Esquema de conexión: Danfoss VLT FC 280, 3 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"b8892fc01b582f1d": {
+"en": "Wiring diagram: Danfoss VLT 2800, 3 adapter db9",
+"tr": "Esquema de conexión: Danfoss VLT 2800, 3 adaptador DB9",
+"v": 3,
+"rule": 1
+},
+"0b48d098902e346b": {
+"en": "Wiring diagram: Inovance MD500, 1 adapter rs485",
+"tr": "Esquema de conexión: Inovance MD500, 1 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"4fe0558f7f30ac31": {
+"en": "Wiring diagram: Lenze 8400 StateLine C, box can",
+"tr": "Esquema de conexión: Lenze 8400 StateLine C, ServMod Box CAN",
+"v": 3,
+"rule": 1
+},
+"19ed183d7f134078": {
+"en": "[1]Supported equipment[/1] / Mitsubishi FR-D700",
+"tr": "[1]Equipos compatibles[/1] / Mitsubishi FR-D700",
+"v": 3,
+"rule": 1
+},
+"603cabfb76ddb67f": {
+"en": "Wiring diagram: Mitsubishi FR-D700, 2 box rs485",
+"tr": "Esquema de conexión: Mitsubishi FR-D700, 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"35d3d399091bc832": {
+"en": "[1]Supported equipment[/1] / Omron 3G3MX2 (MX2)",
+"tr": "[1]Equipos compatibles[/1] / Omron 3G3MX2 (MX2)",
+"v": 3,
+"rule": 1
+},
+"d24fd239aa59d24e": {
+"en": "Wiring diagram: Omron 3G3MX2 (MX2), 2 box rs485",
+"tr": "Esquema de conexión: Omron 3G3MX2 (MX2), 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"cef59b660805832d": {
+"en": "Wiring diagram: Schneider ATV320, adapter rs485",
+"tr": "Esquema de conexión: Schneider ATV320, adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"f94642078d63ce5e": {
+"en": "Same brand: [1]Siemens OP17 operator panel[/1].",
+"tr": "Misma marca: [1]Siemens OP17 operator panel[/1].",
+"v": 3,
+"rule": 1
+},
+"57ceca90e5955668": {
+"en": "Modules and drive brands released after you buy",
+"tr": "Módulos y marcas de variadores lanzados después de tu compra",
+"v": 3
+},
+"9c31c6e62d504c5b": {
+"en": "Wiring diagram: Omron CJ1M PLC, 1 adapter rs232",
+"tr": "Esquema de conexión: Omron CJ1M PLC, 1 adaptador RS-232",
+"v": 3,
+"rule": 1
+},
+"f52ef81e66cd2d0a": {
+"en": "[1]See plans and prices[/1][2]Ask a question[/2]",
+"tr": "[1]Ver planes y precios[/1][2]Preguntar[/2]",
+"v": 3
+},
+"1297c82e763eb079": {
+"en": "Read a tag by name. Optional CPU slot for Logix.",
+"tr": "Lee una etiqueta por nombre. Ranura de CPU opcional para Logix.",
+"v": 3
+},
+"33162adfaf13ee5d": {
+"en": "Wiring diagram: Danfoss VLT FC 280, 1 usb direct",
+"tr": "Esquema de conexión: Danfoss VLT FC 280, 1 USB directo",
+"v": 3,
+"rule": 1
+},
+"3e22e5188902dcef": {
+"en": "ServMod Box RS-485 channel to terminals 6 and 7.",
+"tr": "Canal RS-485 del ServMod Box a los bornes 6 y 7.",
+"v": 3
+},
+"cafb914c0075f3fd": {
+"en": "Parts: warehouse search with CSV and XLSX import",
+"tr": "Piezas: búsqueda en almacén con importación CSV y XLSX",
+"v": 3
+},
+"4e859231fa7e8d5d": {
+"en": "Wiring diagram: Omron CJ1M PLC, 2 box ftdi rs232",
+"tr": "Esquema de conexión: Omron CJ1M PLC, 2 ServMod Box FTDI RS-232",
+"v": 3,
+"rule": 1
+},
+"05d57eea01486e6b": {
+"en": "Labels: QR stickers for backups and tools (Draft)",
+"tr": "Etiquetas: pegatinas QR para copias de seguridad y herramientas (Borrador)",
+"v": 3
+},
+"a3d43b7806547bf3": {
+"en": "Terms: tick the box, then tap Accept and continue",
+"tr": "Términos: marca la casilla, luego toca Aceptar y continuar",
+"v": 3
+},
+"87698307f01a1696": {
+"en": "Planned. Usually needs a port opened in GX Works.",
+"tr": "Planificado. Normalmente necesita un puerto abierto en GX Works.",
+"v": 3
+},
+"ed09ff3f4e7230c5": {
+"en": "ServMod Box RS-485 channel to the same terminals.",
+"tr": "Canal RS-485 del ServMod Box a los mismos bornes.",
+"v": 3
+},
+"c6e86ac481fe959e": {
+"en": "Wiring diagram: Danfoss VLT 2800, 1 adapter rs485",
+"tr": "Esquema de conexión: Danfoss VLT 2800, 1 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"a158178a7f70565b": {
+"en": "USB-RS485 adapter on control terminals SP and SN.",
+"tr": "Adaptador USB-RS485 en los bornes de control SP y SN.",
+"v": 3
+},
+"40976d9ed5965d7d": {
+"en": "[1]Supported equipment[/1] / Siemens SINAMICS V20",
+"tr": "[1]Equipos compatibles[/1] / Siemens SINAMICS V20",
+"v": 3,
+"rule": 1
+},
+"343f3fa2bcf87251": {
+"en": "USB-RS485 adapter on terminals 6 (P+) and 7 (N-).",
+"tr": "Adaptador USB-RS485 en los bornes 6 (P+) y 7 (N-).",
+"v": 3
+},
+"bbaea01849a741bb": {
+"en": "Wiring diagram: Siemens SINAMICS V20, 2 box rs485",
+"tr": "Esquema de conexión: Siemens SINAMICS V20, 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"293189f6d4b37c1f": {
+"en": "Update checks only download a small version file.",
+"tr": "Las comprobaciones de actualización solo descargan un archivo de versión pequeño.",
+"v": 3
+},
+"fb060bf0acc98373": {
+"en": "Missing your drive? [1]Tell us what you need[/1].",
+"tr": "¿No encuentras tu variador? [1]Dinos lo que necesitas[/1].",
+"v": 3
+},
+"c6934172cb2c99c7": {
+"en": "Drive converter: old backup to a new drive (Draft)",
+"tr": "Convertidor de variador: copia de seguridad antigua a un nuevo variador (Borrador)",
+"v": 3
+},
+"107d0e3d87ad0643": {
+"en": "ServMod Box RS-485 channel to terminals 11 and 12.",
+"tr": "Canal RS-485 del ServMod Box a los bornes 11 y 12.",
+"v": 3
+},
+"060250490beabb36": {
+"en": "Browse, copy, rename and delete files on the stick",
+"tr": "Explora, copia, renombra y borra archivos en la memoria USB",
+"v": 3
+},
+"6ba1d4c1b18ddb02": {
+"en": "Confirm the USB permission prompt when it appears.",
+"tr": "Confirma el aviso de permiso USB cuando aparezca.",
+"v": 3
+},
+"36d0f371cbf2a9e5": {
+"en": "Example: backup against the drive, differences only",
+"tr": "Ejemplo: copia de seguridad contra el variador, solo las diferencias",
+"v": 3
+},
+"2250c2ef0302c8e6": {
+"en": "Wiring diagram: Danfoss VLT FC 280, 2 adapter rs485",
+"tr": "Esquema de conexión: Danfoss VLT FC 280, 2 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"93657c59574af49b": {
+"en": "[1]Supported equipment[/1] / Lenze 8400 StateLine C",
+"tr": "[1]Equipos compatibles[/1] / Lenze 8400 StateLine C",
+"v": 3,
+"rule": 1
+},
+"94e85bda89c12d01": {
+"en": "Wiring diagram: Mitsubishi FR-D700, 1 adapter rs485",
+"tr": "Esquema de conexión: Mitsubishi FR-D700, 1 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"5fc408ce87f9a62d": {
+"en": "Wiring diagram: Omron 3G3MX2 (MX2), 1 adapter rs485",
+"tr": "Esquema de conexión: Omron 3G3MX2 (MX2), 1 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"27cb34c9fcef9f07": {
+"en": "Draft: tested on a simulator, not yet on a real PLC",
+"tr": "Borrador: probado en un simulador, aún no en un PLC real",
+"v": 3
+},
+"3fd3690bf396eac8": {
+"en": "Switch on the 120 ohm termination on the last drive",
+"tr": "Activa la terminación de 120 ohmios en el último variador",
+"v": 3
+},
+"5d37a8c7a7d3a7f9": {
+"en": "The port you use: RS-485 terminals, RJ45, USB, CAN.",
+"tr": "El puerto que utilizas: bornes RS-485, RJ45, USB, CAN.",
+"v": 3
+},
+"09d370e55e4ba9d6": {
+"en": "USB-RS232 adapter on the phone or in the ServMod Box",
+"tr": "Adaptador USB-RS232 en el teléfono o en el ServMod Box",
+"v": 3
+},
+"d37037b012495eb5": {
+"en": "Read all parameters and keep the backup on the phone",
+"tr": "Lee todos los parámetros y guarda la copia de seguridad en el teléfono",
+"v": 3
+},
+"18f9225afffbb74e": {
+"en": "Partitions, raw sectors, speed test and surface scan",
+"tr": "Particiones, sectores sin procesar, prueba de velocidad y escaneo de superficie",
+"v": 3
+},
+"9260744549cdc444": {
+"en": "A link to the communication manual, if you have one.",
+"tr": "Un enlace al manual de comunicación, si tienes uno.",
+"v": 3
+},
+"46e2e109c41ff2bd": {
+"en": "USB-RS485 adapter on the DSI port, or the ServMod Box",
+"tr": "Adaptador USB-RS485 en el puerto DSI, o el ServMod Box",
+"v": 3
+},
+"3f188310c543a717": {
+"en": "Same brand: [1]Omron E5CN temperature controller[/1].",
+"tr": "Misma marca: [1]Omron E5CN temperature controller[/1].",
+"v": 3,
+"rule": 1
+},
+"c16b2b29bbb4bc65": {
+"en": "Wiring diagram: Siemens SINAMICS V20, 1 adapter rs485",
+"tr": "Esquema de conexión: Siemens SINAMICS V20, 1 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"bd5e7fe283ab2cfb": {
+"en": "USB cable, or USB-RS485 adapter on terminals 68 and 69",
+"tr": "Cable USB o adaptador USB-RS485 en los bornes 68 y 69",
+"v": 3
+},
+"f5592e6d349964b6": {
+"en": "Wiring diagram: Allen-Bradley PowerFlex 525, box rs485",
+"tr": "Esquema de conexión: Allen-Bradley PowerFlex 525, ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"1fba11b89032aeef": {
+"en": "Write the file to a spare panel. Part of the Pro plan.",
+"tr": "Escribe el archivo en un panel de repuesto. Parte del plan Pro.",
+"v": 3
+},
+"24f61812fb2ad81f": {
+"en": "The phone's sensors and camera as service instruments.",
+"tr": "Los sensores y la cámara del teléfono como instrumentos de servicio.",
+"v": 3
+},
+"25c595855e1ec824": {
+"en": "The left RJ45 is EtherNet/IP and the right one is DSI.",
+"tr": "El RJ45 izquierdo es EtherNet/IP y el derecho es DSI.",
+"v": 3
+},
+"d6a3e266b1be07b3": {
+"en": "Cable, wiring and fault-code cheat sheets, field tools",
+"tr": "Cableado, esquemas de conexión y hojas de trucos con códigos de fallo, herramientas para campo",
+"v": 3
+},
+"8bb5b2fa6c922f4d": {
+"en": "Wiring diagram: Omron SMARTSTEP A servo, adapter rs232",
+"tr": "Esquema de conexión: Omron SMARTSTEP A servo, adaptador RS-232",
+"v": 3,
+"rule": 1
+},
+"a444e24fa365e113": {
+"en": "Same brand: [1]Hitachi WL200[/1], [2]Hitachi WJ200[/2].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi WJ200[/2].",
+"v": 3,
+"rule": 1
+},
+"61db0478f3e5b0f8": {
+"en": "Same brand: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2].",
+"v": 3,
+"rule": 1
+},
+"d219a3d2a9914952": {
+"en": "Same brand: [1]Hitachi WJ C1[/1], [2]Hitachi WJ200[/2].",
+"tr": "Misma marca: [1]Hitachi WJ C1[/1], [2]Hitachi WJ200[/2].",
+"v": 3,
+"rule": 1
+},
+"fc0965bc22bac96b": {
+"en": "The small built-in programs of Hitachi WL200 and WJ-C1.",
+"tr": "Los pequeños programas integrados de Hitachi WL200 y WJ-C1.",
+"v": 3
+},
+"eddf6ad1a38d7e2e": {
+"en": "Omron SMARTSTEP A servo [1]Not yet tried on a drive[/1]",
+"tr": "Omron SMARTSTEP A servo [1]Aún no probado en un variador[/1]",
+"v": 3,
+"rule": 1
+},
+"52215d7c52444c5c": {
+"en": "Wiring diagram: Omron SMARTSTEP A servo, box ftdi rs232",
+"tr": "Esquema de conexión: Omron SMARTSTEP A servo, ServMod Box FTDI RS-232",
+"v": 3,
+"rule": 1
+},
+"7e30225584198ba2": {
+"en": "[1]Supported equipment[/1] / Allen-Bradley PowerFlex 525",
+"tr": "[1]Equipos compatibles[/1] / Allen-Bradley PowerFlex 525",
+"v": 3,
+"rule": 1
+},
+"57f32c14668ae9d1": {
+"en": "Manual control needs 24 V on X5/RFR (jumper 24I to RFR).",
+"tr": "El control manual necesita 24 V en X5/RFR (jumper 24I a RFR).",
+"v": 3
+},
+"1434997d21054c47": {
+"en": "[1]Supported equipment[/1] / Siemens OP17 operator panel",
+"tr": "[1]Equipos compatibles[/1] / Siemens OP17 operator panel",
+"v": 3,
+"rule": 1
+},
+"bd85ebfe76b42f06": {
+"en": "Library sorted by machine and date, with the jobs inside",
+"tr": "Biblioteca ordenada por máquina y fecha, con los trabajos dentro",
+"v": 3
+},
+"3dfed5f85fd66c23": {
+"en": "Per-machine list of items with live reading every second",
+"tr": "Lista por máquina de elementos con lectura en vivo cada segundo",
+"v": 3
+},
+"8c84f231c777b097": {
+"en": "PU port RJ45 through an RS-485 adapter or the ServMod Box",
+"tr": "Puerto PU RJ45 a través de un adaptador RS-485 o el ServMod Box",
+"v": 3
+},
+"e9edd686b549c5c3": {
+"en": "USB-RS232 adapter or the ServMod Box (Wi-Fi or Bluetooth)",
+"tr": "Adaptador USB-RS232 o el ServMod Box (Wi-Fi o Bluetooth)",
+"v": 3
+},
+"23631a294c990aa8": {
+"en": "Change the setpoint and parameters. Part of the Pro plan.",
+"tr": "Cambiar el punto de consigna y los parámetros. Parte del plan Pro.",
+"v": 3
+},
+"0ce38ae052cf838c": {
+"en": "Sensor explorer: live values of every sensor in the phone",
+"tr": "Explorador de sensores: valores en vivo de cada sensor en el teléfono",
+"v": 3
+},
+"1a3ddaec7e799100": {
+"en": "Tags and stickers that open the right thing on the phone.",
+"tr": "Etiquetas y pegatinas que abren lo correcto en el teléfono.",
+"v": 3
+},
+"1fd5fae920fe1521": {
+"en": "Your app data copied to your own cloud folder, encrypted.",
+"tr": "Tus datos de la aplicación copiados a tu propia carpeta en la nube, cifrados.",
+"v": 3
+},
+"412233dae9126fba": {
+"en": "Wiring drawings and firmware to [1]build your own Box[/1]",
+"tr": "Esquemas de conexión y firmware para [1]construir tu propio ServMod Box[/1]",
+"v": 3
+},
+"b125fe2b70ecd130": {
+"en": "Hitachi WL200 [1]Tested on a drive[/1] [2]Device page[/2]",
+"tr": "Hitachi WL200 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"01dcac6743031e15": {
+"en": "Hitachi WJ C1 [1]Tested on a drive[/1] [2]Device page[/2]",
+"tr": "Hitachi WJ C1 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"c3e24ebedc49b2ee": {
+"en": "Wiring diagram: Allen-Bradley PowerFlex 525, adapter rs485",
+"tr": "Esquema de conexión: Allen-Bradley PowerFlex 525, adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"0c0dcf71e1eeba4e": {
+"en": "[1]Supported equipment[/1] / Danfoss VLT Micro Drive FC 51",
+"tr": "[1]Equipos compatibles[/1] / Danfoss VLT Micro Drive FC 51",
+"v": 3,
+"rule": 1
+},
+"72eeb63c530b6861": {
+"en": "Wiring diagram: Danfoss VLT Micro Drive FC 51, 2 box rs485",
+"tr": "Esquema de conexión: Danfoss VLT Micro Drive FC 51, 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"2965804bbb11b861": {
+"en": "Wiring diagram: Siemens OP17 operator panel, adapter rs232",
+"tr": "Esquema de conexión: Siemens OP17 operator panel, adaptador RS-232",
+"v": 3,
+"rule": 1
+},
+"25b58b023f06649b": {
+"en": "Service notes with photos and drawing on top of the photo.",
+"tr": "Notas de servicio con fotos y dibujos sobre la foto.",
+"v": 3
+},
+"c94e8152fa6eccb6": {
+"en": "Format and repair FAT sticks, save and restore disk images",
+"tr": "Formatear y reparar memorias USB FAT, guardar y restaurar imágenes de disco",
+"v": 3
+},
+"09653de10008698b": {
+"en": "Subscription[br][1]£20 / year[br]add-on for Pro owners[/1]",
+"tr": "Suscripción[br][1]£20 / año[br]complemento para propietarios de Pro[/1]",
+"v": 3
+},
+"c072e4999f8fda89": {
+"en": "[1]And more[/1][2]Omron, Siemens, Schneider, ABB, Delta[/2]",
+"tr": "[1]Y más[/1][2]Omron, Siemens, Schneider, ABB, Delta[/2]",
+"v": 3
+},
+"1170719a217f3d4a": {
+"en": "SHA-256 of the current file, to compare after the download:",
+"tr": "SHA-256 del archivo actual, para comparar después de la descarga:",
+"v": 3
+},
+"24f1b7660e72fae2": {
+"en": "Wiring diagram: Siemens OP17 operator panel, box ftdi rs232",
+"tr": "Esquema de conexión: Siemens OP17 operator panel, ServMod Box FTDI RS-232",
+"v": 3,
+"rule": 1
+},
+"f3b5d83ccbca252c": {
+"en": "Restore on a new phone, adding what is missing or replacing",
+"tr": "Restaurar en un nuevo teléfono, añadiendo lo que falta o reemplazando",
+"v": 3
+},
+"535baacac9ba14fc": {
+"en": "PLC emulator: simulated data, not tested on hardware (Draft)",
+"tr": "Emulador de PLC: datos simulados, no probado en hardware (Borrador)",
+"v": 3
+},
+"f203c5c491939be3": {
+"en": "Service toolbox for Android, made for maintenance engineers.",
+"tr": "Caja de herramientas de servicio para Android, diseñada para ingenieros de mantenimiento.",
+"v": 3
+},
+"d9eeb89d85cfc9db": {
+"en": "USB-RS232 adapter (FTDI) to the DB15 IF1A port of the panel.",
+"tr": "Adaptador USB-RS232 (FTDI) al puerto DB15 IF1A del panel.",
+"v": 3
+},
+"bccb9b79511fc2d8": {
+"en": "Pay by card or PayPal on the payment provider's secure page.",
+"tr": "Paga con tarjeta o PayPal en la página segura del proveedor de pagos.",
+"v": 3
+},
+"9070f1bfdfb297f3": {
+"en": "Go back to the app. It activates by itself in a few seconds.",
+"tr": "Vuelve a la aplicación. Se activa solo en unos segundos.",
+"v": 3
+},
+"822915429e344960": {
+"en": "Danfoss VLT 2800 [1]Tested on a drive[/1] [2]Device page[/2]",
+"tr": "Danfoss VLT 2800 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"4f0eb55ba7987964": {
+"en": "Lenze 8400 (CAN) [1]Tested on a drive[/1] [2]Device page[/2]",
+"tr": "Lenze 8400 (CAN) [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"608790644f51dbef": {
+"en": "Omron MX2 [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "Omron MX2 [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"d6f8ed21dcc2fdff": {
+"en": "[1]Cars and boards[/1][2]OBD2 diagnostics, ESP32 flashing[/2]",
+"tr": "[1]Coches y placas[/1][2]Diagnóstico OBD2, programación ESP32[/2]",
+"v": 3
+},
+"c46621705dc89ff0": {
+"en": "Nameplate: optional AI photo reading, always check the values",
+"tr": "Placa identificativa: lectura opcional de fotos con IA, comprueba siempre los valores",
+"v": 3
+},
+"e890a7bbf41943a4": {
+"en": "ABB ACS355 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de ABB ACS355 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"391a66da6b54e5a4": {
+"en": "Compare a backup with a drive and see every difference. Free.",
+"tr": "Compara una copia de seguridad con un variador y ve cada diferencia. Free.",
+"v": 3
+},
+"a12793cf73b1b942": {
+"en": "[1]Ready[/1][2]In field testing[/2][3]Draft[/3][4]Planned[/4]",
+"tr": "[1]Listo[/1][2]En pruebas de campo[/2][3]Borrador[/3][4]Planificado[/4]",
+"v": 3,
+"rule": 1
+},
+"96b29a8d82b6eba3": {
+"en": "Flash ESP32, ESP32-S3 and CYD boards straight from the phone.",
+"tr": "Programa placas ESP32, ESP32-S3 y CYD directamente desde el teléfono.",
+"v": 3
+},
+"2b2dd358f7a68ccc": {
+"en": "Close-up of the control terminals of a Hitachi WL200 inverter",
+"tr": "Primer plano de los bornes de control de un variador Hitachi WL200",
+"v": 3
+},
+"c72bc64c43053b61": {
+"en": "ABB ACS355 [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "ABB ACS355 [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"3bd8039bcef7e092": {
+"en": "Questions? See the [1]connection guides[/1] or [2]support[/2].",
+"tr": "¿Preguntas? Consulte las [1]guías de conexión[/1] o el [2]soporte[/2].",
+"v": 3
+},
+"0f302e77e201e4bf": {
+"en": "[1]Not yet tried on a drive[/1] Not yet tried on a real drive.",
+"tr": "[1]Aún no probado en un variador[/1] Aún no probado en un variador real.",
+"v": 3
+},
+"eecf634e8d0d07d0": {
+"en": "Wiring diagram: Danfoss VLT Micro Drive FC 51, 1 adapter rs485",
+"tr": "Esquema de conexión: Danfoss VLT Micro Drive FC 51, 1 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"893a1c840db6d0ab": {
+"en": "Delta MS300 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Delta MS300 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"08264678f3ea6bf7": {
+"en": "INVT GD200A parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de INVT GD200A desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"e7bb6b76cf981f42": {
+"en": "[1]Supported equipment[/1] / Omron E5CN temperature controller",
+"tr": "[1]Equipos compatibles[/1] / Omron E5CN temperature controller",
+"v": 3,
+"rule": 1
+},
+"1a330e9b725934e1": {
+"en": "Wiring diagram: Omron E5CN temperature controller, 2 box rs485",
+"tr": "Esquema de conexión: Omron E5CN temperature controller, 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"4aa880cd3fe94a49": {
+"en": "Read the present value, setpoint, alarms and parameters. Free.",
+"tr": "Lea el valor presente, el consignado, las alarmas y los parámetros. Free.",
+"v": 3
+},
+"60ecf75cc62f7744": {
+"en": "Edit a program as a list of steps, with a check while you edit",
+"tr": "Edite un programa como una lista de pasos, con verificación durante la edición",
+"v": 3
+},
+"28b8603b6ee03ec9": {
+"en": "Backup and restore of machine controllers and operator panels.",
+"tr": "Copia de seguridad y restauración de controladores de máquina y paneles de operador.",
+"v": 3
+},
+"917e673c607f8f7c": {
+"en": "A white USB-C OTG adapter with a USB-C plug and a USB-A socket",
+"tr": "Un adaptador USB-C OTG blanco con un enchufe USB-C y un conector USB-A",
+"v": 3
+},
+"0cea082e53811dbb": {
+"en": "Danfoss VLT FC 280 [1]Tested on a drive[/1] [2]Device page[/2]",
+"tr": "Danfoss VLT FC 280 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"1d2f5084509247ba": {
+"en": "Delta MS300 [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "Delta MS300 [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"17eae086a0742f32": {
+"en": "INVT GD200A [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "INVT GD200A [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"7fcc3e2231821447": {
+"en": "[1]PLCs and panels[/1][2]Omron, Allen-Bradley, Siemens OP17[/2]",
+"tr": "[1]PLCs y paneles[/1][2]Omron, Allen-Bradley, Siemens OP17[/2]",
+"v": 3
+},
+"9d8a438b21b016c0": {
+"en": "Same brand: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2].",
+"tr": "Misma marca: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2].",
+"v": 3,
+"rule": 1
+},
+"5e1d4e9aba7ab37d": {
+"en": "ServMod Box RS-485 channel to SP and SN, wireless to the phone.",
+"tr": "Canal RS-485 del ServMod Box a SP y SN, inalámbrico al teléfono.",
+"v": 3
+},
+"6d808cbed9f520c6": {
+"en": "Hitachi WJ C1 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Hitachi WJ C1 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"591c13a03cd724e4": {
+"en": "Hitachi WJ200 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Hitachi WJ200 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"5edb6bef65553dad": {
+"en": "Hitachi WL200 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Hitachi WL200 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"f52e06d914b0b106": {
+"en": "Yaskawa GA500 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Yaskawa GA500 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"7e66a2e844fa49fb": {
+"en": "A USB to RS-232 adapter with a USB-A plug and a 9-pin D-sub plug",
+"tr": "Un adaptador de USB a RS-232 con un conector USB-A y un conector D-sub de 9 pines.",
+"v": 3
+},
+"51e6a3d5d03ac108": {
+"en": "Tell ServMod which drives, protocols and features you need next.",
+"tr": "Indica a ServMod qué variadores, protocolos y funciones necesitas a continuación.",
+"v": 3
+},
+"ce9df034b086313a": {
+"en": "Hitachi WJ200 [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "Hitachi WJ200 [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"a8860a7e74160696": {
+"en": "Yaskawa GA500 [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "Yaskawa GA500 [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"8114a55ba71736e0": {
+"en": "Inovance MD500 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Inovance MD500 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"6213660908ed6942": {
+"en": "ICE (Zodiac HS, Hawk) printer clone files organised on the phone.",
+"tr": "Archivos clonados de la impresora ICE (Zodiac HS, Hawk) organizados en el teléfono.",
+"v": 3
+},
+"c6ac9c49b804d345": {
+"en": "Ethernet port and cable checks for label printers through the Box",
+"tr": "Comprobación del puerto Ethernet y del cable para impresoras de etiquetas a través del ServMod Box.",
+"v": 3
+},
+"381fd826a68d9aaa": {
+"en": "USB-RS485 adapter on the DSI RJ45, pins 4 (TxRxD+) and 5 (TxRxD-)",
+"tr": "Adaptador USB-RS485 en el RJ45 DSI, pines 4 (TxRxD+) y 5 (TxRxD-).",
+"v": 3
+},
+"33d07e2b04b27856": {
+"en": "Inovance MD500 [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "Inovance MD500 [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"2a0a78171f11dbc8": {
+"en": "Modbus RTU. Set Pr.549 = 1 and Pr.117, then power cycle the drive.",
+"tr": "Modbus RTU. Establece Pr.549 = 1 y Pr.117, luego reinicia el variador.",
+"v": 3
+},
+"b7bd2f388fbbf7e3": {
+"en": "Wiring diagram: Omron E5CN temperature controller, 1 adapter rs485",
+"tr": "Esquema de conexión: Omron E5CN temperature controller, 1 adaptador RS-485",
+"v": 3,
+"rule": 1
+},
+"bd73286ac7ab95e3": {
+"en": "Ready-made programs: mixers, counters, sequences, sensors and more",
+"tr": "Programas prefabricados: mezcladores, contadores, secuencias, sensores y más.",
+"v": 3
+},
+"d480a7862e544634": {
+"en": "Honeywell PM45 thermal label printers over a USB-Ethernet adapter.",
+"tr": "Impresoras térmicas de etiquetas Honeywell PM45 a través de un adaptador USB-Ethernet.",
+"v": 3
+},
+"a70dde6fc0115412": {
+"en": "Two wires connected to terminals 68 and 69 of a Danfoss VLT FC 280",
+"tr": "Dos cables conectados a los bornes 68 y 69 de un Danfoss VLT FC 280",
+"v": 3
+},
+"01ea59d15aa3f410": {
+"en": "Address 1, 9600 baud, 8 data bits, even parity, 1 stop bit (8-E-1)",
+"tr": "Dirección 1, 9600 baudios, 8 bits de datos, paridad par, 1 bit de parada (8-E-1)",
+"v": 3
+},
+"36cc29c3049ead01": {
+"en": "[1]Drives[/1][2]Hitachi, Allen-Bradley, Danfoss, Lenze and more[/2]",
+"tr": "[1]Variadores[/1][2]Hitachi, Allen-Bradley, Danfoss, Lenze y más[/2]",
+"v": 3
+},
+"01619f8249f5f91f": {
+"en": "Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500",
+"tr": "Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500",
+"v": 3
+},
+"1ad7784bc88eabe0": {
+"en": "[1]CAN:[/1] through the ServMod Box. Lenze 8400 is tested this way.",
+"tr": "[1]CAN:[/1] a través del ServMod Box. Se ha probado con Lenze 8400 de esta manera.",
+"v": 3
+},
+"d87e06a828567588": {
+"en": "ServMod Box RS-485 channel to 68 and 69 (not yet tried on a drive).",
+"tr": "Canal RS-485 del ServMod Box a los bornes 68 y 69 (aún no probado en un variador).",
+"v": 3
+},
+"a275fc177bb36b5a": {
+"en": "Danfoss VLT 2800 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Danfoss VLT 2800 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"e27731952b2925f2": {
+"en": "Schneider ATV320 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Schneider ATV320 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"4e1e0e0f5b3649a1": {
+"en": "Siemens OP17 operator panel: backup and write from an Android phone",
+"tr": "Panel de operador Siemens OP17: copia de seguridad y escritura desde un teléfono Android",
+"v": 3
+},
+"c32d9ea6eaae5d15": {
+"en": "Compare a backup with the drive, or the drive with factory settings",
+"tr": "Comparar una copia de seguridad con el variador, o el variador con la configuración de fábrica",
+"v": 3
+},
+"fc7d792e81f47963": {
+"en": "Schneider ATV320 [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "Schneider ATV320 [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"9e01362478e6e155": {
+"en": "Android asks \"Do you want to install this app?\". Tap [1]Install[/1].",
+"tr": "Android pregunta \"¿Desea instalar esta aplicación?\". Toca [1]Instalar[/1].",
+"v": 3
+},
+"f82ed5e9ab7b6fc3": {
+"en": "DM, CIO, W, H and A areas. Types WORD, INT, DWORD, DINT, REAL, BOOL.",
+"tr": "Áreas DM, CIO, W, H y A. Tipos WORD, INT, DWORD, DINT, REAL, BOOL.",
+"v": 3
+},
+"eab687c76185c806": {
+"en": "Watch live values and fault history, and look up fault causes. Free.",
+"tr": "Visualiza valores en vivo e historial de fallos, y busca las causas de los fallos. Free.",
+"v": 3
+},
+"723213e20d2710d0": {
+"en": "Danfoss VLT FC 280 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Danfoss VLT FC 280 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"4cf1b9fc8e737da2": {
+"en": "Uses the same 546-parameter list as the WJ C1, which has been tested.",
+"tr": "Utiliza la misma lista de 546 parámetros que el WJ C1, que ha sido probado.",
+"v": 3
+},
+"23a62cf7f11a1a86": {
+"en": "Mitsubishi FR-D700 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Mitsubishi FR-D700 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"645bfce48ce0137c": {
+"en": "Omron 3G3MX2 (MX2) parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Omron 3G3MX2 (MX2) desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"38c9d7a9f0ca4228": {
+"en": "Record a ProTool or ProSave transfer into a backup file on the phone.",
+"tr": "Graba una transferencia ProTool o ProSave en un archivo de copia de seguridad en el teléfono.",
+"v": 3
+},
+"9e97b47aaaea640b": {
+"en": "Mitsubishi FR-D700 [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "Mitsubishi FR-D700 [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"6766cfcfedf60990": {
+"en": "RS-485 adapter, Modbus RTU. 377 parameters from the Application Guide.",
+"tr": "Adaptador RS-485, Modbus RTU. 377 parámetros de la Guía de Aplicación.",
+"v": 3
+},
+"62d2bc8706fc83c0": {
+"en": "Read all parameters and save them as a backup file on the phone. Free.",
+"tr": "Lee todos los parámetros y guárdalos como un archivo de copia de seguridad en el teléfono. Free.",
+"v": 3
+},
+"9da9cac976f86fd5": {
+"en": "Our own ESP32-S3 interface and a stepper motor test bench built on it.",
+"tr": "Nuestra propia interfaz ESP32-S3 y un banco de pruebas para motor paso a paso construido sobre ella.",
+"v": 3
+},
+"cea9f9190fc78937": {
+"en": "[1]Wiring diagrams for every drive[/1] [2]Build your own Box (Pro)[/2]",
+"tr": "[1]Esquemas de conexión para cada variador[/1] [2]Construye tu propia ServMod Box (Pro)[/2]",
+"v": 3
+},
+"f6c2b226c16dfb31": {
+"en": "ABB ACS355 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de ABB ACS355 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"634d787b23f5a11f": {
+"en": "ServMod Box USB host port to the micro-USB port under the keypad cover.",
+"tr": "Puerto USB host de la ServMod Box al puerto micro-USB bajo la cubierta del teclado.",
+"v": 3
+},
+"6ae7cb5b0428b6f3": {
+"en": "[1]Not yet tried on a drive[/1] Draft: tested on the bench only so far.",
+"tr": "[1]Aún no probado en un variador[/1] Borrador: probado solo en banco hasta ahora.",
+"v": 3
+},
+"4d798b47be84d166": {
+"en": "Siemens SINAMICS V20 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Siemens SINAMICS V20 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"bacb1733842de227": {
+"en": "Allen-Bradley PowerFlex 525 [1]Tested on a drive[/1] [2]Device page[/2]",
+"tr": "Allen-Bradley PowerFlex 525 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"f99b3f9f5c223335": {
+"en": "Siemens SINAMICS V20 [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "Siemens SINAMICS V20 [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"f8ea08119fcb02e5": {
+"en": "Delta MS300 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Delta MS300 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"089a681107d6927b": {
+"en": "USB-RS485 adapter on control terminals SP and SN (A/+ to SP, B/- to SN).",
+"tr": "Adaptador USB-RS485 en los bornes de control SP y SN (A/+ a SP, B/- a SN).",
+"v": 3
+},
+"714fc26fa9d23961": {
+"en": "INVT GD200A parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de INVT GD200A desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"bef531fa214f5b9b": {
+"en": "[1]Ethernet:[/1] any USB-C Ethernet adapter. Android handles it natively.",
+"tr": "[1]Ethernet:[/1] cualquier adaptador USB-C Ethernet. Android lo gestiona nativamente.",
+"v": 3
+},
+"43a2ec726bbae180": {
+"en": "Lenze 8400 StateLine C parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Lenze 8400 StateLine C desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"b49e74d2d088d8f9": {
+"en": "Faults screen with causes and reset notes from the manual (Hitachi WJ200)",
+"tr": "Pantalla de fallos con causas y notas de reinicio del manual (Hitachi WJ200)",
+"v": 3
+},
+"22c9d7a7d5386858": {
+"en": "Backup restore runs inside the Box, so a lost phone link does not stop it",
+"tr": "La copia de seguridad y restauración se ejecutan dentro de la ServMod Box, por lo que una conexión de teléfono perdida no la detiene",
+"v": 3
+},
+"0063b048c0a85877": {
+"en": "Danfoss VLT Micro Drive FC 51 [1]Tested on a drive[/1] [2]Device page[/2]",
+"tr": "Danfoss VLT Micro Drive FC 51 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"6758ab40be5ab9c2": {
+"en": "Same brand: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2].",
+"tr": "Misma marca: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2].",
+"v": 3,
+"rule": 1
+},
+"303e4de03f2ec73a": {
+"en": "Hitachi WJ C1 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Hitachi WJ C1 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"611137ad783c68c8": {
+"en": "Hitachi WJ200 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Hitachi WJ200 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"be2bb0012f0d3b6b": {
+"en": "Fault codes: [1]all Hitachi WJ200 fault codes with meaning and checks[/1].",
+"tr": "Códigos de fallo: [1]todos los códigos de fallo Hitachi WJ200 con significado y comprobaciones[/1].",
+"v": 3
+},
+"9fd8c5824d965b4c": {
+"en": "Hitachi WL200 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Hitachi WL200 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"392d30a194c4cfb1": {
+"en": "Yaskawa GA500 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Yaskawa GA500 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"8fb8a48b777dd96d": {
+"en": "RS-485: USB-RS485 adapter or the ServMod Box. Register map from the manual.",
+"tr": "RS-485: Adaptador USB-RS485 o el ServMod Box. Mapa de registros del manual.",
+"v": 3
+},
+"656e31bceb72e9ff": {
+"en": "Inovance MD500 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Inovance MD500 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"8af70770ce33483d": {
+"en": "RS-485, RS-232, CAN, USB host and Ethernet, reached over Wi-Fi or Bluetooth",
+"tr": "RS-485, RS-232, CAN, host USB y Ethernet, alcanzados a través de Wi-Fi o Bluetooth",
+"v": 3
+},
+"3fe23ea50b4d8c28": {
+"en": "Same brand: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2].",
+"tr": "Misma marca: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2].",
+"v": 3,
+"rule": 1
+},
+"6f5f219867af4151": {
+"en": "Wi-Fi, Ethernet and Bluetooth analyser, ping, port scan and Modbus TCP read.",
+"tr": "Analizador Wi-Fi, Ethernet y Bluetooth, ping, escaneo de puertos y lectura Modbus TCP.",
+"v": 3
+},
+"6f0eec5113f88655": {
+"en": "Works through a USB-RS232 adapter or the ServMod Box over Wi-Fi or Bluetooth",
+"tr": "Funciona a través de un adaptador USB-RS232 o el ServMod Box vía Wi-Fi o Bluetooth",
+"v": 3
+},
+"d3807551a2950e3d": {
+"en": "A tag opens a backup with its drive program, a manual or any tool in ServMod",
+"tr": "Una etiqueta abre una copia de seguridad con su programa del variador, un manual o cualquier herramienta en ServMod",
+"v": 3
+},
+"315d8fa7888d9471": {
+"en": "[1]USB-A to micro-USB cable[/1][br]For drives with a micro-USB service port.",
+"tr": "[1]Cable USB-A a micro-USB[/1][br]Para variadores con un puerto de servicio micro-USB.",
+"v": 3
+},
+"25057c9be97db69e": {
+"en": "The exact model and series, for example VLT FC 280 rather than only Danfoss.",
+"tr": "El modelo y la serie exactos, por ejemplo VLT FC 280 en lugar de solo Danfoss.",
+"v": 3
+},
+"53141a3b1b37c189": {
+"en": "RS-485 adapter, USS protocol. Parameters, faults and control from the manual.",
+"tr": "Adaptador RS-485, protocolo USS. Parámetros, fallos y control del manual.",
+"v": 3
+},
+"1f953eb1bc5e661a": {
+"en": "[1]RS-485:[/1] a USB-RS485 adapter with an FTDI, CP210x, CH34x or CH343 chip.",
+"tr": "[1]RS-485:[/1] un adaptador USB a RS-485 con un chip FTDI, CP210x, CH34x o CH343.",
+"v": 3
+},
+"4c7e32a8a5dfac71": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by ABB.",
+"tr": "ServMod es una herramienta independiente. No está fabricado, aprobado ni soportado por ABB.",
+"v": 3
+},
+"7324d8ffeb603a3e": {
+"en": "[1]Tested on a drive[/1] Tested on a real drive over RS-485, USB and the Box.",
+"tr": "[1]Probado en un variador[/1] Probado en un variador real a través de RS-485, USB y el ServMod Box.",
+"v": 3
+},
+"49980dc1ca94547f": {
+"en": "Danfoss VLT 2800 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Danfoss VLT 2800 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"ea4d9925888bfffe": {
+"en": "Schneider ATV320 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Schneider ATV320 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"afb7aa7ac6b782b1": {
+"en": "Siemens OP17 operator panel: backup and write from an Android phone - ServMod",
+"tr": "Panel de operador Siemens OP17: copia de seguridad y escritura desde un teléfono Android - ServMod",
+"v": 3
+},
+"c43de9acaef13aa4": {
+"en": "Vibration and sound checks with history, to compare before and after service.",
+"tr": "Comprobaciones de vibración y sonido con historial, para comparar antes y después del servicio.",
+"v": 3
+},
+"843861773ba3e54c": {
+"en": "[1]USB-RS485 adapter[/1][2]OTG cable to the phone, RS-485 to the equipment[/2]",
+"tr": "[1]Adaptador USB-RS485[/1][2]Cable OTG al teléfono, RS-485 al equipo[/2]",
+"v": 3
+},
+"2b0014dc000d39dc": {
+"en": "Allen-Bradley PowerFlex 525 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Allen-Bradley PowerFlex 525 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"4ed127c52d9957a6": {
+"en": "Reads 675 parameters. Through the ServMod Box the read takes about 44 seconds.",
+"tr": "Lee 675 parámetros. A través del ServMod Box la lectura tarda aproximadamente 44 segundos.",
+"v": 3
+},
+"8e57dfea9c37a62b": {
+"en": "Model is detected from the drive, so the right parameter list loads by itself.",
+"tr": "El modelo se detecta desde el variador, por lo que la lista de parámetros correcta se carga automáticamente.",
+"v": 3
+},
+"1c4fb59f7682520b": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by INVT.",
+"tr": "ServMod es una herramienta independiente. No está fabricada, aprobada o soportada por INVT.",
+"v": 3
+},
+"73081d444eb99513": {
+"en": "Calc: power, cable size, resistor colours, UK wiring colours, Ethernet pinouts",
+"tr": "Calc: potencia, tamaño de cable, colores de resistencias, colores del cableado del Reino Unido, asignaciones de pines Ethernet",
+"v": 3
+},
+"29bf22a91265813e": {
+"en": "Whether you need to read parameters, write them, run the drive or read faults.",
+"tr": "Ya sea que necesite leer parámetros, escribirlos, ejecutar el variador o leer fallos.",
+"v": 3
+},
+"d12540a374f210bc": {
+"en": "Siemens OP17 operator panel [1]Draft, spare panels only[/1] [2]Device page[/2]",
+"tr": "Panel de operador Siemens OP17 [1]Borrador, solo paneles de repuesto[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"90a5669cf582afd2": {
+"en": "ServMod cheat sheet showing the T568B Ethernet wiring colours and pin functions",
+"tr": "Hoja de trucos de ServMod que muestra los colores y funciones de los pines del cableado Ethernet T568B",
+"v": 3
+},
+"af24f8dcefa6adff": {
+"en": "Free to use. Pro (one-time) unlocks writing, and it is one tap away in the app.",
+"tr": "Gratis para usar. Pro (única vez) desbloquea la escritura, y está a un toque en la aplicación.",
+"v": 3
+},
+"d35b1ad30951ef17": {
+"en": "Danfoss VLT FC 280 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Danfoss VLT FC 280 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"e64e0056668e2b85": {
+"en": "Fault codes: [1]all Danfoss VLT FC 280 fault codes with meaning and checks[/1].",
+"tr": "Códigos de fallo: [1]todos los códigos de fallo de Danfoss VLT FC 280 con significado y comprobaciones[/1].",
+"v": 3
+},
+"b9108a5a68846e68": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Delta.",
+"tr": "ServMod es una herramienta independiente. No está fabricada, aprobada o soportada por Delta.",
+"v": 3
+},
+"9830fb728a677b9a": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Lenze.",
+"tr": "ServMod es una herramienta independiente. No está fabricada, aprobada o soportada por Lenze.",
+"v": 3
+},
+"576b59573693e4fd": {
+"en": "Mitsubishi FR-D700 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Mitsubishi FR-D700 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"7120fb0bf0fa3c97": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Omron.",
+"tr": "ServMod es una herramienta independiente. No está fabricada, aprobada o soportada por Omron.",
+"v": 3
+},
+"cc478fdf6d922997": {
+"en": "Omron 3G3MX2 (MX2) parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Omron 3G3MX2 (MX2) desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"154aff9eb54acf3f": {
+"en": "Fault codes: [1]all Omron 3G3MX2 (MX2) fault codes with meaning and checks[/1].",
+"tr": "Códigos de fallo: [1]todos los códigos de fallo Omron 3G3MX2 (MX2) con significado y comprobaciones[/1].",
+"v": 3
+},
+"9be4f39f52f32283": {
+"en": "Machine passwords in an encrypted vault, unlocked with the phone's screen lock.",
+"tr": "Contraseñas de máquina en una bóveda cifrada, desbloqueadas con el bloqueo de pantalla del teléfono.",
+"v": 3
+},
+"f48af4ccaf3e0edf": {
+"en": "Result is a backup file you write with Restore, or keep as your own saved setup",
+"tr": "El resultado es un archivo de copia de seguridad que se escribe con Restaurar, o se guarda como su propia configuración guardada.",
+"v": 3
+},
+"081eebef71caa4c0": {
+"en": "Written to spare panels and boards; use on production machines at your own risk",
+"tr": "Escrito en paneles y placas de repuesto; úselo en máquinas de producción bajo su propio riesgo.",
+"v": 3
+},
+"48faf662952daff0": {
+"en": "Make QR, Code 128, Code 39 and EAN-13 stickers in standard sizes and print them",
+"tr": "Cree pegatinas QR, Code 128, Code 39 y EAN-13 en tamaños estándar e imprímalas.",
+"v": 3
+},
+"b59d1ceb842d376f": {
+"en": "Draft: OBD2 and the Omron controller are not yet tried on a car or a controller",
+"tr": "Borrador: OBD2 y el controlador Omron aún no se han probado en un coche o un controlador.",
+"v": 3
+},
+"33fa36ee7c1ac86f": {
+"en": "Choose any folder through the Android picker (Google Drive or another provider)",
+"tr": "Elige cualquier carpeta a través del selector de Android (Google Drive u otro proveedor)",
+"v": 3
+},
+"82cb6ccce64a3d2e": {
+"en": "ServMod backup screen with Create backup, Import CSV and a list of saved backups",
+"tr": "Pantalla de copia de seguridad de ServMod con Crear copia de seguridad, Importar CSV y una lista de copias de seguridad guardadas",
+"v": 3
+},
+"d2db2ab5f035cfcc": {
+"en": "Change a value, write it, and read the drive again before you leave the machine.",
+"tr": "Cambia un valor, escríbelo y vuelve a leer el variador antes de dejar la máquina.",
+"v": 3
+},
+"5c642e4c0de75562": {
+"en": "Danfoss VLT Micro Drive FC 51 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Danfoss VLT Micro Drive FC 51 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"812c7c402dc5c201": {
+"en": "Omron E5CN temperature controller: read and set parameters from an Android phone",
+"tr": "Controlador de temperatura Omron E5CN: lee y ajusta parámetros desde un teléfono Android",
+"v": 3
+},
+"7ce409c50d759ef2": {
+"en": "A USB-RS485 adapter plugged into the phone, with two wires on its screw terminal",
+"tr": "Un adaptador USB-RS485 conectado al teléfono, con dos cables en su borne de conexión",
+"v": 3
+},
+"6093babad9339782": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Danfoss.",
+"tr": "ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por Danfoss.",
+"v": 3
+},
+"838bc3ecd9709fec": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Hitachi.",
+"tr": "ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por Hitachi.",
+"v": 3
+},
+"da3539210f1695a7": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Siemens.",
+"tr": "ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por Siemens.",
+"v": 3
+},
+"0eedd2e1542800fd": {
+"en": "Siemens SINAMICS V20 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Siemens SINAMICS V20 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"f65389e0dd1a0ca0": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Yaskawa.",
+"tr": "ServMod es una herramienta independiente. No está fabricada, aprobada o soportada por Yaskawa.",
+"v": 3
+},
+"de599330bb9a2e6e": {
+"en": "ServMod - VFD and frequency inverter backup, parameters and fault codes on Android",
+"tr": "ServMod - Copia de seguridad, parámetros y códigos de fallo para variadores e inversores en Android",
+"v": 3
+},
+"95b6abd4c7db3392": {
+"en": "The screens are the same for every supported drive, so you learn the routine once.",
+"tr": "Las pantallas son las mismas para cada variador compatible, así que aprendes la rutina una vez.",
+"v": 3
+},
+"338b48b5f48258ac": {
+"en": "USB-B service port on the drive: USB-C to USB-B cable straight into a USB-C phone.",
+"tr": "Puerto de servicio USB-B en el variador: cable USB-C a USB-B directamente a un teléfono USB-C.",
+"v": 3
+},
+"844107cb2faf1fe0": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Inovance.",
+"tr": "ServMod es una herramienta independiente. No está fabricada, aprobada o soportada por Inovance.",
+"v": 3
+},
+"a906e831db87fe40": {
+"en": "Nameplate (in Tools): photo of the motor plate read by AI with your own Gemini key",
+"tr": "Placa de características (en Herramientas): foto de la placa del motor leída por IA con tu propia clave Gemini",
+"v": 3
+},
+"550e1bf1b28efe8e": {
+"en": "PM45 fault guide: error alerts, front panel LEDs, print, network and RFID problems",
+"tr": "Guía de fallos PM45: alertas de error, LEDs del panel frontal, problemas de impresión, red y RFID",
+"v": 3
+},
+"b2f038d9e061ab0e": {
+"en": "Tachometer from the camera, magnet, vibration, light sensor or a slow-motion video",
+"tr": "Tacómetro desde la cámara, imán, vibración, sensor de luz o un vídeo a cámara lenta",
+"v": 3
+},
+"6e1f266dafefb6dc": {
+"en": "ServMod resistor colour band calculator showing 4.7 kilohm with 5 percent tolerance",
+"tr": "Calculadora de bandas de color de resistencias ServMod mostrando 4.7 kiloohmios con una tolerancia del 5 por ciento",
+"v": 3
+},
+"bad94f27c6ba390c": {
+"en": "ServMod is made by Dariusz Grabowski, a maintenance engineer in the United Kingdom.",
+"tr": "ServMod está hecho por Dariusz Grabowski, un ingeniero de mantenimiento en el Reino Unido.",
+"v": 3
+},
+"d6e7b7110f24b9af": {
+"en": "Lenze 8400 StateLine C parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Lenze 8400 StateLine C desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"1553fa0c03f2f877": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Schneider.",
+"tr": "ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por Schneider.",
+"v": 3
+},
+"ecbd05fa4d645152": {
+"en": "USB-RS485 adapter on terminals D+ and D- of TB4. Switch S2 to ON on the last drive.",
+"tr": "Adaptador USB-RS485 en los bornes D+ y D- de TB4. Poner el interruptor S2 en ON en el último variador.",
+"v": 3
+},
+"e0f4aaae15b827c2": {
+"en": "Checked on WL200 and WJ-C1; some ready-made programs are not yet tried on a machine",
+"tr": "Comprobado en WL200 y WJ-C1; algunos programas prefabricados aún no se han probado en una máquina",
+"v": 3
+},
+"4444ce8b2061fd74": {
+"en": "[1]USB cable[/1][2]Direct to drives with a USB port, ESP32 boards and USB sticks[/2]",
+"tr": "[1]Cable USB[/1][2]Directo a los variadores con un puerto USB, placas ESP32 y memorias USB[/2]",
+"v": 3
+},
+"b46752e951c34608": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Mitsubishi.",
+"tr": "ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por Mitsubishi.",
+"v": 3
+},
+"e01c81590ad2f10f": {
+"en": "Read the present value, setpoint, alarms and parameters; back up and set parameters.",
+"tr": "Leer el valor presente, el consigna, las alarmas y los parámetros; hacer una copia de seguridad y establecer los parámetros.",
+"v": 3
+},
+"c20c77e431077a7c": {
+"en": "Modbus only, set parameter P2023 = 2. The parameter table covers about 60 registers.",
+"tr": "Solo Modbus, configure el parámetro P2023 = 2. La tabla de parámetros cubre aproximadamente 60 registros.",
+"v": 3
+},
+"acc69406d93c6767": {
+"en": "OBD2 virtual dashboard in landscape with several gauge styles and your own wallpaper",
+"tr": "Panel virtual OBD2 en modo horizontal con varios estilos de indicador y su propio fondo de pantalla",
+"v": 3
+},
+"93fd32fb3f33623f": {
+"en": "Swap A and B if the drive still does not answer. Labelling differs between adapters.",
+"tr": "Intercambie A y B si el variador aún no responde. El etiquetado difiere entre adaptadores.",
+"v": 3
+},
+"280b33b1f88ceb3d": {
+"en": "Only if you want a reply or to hear when it is added. We do not add you to any list.",
+"tr": "Solo si desea una respuesta o ser notificado cuando se agregue. No lo añadiremos a ninguna lista.",
+"v": 3
+},
+"434bcd86401dcf45": {
+"en": "Omron E5CN temperature controller [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "Omron E5CN temperature controller [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"309c78ade336e018": {
+"en": "Your phone is the tool. A small adapter or the ServMod Box links it to the equipment.",
+"tr": "Su teléfono es la herramienta. Un pequeño adaptador o el ServMod Box lo conecta al equipo.",
+"v": 3
+},
+"5a80a5e079ca8070": {
+"en": "[1]Printers and networks[/1][2]Honeywell PM45, Zodiac, any Wi-Fi or Ethernet link[/2]",
+"tr": "[1]Impresoras y redes[/1][2]Honeywell PM45, Zodiac, cualquier enlace Wi-Fi o Ethernet[/2]",
+"v": 3
+},
+"08eac0b4241ed9d0": {
+"en": "CAN through the ServMod Box. A USB-CAN adapter (slcan) is coming and is not yet tried.",
+"tr": "CAN a través del ServMod Box. Se está desarrollando un adaptador USB-CAN (slcan) que aún no se ha probado.",
+"v": 3
+},
+"e65b0de5f94e2293": {
+"en": "Record a ProTool or ProSave transfer into a backup file and write it to a spare panel.",
+"tr": "Grabe una transferencia ProTool o ProSave en un archivo de copia de seguridad y escríbalo en un panel de repuesto.",
+"v": 3
+},
+"f245e259b0e6889a": {
+"en": "Close-up of the mini-USB port and RJ45 socket on the front of a Hitachi WL200 inverter",
+"tr": "Primer plano del puerto mini-USB y el conector RJ45 en la parte frontal de un variador Hitachi WL200",
+"v": 3
+},
+"0767f75da60140bf": {
+"en": "USB cable (mini-USB) from the inverter, or a USB-RS485 adapter on the RS-485 terminals",
+"tr": "Cable USB (mini-USB) desde el variador, o un adaptador USB-RS485 en los bornes RS-485",
+"v": 3
+},
+"fc4f8de723e255e2": {
+"en": "Stop always works, in every plan. Prices include all taxes; we are not VAT registered.",
+"tr": "Detener siempre funciona, en todos los planes. Los precios incluyen todos los impuestos; no estamos registrados en el IVA.",
+"v": 3
+},
+"08060aa027c81624": {
+"en": "Need help with a drive that is already supported? Use the [1]support page[/1] instead.",
+"tr": "¿Necesita ayuda con un variador que ya está soportado? Use la [1]página de soporte[/1] en su lugar.",
+"v": 3
+},
+"d9aa62745d560ac1": {
+"en": "Real screens from ServMod on a phone: the drive work first, then the toolbox around it.",
+"tr": "Pantallas reales de ServMod en un teléfono: primero funciona el variador, luego las herramientas alrededor de él.",
+"v": 3
+},
+"b211a82f771fcba9": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Allen-Bradley.",
+"tr": "ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por Allen-Bradley.",
+"v": 3
+},
+"6db6117f1b3d173f": {
+"en": "[1]USB to RS-232 adapter[/1][br]USB-A plug, 9-pin D-sub plug. Used with an OTG adapter.",
+"tr": "[1]Adaptador USB a RS-232[/1][br]Conector USB-A, conector D-sub de 9 pines. Se utiliza con un adaptador OTG.",
+"v": 3
+},
+"c8c3028490e24294": {
+"en": "Wiring for each drive is on the [1]wiring diagrams[/1] and the [2]connection guides[/2].",
+"tr": "El cableado para cada variador está en los [1]esquemas de conexión[/1] y las [2]guías de conexión[/2].",
+"v": 3
+},
+"76f3b065ec5598c2": {
+"en": "Allen-Bradley PowerFlex 525 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Allen-Bradley PowerFlex 525 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"486d85efd8199368": {
+"en": "Fault codes: [1]all Allen-Bradley PowerFlex 525 fault codes with meaning and checks[/1].",
+"tr": "Códigos de fallo: [1]todos los códigos de fallo de Allen-Bradley PowerFlex 525 con significado y comprobaciones[/1].",
+"v": 3
+},
+"3421861727bea451": {
+"en": "ServMod Box: its USB host port to the mini-USB port, or its RS-485 channel to SP and SN.",
+"tr": "ServMod Box: su puerto USB host al puerto mini-USB, o su canal RS-485 a SP y SN.",
+"v": 3
+},
+"2a80620f2192eeba": {
+"en": "The key comes from your e-mail address, so the real protection is your own cloud account",
+"tr": "La clave proviene de su dirección de correo electrónico, por lo que la verdadera protección es su propia cuenta en la nube.",
+"v": 3
+},
+"40ff1dd8a04f5593": {
+"en": "The code is checked inside the app, so ServMod keeps working with no internet connection.",
+"tr": "El código se comprueba dentro de la app, por lo que ServMod sigue funcionando sin conexión a internet.",
+"v": 3
+},
+"53f8cffbdbb292e4": {
+"en": "[1]Wi-Fi, Ethernet, Bluetooth[/1][2]Network gear, printers, PLCs and car OBD2 adapters[/2]",
+"tr": "[1]Wi-Fi, Ethernet, Bluetooth[/1][2]Equipos de red, impresoras, PLCs y adaptadores OBD2 para automóviles[/2]",
+"v": 3
+},
+"2887f6533083dd03": {
+"en": "Needs the optional FMBA-01 Modbus adapter module. Without it the drive has no Modbus port.",
+"tr": "Necesita el módulo adaptador Modbus opcional FMBA-01. Sin él, el variador no tiene puerto Modbus.",
+"v": 3
+},
+"0429c2d1b2fde464": {
+"en": "Danfoss VLT Micro Drive FC 51 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Danfoss VLT Micro Drive FC 51 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"981382d6b243e56e": {
+"en": "Omron E5CN temperature controller: read and set parameters from an Android phone - ServMod",
+"tr": "Controlador de temperatura Omron E5CN: lea y configure parámetros desde un teléfono Android - ServMod.",
+"v": 3
+},
+"c761f5ed1cd37dad": {
+"en": "A USB stick analyser and repair kit that works even when Android does not mount the stick.",
+"tr": "Un analizador y kit de reparación de memorias USB que funciona incluso cuando Android no monta la memoria.",
+"v": 3
+},
+"68a3d64b3639d878": {
+"en": "Writing is locked behind a confirmation, with an automatic backup before destructive steps",
+"tr": "La escritura está bloqueada tras una confirmación, con una copia de seguridad automática antes de los pasos destructivos.",
+"v": 3
+},
+"2a27bfdcc0630c49": {
+"en": "Still stuck? Send the drive model and what the screen says through the [1]support form[/1].",
+"tr": "¿Sigue atascado? Envíe el modelo del variador y lo que muestra la pantalla a través del [1]formulario de soporte[/1].",
+"v": 3
+},
+"7abe3e9454e27a05": {
+"en": "You can try the Free plan before you buy. Read the [1]refunds[/1] and [2]licence[/2] terms.",
+"tr": "Puede probar el plan Free antes de comprar. Lea las condiciones de [1]reembolso[/1] y [2]licencia[/2].",
+"v": 3
+},
+"503ad45f933d6424": {
+"en": "[1]Tested on a drive[/1] Tested on a PowerFlex 525: read, edit, restore, control and resets.",
+"tr": "[1]Probado en un variador[/1] Probado en un PowerFlex 525: leer, editar, restaurar, controlar y restablecer.",
+"v": 3
+},
+"eb583a3b34a06856": {
+"en": "USB-RS485 adapter on terminals 68 (P) and 69 (N). 9600 baud, 8E1, terminal 61 is the screen.",
+"tr": "Adaptador USB-RS485 en los bornes 68 (P) y 69 (N). 9600 baudios, 8E1, el borne 61 es la pantalla.",
+"v": 3
+},
+"c5793fa99c6c2861": {
+"en": "Emulator on the phone with input switches, output lights and timers before you load anything",
+"tr": "Emulador en el teléfono con interruptores de entrada, luces de salida y temporizadores antes de cargar nada.",
+"v": 3
+},
+"dd3fea799bf14df4": {
+"en": "Siemens OP17: read the panel memory directly, import ProSave files, restore to a spare panel",
+"tr": "Siemens OP17: lea directamente la memoria del panel, importe archivos ProSave, restaure a un panel de repuesto.",
+"v": 3
+},
+"b8148bec07bab3b9": {
+"en": "Fake size check: finds sticks whose real flash is much smaller than the capacity they report",
+"tr": "Comprobación de tamaño falso: encuentra memorias USB cuya memoria flash real es mucho más pequeña que la capacidad que informan.",
+"v": 3
+},
+"48dee5443e8f4816": {
+"en": "Who builds ServMod: a maintenance engineer with about 30 years of experience across industry.",
+"tr": "Quién construye ServMod: un ingeniero de mantenimiento con aproximadamente 30 años de experiencia en la industria.",
+"v": 3
+},
+"1c9b532f0a07cbdc": {
+"en": "More models and brands will follow. Tell us which drive you need on the [1]requests page[/1].",
+"tr": "Seguirán más modelos y marcas. Díganos qué variador necesita en la página de [1]solicitudes[/1].",
+"v": 3
+},
+"b375ecc1760cde40": {
+"en": "ServMod Box with the USB-RS232 adapter plugged into its USB host port, wireless to the phone.",
+"tr": "ServMod Box con el adaptador USB-RS232 conectado a su puerto USB host, inalámbrico al teléfono.",
+"v": 3
+},
+"13981a099d83b316": {
+"en": "Or use the front DB9 connector instead of the terminals: pin 8 (P) and pin 9 (N), pin 3 = GND.",
+"tr": "O utilice el conector DB9 frontal en lugar de los bornes: pin 8 (P) y pin 9 (N), pin 3 = GND.",
+"v": 3
+},
+"a1d8fc39b205e2b5": {
+"en": "Read a program from a drive, clone it to another, write it back and set the drive up to run it",
+"tr": "Lea un programa desde un variador, clónelo a otro, escríbalo de nuevo y configure el variador para ejecutarlo",
+"v": 3
+},
+"4bb18e0eabaedd1d": {
+"en": "Thermocontrollers: Omron E5CN over RS-485, with present value, setpoint, alarms and parameters",
+"tr": "Controladores de temperatura: Omron E5CN sobre RS-485, con valor presente, consigna, alarmas y parámetros",
+"v": 3
+},
+"c35ef4053633bc47": {
+"en": "ServMod Solar tool showing a sun path chart and the tilt and direction for aiming a solar panel",
+"tr": "Herramienta ServMod Solar que muestra un gráfico del recorrido solar y la inclinación y dirección para apuntar un panel solar",
+"v": 3
+},
+"80fc914ca53479b4": {
+"en": "Honeywell PM45 and ICE (Zodiac) printers: lists, settings, cable check. [1]In field testing[/1]",
+"tr": "Impresoras Honeywell PM45 e ICE (Zodiac): listas, ajustes, comprobación de cable. [1]En pruebas de campo[/1]",
+"v": 3
+},
+"83f054eabcc229bd": {
+"en": "USB-RS485 adapter on the RJ45 port: SG+ on pin 5 and SG- on pin 4. Do not connect pin 8 (+10 V).",
+"tr": "Adaptador USB-RS485 en el puerto RJ45: SG+ en el pin 5 y SG- en el pin 4. No conecte el pin 8 (+10 V).",
+"v": 3
+},
+"742c0d6a61178d7d": {
+"en": "[1]Tested on a drive[/1] Tested on a real drive: read, edit, manual control and backup all work.",
+"tr": "[1]Probado en un variador[/1] Probado en un variador real: leer, editar, control manual y copia de seguridad funcionan correctamente.",
+"v": 3
+},
+"b8244c7f27a0a389": {
+"en": "[1]ServMod Box[/1][2]RS-485, RS-232, CAN, USB host, Ethernet. Reached over Wi-Fi or Bluetooth[/2]",
+"tr": "[1]ServMod Box[/1][2]RS-485, RS-232, CAN, host USB, Ethernet. Accesible a través de Wi-Fi o Bluetooth[/2]",
+"v": 3
+},
+"542602dc882c191a": {
+"en": "It has no write function at all, so you can look at a running controller without risking a change.",
+"tr": "No tiene ninguna función de escritura, por lo que puede observar un controlador en funcionamiento sin riesgo de cambios.",
+"v": 3
+},
+"43dc2aef6e218799": {
+"en": "Motor, brand, drive and layout in four steps; sizes and currents are checked against the nameplate",
+"tr": "Motor, marca, variador y disposición en cuatro pasos; los tamaños y las corrientes se verifican con la placa de características.",
+"v": 3
+},
+"393d837f7cba094b": {
+"en": "Omron over FINS/UDP (port 9600) and Allen-Bradley Logix or Micro800 over EtherNet/IP (port 44818).",
+"tr": "Omron a través de FINS/UDP (puerto 9600) y Allen-Bradley Logix o Micro800 a través de EtherNet/IP (puerto 44818).",
+"v": 3
+},
+"4a373dfaca51101c": {
+"en": "ServMod NFC and Barcode screen with a QR code sticker preview and a button to print twelve stickers",
+"tr": "ServMod NFC y pantalla de código de barras con una vista previa de la etiqueta QR y un botón para imprimir doce etiquetas.",
+"v": 3
+},
+"9ee48949383ad12a": {
+"en": "Set any backup against the drive, or the drive against factory settings, and see only what differs.",
+"tr": "Establezca cualquier copia de seguridad contra el variador, o el variador contra los ajustes de fábrica, y vea solo lo que difiere.",
+"v": 3
+},
+"ca31a7682f2748ea": {
+"en": "Inverters, PLCs and printers ServMod works with, plus the USB-RS485 and Ethernet adapters you need.",
+"tr": "Variadores, PLCs e impresoras con las que funciona ServMod, además de los adaptadores USB-RS485 y Ethernet que necesita.",
+"v": 3
+},
+"09e8cbcd47304a68": {
+"en": "RS-485 adapter, USS protocol. Control and factory reset checked on a bench drive; the rest not yet.",
+"tr": "Adaptador RS-485, protocolo USS. Control y reinicio de fábrica comprobados en un variador de banco; el resto aún no.",
+"v": 3
+},
+"8dd3c1cafb04cb22": {
+"en": "A guided way to set up a drive from the motor nameplate. Draft: not yet used on a production drive.",
+"tr": "Una forma guiada de configurar un variador a partir de la placa del motor. Borrador: aún no se ha utilizado en un variador de producción.",
+"v": 3
+},
+"008d94476e647985": {
+"en": "JUMO safetyM STB/STW 701150 over USB (read, edit, backup, compare, write; checked on a test module)",
+"tr": "JUMO safetyM STB/STW 701150 por USB (leer, editar, copia de seguridad, comparar, escribir; comprobado en un módulo de prueba)",
+"v": 3
+},
+"420752741b23dc1d": {
+"en": "Chrome will warn that the file \"might be harmful\": tap [1]Download anyway[/1]. [2]How to install[/2]",
+"tr": "Chrome le advertirá que el archivo \"podría ser dañino\": toca [1]Descargar de todos modos[/1]. [2]Cómo instalar[/2]",
+"v": 3
+},
+"9fbad270699a30f7": {
+"en": "Your manuals: PDFs you download and keep offline, opened from the phone or by an NFC tag or barcode.",
+"tr": "Sus manuales: PDFs que descarga y guarda sin conexión, abiertos desde el teléfono o mediante una etiqueta NFC o código de barras.",
+"v": 3
+},
+"d5343f135745c34f": {
+"en": "Box and Ethernet checked on the bench; CAN and Steppers are still draft; the hardware is a prototype",
+"tr": "ServMod Box y Ethernet comprobados en el banco; CAN y motores paso a paso aún están en Borrador; el hardware es un prototipo",
+"v": 3
+},
+"92cd93215c676a15": {
+"en": "Use a data cable, not a charge-only cable, and an adapter with an FTDI, CP210x, CH34x or CH343 chip.",
+"tr": "Utilice un cable de datos, no solo un cable de carga, y un adaptador con un chip FTDI, CP210x, CH34x o CH343.",
+"v": 3
+},
+"64e2c0c1eea3b1f7": {
+"en": "Spirit level, magnet meter for motor and coil fields, ruler and picture measure, height from an angle",
+"tr": "Nivel de burbuja, magnetómetro para campos de motor y bobina, regla y medidor de imágenes, altura desde un ángulo",
+"v": 3
+},
+"46453dc7284e55da": {
+"en": "USB-RS485 adapter on the RS-485 terminals. The USB cable of the WJ200 does not work with ServMod yet.",
+"tr": "Adaptador USB-RS485 en los bornes RS-485. El cable USB del WJ200 no funciona con ServMod todavía.",
+"v": 3
+},
+"44ee98c5f374e006": {
+"en": "Bilwinco Q20: main program, PLC and product data to a folder per machine, restore, import of zip files",
+"tr": "Bilwinco Q20: programa principal, PLC y datos del producto a una carpeta por máquina, restaurar, importación de archivos zip",
+"v": 3
+},
+"1df1f06225f02591": {
+"en": "Hitachi WJ200 and WJ-C1 over RS-485 through the Box, Danfoss FC 280 read as fast as with a USB adapter",
+"tr": "Hitachi WJ200 y WJ-C1 a través de RS-485 mediante el ServMod Box, Danfoss FC 280 se lee tan rápido como con un adaptador USB",
+"v": 3
+},
+"c79df5f1fafa0249": {
+"en": "Wire the drive to the phone with a USB-RS485 adapter. Bench-test before you touch a production machine.",
+"tr": "Conecta el variador al teléfono con un adaptador USB-RS485. Prueba en banco antes de tocar una máquina de producción.",
+"v": 3
+},
+"38e449854460677c": {
+"en": "Cable check: counts link drops, lost replies, delay and speed to show a corroded plug or a damaged cable",
+"tr": "Comprobación del cable: cuenta las pérdidas de enlace, respuestas perdidas, retardo y velocidad para mostrar un conector corroído o un cable dañado",
+"v": 3
+},
+"0b671fcde578eb0d": {
+"en": "USB-RS485 adapter on terminals 68 and 69 or on the front DB9 (pins 8 and 9), also through the ServMod Box",
+"tr": "Adaptador USB-RS485 en los bornes 68 y 69 o en el DB9 frontal (pines 8 y 9), también a través del ServMod Box",
+"v": 3
+},
+"ac2c6ca2853fd159": {
+"en": "[1]One USB-C port:[/1] a phone has only one, so for Ethernet and RS-485 together use a powered USB-C hub.",
+"tr": "[1]Un puerto USB-C:[/1] un teléfono solo tiene uno, por lo que para Ethernet y RS-485 juntos use un concentrador USB-C con alimentación.",
+"v": 3
+},
+"a26736389c47046e": {
+"en": "Stroboscope, loupe with light and freeze, colour matcher with RAL names, leak finder using the microphone",
+"tr": "Estroboscopio, lupa con luz y congelación de imagen, identificador de color con nombres RAL, detector de fugas usando el micrófono",
+"v": 3
+},
+"7836aaf54db28388": {
+"en": "Use an isolated adapter if you can, and check the drive's bus parameters (group 8) if it does not answer.",
+"tr": "Utilice un adaptador aislado si es posible y compruebe los parámetros del bus del variador (grupo 8) si no responde.",
+"v": 3
+},
+"cb8e8f13fdd6af52": {
+"en": "Contact ServMod support and read answers to common questions about phones, adapters, drives and licences.",
+"tr": "Contacte con el soporte de ServMod y lea las respuestas a preguntas frecuentes sobre teléfonos, adaptadores, variadores y licencias.",
+"v": 3
+},
+"459e30701f8f1140": {
+"en": "ServMod demo packaging line emulator with simulated inputs and outputs and a note that no PLC is connected",
+"tr": "Línea de embalaje emuladora de ServMod con entradas y salidas simuladas y una nota que indica que no hay PLC conectado",
+"v": 3
+},
+"3616e2fb32ecd3a6": {
+"en": "Check that slave number, baud rate and format in ServMod match the drive. A mismatch looks like no answer.",
+"tr": "Compruebe que el número de esclavo, la velocidad de transmisión y el formato en ServMod coincidan con los del variador. Una discrepancia se manifiesta como falta de respuesta.",
+"v": 3
+},
+"dd0745b820dd86b5": {
+"en": "USB-RS485 adapter on the RS-485 terminals, USB through the ServMod Box, or the phone's own USB port (WJ-C1)",
+"tr": "Adaptador USB-RS485 en los bornes RS-485, USB a través del ServMod Box o el propio puerto USB del teléfono (WJ-C1)",
+"v": 3
+},
+"79928d5f35f5af5d": {
+"en": "USB-RS485 adapter on the Modbus RJ45 port: D1 on pin 4 and D0 on pin 5. Do not connect pin 7 (10 V supply).",
+"tr": "Adaptador USB-RS485 en el puerto Modbus RJ45: D1 en el pin 4 y D0 en el pin 5. No conecte el pin 7 (alimentación de 10 V).",
+"v": 3
+},
+"b001c277f93d455d": {
+"en": "The original control source is restored when you leave Control, and the model can be Auto or chosen by hand",
+"tr": "La fuente de control original se restaura al salir de Control, y el modelo puede ser Automático o elegido manualmente",
+"v": 3
+},
+"549b5e9d28f4d6ec": {
+"en": "The download is not available right now. Please try again later or write to [1][2][email protected][/2][/1].",
+"tr": "La descarga no está disponible en este momento. Por favor, inténtelo de nuevo más tarde o escriba a [1][2][email protected][/2][/1].",
+"v": 3
+},
+"3f7cb28e540a6c27": {
+"en": "Power, cable size (recommended and minimum), resistor colour code, wiring colours (UK) and Ethernet T568A/B.",
+"tr": "Potencia, tamaño del cable (recomendado y mínimo), código de colores de resistencias, colores de cables (Reino Unido) y Ethernet T568A/B.",
+"v": 3
+},
+"00afb15af42307f5": {
+"en": "Using a different drive? [1]Tell us which one you need[/1]. See also the [2]cables and adapters[/2] you need.",
+"tr": "¿Utiliza un variador diferente? [1]Indíquenos cuál necesita[/1]. Consulte también los [2]cables y adaptadores[/2] que necesita.",
+"v": 3
+},
+"a5f733821eae7100": {
+"en": "Read and set an Omron E5CN temperature controller over RS-485 with your phone, without the Omron PC software.",
+"tr": "Lea y configure un controlador de temperatura Omron E5CN a través de RS-485 con su teléfono, sin el software PC de Omron.",
+"v": 3
+},
+"bf394cc0f129eff8": {
+"en": "The RJ45 is for the remote operator only, not for ServMod. Changes to C071 to C075 apply after a power cycle.",
+"tr": "El RJ45 es solo para el operador remoto, no para ServMod. Los cambios en C071 a C075 se aplican después de un ciclo de encendido.",
+"v": 3
+},
+"eb25e978145a857f": {
+"en": "Using a different panel? [1]Tell us which one you need[/1]. See also the [2]cables and adapters[/2] you need.",
+"tr": "¿Utiliza un panel diferente? [1]Indíquenos cuál necesita[/1]. Consulte también los [2]cables y adaptadores[/2] que necesita.",
+"v": 3
+},
+"eaee6cdf3984fd8e": {
+"en": "An Android 7.0 or newer phone or tablet with USB host (OTG). Most phones from the last several years have it.",
+"tr": "Un teléfono o tableta Android 7.0 o posterior con USB host (OTG). La mayoría de los teléfonos de los últimos años lo tienen.",
+"v": 3
+},
+"1777c0a1065345ef": {
+"en": "Recover tab: undelete on FAT, carve files by signature and find lost partitions (not yet tried on many sticks)",
+"tr": "Pestaña Recuperar: eliminar archivos en FAT, extraer archivos por firma y encontrar particiones perdidas (aún no probado en muchas memorias USB)",
+"v": 3
+},
+"445eb438a8b4a2a9": {
+"en": "Tap [1]Open[/1] when the installation is done. Read the terms, tick the box and tap [2]Accept and continue[/2].",
+"tr": "Toca [1]Abrir[/1] cuando la instalación esté completa. Lee los términos, marca la casilla y toca [2]Aceptar y continuar[/2].",
+"v": 3
+},
+"5a9ed93c4fb79ae9": {
+"en": "[1]USB-A to mini-USB cable[/1][br]For drives with a mini-B service port, such as the Hitachi WL200 keypad port.",
+"tr": "[1]Cable USB-A a mini-USB[/1][br]Para variadores con un puerto de servicio mini-B, como el puerto del teclado Hitachi WL200.",
+"v": 3
+},
+"a247048f90c1c9e7": {
+"en": "Edit parameters, restore a backup to a new drive, run the motor manually and reset faults. Part of the Pro plan.",
+"tr": "Edita parámetros, restaura una copia de seguridad en un nuevo variador, ejecuta el motor manualmente y resetea fallos. Parte del plan Pro.",
+"v": 3
+},
+"9b2ff8ce96f798b7": {
+"en": "Parameters keep the codes and names from the manufacturer's manual, so what you read on screen matches the paper.",
+"tr": "Los parámetros mantienen los códigos y nombres del manual del fabricante, para que lo que lees en pantalla coincida con el papel.",
+"v": 3
+},
+"8d46c19df286de22": {
+"en": "The free version for Android 7.0 or newer. It needs no account and no code, and it works without a mobile signal.",
+"tr": "La versión gratuita para Android 7.0 o superior. No necesita cuenta ni código, y funciona sin señal móvil.",
+"v": 3
+},
+"4aafc2b01c45c9b3": {
+"en": "ServMod Compare and write dialog listing three differences between a backup and the inverter, each with a tick box",
+"tr": "Diálogo de comparación y escritura ServMod que lista tres diferencias entre una copia de seguridad y el variador, cada una con una casilla de verificación.",
+"v": 3
+},
+"b2bf38e1f9db7526": {
+"en": "Using a different controller? [1]Tell us which one you need[/1]. See also the [2]cables and adapters[/2] you need.",
+"tr": "¿Usas un controlador diferente? [1]Dinos cuál necesitas[/1]. Consulta también los [2]cables y adaptadores[/2] necesarios.",
+"v": 3
+},
+"9f20749bb705a141": {
+"en": "[1]Not yet tried on a drive[/1] The WJ C1 version of this drive is tested. The WJ200 itself has not been tried yet.",
+"tr": "[1]Aún no probado en un variador[/1] La versión WJ C1 de este variador ha sido probada. El WJ200 en sí aún no se ha probado.",
+"v": 3
+},
+"5129bdeeab1134a6": {
+"en": "The front DB9 connector carries the same RS-485 as terminals 68 and 69: pin 8 = P, pin 9 = N, pin 3 = GND (optional).",
+"tr": "El conector DB9 frontal lleva el mismo RS-485 que los bornes 68 y 69: pin 8 = P, pin 9 = N, pin 3 = GND (opcional).",
+"v": 3
+},
+"d1439e15f2bbd1a3": {
+"en": "[1]USB-C to USB-B cable[/1][br]Square USB-B port, for example the Danfoss VLT FC 280. Goes straight into a USB-C phone.",
+"tr": "[1]Cable USB-C a USB-B[/1][br]Puerto USB-B cuadrado, por ejemplo el Danfoss VLT FC 280. Se conecta directamente a un teléfono USB-C.",
+"v": 3
+},
+"2cb46b73905ab349": {
+"en": "[1]Free:[/1] connect, read, monitor, fault history, backup to a file, compare, and all the field tools. No code needed.",
+"tr": "[1]Free:[/1] conectar, leer, monitorizar, historial de fallos, copia de seguridad a un archivo, comparar y todas las herramientas de campo. No se necesita código.",
+"v": 3
+},
+"4fb12afd7f7ac25a": {
+"en": "The Free plan needs no account and no code. Pro, bought once, unlocks writing to a drive. It is one tap away in the app.",
+"tr": "El plan Free no necesita cuenta ni código. Pro, comprado una vez, desbloquea la escritura en un variador. Está a un solo toque en la app.",
+"v": 3
+},
+"ee55ad1ef1836677": {
+"en": "USB-RS485 adapter on connector X1 of the FMBA-01 Modbus adapter module (adapter A+ to X1.2, B- to X1.3, ground to X1.4).",
+"tr": "Adaptador USB-RS485 en el conector X1 del módulo adaptador Modbus FMBA-01 (adaptador A+ a X1.2, B- a X1.3, tierra a X1.4).",
+"v": 3
+},
+"b3d97f35d03bf585": {
+"en": "USB-RS485 adapter on terminals 68 (P/+) and 69 (N/-). 9600 baud, 8E1, slave 1. Swap the two wires if there is no answer.",
+"tr": "Adaptador USB-RS485 en los bornes 68 (P/+) y 69 (N/-). 9600 baudios, 8E1, esclavo 1. Intercambie los dos cables si no hay respuesta.",
+"v": 3
+},
+"6655051963e05a7e": {
+"en": "[1]USB-C OTG adapter[/1][br]USB-C plug on the phone, USB-A socket for the cable or adapter. Most connections start here.",
+"tr": "[1]Adaptador USB-C OTG[/1][br]Conector USB-C en el teléfono, conector USB-A para el cable o adaptador. La mayoría de las conexiones comienzan aquí.",
+"v": 3
+},
+"6966aedd883ea37e": {
+"en": "Layouts for start/stop, preset speeds, 4-20 mA, second ramp, PID, Modbus and more, with notes from the manual highlighted",
+"tr": "Diseños para inicio/parada, velocidades predefinidas, 4-20 mA, segunda rampa, PID, Modbus y más, con notas del manual resaltadas",
+"v": 3
+},
+"c0d72d12964311ad": {
+"en": "ServMod plans and prices: Free, Pro (one-time) and yearly Subscription. How licences, activation codes and accounts work.",
+"tr": "Planes y precios de ServMod: Gratis, Pro (única vez) y Suscripción anual. Cómo funcionan las licencias, los códigos de activación y las cuentas.",
+"v": 3
+},
+"80f8fe5dd0da1920": {
+"en": "ServMod list of supported inverters: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi, Delta, INVT, ABB, Inovance",
+"tr": "Lista de variadores compatibles con ServMod: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi, Delta, INVT, ABB, Inovance",
+"v": 3
+},
+"0ca25cca75ef390c": {
+"en": "USB-RS485 adapter on the DSI port (RJ45, pins 4 and 5). This is not an Ethernet port: never plug an Ethernet cable into it.",
+"tr": "Adaptador USB-RS485 en el puerto DSI (RJ45, pines 4 y 5). No es un puerto Ethernet: nunca conecte un cable Ethernet a él.",
+"v": 3
+},
+"e1d343829aeb95db": {
+"en": "Drive converter: replace a drive with another brand from the old drive's backup and see which parameters have no equivalent",
+"tr": "Variador: reemplace un variador por otra marca desde la copia de seguridad del variador antiguo y vea qué parámetros no tienen equivalente",
+"v": 3
+},
+"ddbaec6ab7f0ce36": {
+"en": "Steppers: run, jog, moves, speed and acceleration ladders, resonance sweep, endurance and stress programs, with a simulator",
+"tr": "Motores paso a paso: ejecutar, movimientos de prueba, escaleras de velocidad y aceleración, barrido de resonancia, programas de resistencia y estrés, con un simulador",
+"v": 3
+},
+"858478c5a5d9c47d": {
+"en": "ServMod Drive converter: pick the old drive's backup, then the new drive brand, with a list of drives marked everything found",
+"tr": "Conversor de ServMod Drive: seleccione la copia de seguridad del variador antiguo, luego la marca del nuevo variador, con una lista de variadores marcando todo lo encontrado",
+"v": 3
+},
+"d1126b174b5b566b": {
+"en": "ServMod Nameplate screen with motor values such as power, frequency, voltage, current, speed and poles filled in from a photo",
+"tr": "Pantalla de placa identificativa de ServMod con valores del motor como potencia, frecuencia, voltaje, corriente, velocidad y polos rellenados a partir de una foto",
+"v": 3
+},
+"6319ebf77568dc2c": {
+"en": "ServMod Box CAN channel to the X1 terminals CH, CL and CG (CAN-High, CAN-Low, ground). Twisted pair, terminated at both ends.",
+"tr": "Canal CAN de ServMod Box a los terminales X1 CH, CL y CG (CAN-High, CAN-Low, tierra). Par trenzado, terminado en ambos extremos.",
+"v": 3
+},
+"12bceefa62a6ce2e": {
+"en": "In the app open Settings, Subscription, and tap Buy (or buy here on this page). The Subscription is offered once you own Pro.",
+"tr": "En la app abre Ajustes, Suscripción y toca Comprar (o compra aquí en esta página). La Suscripción se ofrece una vez que posees Pro.",
+"v": 3
+},
+"a2f57af19be67aaf": {
+"en": "Each licence will be tied to your account email. Sign in, enter the Device ID of the new phone and get a new activation code.",
+"tr": "Cada licencia estará vinculada al correo electrónico de tu cuenta. Inicia sesión, introduce el ID del Dispositivo del nuevo teléfono y obtén un nuevo código de activación.",
+"v": 3
+},
+"cb08f1d788ccda93": {
+"en": "Read every parameter and save the backup on the phone. You can share it as a file or keep it as the reference for the machine.",
+"tr": "Lee cada parámetro y guarda la copia de seguridad en el teléfono. Puedes compartirla como archivo o mantenerla como referencia para la máquina.",
+"v": 3
+},
+"2c45e81c9dd14bed": {
+"en": "Plug the USB-RS485 adapter into the phone and wire A and B to the drive. ServMod finds the adapter and asks for permission once.",
+"tr": "Conecta el adaptador USB-RS485 al teléfono y conecta A y B al variador. ServMod encuentra el adaptador y solicita permiso una vez.",
+"v": 3
+},
+"82ad7548398c34a7": {
+"en": "Download the free version of ServMod for Android: parameter backup and compare for inverters, with cable and wiring cheat sheets.",
+"tr": "Descarga la versión gratuita de ServMod para Android: copia de seguridad y comparación de parámetros para inversores, con hojas de trucos de cables y esquemas de conexión.",
+"v": 3
+},
+"ff0b7bb204f79b32": {
+"en": "A receipt arrives by email. If you lose or replace your phone, sign in with that email and move the licence to the new Device ID.",
+"tr": "Recibirás un recibo por correo electrónico. Si pierdes o reemplazas tu teléfono, inicia sesión con ese correo electrónico y transfiere la licencia al nuevo ID del Dispositivo.",
+"v": 3
+},
+"be4582923ae843a4": {
+"en": "More models are planned. Tell us what you need through the support form. Tell us the exact model and the protocol, if you know it.",
+"tr": "Se planifican más modelos. Indícanos lo que necesitas a través del formulario de soporte. Indica el modelo exacto y el protocolo, si lo conoces.",
+"v": 3
+},
+"861dbc83206bc237": {
+"en": "Tell us what you were doing, which drive or printer it was and what the screen said. A short answer from you saves a long exchange.",
+"tr": "Indícanos qué estabas haciendo, qué variador o impresora era y qué mostraba la pantalla. Una respuesta breve tuya ahorra un intercambio largo.",
+"v": 3
+},
+"7318a7de9847f8af": {
+"en": "The Access vault uses AES-GCM through the Android keystore, hides itself from screenshots, and clears the clipboard after 30 seconds.",
+"tr": "La bóveda de acceso utiliza AES-GCM a través del almacén de claves de Android, se oculta de las capturas de pantalla y borra el portapapeles después de 30 segundos.",
+"v": 3
+},
+"ca2474977adf967f": {
+"en": "USB-RS485 adapter on terminals 68 (P/+) and 69 (N/-). FC protocol, 9600 baud, 8E1, slave 1. Swap the two wires if there is no answer.",
+"tr": "Adaptador USB-RS485 en los bornes 68 (P/+) y 69 (N/-). Protocolo FC, 9600 baudios, 8E1, esclavo 1. Intercambie los dos cables si no hay respuesta.",
+"v": 3
+},
+"48b6113bb337968b": {
+"en": "Read Omron (FINS over UDP) and Allen-Bradley (EtherNet/IP) controllers with live values and a change list. It never writes to the PLC.",
+"tr": "Lee los controladores Omron (FINS sobre UDP) y Allen-Bradley (EtherNet/IP) con valores en vivo y una lista de cambios. Nunca escribe al PLC.",
+"v": 3
+},
+"1ba454b7a4da2dcc": {
+"en": "What the connections in the guides below are made of. Most phones need the OTG adapter first, then the cable or adapter for the drive.",
+"tr": "¿De qué están hechos las conexiones en las guías que se muestran a continuación? La mayoría de los teléfonos necesitan primero el adaptador OTG, luego el cable o adaptador para el variador.",
+"v": 3
+},
+"2eefe54259260395": {
+"en": "Do not plug the phone straight into the micro-USB port: the drive loses the link right after connecting. Use the Box USB host or RS-485.",
+"tr": "No conecte el teléfono directamente al puerto micro-USB: el variador pierde la conexión inmediatamente después de conectar. Utilice el ServMod Box USB host o RS-485.",
+"v": 3
+},
+"c0815a1ad637d9ba": {
+"en": "[1]Your Android phone[/1][2]ServMod app[/2][3]Works offline. Backups, parameters, manual control, fault codes, wiring and field tools.[/3]",
+"tr": "[1]Su teléfono Android[/1][2]Aplicación ServMod[/2][3]Funciona sin conexión. Copias de seguridad, parámetros, control manual, códigos de fallo, cableado y herramientas de campo.[/3]",
+"v": 3
+},
+"5e87a43928403154": {
+"en": "USB-RS485 adapter on the PU connector (RJ45): the signal pair is made by joining pins 3 and 5 and pins 4 and 6. Do not use the power pins.",
+"tr": "Adaptador USB-RS485 en el conector PU (RJ45): el par de señales se crea uniendo los pines 3 y 5 y los pines 4 y 6. No utilice los pines de alimentación.",
+"v": 3
+},
+"54be7e45c444bf03": {
+"en": "ServMod Setup screen with motor, drive and layout chosen, a Start/Stop plus Up/Down wiring diagram and Save file and Write to drive buttons",
+"tr": "Pantalla de configuración de ServMod con motor, variador y diseño elegidos, un esquema de conexión Start/Stop más Up/Down y botones Guardar archivo y Escribir al variador",
+"v": 3
+},
+"b3b144fb947611d7": {
+"en": "ServMod Tools grid: Level, Magnet, Tacho, Slow-mo, Loupe, Strobe, Leak, Ruler, Picture, Height, Colour, Solar, Vibration, Pipe/Cable and IR",
+"tr": "Cuadrícula de herramientas ServMod: Nivel, Imán, Tacómetro, Cámara lenta, Lupa, Estroboscópico, Fuga, Regla, Imagen, Altura, Color, Solar, Vibración, Tubería/Cable e IR",
+"v": 3
+},
+"fd13a9a52d4038db": {
+"en": "[1]Draft[/1] Draft. Writing to a clean spare panel works and the dump matches byte for byte; starting the panel on a machine is not tested.",
+"tr": "[1]Borrador[/1] Borrador. Escribir en un panel de repuesto limpio funciona y el volcado coincide byte a byte; no se ha probado el arranque del panel en una máquina.",
+"v": 3
+},
+"8f52086d014cb493": {
+"en": "Scan and program NFC tags and barcodes. A tag opens a backup, a manual or any tool in ServMod. Make QR and barcode stickers and print them.",
+"tr": "Escanea y programa etiquetas NFC y códigos de barras. Una etiqueta abre una copia de seguridad, un manual o cualquier herramienta en ServMod. Crea pegatinas QR y de código de barras e imprímelas.",
+"v": 3
+},
+"ca7f43db4fa27852": {
+"en": "The same diagrams that are inside the app: how to connect each drive, controller or panel to the phone. Tap a diagram to open it full size.",
+"tr": "Los mismos esquemas que están dentro de la app: cómo conectar cada variador, controlador o panel al teléfono. Toca un esquema para abrirlo a tamaño completo.",
+"v": 3
+},
+"e7200574bc6a92f3": {
+"en": "USB-RS485 adapter on terminals 11 (B+) and 12 (A-). The model needs the communications option; 120 ohm termination at both ends of the line.",
+"tr": "Adaptador USB-RS485 en los bornes 11 (B+) y 12 (A-). El modelo necesita la opción de comunicaciones; terminación de 120 ohmios en ambos extremos de la línea.",
+"v": 3
+},
+"32cc9c4f209fbbc9": {
+"en": "How to wire Omron MX2, Hitachi WJ200/WL200, Danfoss FC 280 and Allen-Bradley PowerFlex 520/525 drives to the phone with a USB-RS485 adapter.",
+"tr": "Cómo cablear variadores Omron MX2, Hitachi WJ200/WL200, Danfoss FC 280 y Allen-Bradley PowerFlex 520/525 al teléfono con un adaptador USB-RS485.",
+"v": 3
+},
+"d2d8e5dcf2262e33": {
+"en": "Use ServMod free as long as you like. Pro is a one-time purchase that unlocks writing to a drive. Pay by card or PayPal, here or in the app.",
+"tr": "Usa ServMod Free todo el tiempo que quieras. Pro es una compra única que desbloquea la escritura en un variador. Paga con tarjeta o PayPal, aquí o en la app.",
+"v": 3
+},
+"e711ba53f1fde8e8": {
+"en": "For drives, a USB-RS485 adapter with an FTDI, CP210x, CH34x or CH343 chip. For printers, a USB-C Ethernet adapter. See the connection guides.",
+"tr": "Para variadores, un adaptador USB-RS485 con un chip FTDI, CP210x, CH34x o CH343. Para impresoras, un adaptador USB-C Ethernet. Consulta las guías de conexión.",
+"v": 3
+},
+"81d20196641b009a": {
+"en": "These drives have been read, backed up and written on live equipment. Every other drive is listed on the Equipment page with an honest status.",
+"tr": "Estos variadores han sido leídos, se les ha hecho copia de seguridad y se han escrito en equipos reales. Todos los demás variadores están listados en la página de Equipos con un estado honesto.",
+"v": 3
+},
+"e40eb37cffc2996a": {
+"en": "Pro stays with the version you own. The Subscription is an optional add-on for Pro owners: it cannot be bought without Pro. Free needs no code.",
+"tr": "Pro se queda con la versión que posee. La Suscripción es un complemento opcional para propietarios de Pro: no se puede comprar sin Pro. Free no necesita código.",
+"v": 3
+},
+"53b79c821fc980fa": {
+"en": "Slow-motion study: step through a video frame by frame, put two spots on a cylinder and a parcel, and read the delay between them in milliseconds",
+"tr": "Estudio a cámara lenta: avanza fotograma por fotograma en un vídeo, coloca dos puntos en un cilindro y un paquete, y lee el retardo entre ellos en milisegundos",
+"v": 3
+},
+"7f968d539aa2136e": {
+"en": "[1]Tested on a drive[/1] Tested on a real drive: backup, save to memory, compare, manual control and factory reset. Fault reset is not tested yet.",
+"tr": "[1]Probado en un variador[/1] Probado en un variador real: copia de seguridad, guardar en memoria, comparar, control manual y restablecimiento de fábrica. El restablecimiento de fallos aún no se ha probado.",
+"v": 3
+},
+"5d41c375c0c53b25": {
+"en": "Copy the project and system of a Siemens OP17 operator panel to a backup file and write it to a spare panel, with a phone and a USB-RS232 adapter.",
+"tr": "Copia el proyecto y el sistema de un operador Siemens OP17 a un archivo de copia de seguridad y escríbelo en un panel de repuesto, con un teléfono y un adaptador USB-RS232.",
+"v": 3
+},
+"2310382a99e0809c": {
+"en": "Spirit level, magnet meter, tachometer, slow motion for fast machines, loupe, strobe, leak finder, ruler, Nameplate reader. [1]In field testing[/1]",
+"tr": "Nivel de burbuja, magnetómetro, tacómetro, cámara lenta para máquinas rápidas, lupa, estroboscopio, detector de fugas, regla, lector de placa de características. [1]En pruebas de campo[/1]",
+"v": 3
+},
+"dfcc5eab5e9bfaf3": {
+"en": "[1]Tested on a drive[/1] Tested on a real drive over RS-485 and through the Box USB host. Direct phone USB does not work (probably a power problem).",
+"tr": "[1]Probado en un variador[/1] Probado en un variador real a través de RS-485 y mediante el host USB del ServMod Box. El USB directo del teléfono no funciona (probablemente un problema de alimentación).",
+"v": 3
+},
+"95dc9fe246939f12": {
+"en": "Vibration and sound checks with history, Wi-Fi and Ethernet analysis with ping, port scan and Modbus TCP read, read-only PLC. [1]In field testing[/1]",
+"tr": "Comprobaciones de vibración y sonido con historial, análisis Wi-Fi y Ethernet con ping, escaneo de puertos y lectura Modbus TCP, PLC de solo lectura. [1]En pruebas de campo[/1]",
+"v": 3
+},
+"6bb975ba26e63cac": {
+"en": "Siemens is not supported: it needs the PUT/GET function unlocked in the controller. The PLC module is a draft and has been tested on a simulator only.",
+"tr": "Siemens no es compatible: necesita la función PUT/GET desbloqueada en el controlador. El módulo PLC está en Borrador y ha sido probado solo en un simulador.",
+"v": 3
+},
+"56c5909012f56b0c": {
+"en": "28 tools in one app, so one phone covers the service bag. Each tool carries an honest status; the full list with statuses is on the [1]Modules page[/1].",
+"tr": "28 herramientas en una app, por lo que un teléfono cubre todo el equipo de servicio. Cada herramienta tiene un estado honesto; la lista completa con estados está en la página [1]Módulos[/1].",
+"v": 3
+},
+"ec837b50d519f258": {
+"en": "USB cable from the phone (USB-C with OTG adapter) to the mini-USB port on the keypad. The drive is powered from the mains, so the phone only talks to it.",
+"tr": "Cable USB del teléfono (USB-C con adaptador OTG) al puerto mini-USB del teclado (del variador). El variador se alimenta de la red eléctrica, por lo que el teléfono solo se comunica con él.",
+"v": 3
+},
+"290976ab525cf27c": {
+"en": "Calc for power, cable size, resistor colours and Ethernet pinouts; Access for encrypted passwords; Notes with annotated photos; Parts search. [1]Ready[/1]",
+"tr": "Calc para potencia, tamaño de cable, colores de resistencias y planos de conexión Ethernet; Acceso para contraseñas encriptadas; Notas con fotos anotadas; Búsqueda de piezas. [1]Listo[/1]",
+"v": 3
+},
+"60ca122f11c86ad2": {
+"en": "USB-RS485 adapter on terminals 68 and 69 (RS-485 only). Read, backup, compare and write checked on a drive; start/stop, Setup and the ServMod Box not yet.",
+"tr": "Adaptador USB-RS485 en los bornes 68 y 69 (solo RS-485). Lectura, copia de seguridad, comparación y escritura comprobadas en un variador; inicio/parada, Configuración y el ServMod Box aún no.",
+"v": 3
+},
+"fcc3fb2b95ec7717": {
+"en": "ESP32 Loader ([1]Ready[/1]), USB stick tools, NFC and barcode labels, OBD2 scanner, stepper test panel. [2]Draft[/2] where not yet tried on live equipment.",
+"tr": "Cargador ESP32 ([1]Listo[/1]), herramientas para memoria USB, etiquetas NFC y código de barras, escáner OBD2, panel de prueba para motor paso a paso. [2]Borrador[/2] donde aún no se ha probado en equipos reales.",
+"v": 3
+},
+"4b0e64955f9f6d60": {
+"en": "ServMod home screen with a grid of tools: Inverters, Thermocontrollers, Printers, Condition, Network, Calc, Access, Notes, Parts, PLC, HMI, Manuals and more",
+"tr": "Pantalla principal de ServMod con una cuadrícula de herramientas: Variadores, Controladores de temperatura, Impresoras, Condición, Red, Calc, Acceso, Notas, Piezas, PLC, HMI, Manuales y más",
+"v": 3
+},
+"746ea2afb3109954": {
+"en": "Library of ICE (Zodiac HS, Hawk) CLARiTY printer clone files sorted by machine and date, with label preview, compare and copy to a pendrive for the printer.",
+"tr": "Biblioteca de archivos clonados de la impresora CLARiTY ICE (Zodiac HS, Hawk) clasificados por máquina y fecha, con vista previa de etiquetas, comparación y copia a una memoria USB para la impresora.",
+"v": 3
+},
+"df60504cf97f59e7": {
+"en": "Vibration and sound checks with history, Wi-Fi, Ethernet and Bluetooth analysis with ping, port scan and Modbus TCP read, and your own manuals kept offline.",
+"tr": "Comprobación de vibraciones y sonido con historial, análisis Wi-Fi, Ethernet y Bluetooth con ping, escaneo de puertos y lectura Modbus TCP, y sus propios manuales guardados sin conexión.",
+"v": 3
+},
+"5c5a213f411c9ae4": {
+"en": "OBD2 Scanner: ELM327 adapter over Wi-Fi or Bluetooth, trouble codes with descriptions, freeze frame, live data with CSV recording, VIN and readiness monitors",
+"tr": "Escáner OBD2: adaptador ELM327 a través de Wi-Fi o Bluetooth, códigos de avería con descripciones, captura de imagen fija, datos en vivo con grabación CSV, VIN y monitores de preparación",
+"v": 3
+},
+"10abb03a03d99b36": {
+"en": "You land on the home screen with all the tools. The [1]FREE[/1] label shows that no code is needed. Plug in your OTG adapter and cable when you reach a drive.",
+"tr": "Aparece la pantalla principal con todas las herramientas. La etiqueta [1]FREE[/1] indica que no se necesita código. Conecte su adaptador OTG y cable cuando llegue a un variador.",
+"v": 3
+},
+"1886c12d8b193f7e": {
+"en": "See [1]what is new[/1] in each version. The app checks this site for a new version and tells you. It downloads only a small version file. Nothing else is sent.",
+"tr": "Vea [1]qué hay de nuevo[/1] en cada versión. La aplicación comprueba este sitio web para ver si hay una nueva versión y se lo notifica. Solo descarga un archivo de versión pequeño. No se envía nada más.",
+"v": 3
+},
+"eda1d9b756ca66d2": {
+"en": "Backup and restore of Bilwinco Q20 control boards (main program, PLC and product data) over a USB-RS232 adapter or the ServMod Box, with one folder per machine.",
+"tr": "Copia de seguridad y restauración de placas de control Bilwinco Q20 (programa principal, PLC y datos del producto) a través de un adaptador USB-RS232 o el ServMod Box, con una carpeta por máquina.",
+"v": 3
+},
+"20891d403ad4fa78": {
+"en": "Stepper motor test bench through the ServMod Box: run, jog, moves, speed and acceleration ladders, resonance sweep and endurance tests. A simulator is included.",
+"tr": "Banco de pruebas para motor paso a paso a través del ServMod Box: ejecutar, desplazamiento, movimientos, escaleras de velocidad y aceleración, barrido de resonancia y pruebas de resistencia. Se incluye un simulador.",
+"v": 3
+},
+"b8525d77855ec3f4": {
+"en": "USB-RS485 adapter on the control terminals: A (D+) to RS+, B (D-) to RS-. Defaults: slave 1, 9600 baud, 8-N-1. Switch on the 120 ohm termination on the last drive.",
+"tr": "Adaptador USB-RS485 en los bornes de control: A (D+) a RS+, B (D-) a RS-. Valores predeterminados: esclavo 1, 9600 baudios, 8-N-1. Active la terminación de 120 ohmios en el último variador.",
+"v": 3
+},
+"1040475b25d5cc38": {
+"en": "USB-RS485 adapter or the ServMod Box on the DSI port (node 100 by default). All 150 parameters read on a drive; control, auto-detection and restore not yet checked.",
+"tr": "Adaptador USB-RS485 o el ServMod Box en el puerto DSI (nodo 100 por defecto). Se leen los 150 parámetros del variador; control, autodetección y restauración aún no comprobados.",
+"v": 3
+},
+"3f352bd12c11688b": {
+"en": "[1]Tested on a drive[/1] Tested on a real drive, over a USB-RS485 adapter and through the ServMod Box: read, write, restore, factory reset, control and live values.",
+"tr": "[1]Probado en un variador[/1] Probado en un variador real, a través de un adaptador USB-RS485 y mediante el ServMod Box: lectura, escritura, restaurar, restablecimiento de fábrica, control y valores en vivo.",
+"v": 3
+},
+"142fb4ddab1132d2": {
+"en": "Flash ESP32, ESP32-S3 and CYD boards over USB from .bin files, with checksum verification. Pro users can download the ServMod Box firmware straight into the loader.",
+"tr": "Flashea placas ESP32, ESP32-S3 y CYD por USB desde archivos .bin, con verificación del checksum. Los usuarios Pro pueden descargar el firmware del ServMod Box directamente al cargador.",
+"v": 3
+},
+"97e27362d2e3d193": {
+"en": "Questions and faults that are not in the guides are welcome on the [1]support page[/1]. A drive or protocol you would like supported goes on the [2]requests page[/2].",
+"tr": "Las preguntas y los fallos que no estén en las guías son bienvenidos en la [1]página de soporte[/1]. Una solicitud de variador o protocolo que te gustaría que se soportara va a la [2]página de peticiones[/2].",
+"v": 3
+},
+"84f892266a73d3d3": {
+"en": "Terminal names differ between production batches. Check the names printed on your unit before you wire anything, and bench-test before you touch a production machine.",
+"tr": "Los nombres de los bornes varían entre lotes de producción. Comprueba los nombres impresos en tu unidad antes de conectar nada y pruébalo en un banco de pruebas antes de tocar una máquina de producción.",
+"v": 3
+},
+"a5bd0de518e2bc21": {
+"en": "Three Android phones showing ServMod: the list of supported inverters, the tools home screen and the parameter backup screen, in front of an electrical control cabinet",
+"tr": "Tres teléfonos Android mostrando ServMod: la lista de variadores soportados, la pantalla principal de las herramientas y la pantalla de copia de seguridad de parámetros, frente a un armario eléctrico",
+"v": 3
+},
+"8812d9b2d0815051": {
+"en": "Back up the settings of a ABB ACS355 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haz una copia de seguridad de la configuración de un ABB ACS355 en tu teléfono y luego restáurala en un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"400a377239ee2715": {
+"en": "Back up the settings of a Delta MS300 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haz una copia de seguridad de la configuración de un Delta MS300 en tu teléfono y luego restáurala en un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"686562218b36d1b8": {
+"en": "Back up the settings of a INVT GD200A on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haz una copia de seguridad de la configuración de un INVT GD200A en tu teléfono y luego restáurala en un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"84d2a710a1f68b4e": {
+"en": "Back up the settings of a Hitachi WJ C1 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haz una copia de seguridad de la configuración de un Hitachi WJ C1 en tu teléfono y luego restáurala en un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"4ae409807b93f866": {
+"en": "Back up the settings of a Hitachi WJ200 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haz una copia de seguridad de la configuración de un Hitachi WJ200 en tu teléfono y luego restáurala en un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"2e5791dda2e8122b": {
+"en": "Back up the settings of a Hitachi WL200 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haz una copia de seguridad de la configuración de un Hitachi WL200 en tu teléfono y luego restáurala en un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"3688afb6c305d2bc": {
+"en": "Back up the settings of a Yaskawa GA500 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haz una copia de seguridad de la configuración de un Yaskawa GA500 en tu teléfono y luego restáurala en un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"65ace0c72239ee8b": {
+"en": "Back up the settings of a Inovance MD500 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haz una copia de seguridad de la configuración de un Inovance MD500 en tu teléfono y luego restáurala en un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"272c1416bed539ca": {
+"en": "Setup and drive converter, EzSQ programs, Bilwinco boards, Siemens OP17 panels, the ServMod Box for RS-485, RS-232, CAN and Ethernet. [1]In field testing[/1] and [2]Draft[/2]",
+"tr": "Configuración del variador y convertidor, programas EzSQ, placas Bilwinco, paneles Siemens OP17, el ServMod Box para RS-485, RS-232, CAN y Ethernet. [1]En pruebas de campo[/1] y [2]Borrador[/2]",
+"v": 3
+},
+"ab8b6b4cfe082c8c": {
+"en": "Back up the settings of a Danfoss VLT 2800 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haz una copia de seguridad de la configuración de un Danfoss VLT 2800 en tu teléfono y luego restáurala en un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"df24a17e2e300c9a": {
+"en": "Back up the settings of a Schneider ATV320 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haz una copia de seguridad de la configuración de un Schneider ATV320 en tu teléfono y luego restáurala en un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"3fd2d926a2d61b92": {
+"en": "What each part of ServMod does today (28 tools). Status labels are honest: release 0.99.296 is in testing, and modules marked draft have not been tried on live equipment yet.",
+"tr": "¿Qué hace cada parte de ServMod hoy (28 herramientas). Las etiquetas de estado son honestas: la versión 0.99.296 está en pruebas, y los módulos marcados como Borrador no se han probado aún con equipos reales.",
+"v": 3
+},
+"118fee859e1d4bcd": {
+"en": "Tell us which drive, protocol or feature you need. We read the requests and use them to decide what ServMod learns next. A request is not a promise that a model will be added.",
+"tr": "Indíquenos qué variador, protocolo o función necesita. Leemos las solicitudes y las utilizamos para decidir qué aprende ServMod a continuación. Una solicitud no es una promesa de que se agregue un modelo.",
+"v": 3
+},
+"89fcc7689dd4af6b": {
+"en": "Back up the settings of a Danfoss VLT FC 280 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Realice una copia de seguridad de la configuración de un Danfoss VLT FC 280 en su teléfono, luego restáurela a un variador de reemplazo en minutos. Sin portátil, sin señal móvil y sin software para instalar en un PC.",
+"v": 3
+},
+"39d213bc0f043eb8": {
+"en": "Back up the settings of a Mitsubishi FR-D700 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Realice una copia de seguridad de la configuración de un Mitsubishi FR-D700 en su teléfono, luego restáurela a un variador de reemplazo en minutos. Sin portátil, sin señal móvil y sin software para instalar en un PC.",
+"v": 3
+},
+"345edbb8d0c099ab": {
+"en": "Back up the settings of a Omron 3G3MX2 (MX2) on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Realice una copia de seguridad de la configuración de un Omron 3G3MX2 (MX2) en su teléfono, luego restáurela a un variador de reemplazo en minutos. Sin portátil, sin señal móvil y sin software para instalar en un PC.",
+"v": 3
+},
+"1fb6c40b75f241ef": {
+"en": "Back up the settings of a Siemens SINAMICS V20 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Realice una copia de seguridad de la configuración de un Siemens SINAMICS V20 en su teléfono, luego restáurela a un variador de reemplazo en minutos. Sin portátil, sin señal móvil y sin software para instalar en un PC.",
+"v": 3
+},
+"5fc61861200f9e2d": {
+"en": "ABB ACS355: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive.",
+"tr": "ABB ACS355: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real.",
+"v": 3
+},
+"100046fd5c50e989": {
+"en": "Delta MS300: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive.",
+"tr": "Delta MS300: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real.",
+"v": 3
+},
+"e08ad6dfbefbe99b": {
+"en": "INVT GD200A: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive.",
+"tr": "INVT GD200A: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. No probado aún en un variador real.",
+"v": 3
+},
+"0fb5907960bfe6c1": {
+"en": "Back up the settings of a Lenze 8400 StateLine C on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haz una copia de seguridad de la configuración de un Lenze 8400 StateLine C en tu teléfono, luego restáurala a un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"c9bb45444cc4d1e0": {
+"en": "Yaskawa GA500: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive.",
+"tr": "Yaskawa GA500: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. No probado aún en un variador real.",
+"v": 3
+},
+"4a9e3b73fe5bb216": {
+"en": "Inovance MD500: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive.",
+"tr": "Inovance MD500: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. No probado aún en un variador real.",
+"v": 3
+},
+"7615531c230fa851": {
+"en": "Wiring diagrams for connecting Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens and other drives, PLCs and panels to the ServMod app with a USB-RS485 adapter or the ServMod Box.",
+"tr": "Esquemas de conexión para conectar Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens y otros variadores, PLCs y paneles a la aplicación ServMod con un adaptador USB-RS485 o el ServMod Box.",
+"v": 3
+},
+"3aed5e5c9be077cf": {
+"en": "Every drive uses the same screens: Backup, Parameters, Control, Settings and Faults. Reading, backup and compare are free. Writing, restore and manual control are part of the Pro plan.",
+"tr": "Cada variador utiliza las mismas pantallas: Copia de seguridad, Parámetros, Control, Configuración y Fallos. La lectura, copia de seguridad y comparación son gratuitas. La escritura, restauración y control manual forman parte del plan Pro.",
+"v": 3
+},
+"8695c6e0369b09b4": {
+"en": "Honeywell PM45 industrial thermal label printers, over Ethernet through a USB-C Ethernet adapter. The Cable check can also test the cable between the phone and any other network device.",
+"tr": "Impresoras industriales térmicas de etiquetas Honeywell PM45, a través de Ethernet mediante un adaptador USB-C Ethernet. El comprobador de cable también puede probar el cable entre el teléfono y cualquier otro dispositivo de red.",
+"v": 3
+},
+"dbcec85a5f1254ec": {
+"en": "Back up the settings of a Allen-Bradley PowerFlex 525 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haz una copia de seguridad de la configuración de un Allen-Bradley PowerFlex 525 en tu teléfono, luego restáurala a un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"7ece0b69a0acded3": {
+"en": "Schneider ATV320: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive.",
+"tr": "Schneider ATV320: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real.",
+"v": 3
+},
+"f35c76a54e9074db": {
+"en": "Encrypted copy of the app's own data (settings, drive backups, notes, photos, tags) to a folder you choose, such as Google Drive, with restore on a new phone and an optional daily copy.",
+"tr": "Copia cifrada de los propios datos de la aplicación (configuración, copias de seguridad del variador, notas, fotos, etiquetas) a una carpeta que elija, como Google Drive, con restauración en un nuevo teléfono y una copia diaria opcional.",
+"v": 3
+},
+"3620e8a149de5141": {
+"en": "Back up the settings of a Danfoss VLT Micro Drive FC 51 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Haga una copia de seguridad de la configuración de un Danfoss VLT Micro Drive FC 51 en su teléfono y luego restáurelas a un variador de reemplazo en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"1cfa8975833c8e48": {
+"en": "Mitsubishi FR-D700: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive.",
+"tr": "Mitsubishi FR-D700: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real.",
+"v": 3
+},
+"395ddd73fc1cef29": {
+"en": "Omron 3G3MX2 (MX2): how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive.",
+"tr": "Omron 3G3MX2 (MX2): cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real.",
+"v": 3
+},
+"d6a2d26d80ec3262": {
+"en": "Siemens SINAMICS V20: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive.",
+"tr": "Siemens SINAMICS V20: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real.",
+"v": 3
+},
+"3128a52211640c5d": {
+"en": "No. Drive work, backups, wiring and fault codes all work offline. The app goes online only when you choose it: Check for updates, the optional cloud Backup folder, or Nameplate (Read with AI).",
+"tr": "No. El trabajo del variador, las copias de seguridad, el cableado y los códigos de fallo funcionan sin conexión. La aplicación se conecta solo cuando lo elige: Buscar actualizaciones, la carpeta opcional de copia de seguridad en la nube o Placa característica (Leer con IA).",
+"v": 3
+},
+"da54b3998168f23a": {
+"en": "Android shows a few warnings, because ServMod is not on Google Play yet. They appear for every app installed from outside the store. In every screenshot below, the orange frame marks what to tap.",
+"tr": "Android muestra algunas advertencias porque ServMod aún no está en Google Play. Aparecen para cada aplicación instalada desde fuera de la tienda. En cada captura de pantalla a continuación, el marco naranja marca lo que tocar.",
+"v": 2
+},
+"cad6a967a5379dde": {
+"en": "Everything ServMod does: inverters, printers, phone-sensor tools, USB stick tools, NFC and barcode labels, read-only PLC, calculators, encrypted passwords, notes, parts search and an ESP32 loader.",
+"tr": "Todo lo que hace ServMod: variadores, impresoras, herramientas de sensor para teléfono, herramientas para memoria USB, etiquetas NFC y de código de barras, PLC de solo lectura, calculadoras, contraseñas cifradas, notas, búsqueda de piezas y un cargador ESP32.",
+"v": 3
+},
+"4b8b5e7e381c80b4": {
+"en": "Remote operator panel for PLCs: live inputs, outputs, analog values, timers, counters, setpoints, trends and alarms. It runs on a built-in simulator for now; real protocols are added step by step.",
+"tr": "Panel de operador remoto para PLCs: entradas, salidas, valores analógicos, temporizadores, contadores, puntos de consigna, tendencias y alarmas en vivo. Actualmente se ejecuta en un simulador integrado; los protocolos reales se agregan paso a paso.",
+"v": 3
+},
+"cb824e971031c9ce": {
+"en": "Write, check, emulate and load the small programs inside Hitachi WL200 and WJ-C1 drives: step editor, ready-made programs, an on-phone emulator with inputs and outputs, read and clone from a drive.",
+"tr": "Escribe, verifica, emula y carga los pequeños programas dentro de los variadores Hitachi WL200 y WJ-C1: editor por pasos, programas prefabricados, un emulador en el teléfono con entradas y salidas, lee y clona desde un variador.",
+"v": 3
+},
+"c2a4fe179c07fe97": {
+"en": "[1]Subscription:[/1] an optional yearly add-on for Pro owners (it cannot be bought without Pro), for modules and drive brands released after you buy, and for updates of parameter lists and profiles.",
+"tr": "[1]Suscripción:[/1] un complemento anual opcional para propietarios de Pro (no se puede comprar sin Pro), para módulos y marcas de variadores lanzados después de su compra, y para actualizaciones de listas de parámetros y perfiles.",
+"v": 3
+},
+"c161cc96e9b122d0": {
+"en": "Writing parameters or running a motor can make machinery move or stop unexpectedly. Back up first, check every written value and test on the bench before a production machine. Read the terms of use.",
+"tr": "Escribir parámetros o ejecutar un motor puede hacer que la maquinaria se mueva o detenga inesperadamente. Haga una copia de seguridad primero, verifique cada valor escrito y pruébelo en el banco antes de una máquina de producción. Lea los términos de uso.",
+"v": 3
+},
+"22ea326c6a225289": {
+"en": "Settings, drive backups with notes, photos, tags, notes, parts and manuals are included; The licence is not included, and Access passwords are an optional section, off by default and encrypted inside the file",
+"tr": "La configuración, las copias de seguridad del variador con notas, fotos, etiquetas, notas, piezas y manuales están incluidos; La licencia no está incluida, y las contraseñas de acceso son una sección opcional, desactivada por defecto y cifrada dentro del archivo",
+"v": 3
+},
+"620acb22e7b59112": {
+"en": "Danfoss VLT FC 280: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a real drive over RS-485, USB and the Box.",
+"tr": "Danfoss VLT FC 280: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un variador real a través de RS-485, USB y el ServMod Box.",
+"v": 3
+},
+"48571ae04ed60b26": {
+"en": "USB stick analyser: partitions, raw sectors, speed and surface scan, a check for sticks that claim more space than they have, format, repair and a file browser. Works even when Android does not mount the stick.",
+"tr": "Analizador de memoria USB: particiones, sectores brutos, velocidad y escaneo de superficie, verificación de memorias que afirman tener más espacio del que realmente tienen, formato, reparación y explorador de archivos. Funciona incluso cuando Android no monta la memoria.",
+"v": 3
+},
+"31571694fe4e09df": {
+"en": "Omron E5CN temperature controller: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Draft: tested on the bench only so far.",
+"tr": "Controlador de temperatura Omron E5CN: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Borrador: probado solo en banco hasta el momento.",
+"v": 3
+},
+"ea9ff8a5c3cafc05": {
+"en": "Check the Ethernet port and test printing on Honeywell PM45 label printers. Cable check finds a corroded plug or damaged cable by counting link drops, lost replies and slow links. Fault guide for the PM45 included.",
+"tr": "Verifique el puerto Ethernet y pruebe la impresión en impresoras de etiquetas Honeywell PM45. La verificación del cable detecta un enchufe corroído o un cable dañado contando las pérdidas de enlace, las respuestas perdidas y los enlaces lentos. Incluye guía de fallos para la PM45.",
+"v": 3
+},
+"bba5f10837e49a3e": {
+"en": "When the download finishes, tap [1]Open[/1] on the \"File downloaded\" message. You can also open the file from your Downloads folder. If Android asks, allow your browser or Files app to install apps from this source.",
+"tr": "Cuando termine la descarga, toca [1]Abrir[/1] en el mensaje \"Archivo descargado\". También puede abrir el archivo desde su carpeta Descargas. Si Android lo solicita, permita que su navegador o aplicación Archivos instale aplicaciones desde esta fuente.",
+"v": 3
+},
+"63846857083ca710": {
+"en": "USB cable, USB-RS485 adapter, or the ServMod Box (its USB host port). Confirmed working through the Box on a real drive (firmware 0.9.2). Read and backup checked on a drive; restore and factory reset not yet.",
+"tr": "Cable USB, adaptador USB-RS485 o el ServMod Box (su puerto host USB). Se confirmó que funciona a través del Box en un variador real (firmware 0.9.2). Leído y copia de seguridad verificada en un variador; restaurar y restablecer de fábrica aún no.",
+"v": 3
+},
+"eba4b765b02dee46": {
+"en": "Search the warehouse list on the phone. Import CSV or XLSX files with automatic column matching. Find a part by taking a photo of it, matched on the phone (optionally with Google Gemini and your own key); not yet tried.",
+"tr": "Busque en la lista del almacén en el teléfono. Importe archivos CSV o XLSX con coincidencia automática de columnas. Encuentre una pieza tomando una foto de ella, identificada en el teléfono (opcionalmente con Google Gemini y su propia clave); aún no probado.",
+"v": 3
+},
+"25cb1ba8414be338": {
+"en": "Hitachi WL200: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a real drive: read, edit, manual control and backup all work.",
+"tr": "Hitachi WL200: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un variador real: lectura, edición, control manual y copia de seguridad funcionan correctamente.",
+"v": 3
+},
+"f53077acd2cbcc7c": {
+"en": "Allen-Bradley PowerFlex 525: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a PowerFlex 525: read, edit, restore, control and resets.",
+"tr": "Allen-Bradley PowerFlex 525: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un PowerFlex 525: lectura, edición, restauración, control y reinicios.",
+"v": 3
+},
+"b600a1727bc5c263": {
+"en": "Hitachi WJ200: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. The WJ C1 version of this drive is tested. The WJ200 itself has not been tried yet.",
+"tr": "Hitachi WJ200: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Se ha probado la versión WJ C1 de este variador. El propio WJ200 aún no se ha probado.",
+"v": 3
+},
+"2502e0a9669ee1dc": {
+"en": "Loader for Siemens OP17 operator panels: read the panel memory directly or record a ProTool / ProSave transfer, import ProSave .psr files, and write to a spare panel. Writing has worked on spare panels; experimental, for spare panels only.",
+"tr": "Cargador para paneles de operador Siemens OP17: lee la memoria del panel directamente o graba una transferencia ProTool / ProSave, importa archivos ProSave .psr y escribe en un panel de repuesto. La escritura ha funcionado en paneles de repuesto; experimental, solo para paneles de repuesto.",
+"v": 3
+},
+"6cce8b43ac615fd0": {
+"en": "Reads and saves drive parameters, compares a backup with a drive, shows faults, and has the cable and wiring cheat sheets. Writing parameters back, restore and manual control are in Pro, which you buy inside the app. [1]Plans and prices[/1].",
+"tr": "Lee y guarda los parámetros del variador, compara una copia de seguridad con el variador, muestra fallos y tiene las hojas de trucos de cable y esquema de conexión. Escribir parámetros, restaurar y control manual están en Pro, que compras dentro de la app. [1]Planes y precios[/1].",
+"v": 3
+},
+"4a7163115d083e66": {
+"en": "[1]Tested on a drive[/1] Partly tested on a real drive (2026-11-20): read, backup, compare and write work over a USB-RS485 adapter. Start/stop, Setup (8 layouts) and use through the ServMod Box are not yet tried, so those are in field testing.",
+"tr": "[1]Probado en un variador[/1] Parcialmente probado en un variador real (2026-11-20): leer, copia de seguridad, comparar y escribir funcionan a través de un adaptador USB-RS485. Inicio/parada, Configuración (8 diseños) y uso a través del ServMod Box aún no se han probado, por lo que están en pruebas de campo.",
+"v": 3
+},
+"45dffafcb79e5928": {
+"en": "The phone's own sensors and camera also work with no connection at all: level, magnet meter, tachometer, slow motion, loupe, strobe, leak finder and more. See the [1]wiring diagrams[/1] for every drive and the [2]connection guides[/2] for cables.",
+"tr": "Los sensores y la cámara propios del teléfono también funcionan sin conexión: nivel, magnetómetro, tacómetro, cámara lenta, lupa, estroboscopio, detector de fugas y más. Consulta los [1]esquemas de conexión[/1] para cada variador y las [2]guías de conexión[/2] para cables.",
+"v": 3
+},
+"903c6919c2406708": {
+"en": "Back up, compare and write the parameters of VFDs, frequency inverters and AC drives from an Android phone (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, plus fault codes, wiring diagrams and 25+ service tools. Works offline.",
+"tr": "Guarda los parámetros de variadores (de frecuencia), inversores y variadores de CA desde un teléfono Android (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, además de códigos de fallo, esquemas de conexión y más de 25 herramientas de servicio. Funciona sin conexión.",
+"v": 3
+},
+"154490122e01f5b0": {
+"en": "[1]Pro:[/1] a one-time purchase that adds writing parameters, restore, manual control, fault and factory reset, unlocking writes on the ServMod Box, and the [2]wiring drawings and firmware to build your own Box[/2]. It stays with the version you own.",
+"tr": "[1]Pro:[/1] una compra única que añade escritura de parámetros, restaurar, control manual, reset de fallos y de fábrica, desbloqueo de escrituras en el ServMod Box, y los [2]dibujos del esquema de conexión y firmware para construir tu propio Box[/2]. Se mantiene con la versión que posees.",
+"v": 3
+},
+"a34102659023095c": {
+"en": "Save the settings of every drive on your phone, then swap a faulty one in minutes: read, store, write to the new drive. Wiring and fault codes are in the app too, so there is less to look up. No laptop, no mobile signal, no software to install on a PC.",
+"tr": "Guarda la configuración de cada variador en tu teléfono, luego cambia uno defectuoso en minutos: lee, guarda, escribe en el nuevo variador. Los esquemas de conexión y los códigos de fallo también están en la app, por lo que hay menos que buscar. Sin portátil, sin señal móvil, sin software que instalar en un PC.",
+"v": 3
+},
+"23490713d745da60": {
+"en": "Tap [1]Download free version[/1] and wait for the file (about 22 MB). Chrome says the file might be harmful, as it does for every APK. Tap [2]Download anyway[/2]. If you downloaded it before, Chrome asks \"Download file again?\": tap [3]Download again[/3].",
+"tr": "Toca [1]Descargar versión gratuita[/1] y espera a que se descargue el archivo (unos 22 MB). Chrome dice que el archivo podría ser dañino, como ocurre con todos los APK. Toca [2]Descargar de todas formas[/2]. Si ya lo has descargado antes, Chrome pregunta \"¿Volver a descargar el archivo?\": toca [3]Volver a descargar[/3].",
+"v": 3
+},
+"63224ca8b7d49ed2": {
+"en": "Our own ESP32-S3 interface with RS-485, RS-232, CAN, USB host and Ethernet, reached over Wi-Fi or Bluetooth. Reads Danfoss FC 280 as fast as a USB adapter, and a restore keeps running inside the Box if the phone link drops. The hardware is still a prototype.",
+"tr": "Nuestra propia interfaz ESP32-S3 con RS-485, RS-232, CAN, host USB y Ethernet, accesible vía Wi-Fi o Bluetooth. Lee el Danfoss FC 280 tan rápido como un adaptador USB, y una restauración continúa dentro del ServMod Box si la conexión telefónica se interrumpe. El hardware sigue siendo un prototipo.",
+"v": 3
+},
+"216e2ef7160fbc9a": {
+"en": "Read and set Omron E5CN temperature controllers over RS-485: present value, setpoint, alarms and parameters. JUMO safetyM STB/STW 701150 over its USB mini-B port: read, edit single parameters, backup, compare and write the whole file. Checked on a test module.",
+"tr": "Lee y ajusta los controladores de temperatura Omron E5CN a través de RS-485: valor presente, consigna, alarmas y parámetros. JUMO safetyM STB/STW 701150 a través de su puerto USB mini-B: lee, edita parámetros individuales, copia de seguridad, compara y escribe todo el archivo. Comprobado en un módulo de prueba.",
+"v": 3
+},
+"a979a18c42d5ae6c": {
+"en": "Buy Pro once, from the app or from the pricing page. Pro owners can add the yearly Subscription for later updates. Pay by card or PayPal and the app activates by itself. Each licence is tied to your email, so a lost or replaced phone does not cost you the licence.",
+"tr": "Compra Pro una vez, desde la aplicación o desde la página de precios. Los propietarios de Pro pueden añadir la Suscripción anual para futuras actualizaciones. Paga con tarjeta o PayPal y la aplicación se activa automáticamente. Cada licencia está vinculada a tu correo electrónico, por lo que perder o reemplazar el teléfono no te costará la licencia.",
+"v": 3
+},
+"82632dbc961525ea": {
+"en": "Hitachi WJ C1: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a real drive over RS-485 and through the Box USB host. Direct phone USB does not work (probably a power problem).",
+"tr": "Hitachi WJ C1: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un variador real a través de RS-485 y a través del host USB del ServMod Box. La conexión USB directa desde el teléfono no funciona (probablemente un problema de alimentación).",
+"v": 3
+},
+"6977b051e96c8b69": {
+"en": "Phone-side charging meter: power, voltage, current, battery temperature and charge phase, a graph with CSV export, battery health and wear, and a 60 second stability test to compare saved chargers and cables. It measures on the phone, not at the charger output. Not yet tried.",
+"tr": "Medidor de carga del lado del teléfono: potencia, voltaje, corriente, temperatura de la batería y fase de carga, un gráfico con exportación CSV, estado y desgaste de la batería, y una prueba de estabilidad de 60 segundos para comparar cargadores y cables guardados. Mide en el teléfono, no en la salida del cargador. Aún no probado.",
+"v": 3
+},
+"fcb02b30a55db200": {
+"en": "Lenze 8400 StateLine C: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a real drive: backup, save to memory, compare, manual control and factory reset. Fault reset is not tested yet.",
+"tr": "Lenze 8400 StateLine C: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un variador real: copia de seguridad, guardar en memoria USB, comparar, control manual y restablecimiento de fábrica. El restablecimiento de fallos aún no se ha probado.",
+"v": 3
+},
+"64e8a470b387e175": {
+"en": "Siemens OP17 operator panel: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Draft. Writing to a clean spare panel works and the dump matches byte for byte; starting the panel on a machine is not tested.",
+"tr": "Panel de operador Siemens OP17: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Borrador. Escribir en un panel de repuesto limpio funciona y el volcado coincide byte por byte; poner en marcha el panel en una máquina no se ha probado.",
+"v": 3
+},
+"931d1748ffeae553": {
+"en": "Danfoss VLT 2800: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a real drive, over a USB-RS485 adapter and through the ServMod Box: read, write, restore, factory reset, control and live values.",
+"tr": "Danfoss VLT 2800: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un variador real, a través de un adaptador USB-RS485 y mediante el ServMod Box: leer, escribir, restaurar, reset de fábrica, control y valores en vivo.",
+"v": 3
+},
+"be880b505d5ed43e": {
+"en": "Danfoss VLT Micro Drive FC 51: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Partly tested on a real drive (2026-11-20): read, backup, compare and write work over a USB-RS485 adapter. Start/stop, Setup (8 layo",
+"tr": "Danfoss VLT Micro Drive FC 51: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Parcialmente probado en un variador real (2026-11-20): leer, copia de seguridad, comparar y escribir funcionan a través de un adaptador USB-RS485. Inicio/parada, Configuración (8 diseños)",
+"v": 3
+},
+"8fc7c8e4708efa82": {
+"en": "Car diagnostics with an ELM327 adapter (Wi-Fi or Bluetooth): trouble codes with descriptions, freeze frame, live data with CSV recording, VIN and readiness monitors, raw terminal. A virtual dashboard in landscape with gauges in several styles, your own wallpaper and saved layouts; not yet tried in a car.",
+"tr": "Diagnóstico de automóviles con un adaptador ELM327 (Wi-Fi o Bluetooth): códigos de fallo con descripciones, imagen congelada, datos en vivo con grabación CSV, VIN y monitores de preparación, terminal sin formato. Un panel virtual en paisaje con indicadores en varios estilos, su propio fondo de pantalla y diseños guardados; aún no probado en un automóvil.",
+"v": 3
+},
+"8b51d322b65401d3": {
+"en": "Dariusz Grabowski has worked in maintenance for about 30 years: injection moulding, petrochemicals and refineries, robotics, car systems, food production with fast packing lines, and solar panels. Every module in ServMod exists because a job needed it, and it is tested on real equipment before it is called ready.",
+"tr": "Dariusz Grabowski ha trabajado en mantenimiento durante unos 30 años: moldeo por inyección, petroquímica y refinerías, robótica, sistemas automotrices, producción de alimentos con líneas de embalaje rápidas y paneles solares. Cada módulo en ServMod existe porque un trabajo lo necesitó, y se prueba en equipos reales antes de declararse Listo.",
+"v": 3
+},
+"3acc4df58024aadd": {
+"en": "Backups, printer lists, notes and passwords stay on the phone. Two optional features go online, and only when you choose them: the encrypted Backup copy to your own cloud folder, and Nameplate, which sends a photo of a motor plate to Google Gemini with your own key. The app otherwise only checks for a new version.",
+"tr": "Las copias de seguridad, las listas de la impresora, las notas y las contraseñas permanecen en el teléfono. Dos funciones opcionales acceden a internet, y solo cuando usted las elige: la copia de seguridad cifrada a su propia carpeta en la nube y Nameplate, que envía una foto de una placa motriz a Google Gemini con su propia clave. La aplicación, por lo demás, solo comprueba si hay una nueva versión.",
+"v": 3
+},
+"9f4b0b51ba7ac22d": {
+"en": "Spirit level, magnet meter, tachometer, slow-motion study of fast machines, loupe, strobe, leak finder, ruler, picture measure, colour matcher, solar panel aiming and a sensor explorer, all from the phone's own sensors and camera. Also Nameplate: photograph a motor plate and an AI reads it (needs your own Google Gemini key).",
+"tr": "Nivel de burbuja, magnetómetro, tacómetro, estudio a cámara lenta de máquinas rápidas, lupa, estroboscopio, detector de fugas, regla, medida de imagen, coincidencia de color, orientación de paneles solares y un explorador de sensores, todo desde los sensores y la cámara del teléfono. También Nameplate: fotografíe una placa motriz y una IA la lee (necesita su propia clave Google Gemini).",
+"v": 3
+},
+"1e4f1c0158920587": {
+"en": "Read, edit and write the configuration of a Werma eSIGN signal tower over its USB-C port: colours, effects and brightness for each input combination. Signal Tower mode lights a fixed band for each input; Filling Level mode works as a bar graph. A built-in emulator shows what the tower would display. Checked against the vendor files, not yet tried on a tower.",
+"tr": "Lee, edita y escribe la configuración de una torre de señalización Werma eSIGN a través de su puerto USB-C: colores, efectos y brillo para cada combinación de entrada. El modo Torre de Señalización enciende una banda fija para cada entrada; el modo Nivel de Relleno funciona como un gráfico de barras. Un emulador incorporado muestra lo que mostraría la torre. Comprobado con los archivos del fabricante, aún no probado en una torre.",
+"v": 3
+},
+"57473958703401b3": {
+"en": "Optional one-handed thumb-wheel layout for the home screen, Tools, Parts and the drive lists, and a choice of interface language (English, Polish, German, Spanish, Portuguese, French and Italian; the translations are machine-made and not yet reviewed). Also 73 built-in wallpapers for the home screen or all screens, and a home search that finds brands, models and tools inside the tiles. Not yet tried on a phone.",
+"tr": "Diseño opcional de rueda de desplazamiento para diestros para la pantalla principal, Herramientas, Piezas y las listas de variadores, y una opción de idioma de interfaz (inglés, polaco, alemán, español, portugués, francés e italiano; las traducciones son automáticas y aún no se han revisado). También 73 fondos de pantalla integrados para la pantalla principal o todas las pantallas, y una búsqueda en la página principal que encuentra marcas, modelos y herramientas dentro de los mosaicos. Aún no probado en un teléfono.",
+"v": 3
+},
+"8c6e761507450c1a": {
+"en": "Google Play Protect has not seen the app before, so it asks about a security check. Your phone shows one of these two screens. On the first, tap [1]Don't send[/1]: nothing is uploaded and the installation continues. ([2]Send this time[/2] uploads only the ServMod app file to Google for a check; it is up to you.) On the second, tap [3]More details[/3], then [4]Install without scanning[/4]. Do not tap [5]Don't install app[/5].",
+"tr": "Google Play Protect no ha visto la aplicación antes, por lo que pregunta sobre una comprobación de seguridad. Su teléfono muestra una de estas dos pantallas. En la primera, toca [1]No enviar[/1]: no se sube nada y la instalación continúa. ([2]Enviar esta vez[/2] sube solo el archivo de la aplicación ServMod a Google para su revisión; es decisión suya). En la segunda, toca [3]Más detalles[/3], luego [4]Instalar sin escanear[/4]. No toques [5]No instalar la aplicación[/5].",
+"v": 3
+},
+"c5ff2cc183c9c635": {
+"en": "Every drive has one diagram per way of connecting: a USB-RS485 adapter on the phone, the ServMod Box (wireless to the phone), or a direct USB cable where the drive has a USB port. Terminal names differ between production batches, so check the names printed on your unit before you wire anything. Bench-test first, and do not work on a production machine before you have tried it on a bench. [1]Cables and adapters[/1] shows what each connection is made of.",
+"tr": "Cada variador tiene un diagrama por forma de conexión: un adaptador USB-RS485 en el teléfono, el ServMod Box (inalámbrico al teléfono) o un cable USB directo donde el variador tiene un puerto USB. Los nombres de los bornes difieren entre lotes de producción, así que comprueba los nombres impresos en tu unidad antes de conectar nada. Prueba primero en banco y no trabajes en una máquina de producción antes de probarlo en un banco. [1]Cables y adaptadores[/1] muestra la composición de cada conexión.",
+"v": 3
+},
+"bd8566cd61cbe7ca": {
+"en": "Build a drive setup from the motor nameplate: choose motor, brand and drive, pick a layout (start/stop, 4-20 mA, 3 or 7 preset speeds, PID, Modbus and more) and get a backup file with the right parameters and warnings from the manual, ready to write through Restore. Includes a drive converter that turns a backup of an old drive into a setup for another brand. Layouts for Danfoss VLT 2800 and FC 302 too, built from the manuals and not yet tried on a drive.",
+"tr": "Construye una configuración de variador a partir de la placa del motor: elige el motor, la marca y el variador, selecciona una disposición (arranque/parada, 4-20 mA, 3 o 7 velocidades preestablecidas, PID, Modbus y más) y obtén un archivo de copia de seguridad con los parámetros correctos y las advertencias del manual, listo para escribir a través de Restaurar. Incluye un convertidor de variadores que transforma una copia de seguridad de un variador antiguo en una configuración para otra marca. Disposiciones también para Danfoss VLT 2800 y FC 302, construidas a partir de los manuales y aún no probadas en un variador.",
+"v": 3
+},
+"d7cf4c854d29cc42": {
+"en": "[1]Hitachi WL200[/1][2]Hitachi WJ C1[/2][3]Hitachi WJ200[/3][4]Allen-Bradley PowerFlex 525[/4][5]Danfoss VLT FC 280[/5][6]Danfoss VLT 2800[/6][7]Danfoss VLT Micro Drive FC 51[/7][8]Lenze 8400 (CAN)[/8][9]Omron MX2[/9][10]Mitsubishi FR-D700[/10][11]Schneider ATV320[/11][12]Siemens SINAMICS V20[/12][13]Delta MS300[/13][14]INVT GD200A[/14][15]ABB ACS355[/15][16]Inovance MD500[/16][17]Yaskawa GA500[/17][18]Omron E5CN temperature controller[/18][19]Omron SMARTSTEP A servo[/19][20]Omron CJ1M PLC[/20][21]Siemens OP17 operator panel[/21]",
+"tr": "[1]Hitachi WL200[/1][2]Hitachi WJ C1[/2][3]Hitachi WJ200[/3][4]Allen-Bradley PowerFlex 525[/4][5]Danfoss VLT FC 280[/5][6]Danfoss VLT 2800[/6][7]Danfoss VLT Micro Drive FC 51[/7][8]Lenze 8400 (CAN)[/8][9]Omron MX2[/9][10]Mitsubishi FR-D700[/10][11]Schneider ATV320[/11][12]Siemens SINAMICS V20[/12][13]Delta MS300[/13][14]INVT GD200A[/14][15]ABB ACS355[/15][16]Inovance MD500[/16][17]Yaskawa GA500[/17][18]Controlador de temperatura Omron E5CN[/18][19]Servo Omron SMARTSTEP A[/19][20]PLC Omron CJ1M[/20][21]Panel de operador Siemens OP17[/21]",
+"v": 3
+},
+"2064d992d83e9fb8": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell or any other manufacturer. Product and company names belong to their owners. Use it at your own risk and bench-test before working on production equipment; it is not a safety function and not an emergency stop. App release 0.99.296, in testing. Created by Dariusz Grabowski, United Kingdom.",
+"tr": "ServMod es una herramienta independiente. No está fabricada, aprobada o soportada por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni ningún otro fabricante. Los nombres de productos y empresas pertenecen a sus respectivos propietarios. Úselo bajo su propio riesgo y pruébelo en un banco de pruebas antes de trabajar con equipos de producción; no es una función de seguridad ni un paro de emergencia. Versión de la aplicación 0.99.296, en pruebas. Creado por Dariusz Grabowski, Reino Unido.",
+"v": 3
+},
+"c440770f94add3e0": {
+"en": "Hitachi WL200, WJ200 and WJ-C1, Allen-Bradley PowerFlex 520 and 525 (also through the ServMod Box), Danfoss FC 280 and VLT 2800 and Lenze 8400 are tested on real drives, and Danfoss FC 51 partly (read, backup, compare and write). Omron MX2, Mitsubishi FR-D700, Schneider ATV320, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500 and Yaskawa GA500 are new and not yet tried on a drive. Hitachi WL200, WJ-C1 and Danfoss FC 280 also work over their USB cable. Also Danfoss FC 302 (USB, RS-485 and the ServMod Box), Mitsubishi FR-E800 and Hitachi SJ200 (RS-485). Also: Allen-Bradley PowerFlex 40 (all 150 parameters read on a drive over a USB-RS485 adapter and the Box), Siemens MM420 over USS (control and factory reset checked on a bench drive), Siemens SIMOVERT P 6SE21 and Danfoss iC2-Micro (not yet tried on a drive).",
+"tr": "Hitachi WL200, WJ200 y WJ-C1, Allen-Bradley PowerFlex 520 y 525 (también a través del ServMod Box), Danfoss FC 280 y VLT 2800 y Lenze 8400 se han probado en variadores reales, y Danfoss FC 51 parcialmente (lectura, copia de seguridad, comparación y escritura). Omron MX2, Mitsubishi FR-D700, Schneider ATV320, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500 e Yaskawa GA500 son nuevos y aún no se han probado en un variador. Hitachi WL200, WJ-C1 y Danfoss FC 280 también funcionan a través de su cable USB. También Danfoss FC 302 (USB, RS-485 y el ServMod Box), Mitsubishi FR-E800 e Hitachi SJ200 (RS-485). Además: Allen-Bradley PowerFlex 40 (se han leído los 150 parámetros en un variador a través de un adaptador USB-RS485 y la Box), Siemens MM420 a través de USS (control y restablecimiento de fábrica comprobados en un variador de banco) y Siemens SIMOVERT P 6SE21 y Danfoss iC2-Micro (aún no probados en un variador).",
+"v": 3
+},
+"5281dbf9e8023396": {
+"en": "Hitachi WL200, WJ200 and WJ-C1, Allen-Bradley PowerFlex 520 and 525, Danfoss FC 280 and VLT 2800, Lenze 8400 over CAN, and more: Omron MX2, Mitsubishi FR-D700 and FR-E800, Schneider ATV320, Siemens V20, Delta, INVT, ABB, Inovance and Yaskawa. Also Danfoss FC 302, Mitsubishi FR-E800 and Hitachi SJ200. Allen-Bradley PowerFlex 40, Siemens MM420 and SIMOVERT P 6SE21, and Danfoss iC2-Micro. Read, back up, compare, edit, restore, run the motor manually, and look up fault causes. The first six are tested on real drives; the others are new and not yet tried on a drive. A Terminals button on a saved backup draws a wiring sketch of the old drive from its parameters (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); not yet checked on every drive. Leaving the Control screen puts the original control source back (checked on Hitachi WJ-C1, Danfoss FC 302 and MM420), the model can be left on Auto or chosen by hand, and the PDF report marks values that depend on the drive size.",
+"tr": "Hitachi WL200, WJ200 y WJ-C1, Allen-Bradley PowerFlex 520 y 525, Danfoss FC 280 y VLT 2800, Lenze 8400 a través de CAN, y más: Omron MX2, Mitsubishi FR-D700 y FR-E800, Schneider ATV320, Siemens V20, Delta, INVT, ABB, Inovance e Yaskawa. También Danfoss FC 302, Mitsubishi FR-E800 y Hitachi SJ200. Allen-Bradley PowerFlex 40, Siemens MM420 y SIMOVERT P 6SE21, y Danfoss iC2-Micro. Lectura, copia de seguridad, comparación, edición, restauración, control manual del motor y búsqueda de causas de fallos. Los primeros seis se han probado en variadores reales; los demás son nuevos y no se han probado aún en un variador. Un botón de Terminales en una copia de seguridad guardada dibuja un esquema de conexión del viejo variador a partir de sus parámetros (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); no se ha comprobado aún en cada variador. Salir de la pantalla de Control devuelve el origen de control original (comprobado en Hitachi WJ-C1, Danfoss FC 302 y MM420), el modelo puede quedar en Auto o elegirse a mano, y el informe PDF marca los valores que dependen del tamaño del variador.",
+"v": 2
+}
+}

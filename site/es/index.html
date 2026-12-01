@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ServMod - Copia de seguridad, parámetros y códigos de fallo para variadores e inversores en Android</title>
+<meta name="description" content="Guarda los parámetros de variadores (de frecuencia), inversores y variadores de CA desde un teléfono Android (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, además de códigos de fallo, esquemas de conexión y más de 25 herramientas de servicio. Funciona sin conexión.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://servmod.com/es/">
+<link rel="icon" href="/assets/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
+<meta property="og:title" content="ServMod - Copia de seguridad, parámetros y códigos de fallo para variadores e inversores en Android"><meta property="og:description" content="Guarda los parámetros de variadores (de frecuencia), inversores y variadores de CA desde un teléfono Android (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, además de códigos de fallo, esquemas de conexión y más de 25 herramientas de servicio. Funciona sin conexión.">
+<meta property="og:url" content="https://servmod.com/"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="/fonts/saira-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=af240c78">
+<link rel="alternate" hreflang="pl" href="https://servmod.com/pl/"><link rel="alternate" hreflang="de" href="https://servmod.com/de/"><link rel="alternate" hreflang="es" href="https://servmod.com/es/"><link rel="alternate" hreflang="pt" href="https://servmod.com/pt/"><link rel="alternate" hreflang="fr" href="https://servmod.com/fr/"><link rel="alternate" hreflang="it" href="https://servmod.com/it/"><link rel="alternate" hreflang="en" href="https://servmod.com/"><link rel="alternate" hreflang="x-default" href="https://servmod.com/"></head>
+<body><p class="fine" style="text-align:center;padding:8px 12px;margin:0">Esta página está traducida automáticamente. Prevalece la versión en inglés. <a href="/">Versión en inglés</a></p> <a class="skip" href="#main">Saltar al contenido</a> <header class="top"><div class="wrap">
+  <a class="brand" href="/es/" aria-label="ServMod home"><img src="/assets/logo-wide.png" srcset="/assets/logo-wide.png 1x,/assets/logo-wide@2x.png 2x" width="172" height="30" alt="ServMod"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menú</button>
+  <nav class="nav" id="nav" aria-label="Principal"><a href="/es/features.html">Modules</a><a href="/es/equipment.html">Equipment</a><a href="/es/guides.html">Connection guides</a><a href="/fault-codes/">Fault codes</a><a href="/es/pricing.html">Pricing</a><a href="/es/about.html">About</a><a href="/es/support.html">Support</a><a class="btn" data-dl href="/es/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download</a></nav> <a class="acct" id="acct-link" href="/account/">Iniciar sesión</a> </div></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div>
+    <h1>Repáralo más rápido. La aplicación recuerda por ti.</h1>
+    <p class="lead">Guarda la configuración de cada variador en tu teléfono, luego cambia uno defectuoso en minutos: lee, guarda, escribe en el nuevo variador. Los esquemas de conexión y los códigos de fallo también están en la app, por lo que hay menos que buscar. Sin portátil, sin señal móvil, sin software que instalar en un PC.</p>
+    <div class="actions"><a class="btn" data-dl href="/es/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download free for Android</a><a class="btn ghost" href="#job">See how a job goes</a></div>
+    <ul class="facts"><li>Funciona sin conexión, no se necesita cuenta</li><li><a href="/es/download.html#install">Cómo instalar</a></li><li>Android 7.0 o superior</li><li>Hitachi, Allen-Bradley, Danfoss, Lenze y más</li></ul>
+  </div>
+  <figure class="heroimg"><p class="herobadge"><b>Una app.</b> 28 herramientas.</p><img src="/assets/app/hero-app.jpg" width="1600" height="1000" fetchpriority="high" alt="Tres teléfonos Android mostrando ServMod: la lista de variadores soportados, la pantalla principal de las herramientas y la pantalla de copia de seguridad de parámetros, frente a un armario eléctrico"></figure>
+</div></section><div class="strip"><div class="wrap"><div><b>Hitachi</b><span>WJ200, WL200</span></div><div><b>Allen-Bradley</b><span>PowerFlex 520, 525</span></div><div><b>Danfoss</b><span>VLT FC 280, VLT 2800</span></div><div><b>Lenze</b><span>8400 sobre CAN</span></div><div><b>Y más</b><span>Omron, Siemens, Schneider, ABB, Delta</span></div><div><b>Impresoras de etiquetas</b><span>Honeywell PM45</span></div></div></div><section id="how"><div class="wrap">
+<h2>Cómo se conecta</h2>
+<p class="sub">Su teléfono es la herramienta. Un pequeño adaptador o el ServMod Box lo conecta al equipo.</p>
+<div class="flow">
+ <div class="fcol"><div class="fnode main"><b>Su teléfono Android</b><span>Aplicación ServMod</span><small>Funciona sin conexión. Copias de seguridad, parámetros, control manual, códigos de fallo, cableado y herramientas de campo.</small></div></div>
+ <div class="farrow" aria-hidden="true"></div>
+ <div class="fcol links">
+  <div class="fnode"><b>Adaptador USB-RS485</b><small>Cable OTG al teléfono, RS-485 al equipo</small></div>
+  <div class="fnode"><b>ServMod Box</b><small>RS-485, RS-232, CAN, host USB, Ethernet. Accesible a través de Wi-Fi o Bluetooth</small></div>
+  <div class="fnode"><b>Cable USB</b><small>Directo a los variadores con un puerto USB, placas ESP32 y memorias USB</small></div>
+  <div class="fnode"><b>Wi-Fi, Ethernet, Bluetooth</b><small>Equipos de red, impresoras, PLCs y adaptadores OBD2 para automóviles</small></div>
+ </div>
+ <div class="farrow" aria-hidden="true"></div>
+ <div class="fcol targets">
+  <div class="fnode"><b>Variadores</b><small>Hitachi, Allen-Bradley, Danfoss, Lenze y más</small></div>
+  <div class="fnode"><b>Controladores de temperatura</b><small>Omron E5CN</small></div>
+  <div class="fnode"><b>PLCs y paneles</b><small>Omron, Allen-Bradley, Siemens OP17</small></div>
+  <div class="fnode"><b>Impresoras y redes</b><small>Honeywell PM45, Zodiac, cualquier enlace Wi-Fi o Ethernet</small></div>
+  <div class="fnode"><b>Coches y placas</b><small>Diagnóstico OBD2, programación ESP32</small></div>
+ </div>
+</div>
+<p class="hint" style="margin-top:14px">Los sensores y la cámara propios del teléfono también funcionan sin conexión: nivel, magnetómetro, tacómetro, cámara lenta, lupa, estroboscopio, detector de fugas y más. Consulta los <a href="/es/wiring.html">esquemas de conexión</a> para cada variador y las <a href="/es/guides.html">guías de conexión</a> para cables.</p>
+</div></section>
+<section id="app"><div class="wrap">
+  <h2>En la app</h2>
+  <p class="intro">Pantallas reales de ServMod en un teléfono: primero funciona el variador, luego las herramientas alrededor de él.</p>
+  <h3 class="gal">Trabajo del variador</h3>
+  <div class="shots appshots">
+    <figure class="appshot"><img src="/assets/app/card-inv.jpg" width="900" height="1125" loading="lazy" alt="Lista de variadores compatibles con ServMod: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi, Delta, INVT, ABB, Inovance"><figcaption>Selecciona el variador</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-backup.jpg" width="900" height="1125" loading="lazy" alt="Pantalla de copia de seguridad de ServMod con Crear copia de seguridad, Importar CSV y una lista de copias de seguridad guardadas"><figcaption>Guarde la configuración, cambie el variador</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-lenze.jpg" width="900" height="1125" loading="lazy" alt="Diálogo de comparación y escritura ServMod que lista tres diferencias entre una copia de seguridad y el variador, cada una con una casilla de verificación."><figcaption>Compare, luego escriba solo lo que marque</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-converter.jpg" width="900" height="1125" loading="lazy" alt="Conversor de ServMod Drive: seleccione la copia de seguridad del variador antiguo, luego la marca del nuevo variador, con una lista de variadores marcando todo lo encontrado"><figcaption>Convertidor de variador: copia de seguridad antigua a un nuevo variador (Borrador)</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-setup.jpg" width="900" height="1125" loading="lazy" alt="Pantalla de configuración de ServMod con motor, variador y diseño elegidos, un esquema de conexión Start/Stop más Up/Down y botones Guardar archivo y Escribir al variador"><figcaption>Configuración: elige el diseño, obtén el esquema de conexión (Borrador)</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-nameplate.jpg" width="900" height="1125" loading="lazy" alt="Pantalla de placa identificativa de ServMod con valores del motor como potencia, frecuencia, voltaje, corriente, velocidad y polos rellenados a partir de una foto"><figcaption>Placa identificativa: lectura opcional de fotos con IA, comprueba siempre los valores</figcaption></figure>
+  </div>
+  <h3 class="gal">La caja de herramientas</h3>
+  <div class="shots appshots">
+    <figure class="appshot"><img src="/assets/app/card-home.jpg" width="900" height="1125" loading="lazy" alt="Pantalla principal de ServMod con una cuadrícula de herramientas: Variadores, Controladores de temperatura, Impresoras, Condición, Red, Calc, Acceso, Notas, Piezas, PLC, HMI, Manuales y más"><figcaption>Una app para todo el conjunto de herramientas</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-tools.jpg" width="900" height="1125" loading="lazy" alt="Cuadrícula de herramientas ServMod: Nivel, Imán, Tacómetro, Cámara lenta, Lupa, Estroboscópico, Fuga, Regla, Imagen, Altura, Color, Solar, Vibración, Tubería/Cable e IR"><figcaption>Herramientas de sensor para teléfono, sin conexión necesaria</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-solar.jpg" width="900" height="1125" loading="lazy" alt="Herramienta ServMod Solar que muestra un gráfico del recorrido solar y la inclinación y dirección para apuntar un panel solar"><figcaption>Alineación de paneles solares</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-plc.jpg" width="900" height="1125" loading="lazy" alt="Línea de embalaje emuladora de ServMod con entradas y salidas simuladas y una nota que indica que no hay PLC conectado"><figcaption>Emulador de PLC: datos simulados, no probado en hardware (Borrador)</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-nfc.jpg" width="900" height="1125" loading="lazy" alt="ServMod NFC y pantalla de código de barras con una vista previa de la etiqueta QR y un botón para imprimir doce etiquetas."><figcaption>Etiquetas: pegatinas QR para copias de seguridad y herramientas (Borrador)</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-wiring.jpg" width="900" height="1125" loading="lazy" alt="Hoja de trucos de ServMod que muestra los colores y funciones de los pines del cableado Ethernet T568B"><figcaption>Guía rápida de cableado</figcaption></figure>
+    <figure class="appshot"><img src="/assets/app/card-resistor.jpg" width="900" height="1125" loading="lazy" alt="Calculadora de bandas de color de resistencias ServMod mostrando 4.7 kiloohmios con una tolerancia del 5 por ciento"><figcaption>Códigos de colores de resistencias</figcaption></figure>
+  </div>
+</div></section><section id="job"><div class="wrap split">
+  <div>
+    <h2>Un trabajo, desde el cable hasta la escritura verificada</h2>
+    <p class="intro">Las pantallas son las mismas para cada variador compatible, así que aprendes la rutina una vez.</p>
+    <ol class="steps">
+      <li><h3>Conectar</h3><p>Conecta el adaptador USB-RS485 al teléfono y conecta A y B al variador. ServMod encuentra el adaptador y solicita permiso una vez.</p></li>
+      <li><h3>Copia de seguridad</h3><p>Lee cada parámetro y guarda la copia de seguridad en el teléfono. Puedes compartirla como archivo o mantenerla como referencia para la máquina.</p></li>
+      <li><h3>Comparar</h3><p>Establezca cualquier copia de seguridad contra el variador, o el variador contra los ajustes de fábrica, y vea solo lo que difiere.</p></li>
+      <li><h3>Escribir y verificar</h3><p>Cambia un valor, escríbelo y vuelve a leer el variador antes de dejar la máquina.</p></li>
+    </ol>
+  </div>
+  <div class="panel scroll">
+    <div class="cap">Ejemplo: copia de seguridad contra el variador, solo las diferencias</div>
+    <table class="tbl diff"><thead><tr><th>Código</th><th>Parámetro</th><th class="r">Copia de seguridad</th><th class="r">Variador</th></tr></thead>
+    <tbody>
+    <tr><td><code>F002</code></td><td>Tiempo de aceleración 1</td><td class="r">10.00 s</td><td class="r chg">15.00 s</td></tr>
+    <tr><td><code>F003</code></td><td>Tiempo de desaceleración 1</td><td class="r">10.00 s</td><td class="r chg">20.00 s</td></tr>
+    <tr><td><code>b083</code></td><td>Frecuencia portadora</td><td class="r">5,0 kHz</td><td class="r chg">8,0 kHz</td></tr>
+    </tbody></table>
+  </div>
+</div></section>
+<section><div class="wrap">
+  <h2>Probado en variadores reales</h2>
+  <p class="intro">Estos variadores han sido leídos, se les ha hecho copia de seguridad y se han escrito en equipos reales. Todos los demás variadores están listados en la página de Equipos con un estado honesto.</p>
+  <ul class="facts" style="margin-top:22px"><li><a href="/es/equipment/hitachi-wl200.html">Hitachi WL200</a></li><li><a href="/es/equipment/hitachi-wj-c1.html">Hitachi WJ C1</a></li><li><a href="/es/equipment/allen-bradley-powerflex-525.html">Allen-Bradley PowerFlex 525</a></li><li><a href="/es/equipment/danfoss-fc-280.html">Danfoss VLT FC 280</a></li><li><a href="/es/equipment/danfoss-vlt-2800.html">Danfoss VLT 2800</a></li><li><a href="/es/equipment/danfoss-fc-51.html">Danfoss VLT Micro Drive FC 51</a></li><li><a href="/es/equipment/lenze-8400.html">Lenze 8400 StateLine C</a></li></ul>
+  <p class="intro" style="margin-top:22px"><a href="/es/equipment.html">Todos los variadores soportados</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Y todo un juego de herramientas junto a los variadores</h2>
+  <p class="intro">28 herramientas en una app, por lo que un teléfono cubre todo el equipo de servicio. Cada herramienta tiene un estado honesto; la lista completa con estados está en la página <a href="/es/features.html">Módulos</a>.</p>
+  <div class="rules" style="margin-top:28px">
+    <div><h3>Más trabajo con el variador</h3><p>Configuración del variador y convertidor, programas EzSQ, placas Bilwinco, paneles Siemens OP17, el ServMod Box para RS-485, RS-232, CAN y Ethernet. <span class="st test">En pruebas de campo</span> y <span class="st draft">Borrador</span></p></div>
+    <div><h3>Impresoras y etiquetas</h3><p>Impresoras Honeywell PM45 e ICE (Zodiac): listas, ajustes, comprobación de cable. <span class="st test">En pruebas de campo</span></p></div>
+    <div><h3>Salud de la máquina y red</h3><p>Comprobaciones de vibración y sonido con historial, análisis Wi-Fi y Ethernet con ping, escaneo de puertos y lectura Modbus TCP, PLC de solo lectura. <span class="st test">En pruebas de campo</span></p></div>
+    <div><h3>Herramientas de sensores para teléfono</h3><p>Nivel de burbuja, magnetómetro, tacómetro, cámara lenta para máquinas rápidas, lupa, estroboscopio, detector de fugas, regla, lector de placa de características. <span class="st test">En pruebas de campo</span></p></div>
+    <div><h3>Oficina diaria</h3><p>Calc para potencia, tamaño de cable, colores de resistencias y planos de conexión Ethernet; Acceso para contraseñas encriptadas; Notas con fotos anotadas; Búsqueda de piezas. <span class="st ready">Listo</span></p></div>
+    <div><h3>Placas, memorias USB y coches</h3><p>Cargador ESP32 (<span class="st ready">Listo</span>), herramientas para memoria USB, etiquetas NFC y código de barras, escáner OBD2, panel de prueba para motor paso a paso. <span class="st draft">Borrador</span> donde aún no se ha probado en equipos reales.</p></div>
+  </div>
+  <p class="intro" style="margin-top:22px"><a href="/es/features.html">Las 28 herramientas con sus estados</a></p>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Diseñado con cuidado</h2>
+  <div class="rules">
+    <div><h3>Sin conexión por defecto</h3><p>Las copias de seguridad, las listas de la impresora, las notas y las contraseñas permanecen en el teléfono. Dos funciones opcionales acceden a internet, y solo cuando usted las elige: la copia de seguridad cifrada a su propia carpeta en la nube y Nameplate, que envía una foto de una placa motriz a Google Gemini con su propia clave. La aplicación, por lo demás, solo comprueba si hay una nueva versión.</p></div>
+    <div><h3>El módulo PLC solo lee</h3><p>No tiene ninguna función de escritura, por lo que puede observar un controlador en funcionamiento sin riesgo de cambios.</p></div>
+    <div><h3>Las contraseñas permanecen cifradas</h3><p>La bóveda de acceso utiliza AES-GCM a través del almacén de claves de Android, se oculta de las capturas de pantalla y borra el portapapeles después de 30 segundos.</p></div>
+    <div><h3>Nombres manuales, no apodos</h3><p>Los parámetros mantienen los códigos y nombres del manual del fabricante, para que lo que lees en pantalla coincida con el papel.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <h2>Empieza con la versión Free</h2>
+    <p class="intro">El plan Free no necesita cuenta ni código. Pro, comprado una vez, desbloquea la escritura en un variador. Está a un solo toque en la app.</p>
+  </div>
+  <div><p><a class="btn" data-dl href="/es/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download free for Android</a></p><p class="hint" style="margin-top:10px">Android 7.0 o superior.</p></div>
+</div></section>
+
+<section><div class="wrap split">
+  <div>
+    <h2>Pedidos</h2>
+    <p class="intro">Gratis para usar. Pro (única vez) desbloquea la escritura, y está a un toque en la aplicación.</p>
+  </div>
+  <div class="stack">
+    <p style="margin:0;color:#d4d4d4">Compra Pro una vez, desde la aplicación o desde la página de precios. Los propietarios de Pro pueden añadir la Suscripción anual para futuras actualizaciones. Paga con tarjeta o PayPal y la aplicación se activa automáticamente. Cada licencia está vinculada a tu correo electrónico, por lo que perder o reemplazar el teléfono no te costará la licencia.</p>
+    <div class="actions"><a class="btn" href="/es/pricing.html">Ver planes y precios</a><a class="btn ghost" href="/es/support.html">Preguntar</a></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">
+  <div class="block">
+    <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Caja de herramientas de servicio para Android, diseñada para ingenieros de mantenimiento.</p></div>
+    <div><h4>Producto</h4><ul><li><a href="/es/features.html">Módulos</a></li><li><a href="/es/equipment.html">Equipos soportados</a></li><li><a href="/es/guides.html">Guías de conexión</a></li><li><a href="/es/wiring.html">Esquemas de conexión</a></li><li><a href="/modbox.html">Construye tu propia ServMod Box (Pro)</a></li><li><a href="/es/pricing.html">Precios</a></li><li><a href="/es/download.html">Descargar</a></li><li><a href="/whats-new.html">Novedades</a></li></ul></div>
+    <div><h4>Ayuda</h4><ul><li><a href="/es/support.html">Soporte</a></li><li><a href="/es/support.html#faq">Preguntas frecuentes</a></li><li><a href="/es/requests.html">Solicitudes</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="/terms.html">Términos de uso</a></li><li><a href="/privacy.html">Privacidad</a></li><li><a href="/app-privacy.html">Privacidad de la aplicación</a></li><li><a href="/delete-data.html">Eliminar datos</a></li><li><a href="/refunds.html">Reembolsos</a></li><li><a href="/licence.html">Licencia</a></li></ul></div>
+  </div>
+  <p class="fine">ServMod es una herramienta independiente. No está fabricada, aprobada o soportada por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni ningún otro fabricante. Los nombres de productos y empresas pertenecen a sus respectivos propietarios. Úselo bajo su propio riesgo y pruébelo en un banco de pruebas antes de trabajar con equipos de producción; no es una función de seguridad ni un paro de emergencia. Versión de la aplicación 0.99.296, en pruebas. Creado por Dariusz Grabowski, Reino Unido.</p>
+</div><p class="fine langs" style="text-align:center">Idioma: <a href="/" hreflang="en" lang="en">English</a> · <a href="/pl/" hreflang="pl" lang="pl">Polski</a> · <a href="/de/" hreflang="de" lang="de">Deutsch</a> · <strong>Español</strong> · <a href="/pt/" hreflang="pt" lang="pt">Português (Brasil)</a> · <a href="/fr/" hreflang="fr" lang="fr">Français</a> · <a href="/it/" hreflang="it" lang="it">Italiano</a></p></footer>
+<script src="/site.js?v=b163706b" defer></script>
+</body>
+</html>
