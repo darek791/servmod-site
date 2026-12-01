@@ -40,6 +40,21 @@ a:hover{color:var(--orange)}
 .nav .btn{padding:10px 16px;font-size:15px;color:#000;border-bottom:1.5px solid var(--orange)}
 .acct{margin-left:22px;font:600 15px var(--head);color:var(--text);border:1.5px solid #5a5a5a;padding:9px 14px;border-radius:2px;text-decoration:none;white-space:nowrap}
 .acct:hover{border-color:var(--orange);color:var(--text)}
+.lang{position:relative}
+.lang summary{list-style:none;cursor:pointer;font:600 15px var(--head);color:var(--text);border:1.5px solid #5a5a5a;padding:9px 12px;border-radius:2px;white-space:nowrap}
+.lang summary::-webkit-details-marker{display:none}
+.lang summary:after,.lang[open] summary:after{content:none}
+.lang summary{padding:9px 12px;font-size:15px;color:#fff;position:static}
+.brand{flex:none}
+html:not([lang=en]) .nav{gap:16px}
+html:not([lang=en]) .nav a{font-size:14px;white-space:nowrap}
+.nav .btn{white-space:nowrap}
+html:not([lang=en]) .acct{margin-left:12px}
+.lang summary:hover,.lang[open] summary{border-color:var(--orange)}
+.lang div{position:absolute;right:0;top:calc(100% + 8px);background:#000;border:1px solid var(--line);padding:6px 0;min-width:200px;z-index:30}
+.nav .lang a{display:block;padding:10px 16px;border-bottom:0;color:var(--muted)}
+.nav .lang a:hover{color:var(--text)}
+.lang div strong{display:block;padding:10px 16px;color:var(--orange);font:600 15px var(--body)}
 .menu{display:none;margin-left:auto;background:none;border:1.5px solid #5a5a5a;color:var(--text);font:600 15px var(--head);padding:9px 14px;border-radius:2px}
 
 /* hero */
@@ -185,6 +200,10 @@ footer{padding:56px 0 40px}
   .nav.open{display:flex}
   .nav a{padding:14px 0;border-bottom:1px solid var(--line-soft);font-size:17px}
   .nav .btn{margin-top:14px;text-align:center;padding:14px}
+  .top .wrap{gap:10px}.brand img{height:26px}.acct{font-size:14px;padding:9px 10px}
+  .lang{margin-top:14px}.lang summary{display:block;text-align:center;padding:12px}
+  .lang div{position:static;border:0;padding:4px 0 0}
+  .nav .lang a{border-bottom:1px solid var(--line-soft);font-size:17px}
   .top .wrap{height:62px}.nav{top:62px}
   .hero{padding:44px 0 56px}section{padding:60px 0}
   .f .row{grid-template-columns:1fr}
@@ -300,3 +319,28 @@ li.istep figure.instshot figcaption{text-align:center}
 
 .adchips{display:flex;flex-wrap:wrap;gap:8px}.chip{border:1px solid var(--line,#2a2a2a);background:transparent;color:inherit;border-radius:999px;padding:6px 14px;font:inherit;font-size:.9rem;text-decoration:none;cursor:pointer}.chip:hover{border-color:#eb8a00}.chip.on{background:#eb8a00;border-color:#eb8a00;color:#000}.chip span{opacity:.7;margin-left:4px}
 .f input[type=checkbox]{width:auto;margin-right:8px;vertical-align:middle}
+
+/* compact (hamburger) header on mid-size screens; translated pages have longer menu words and need it up to 1280px */
+@media (min-width:781px) and (max-width:1130px){
+  .menu{display:block}
+  .acct{margin-left:10px}
+  .nav{display:none;position:absolute;left:0;right:0;top:68px;background:#000;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 18px}
+  .nav.open{display:flex}
+  .nav a{padding:14px 0;border-bottom:1px solid var(--line-soft);font-size:17px}
+  .nav .btn{margin-top:14px;text-align:center;padding:14px}
+  .lang{margin-top:14px}.lang summary{display:block;text-align:center;padding:12px}
+  .lang div{position:static;border:0;padding:4px 0 0}
+  .nav .lang a{border-bottom:1px solid var(--line-soft);font-size:17px}
+}
+@media (min-width:781px) and (max-width:1280px){
+  html:not([lang=en]) .menu{display:block}
+  html:not([lang=en]) .acct{margin-left:10px}
+  html:not([lang=en]) .nav{display:none;position:absolute;left:0;right:0;top:68px;background:#000;border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0;padding:8px 24px 18px}
+  html:not([lang=en]) .nav.open{display:flex}
+  html:not([lang=en]) .nav a{padding:14px 0;border-bottom:1px solid var(--line-soft);font-size:17px}
+  html:not([lang=en]) .nav .btn{margin-top:14px;text-align:center;padding:14px}
+  html:not([lang=en]) .lang{margin-top:14px}.lang summary{display:block;text-align:center;padding:12px}
+  html:not([lang=en]) .lang div{position:static;border:0;padding:4px 0 0}
+  html:not([lang=en]) .nav .lang a{border-bottom:1px solid var(--line-soft);font-size:17px}
+}
+@media (max-width:400px){.brand img{height:22px}.acct{padding:8px;font-size:13px}.menu{padding:8px 10px}}

@@ -208,3 +208,23 @@ OVERRIDES["The download is not available right now. Please try again later or wr
     "fr": "Le téléchargement n'est pas disponible pour le moment. Réessayez plus tard ou écrivez à [1]support@servmod.com[/1].",
     "it": "Il download non è disponibile al momento. Riprova più tardi o scrivi a [1]support@servmod.com[/1].",
 }
+
+# navigation and button labels that were not translated before links and icons were handled (2026-12-01)
+OVERRIDES.update({
+    '[1][s1] Download[/1]': {'pl': '[1][s1] Pobierz[/1]', 'de': '[1][s1] Herunterladen[/1]', 'es': '[1][s1] Descargar[/1]', 'pt': '[1][s1] Baixar[/1]', 'fr': '[1][s1] Télécharger[/1]', 'it': '[1][s1] Scarica[/1]'},
+    '[1][s1] Download free version[/1]': {'pl': '[1][s1] Pobierz wersję darmową[/1]', 'de': '[1][s1] Kostenlose Version herunterladen[/1]', 'es': '[1][s1] Descargar la versión gratuita[/1]', 'pt': '[1][s1] Baixar a versão gratuita[/1]', 'fr': '[1][s1] Télécharger la version gratuite[/1]', 'it': '[1][s1] Scarica la versione gratuita[/1]'},
+    '[1][s1] Download free for Android[/1]': {'pl': '[1][s1] Pobierz za darmo na Androida[/1]', 'de': '[1][s1] Kostenlos für Android herunterladen[/1]', 'es': '[1][s1] Descargar gratis para Android[/1]', 'pt': '[1][s1] Baixar grátis para Android[/1]', 'fr': '[1][s1] Télécharger gratuitement pour Android[/1]', 'it': '[1][s1] Scarica gratis per Android[/1]'},
+    '[1][s1] Download free[/1]': {'pl': '[1][s1] Pobierz za darmo[/1]', 'de': '[1][s1] Kostenlos herunterladen[/1]', 'es': '[1][s1] Descargar gratis[/1]', 'pt': '[1][s1] Baixar grátis[/1]', 'fr': '[1][s1] Télécharger gratuitement[/1]', 'it': '[1][s1] Scarica gratis[/1]'},
+    '[1]See how a job goes[/1]': {'pl': '[1]Zobacz, jak wygląda praca[/1]', 'de': '[1]So läuft ein Auftrag ab[/1]', 'es': '[1]Mira cómo es un trabajo[/1]', 'pt': '[1]Veja como é um trabalho[/1]', 'fr': "[1]Voir le déroulement d'une intervention[/1]", 'it': '[1]Guarda come procede un lavoro[/1]'},
+    '[1]Ask before you buy[/1]': {'pl': '[1]Zapytaj przed zakupem[/1]', 'de': '[1]Vor dem Kauf fragen[/1]', 'es': '[1]Pregunta antes de comprar[/1]', 'pt': '[1]Pergunte antes de comprar[/1]', 'fr': "[1]Posez vos questions avant d'acheter[/1]", 'it': '[1]Chiedi prima di acquistare[/1]'},
+    '[1]Ask a question[/1]': {'pl': '[1]Zadaj pytanie[/1]', 'de': '[1]Frage stellen[/1]', 'es': '[1]Haz una pregunta[/1]', 'pt': '[1]Faça uma pergunta[/1]', 'fr': '[1]Poser une question[/1]', 'it': '[1]Fai una domanda[/1]'},
+    '[1]About[/1]': {'pl': '[1]O nas[/1]', 'de': '[1]Über uns[/1]', 'es': '[1]Acerca de[/1]', 'pt': '[1]Sobre[/1]', 'fr': '[1]À propos[/1]', 'it': '[1]Chi siamo[/1]'},
+    '[1]All wiring diagrams[/1]': {'pl': '[1]Wszystkie schematy podłączeń[/1]', 'de': '[1]Alle Anschlusspläne[/1]', 'es': '[1]Todos los esquemas de conexión[/1]', 'pt': '[1]Todos os diagramas de ligação[/1]', 'fr': '[1]Tous les schémas de câblage[/1]', 'it': '[1]Tutti gli schemi di collegamento[/1]'},
+    '[1]Fault codes[/1]': {'pl': '[1]Kody awarii[/1]', 'de': '[1]Fehlercodes[/1]', 'es': '[1]Códigos de fallo[/1]', 'pt': '[1]Códigos de falha[/1]', 'fr': '[1]Codes de défaut[/1]', 'it': '[1]Codici di guasto[/1]'},
+    '[1]Equipment[/1]': {'pl': '[1]Urządzenia[/1]', 'de': '[1]Geräte[/1]', 'es': '[1]Equipos[/1]', 'pt': '[1]Equipamentos[/1]', 'fr': '[1]Équipements[/1]', 'it': '[1]Apparecchiature[/1]'},
+    '[1]See plans and prices[/1]': {'pl': '[1]Zobacz plany i ceny[/1]', 'de': '[1]Pläne und Preise ansehen[/1]', 'es': '[1]Ver planes y precios[/1]', 'pt': '[1]Ver planos e preços[/1]', 'fr': '[1]Voir les offres et les prix[/1]', 'it': '[1]Vedi piani e prezzi[/1]'},
+    '[1]Omron SMARTSTEP A servo[/1]': {'pl': '[1]Serwonapęd Omron SMARTSTEP A[/1]', 'de': '[1]Omron SMARTSTEP A Servo[/1]', 'es': '[1]Servo Omron SMARTSTEP A[/1]', 'pt': '[1]Servo Omron SMARTSTEP A[/1]', 'fr': '[1]Servo Omron SMARTSTEP A[/1]', 'it': '[1]Servo Omron SMARTSTEP A[/1]'},
+    '[1]Lenze 8400 (CAN)[/1]': {'pl': '[1]Lenze 8400 (CAN)[/1]', 'de': '[1]Lenze 8400 (CAN)[/1]', 'es': '[1]Lenze 8400 (CAN)[/1]', 'pt': '[1]Lenze 8400 (CAN)[/1]', 'fr': '[1]Lenze 8400 (CAN)[/1]', 'it': '[1]Lenze 8400 (CAN)[/1]'},
+    '[1]Omron MX2[/1]': {'pl': '[1]Omron MX2[/1]', 'de': '[1]Omron MX2[/1]', 'es': '[1]Omron MX2[/1]', 'pt': '[1]Omron MX2[/1]', 'fr': '[1]Omron MX2[/1]', 'it': '[1]Omron MX2[/1]'},
+    '[1]Omron CJ1M PLC[/1]': {'pl': '[1]Omron CJ1M PLC[/1]', 'de': '[1]Omron CJ1M PLC[/1]', 'es': '[1]Omron CJ1M PLC[/1]', 'pt': '[1]Omron CJ1M PLC[/1]', 'fr': '[1]Omron CJ1M PLC[/1]', 'it': '[1]Omron CJ1M PLC[/1]'},
+})

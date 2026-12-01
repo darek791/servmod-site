@@ -53,7 +53,7 @@ TOKEN = re.compile(r"(<!--.*?-->|<(?:script|style|svg|pre|textarea)\b.*?</(?:scr
 ATTRS = re.compile(r'(\s(?:alt|title|placeholder|aria-label)=")([^"]*)(")', re.I)
 META = re.compile(r'(<meta\s[^>]*?(?:name="(?:description|twitter:title|twitter:description)"|property="og:(?:title|description)")[^>]*?content=")([^"]*)(")', re.I)
 CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0400-\u04ff]")
-PH = re.compile(r"\[/?\d+\]|\[br\]")
+PH = re.compile(r"\[/?\d+\]|\[br\]|\[s\d+\]")
 
 RULES = """You are a professional technical translator for a website about maintenance tools for industrial electricians and
 maintenance engineers (variable frequency drives, PLCs, RS-485, CAN, Modbus). Translate the English text into {lang}.
@@ -113,12 +113,13 @@ def walk(page, on_text, on_attr):
         if not text_only.strip():
             out.extend(x[1] for x in items); return
         # build source string with placeholders
-        src, tagmap, st, n = "", {}, [], 0
+        src, tagmap, st, n, ns = "", {}, [], 0, 0
         ok = True
         for x in items:
             if x[0] == "t": src += x[1]; continue
             raw = x[1]; m = re.match(r"<(/?)([a-zA-Z0-9]+)", raw); closing, name = bool(m.group(1)), m.group(2).lower()
             if name == "br": src += "[br]"; tagmap["[br]"] = raw
+            elif name == "svg": ns += 1; src += f"[s{ns}]"; tagmap[f"[s{ns}]"] = raw
             elif closing:
                 if not st: ok = False; break
                 i = st.pop(); src += f"[/{i}]"; tagmap[f"[/{i}]"] = raw
@@ -138,11 +139,15 @@ def walk(page, on_text, on_attr):
         out.append((" " if lead else "") + tr + (" " if trail else ""))
     for piece in TOKEN.split(page):
         if not piece: continue
+        if re.match(r"<svg\b", piece, re.I) and buf:
+            buf.append(("tag", piece)); continue     # icon inside a link/button: keep it inside the text segment
         if piece.startswith("<!--") or re.match(r"<(script|style|svg|pre|textarea)\b", piece, re.I):
             flush(); out.append(piece); continue
         if piece.startswith("<"):
             m = re.match(r"<(/?)([a-zA-Z0-9]+)", piece)
             if m and m.group(2).lower() in INLINE:
+                if (m.group(2).lower() == "a" and not m.group(1) and buf and buf[-1][0] == "tag"
+                        and re.match(r"</a\b", buf[-1][1], re.I)): flush()      # neighbouring links: one segment each
                 buf.append(("tag", piece)); continue
             flush()
             piece = ATTRS.sub(lambda m: m.group(1) + _attr(m.group(2), on_attr) + m.group(3), piece)
@@ -256,7 +261,8 @@ def list_pages(src, scope):
         if any(n in p for n in NEVER): continue
         if any(b in p for b in BIG) and scope != "all": continue
         pages[p] = get
-    return {p: g(p) for p, g in pages.items()}
+    strip = lambda h: re.sub(r'<p class="fine langs".*?</p>', "", re.sub(r'<details class="lang">.*?</details>', "", h, flags=re.S), flags=re.S)
+    return {p: strip(g(p)) for p, g in pages.items()}
 
 
 def out_file(root, lang, path):

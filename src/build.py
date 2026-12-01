@@ -869,12 +869,20 @@ def _build_i18n(bust):
             href = path if l == "en" else "/" + l + (path if path != "/" else "/")
             links.append("<strong>%s</strong>" % LANG_NAME[l] if l == cur else '<a href="%s" hreflang="%s" lang="%s">%s</a>' % (href, l, l, LANG_NAME[l]))
         return '<p class="fine langs" style="text-align:center">%s: %s</p>' % (LANG_WORD[cur], " · ".join(links))
+    def langmenu(path, cur):
+        items = []
+        for l in ["en"] + langs:
+            href = path if l == "en" else "/" + l + (path if path != "/" else "/")
+            items.append("<strong>%s</strong>" % LANG_NAME[l] if l == cur else '<a href="%s" hreflang="%s" lang="%s">%s</a>' % (href, l, l, LANG_NAME[l]))
+        return '<details class="lang"><summary aria-label="%s">%s</summary><div>%s</div></details>' % (LANG_WORD[cur], cur.upper(), "".join(items))
+    def add_menu(html_, path, cur):
+        return html_.replace("</nav>", langmenu(path, cur) + "</nav>", 1)
     def alts(path):
         a = "".join('<link rel="alternate" hreflang="%s" href="%s/%s%s">' % (l, DOMAIN, l, path if path != "/" else "/") for l in langs)
         return a + '<link rel="alternate" hreflang="en" href="%s%s"><link rel="alternate" hreflang="x-default" href="%s%s">' % (DOMAIN, path, DOMAIN, path)
     # English pages: hreflang + language links
     for up, h in pages.items():
-        h2 = h.replace("</head>", alts(up) + "</head>", 1)
+        h2 = add_menu(h.replace("</head>", alts(up) + "</head>", 1), up, "en")
         h2 = h2.replace("</footer>", switcher(up, "en") + "</footer>", 1) if "</footer>" in h2 else h2
         f = T.out_file(OUT, "", up)
         open(f, "w", encoding="utf-8").write(h2)
@@ -891,7 +899,7 @@ def _build_i18n(bust):
             if not e: miss[0] += 1; return None
             return e["tr"]
         for up, h in pages.items():
-            res = T.localize(h, up, lang, paths, tr_of)
+            res = add_menu(T.localize(h, up, lang, paths, tr_of), up, lang)
             res = res.replace("</footer>", switcher(up, lang) + "</footer>", 1) if "</footer>" in res else res
             f = T.out_file(OUT, lang, up); os.makedirs(os.path.dirname(f), exist_ok=True)
             open(f, "w", encoding="utf-8").write(res)
