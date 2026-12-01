@@ -8859,5 +8859,725 @@
 "en": "La cassetta degli attrezzi",
 "tr": "Zestaw narzędzi",
 "v": 3
+},
+"b601c5885456bd01": {
+"en": "Puntamento pannelli solari",
+"tr": "Pozycjonowanie paneli słonecznych",
+"v": 3
+},
+"e8f2948c735224ab": {
+"en": "Bozza: solo banco di prova",
+"tr": "Wersja robocza: tylko stanowisko testowe",
+"v": 3
+},
+"9c71033671c576e0": {
+"en": "[1][s1] Scarica gratis[/1]",
+"tr": "[1][s1] Pobierz za darmo[/1]",
+"v": 3
+},
+"99a45c9b5a7c53ac": {
+"en": "[1]Zobacz plany i ceny[/1]",
+"tr": "[1]Zobacz plany i ceny[/1]",
+"v": 3
+},
+"4994130d0a75c196": {
+"en": "[1]Warunki użytkowania[/1]",
+"tr": "[1]Warunki użytkowania[/1]",
+"v": 3
+},
+"b1d912df6cee0611": {
+"en": "Możliwości wersji darmowej",
+"tr": "Możliwości wersji darmowej",
+"v": 3
+},
+"048fa2f6b4142519": {
+"en": "Przetestowane na falowniku",
+"tr": "Przetestowane na falowniku",
+"v": 3
+},
+"32633435e07a5b0e": {
+"en": "Adapter RS-485, Modbus RTU",
+"tr": "Adapter RS-485, Modbus RTU",
+"v": 3
+},
+"67b7f0dfa4ea953d": {
+"en": "Płytki i panele sterowania",
+"tr": "Płytki i panele sterowania",
+"v": 3
+},
+"6608e987a0d7d879": {
+"en": "[1]W testach w terenie[/1]",
+"tr": "[1]W testach w terenie[/1]",
+"v": 3
+},
+"60ef3a7e05253772": {
+"en": "[1]NFC i kody kreskowe[/1]",
+"tr": "[1]NFC i kody kreskowe[/1]",
+"v": 3
+},
+"1000516bcd2fd9e7": {
+"en": "Edytuj pojedynczy parametr",
+"tr": "Edytuj pojedynczy parametr",
+"v": 3
+},
+"661104d4e8e955f5": {
+"en": "Pomoc techniczna - ServMod",
+"tr": "Pomoc techniczna - ServMod",
+"v": 3
+},
+"c3b94e7c9a86462b": {
+"en": "Problem z drukarką lub PLC",
+"tr": "Problem z drukarką lub PLC",
+"v": 3
+},
+"6e59c1297ca238c6": {
+"en": "[1]Ver planos e preços[/1]",
+"tr": "[1]Ver planos e preços[/1]",
+"v": 3
+},
+"5ba37bd29e5cd400": {
+"en": "Android: toque em Instalar",
+"tr": "Android: dotknij Instaluj",
+"v": 3
+},
+"5b3e01f66535a4eb": {
+"en": "O que você faria com isso?",
+"tr": "Co z tym zrobisz?",
+"v": 3
+},
+"10f679b93b1aee4b": {
+"en": "Frequenzumrichter auswählen",
+"tr": "Wybierz falownik",
+"v": 3
+},
+"be1fe5cd47f60a3e": {
+"en": "an RS+ an den Steuerklemmen",
+"tr": "do zacisków sterowniczych RS+",
+"v": 3
+},
+"ecf628cd915f9da8": {
+"en": "an RS- an den Steuerklemmen",
+"tr": "do zacisków sterowniczych RS-",
+"v": 3
+},
+"06e1697a5ddc6970": {
+"en": "An einem Umrichter getestet",
+"tr": "Przetestowane na falowniku",
+"v": 3
+},
+"58a6c1b4c08c19e3": {
+"en": "Tools and modules - ServMod",
+"tr": "Narzędzia i moduły - ServMod",
+"v": 3
+},
+"3aae4db457dd1ee6": {
+"en": "[1]ICE Drucker (Zodiac)[/1]",
+"tr": "[1]Drukarka ICE (Zodiac)[/1]",
+"v": 3
+},
+"6e9f4b850bf1421d": {
+"en": "Ein Kommunikationsprotokoll",
+"tr": "Protokół komunikacyjny",
+"v": 3
+},
+"774eb8fd5df7c1d1": {
+"en": "Funktioniert es auf iPhone?",
+"tr": "Czy to działa na iPhone?",
+"v": 3
+},
+"c7908674a7396d02": {
+"en": "[1]Ver planes y precios[/1]",
+"tr": "[1]Plany i ceny[/1]",
+"v": 3
+},
+"ecffc755363840b9": {
+"en": "Nombres manuales, no apodos",
+"tr": "Nazwy manualne, nie pseudonimy",
+"v": 3
+},
+"adbac17302f300b9": {
+"en": "[1]Preguntas frecuentes[/1]",
+"tr": "[1]Najczęściej zadawane pytania[/1]",
+"v": 3
+},
+"678f3f8c095b646d": {
+"en": "Placas y paneles de control",
+"tr": "Płytki i panele sterowania",
+"v": 3
+},
+"36ca3000d9d2930d": {
+"en": "Nœud 100, 9600 bauds, 8-N-1",
+"tr": "Węzeł 100, 9600 bodów, 8-N-1",
+"v": 3
+},
+"477d785b97824539": {
+"en": "Fonctionnement du variateur",
+"tr": "Działanie falownika",
+"v": 3
+},
+"76249eec38f1e427": {
+"en": "Schéma de câblage simplifié",
+"tr": "Uproszczony schemat podłączenia",
+"v": 3
+},
+"12d91cdfb8428f2d": {
+"en": "Calc, Access, Notes, Pièces",
+"tr": "Obliczenia, Dostęp, Notatki, Części",
+"v": 3
+},
+"3ebe485fc5ae13ac": {
+"en": "Une nouvelle fonctionnalité",
+"tr": "Nowa funkcja",
+"v": 3
+},
+"ffda56da3e109d8e": {
+"en": "Quel téléphone me faut-il ?",
+"tr": "Jaki telefon jest mi potrzebny?",
+"v": 3
+},
+"2c9ea100824cf1d1": {
+"en": "[1]NFC e Codice a Barre[/1]",
+"tr": "[1]NFC i Kod kreskowy[/1]",
+"v": 3
+},
+"927eb67ea6830514": {
+"en": "[1]Polityka prywatności[/1]",
+"tr": "[1]Polityka prywatności[/1]",
+"v": 3
+},
+"38a7b6da19bfbd11": {
+"en": "Węzeł 100, 9600 baud, 8-N-1",
+"tr": "Węzeł 100, 9600 baud, 8-N-1",
+"v": 3
+},
+"3b698e7e1dc2b4de": {
+"en": "Android: dotknij Zainstaluj",
+"tr": "Android: dotknij Zainstaluj",
+"v": 3
+},
+"5609e2c888a8d809": {
+"en": "Kopia do pliku i porównanie",
+"tr": "Kopia do pliku i porównanie",
+"v": 3
+},
+"efee1327adc600ac": {
+"en": "Android 7.0 ou mais recente",
+"tr": "Android 7.0 lub nowszy",
+"v": 3
+},
+"0eac0b166e230bb8": {
+"en": "Testado em inversores reais",
+"tr": "Testowane na rzeczywistych falownikach",
+"v": 3
+},
+"5b4e567639148b7b": {
+"en": "Nomes manuais, não apelidos",
+"tr": "Nazwy ręczne, nie aliasy",
+"v": 3
+},
+"c29919912031aa22": {
+"en": "Escravo 1, 9600 baud, 8-N-1",
+"tr": "Slave 1, 9600 baud, 8-N-1",
+"v": 3
+},
+"b579b7d0797a1cad": {
+"en": "Tela A: toque em Não enviar",
+"tr": "Ekran A: dotknij Nie wysyłaj",
+"v": 3
+},
+"c9c68968de8624ab": {
+"en": "Lê todos os 412 parâmetros.",
+"tr": "Odczytuje wszystkie 412 parametrów.",
+"v": 3
+},
+"fb116ec136c293da": {
+"en": "Apontamento de painel solar",
+"tr": "Pomiar panelu słonecznego",
+"v": 3
+},
+"1438514d48515f91": {
+"en": "Condição, Rede e Meus Dados",
+"tr": "Stan, Sieć i Moje dane",
+"v": 3
+},
+"997751c4c1198b6d": {
+"en": "Um protocolo de comunicação",
+"tr": "Protokół komunikacyjny",
+"v": 3
+},
+"77fd2b920d16f6f8": {
+"en": "Knoten 100, 9600 Baud, 8-N-1",
+"tr": "Węzeł 100, 9600 Baud, 8-N-1",
+"v": 3
+},
+"5ed5166bd8eef667": {
+"en": "Mitsubishi FR-D700 / FR-E700",
+"tr": "Mitsubishi FR-D700 / FR-E700",
+"v": 3
+},
+"bd5198dde362a064": {
+"en": "[1]Entwurf, nur Testbank[/1]",
+"tr": "[1]Wersja robocza, tylko na stanowisku testowym[/1]",
+"v": 3
+},
+"ca7f17ed0f84bc40": {
+"en": "Ausrichtung von Solarmodulen",
+"tr": "Orientacja paneli słonecznych",
+"v": 3
+},
+"1d4b1874183da50c": {
+"en": "Wie eine Lizenz funktioniert",
+"tr": "Jak działa licencja",
+"v": 3
+},
+"70216ecdd6bfca63": {
+"en": "Was würden Sie damit machen?",
+"tr": "Co byś z tym zrobił?",
+"v": 3
+},
+"ea70275c0f3d5d79": {
+"en": "Aktivierungscode oder Lizenz",
+"tr": "Kod aktywacyjny lub licencja",
+"v": 3
+},
+"c895e3305656a463": {
+"en": "Probado en variadores reales",
+"tr": "Przetestowane na falownikach rzeczywistych",
+"v": 3
+},
+"cc338d96d16eec29": {
+"en": "Probado en un variador (525)",
+"tr": "Przetestowane na falowniku (525)",
+"v": 3
+},
+"ef3553fbbc7ea2b0": {
+"en": "Adaptador RS-485, Modbus RTU",
+"tr": "Adapter RS-485, Modbus RTU",
+"v": 3
+},
+"4494c3279339feb2": {
+"en": "[1][s1] Descargar gratis[/1]",
+"tr": "[1][s1] Pobierz za darmo[/1]",
+"v": 3
+},
+"f6d9f743495d89ae": {
+"en": "Un protocolo de comunicación",
+"tr": "Protokół komunikacyjny",
+"v": 3
+},
+"b31f44e228fbd4f2": {
+"en": "[1]Supprimer les données[/1]",
+"tr": "[1]Usuń dane[/1]",
+"v": 3
+},
+"fd1cfec642d203c3": {
+"en": "Esclave 1, 9600 bauds, 8-N-1",
+"tr": "Urządzenie 1, 9600 bodów, 8-N-1",
+"v": 3
+},
+"6b1b71b390ba6351": {
+"en": "Testé sur un variateur (525)",
+"tr": "Przetestowane na falowniku (525)",
+"v": 3
+},
+"356619dde6202a29": {
+"en": "Lit tous les 412 paramètres.",
+"tr": "Odczytuje wszystkie 412 parametrów.",
+"v": 3
+},
+"e3f6f1795ba1121b": {
+"en": "État, Réseau et Mes éléments",
+"tr": "Status, Sieć i Moje elementy",
+"v": 3
+},
+"a36bb0abc193dcdd": {
+"en": "Une question avant d'acheter",
+"tr": "Pytanie przed zakupem",
+"v": 3
+},
+"d6e69da4e7b131c4": {
+"en": "Code d'activation ou licence",
+"tr": "Kod aktywacyjny lub licencja",
+"v": 3
+},
+"fb1ed7a081004f90": {
+"en": "Facultatif, mais recommandé.",
+"tr": "Opcjonalne, ale zalecane.",
+"v": 3
+},
+"fd6901c58dcafe68": {
+"en": "[1]Un'app.[/1] 28 strumenti.",
+"tr": "[1]Aplikacja.[/1] 28 narzędzi.",
+"v": 3
+},
+"6ebf4d8b71b3cec5": {
+"en": "Nomi manuali, non soprannomi",
+"tr": "Nazwy manualne, nie aliasy",
+"v": 3
+},
+"e112a245050320f3": {
+"en": "Schermo A: tocca Non inviare",
+"tr": "Ekran A: dotknij Nie wysyłaj",
+"v": 3
+},
+"bf19baa944c6bef0": {
+"en": "Testato su un inverter (525)",
+"tr": "Testowane na falowniku (525)",
+"v": 3
+},
+"19fdb84b3c387fb0": {
+"en": "Legge tutti i 412 parametri.",
+"tr": "Odczytuje wszystkie 412 parametrów.",
+"v": 3
+},
+"92262638f606608a": {
+"en": "Pro[br][1]£40 una tantum[/1]",
+"tr": "Pro[br][1]£40 jednorazowo[/1]",
+"v": 3
+},
+"4f45613ce828f5a5": {
+"en": "Ekran A: dotknij Nie wysyłaj",
+"tr": "Ekran A: dotknij Nie wysyłaj",
+"v": 3
+},
+"c1193b55d13c10e5": {
+"en": "Obsługiwany sprzęt - ServMod",
+"tr": "Obsługiwany sprzęt - ServMod",
+"v": 3
+},
+"025333c37ad0ee7f": {
+"en": "[1]Drukarki ICE (Zodiac)[/1]",
+"tr": "[1]Drukarki ICE (Zodiac)[/1]",
+"v": 3
+},
+"b471858e67a8d2ce": {
+"en": "[1][s1] Pobierz za darmo[/1]",
+"tr": "[1][s1] Pobierz za darmo[/1]",
+"v": 3
+},
+"0751cf9794b00519": {
+"en": "[1]Zapytaj przed zakupem[/1]",
+"tr": "[1]Zapytaj przed zakupem[/1]",
+"v": 3
+},
+"468d89a712509bd6": {
+"en": "Kod aktywacyjny lub licencja",
+"tr": "Kod aktywacyjny lub licencja",
+"v": 3
+},
+"5900d33d9ea54490": {
+"en": "Jakiego telefonu potrzebuję?",
+"tr": "Jakiego telefonu potrzebuję?",
+"v": 3
+},
+"4cf690659fe9139d": {
+"en": "[1]Pular para o conteúdo[/1]",
+"tr": "[1]Pular para o conteúdo[/1]",
+"v": 3
+},
+"81e21aeabe20f941": {
+"en": "Placas e painéis de controle",
+"tr": "Płyty i panele sterowania",
+"v": 3
+},
+"62716db55f83cf31": {
+"en": "Painel operador Siemens OP17",
+"tr": "Panel operatora Siemens OP17",
+"v": 3
+},
+"98eb75c7c794217c": {
+"en": "Rascunho: somente em bancada",
+"tr": "Wersja robocza: tylko na stanowisku testowym",
+"v": 3
+},
+"7ceb82cf143a2b95": {
+"en": "O que você está solicitando?",
+"tr": "Co chcesz zamówić?",
+"v": 3
+},
+"d0edd9f0d4188cca": {
+"en": "E se eu perder meu telefone?",
+"tr": "Co jeśli zgubię telefon?",
+"v": 3
+},
+"36650333e91bedee": {
+"en": "[1]Installationsanleitung[/1]",
+"tr": "[1]Instrukcja instalacji[/1]",
+"v": 3
+},
+"6bdab6f06fde6711": {
+"en": "An echten Umrichtern getestet",
+"tr": "Testowane na prawdziwych falownikach",
+"v": 3
+},
+"733604bd7503c8d5": {
+"en": "Unterstützte Geräte – ServMod",
+"tr": "Obsługiwane urządzenia – ServMod",
+"v": 3
+},
+"a83ac4c1082dfcf1": {
+"en": "[1]Entwurf, nur Simulator[/1]",
+"tr": "[1]Wersja robocza, tylko symulator[/1]",
+"v": 3
+},
+"33acfea45c8cc515": {
+"en": "Welches Telefon benötige ich?",
+"tr": "Jaki telefon jest mi potrzebny?",
+"v": 3
+},
+"40ef1acae40cc00d": {
+"en": "Nodo 100, 9600 baudios, 8-N-1",
+"tr": "Nodo 100, 9600 baud, 8-N-1",
+"v": 3
+},
+"86f841b5cbcb10e3": {
+"en": "Pantalla B: toca Más detalles",
+"tr": "Ekran B: dotknij Więcej szczegółów",
+"v": 3
+},
+"ffa7b93041aed17d": {
+"en": "Pantalla principal de ServMod",
+"tr": "Główny ekran ServMod",
+"v": 3
+},
+"2101eef72e64d9a3": {
+"en": "Aún no probado en un variador",
+"tr": "Jeszcze nie testowane na falowniku",
+"v": 3
+},
+"fc69e0103537dcb7": {
+"en": "Placa de control Bilwinco Q20",
+"tr": "Płytka sterująca Bilwinco Q20",
+"v": 3
+},
+"4f9dcfb88f7a76dc": {
+"en": "[1]NFC y Código de Barras[/1]",
+"tr": "[1]NFC i Kod kreskowy[/1]",
+"v": 3
+},
+"84c244c9f2bfefcf": {
+"en": "Alineación de paneles solares",
+"tr": "Pozycjonowanie paneli słonecznych",
+"v": 3
+},
+"712d33b52bf44933": {
+"en": "Correo electrónico (opcional)",
+"tr": "Adres e-mail (opcjonalny)",
+"v": 3
+},
+"d882a349268cf235": {
+"en": "Una pregunta antes de comprar",
+"tr": "Jedno pytanie przed zakupem",
+"v": 3
+},
+"02f3674c9d3d7868": {
+"en": "¿Soportará mi variador o PLC?",
+"tr": "Czy mój falownik lub PLC to obsłuży?",
+"v": 3
+},
+"af37d4902f444579": {
+"en": "Adaptateur RS-485, Modbus RTU",
+"tr": "Adapter RS-485, Modbus RTU",
+"v": 3
+},
+"500e4d553ab87485": {
+"en": "Un protocole de communication",
+"tr": "Protokół komunikacyjny",
+"v": 3
+},
+"78396312cbfd0c7f": {
+"en": "Un cavo USB-A nero a mini-USB",
+"tr": "Czarny kabel USB-A do mini-USB",
+"v": 3
+},
+"e013e885c2b7fff9": {
+"en": "a RS+ sui morsetti di comando",
+"tr": "RS+ na zaciskach sterowniczych",
+"v": 3
+},
+"ed72717ad1c68138": {
+"en": "a RS- sui morsetti di comando",
+"tr": "RS- na zaciskach sterowniczych",
+"v": 3
+},
+"f38a0ad255920e19": {
+"en": "Schermo B: tocca Più dettagli",
+"tr": "Ekran B: dotknij Więcej szczegółów",
+"v": 3
+},
+"200b13effc4f473b": {
+"en": "Adattatore RS-485, Modbus RTU",
+"tr": "Adapter RS-485, Modbus RTU",
+"v": 3
+},
+"b9347d89384ade0d": {
+"en": "[1]Stampanti ICE (Zodiac)[/1]",
+"tr": "[1]Drukarki ICE (Zodiac)[/1]",
+"v": 3
+},
+"7a87d2f5a922bde6": {
+"en": "[1]Bozza, solo simulatore[/1]",
+"tr": "[1]Wersja robocza, tylko symulator[/1]",
+"v": 3
+},
+"deec6c68f9c6e0b2": {
+"en": "Schema di collegamento rapido",
+"tr": "Schemat podłączenia szybkiego",
+"v": 3
+},
+"84044925de51f369": {
+"en": "Pleciony kabel USB-C do USB-B",
+"tr": "Pleciony kabel USB-C do USB-B",
+"v": 3
+},
+"e7f64fa3a671353a": {
+"en": "WL200: port mini-USB nad RJ45",
+"tr": "WL200: port mini-USB nad RJ45",
+"v": 3
+},
+"6b0be27707d843d5": {
+"en": "Płytka sterująca Bilwinco Q20",
+"tr": "Płytka sterująca Bilwinco Q20",
+"v": 3
+},
+"92d7541d36ff0320": {
+"en": "[1]Regulatory temperatury[/1]",
+"tr": "[1]Regulatory temperatury[/1]",
+"v": 3
+},
+"acaaf9e76bba9275": {
+"en": "Ustawianie paneli słonecznych",
+"tr": "Konfiguracja paneli słonecznych",
+"v": 3
+},
+"1a753c68719d0f28": {
+"en": "ServMod Box i silniki krokowe",
+"tr": "ServMod Box i silniki krokowe",
+"v": 3
+},
+"bce4dca3425ed528": {
+"en": "Regulatory temperatury i OBD2",
+"tr": "Regulatory temperatury i OBD2",
+"v": 3
+},
+"a842cdfab661b5de": {
+"en": "Pro[br][1]£40 jednorazowo[/1]",
+"tr": "Pro[br][1]£40 jednorazowo[/1]",
+"v": 3
+},
+"0b13a47477920284": {
+"en": "Zapisz parametry do falownika",
+"tr": "Zapisz parametry do falownika",
+"v": 3
+},
+"5cae0fd48fd182af": {
+"en": "Reset błędu i reset fabryczny",
+"tr": "Reset błędu i reset fabryczny",
+"v": 3
+},
+"43adb12de9fd59f4": {
+"en": "Odblokuj zapis do ServMod Box",
+"tr": "Odblokuj zapis do ServMod Box",
+"v": 3
+},
+"341086ee890c7abf": {
+"en": "[1]NFC e Código de Barras[/1]",
+"tr": "[1]NFC e Código de Barras[/1]",
+"v": 3
+},
+"c7f564d8ff57239a": {
+"en": "Uma pergunta antes de comprar",
+"tr": "Pytanie przed zakupem",
+"v": 3
+},
+"3119958aa8d75d94": {
+"en": "Código de ativação ou licença",
+"tr": "Kod aktywacji lub licencji",
+"v": 3
+},
+"1dbdc9d6fd5b2a69": {
+"en": "[1]So läuft ein Auftrag ab[/1]",
+"tr": "[1]So läuft ein Auftrag ab[/1]",
+"v": 3
+},
+"9d02985ceefab339": {
+"en": "[1]Eine App.[/1] 28 Werkzeuge.",
+"tr": "[1]Aplikacja.[/1] 28 narzędzi.",
+"v": 3
+},
+"c0f7201bf9787e94": {
+"en": "[1]Datenschutzbestimmungen[/1]",
+"tr": "[1]Polityka prywatności[/1]",
+"v": 3
+},
+"db354a159316d6df": {
+"en": "[1]Omron SMARTSTEP A Servo[/1]",
+"tr": "[1]Serwomechanizm Omron SMARTSTEP A[/1]",
+"v": 3
+},
+"8a9fc881ec837c34": {
+"en": "[1]Siemens OP17 Bedienfeld[/1]",
+"tr": "[1]Panel operatorski Siemens OP17[/1]",
+"v": 3
+},
+"6ce161debcbac03e": {
+"en": "ServMod Box und Schrittmotoren",
+"tr": "ServMod Box i silniki krokowe",
+"v": 3
+},
+"e70a479cbf45c0a2": {
+"en": "[1]Mira cómo es un trabajo[/1]",
+"tr": "[1]Zobacz jak wygląda praca[/1]",
+"v": 3
+},
+"96406df6e390a8ba": {
+"en": "[1]Servo Omron SMARTSTEP A[/1]",
+"tr": "[1]Serwo Omron SMARTSTEP A[/1]",
+"v": 3
+},
+"d2d5d4ac051166b6": {
+"en": "Esclavo 1, 9600 baudios, 8-N-1",
+"tr": "Urządzenie 1, 9600 bodów, 8-N-1",
+"v": 3
+},
+"d64e132b19291acc": {
+"en": "a RS+ en los bornes de control",
+"tr": "RS+ na zaciskach sterowniczych",
+"v": 3
+},
+"dd0e6f874f0cec45": {
+"en": "a RS- en los bornes de control",
+"tr": "RS- na zaciskach sterowniczych",
+"v": 3
+},
+"607d7b034a23d293": {
+"en": "Allen-Bradley Logix y Micro800",
+"tr": "Allen-Bradley Logix i Micro800",
+"v": 3
+},
+"480bfbd26576d27b": {
+"en": "Panel de operador Siemens OP17",
+"tr": "Panel operatora Siemens OP17",
+"v": 3
+},
+"889a4870f4edb843": {
+"en": "[1]Borrador, solo en banco[/1]",
+"tr": "[1]Wersja robocza, tylko w laboratorium[/1]",
+"v": 3
+},
+"32acb1d592df91ba": {
+"en": "[1]Impresoras ICE (Zodiac)[/1]",
+"tr": "[1]Drukarki ICE (Zodiac)[/1]",
+"v": 3
+},
+"c4b5c7cab35c4769": {
+"en": "Placas Bilwinco y Siemens OP17",
+"tr": "Płytki Bilwinco i Siemens OP17",
+"v": 3
+},
+"e29bafd4cc626e8b": {
+"en": "Testé sur des variateurs réels",
+"tr": "Testowane na rzeczywistych falownikach",
+"v": 3
 }
 }
