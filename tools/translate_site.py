@@ -28,7 +28,7 @@ import argparse, hashlib, html, json, os, re, sys, time, urllib.request, urllib.
 OLLAMA = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434").rstrip("/")
 MODEL = os.environ.get("OLLAMA_MODEL", "qwen2.5:14b")
 SITE = "https://servmod.com"
-PV = 2   # translation recipe version: cache entries made with an older recipe are translated again
+PV = 3   # translation recipe version: cache entries made with an older recipe are translated again
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import translate_data as D
 LANGS = {"pl": "Polish", "de": "German", "es": "Spanish", "pt": "Brazilian Portuguese", "fr": "French", "it": "Italian"}
