@@ -184,3 +184,12 @@ OVERRIDES = {
     "Backup and restore of machine controllers and operator panels.": {"pl": "Kopia zapasowa i przywracanie sterowników maszyn i paneli operatorskich."},
     "Which cable or adapter do I need": {"pl": "Jakiego kabla lub adaptera potrzebuję"},
 }
+
+# found while reviewing the Gemma3 Polish output
+OVERRIDES.update({
+    "OBD2 virtual dashboard in landscape with several gauge styles and your own wallpaper": {"pl": "Wirtualny pulpit OBD2 w poziomie z kilkoma stylami wskaźników i własną tapetą"},
+    "Spirit level, magnet meter for motor and coil fields, ruler and picture measure, height from an angle": {"pl": "Poziomica, miernik pola magnetycznego silników i cewek, linijka i pomiar ze zdjęcia, wysokość z kąta"},
+    "Drive converter: replace a drive with another brand from the old drive's backup and see which parameters have no equivalent": {"pl": "Konwerter falowników: wymień falownik na inną markę na podstawie kopii zapasowej starego i zobacz, które parametry nie mają odpowiednika"},
+    "Wiring diagrams for connecting Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens and other drives, PLCs and panels to the ServMod app with a USB-RS485 adapter or the ServMod Box.": {"pl": "Schematy podłączenia Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens i innych falowników, PLC i paneli do aplikacji ServMod przez adapter USB-RS485 lub ServMod Box."},
+    "[1]Pro:[/1] a one-time purchase that adds writing parameters, restore, manual control, fault and factory reset, unlocking writes on the ServMod Box, and the [2]wiring drawings and firmware to build your own Box[/2]. It stays with the version you own.": {"pl": "[1]Pro:[/1] jednorazowy zakup, który dodaje zapis parametrów, przywracanie, sterowanie ręczne, reset awarii i reset fabryczny, odblokowanie zapisu w ServMod Box oraz [2]rysunki połączeń i firmware do zbudowania własnego Boxa[/2]. Zostaje z wersją, którą posiadasz."},
+})
