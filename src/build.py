@@ -912,6 +912,8 @@ def _build_i18n(bust):
         miss = [0]
         def tr_of(t, cache=cache, miss=miss):
             e = cache.get(T.key_of(t))
+            o = T.D.OVERRIDES.get(t, {}).get(lang)
+            if o: return o                    # hand corrections win over the cache
             if e and e.get("rule") != 1: return T.clean(t, e["tr"], lang)
             r = T.rule(t, lang)               # hand corrections and templates win, and cover new text without a model run
             if r: return T.clean(t, r, lang)
