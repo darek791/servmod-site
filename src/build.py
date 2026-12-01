@@ -205,7 +205,7 @@ JOB = """<section id="job"><div class="wrap split">
 </div></section>"""
 
 MODULES = [
- ("Inverters", "Back up, compare, edit, restore and run the motor manually on drives from Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance and Yaskawa, and look up fault causes. Tested on real drives: Hitachi WL200 and WJ-C1, Allen-Bradley PowerFlex 525, Danfoss FC 280 and VLT 2800, Lenze 8400 over CAN and Mitsubishi FR-E800. Partly tested: Hitachi WJ200, Danfoss FC 51 and FC 302, PowerFlex 40, Siemens MM420 and Schneider ATV320. The rest are built from the manuals and not yet tried on a drive; every drive has its own status on the Drives page.", "test", "In field testing"),
+ ("Inverters", "Back up, compare, edit, restore and run the motor manually on drives from Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance and Yaskawa, and look up fault causes. Tested on real drives: Hitachi WL200 and WJ-C1, Allen-Bradley PowerFlex 40 and 525, Danfoss FC 280, FC 302 and VLT 2800, Lenze 8400 over CAN, Mitsubishi FR-E800 and Siemens MM420. Partly tested: Hitachi WJ200, Danfoss FC 51 and Schneider ATV320. The rest are built from the manuals and not yet tried on a drive; every drive has its own status on the Drives page.", "test", "In field testing"),
  ("Thermocontrollers", "Read and set Omron E5CN temperature controllers over RS-485: present value, setpoint, alarms and parameters. JUMO safetyM STB/STW 701150 over its USB mini-B port: read, edit single parameters, backup, compare and write the whole file. Checked on a test module.", "draft", "Draft, bench only"),
  ("OBD2 Scanner", "Car diagnostics with an ELM327 adapter (Wi-Fi or Bluetooth): trouble codes with descriptions, freeze frame, live data with CSV recording, VIN and readiness monitors, raw terminal. A virtual dashboard in landscape with gauges in several styles, your own wallpaper and saved layouts; not yet tried in a car.", "draft", "Draft, bench only"),
  ("Printers", "Check the Ethernet port and test printing on Honeywell PM45 label printers. Cable check finds a corroded plug or damaged cable by counting link drops, lost replies and slow links. Fault guide for the PM45 included.", "test", "In field testing"),
@@ -294,7 +294,7 @@ def home():
 
 def features():
     cards = [
-     ("Inverters", "Tested on real drives: Hitachi WL200 and WJ-C1, Allen-Bradley PowerFlex 525 (also through the ServMod Box), Danfoss FC 280 and VLT 2800, Lenze 8400 and Mitsubishi FR-E800. Partly tested: Hitachi WJ200, Danfoss FC 51 and FC 302, PowerFlex 40, Siemens MM420, Schneider ATV320. Built from the manuals and not yet tried on a drive: Omron MX2, Mitsubishi FR-D700, Siemens V20 and SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200.", [
+     ("Inverters", "Tested on real drives: Hitachi WL200 and WJ-C1, Allen-Bradley PowerFlex 40 and 525 (also through the ServMod Box), Danfoss FC 280, FC 302 and VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 and Siemens MM420. Partly tested: Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Built from the manuals and not yet tried on a drive: Omron MX2 and JX, Mitsubishi FR-D700 and FR-E700, Siemens V20 and SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine and TopLine.", [
         "Read all parameters and keep the backup on the phone", "Restore a backup to the drive", "Compare a backup with the drive, or the drive with factory settings",
         "Edit a single parameter", "Run the motor manually from the Control screen; the original control source is put back when you leave it", "Faults screen with causes and reset notes from the manual", "The model can be left on Auto or chosen by hand; the PDF report marks values that depend on the drive size", "A Terminals button on a saved backup draws a wiring sketch of the old drive (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); not yet checked on every drive"]),
      ("Setup and drive converter", "A guided way to set up a drive from the motor nameplate. Draft: not yet used on a production drive.", [
@@ -336,22 +336,24 @@ def features():
 def equipment():
     T, N = "Tested on a drive", "Not yet tried on a drive"
     drives = [("Hitachi WL200", "USB cable (mini-USB) or USB-RS485 adapter", T),
-              ("Hitachi WJ-C1", "USB-RS485 adapter on terminals SP and SN, or USB through the ServMod Box. The phone's own USB port does not work with the WJ-C1.", T),
+              ("Hitachi WJ-C1", "USB cable straight to the phone (OTG), USB-RS485 adapter on terminals SP and SN, or the ServMod Box", T),
               ("Hitachi WJ200", "USB-RS485 adapter on terminals SP and SN, the mini-USB port, or the ServMod Box. Same parameter list as the WJ-C1.", "Partly tested"),
               ("Hitachi SJ200", "RS-485: USB-RS485 adapter or the ServMod Box. Register map from the manual.", N),
               ("Allen-Bradley PowerFlex 520 / 525", "USB-RS485 adapter on the DSI port, or the ServMod Box", T + " (525)"),
-              ("Allen-Bradley PowerFlex 40", "USB-RS485 adapter or the ServMod Box on the DSI port (node 100 by default). All 150 parameters read on a drive; control, auto-detection and restore not yet checked.", "Partly tested"),
+              ("Allen-Bradley PowerFlex 40", "USB-RS485 adapter or the ServMod Box on the DSI port (node 100 by default). All 150 parameters read, control and auto-detection checked on a drive.", T),
               ("Danfoss VLT FC 280", "USB cable, or USB-RS485 adapter on terminals 68 and 69", T),
-              ("Danfoss VLT FC 302", "USB cable, USB-RS485 adapter, or the ServMod Box (its USB host port). Confirmed working through the Box on a real drive (firmware 0.9.2). Read and backup checked on a drive; restore and factory reset not yet.", "Partly tested"),
+              ("Danfoss VLT FC 302", "USB cable, USB-RS485 adapter, or the ServMod Box (its USB host port). Read, edit, backup, restore, compare, factory reset, start/stop and Setup checked on a drive, over USB, RS-485 and the Box. Safe Stop needs 24 V on terminal 37.", T),
               ("Danfoss VLT Micro Drive FC 51", "USB-RS485 adapter on terminals 68 and 69 (RS-485 only). Read, backup, compare and write checked on a drive; start/stop, Setup and the ServMod Box not yet.", "Partly tested"),
               ("Danfoss VLT 2800", "USB-RS485 adapter on terminals 68 and 69 or on the front DB9 (pins 8 and 9), also through the ServMod Box", T),
-              ("Lenze 8400 StateLine C", "CAN through the ServMod Box. A USB-CAN adapter (slcan) is coming and is not yet tried.", T),
+              ("Lenze 8400 StateLine C", "CAN through the ServMod Box or a USB-CAN adapter", T),
+              ("Lenze 8400 BaseLine C / HighLine / TopLine", "Same CAN connection as the StateLine. The app picks the factory table by model (Auto, or choose by hand). BaseLine C is from the manual only.", N),
               ("Omron 3G3MX2 (MX2-V2)", "USB-RS485 adapter", N),
-              ("Mitsubishi FR-D700", "RS-485 adapter", N),
+              ("Omron 3G3JX", "RS-485 through a USB-RS485 adapter. Profile built from the manual.", N),
+              ("Mitsubishi FR-D700 / FR-E700", "RS-485 adapter. The FR-E700 uses the same profile.", N),
               ("Mitsubishi FR-E800", "PU port RJ45 through an RS-485 adapter or the ServMod Box", T),
               ("Schneider ATV320", "RS-485 adapter, Modbus RTU. Read and run, stop, speed and fault reset checked on a bench drive; full backup and restore not yet.", "Partly tested"),
               ("Siemens SINAMICS V20", "RS-485 adapter on terminals P+ and N- (6 and 7)", N),
-              ("Siemens MICROMASTER 420 (MM420)", "RS-485 adapter, USS protocol. Control and factory reset checked on a bench drive; the rest not yet.", "Partly tested"),
+              ("Siemens MICROMASTER 420 (MM420)", "USB-RS485 adapter or the ServMod Box, USS protocol. 466 parameters, backup, compare, restore, control and factory reset checked on a drive.", T),
               ("Siemens SIMOVERT P 6SE21", "RS-485 adapter, USS protocol. Parameters, faults and control from the manual.", N),
               ("Danfoss iC2-Micro", "RS-485 adapter, Modbus RTU. 377 parameters from the Application Guide.", N),
               ("Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500", "RS-485 adapter, Modbus RTU", N)]

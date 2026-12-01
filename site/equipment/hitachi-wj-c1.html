@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Hitachi WJ C1 parameter backup and restore from an Android phone - ServMod</title>
-<meta name="description" content="Hitachi WJ C1: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a real drive over RS-485 and through the Box USB host. Direct phone USB does not work (probably a power problem).">
+<meta name="description" content="Hitachi WJ C1: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a real drive over RS-485, through the Box USB host and straight from the phone over USB.">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://servmod.com/equipment/hitachi-wj-c1.html">
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
-<meta property="og:title" content="Hitachi WJ C1 parameter backup and restore from an Android phone - ServMod"><meta property="og:description" content="Hitachi WJ C1: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a real drive over RS-485 and through the Box USB host. Direct phone USB does not work (probably a power problem).">
+<meta property="og:title" content="Hitachi WJ C1 parameter backup and restore from an Android phone - ServMod"><meta property="og:description" content="Hitachi WJ C1: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a real drive over RS-485, through the Box USB host and straight from the phone over USB.">
 <meta property="og:url" content="https://servmod.com/equipment/hitachi-wj-c1.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -32,16 +32,16 @@
 <p class="hint"><a href="/equipment.html">Supported equipment</a> / Hitachi WJ C1</p>
 <h1>Hitachi WJ C1 parameter backup and restore from an Android phone</h1>
 <p class="intro">Back up the settings of a Hitachi WJ C1 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.</p>
-<p><span class="st test">Tested on a drive</span> Tested on a real drive over RS-485 and through the Box USB host. Direct phone USB does not work (probably a power problem).</p>
+<p><span class="st test">Tested on a drive</span> Tested on a real drive over RS-485, through the Box USB host and straight from the phone over USB.</p>
 <p class="actions"><a class="btn" data-dl href="/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download free for Android</a><a class="btn ghost" href="/connect.html#hitachi-wjc1">All wiring diagrams</a></p>
 <h2>How to connect it</h2>
-<ul><li>USB-RS485 adapter on control terminals SP and SN (A/+ to SP, B/- to SN).</li><li>ServMod Box RS-485 channel to SP and SN, wireless to the phone.</li><li>ServMod Box USB host port to the micro-USB port under the keypad cover.</li></ul>
+<ul><li>USB cable straight from the phone (OTG) to the micro-USB port under the keypad cover.</li><li>USB-RS485 adapter on control terminals SP and SN (A/+ to SP, B/- to SN).</li><li>ServMod Box RS-485 channel to SP and SN, wireless to the phone.</li><li>ServMod Box USB host port to the micro-USB port under the keypad cover.</li></ul>
 <p class="hint">Terminal names differ between production batches. Check the names printed on your unit before you wire anything, and bench-test before you touch a production machine.</p>
 <div class="wgrid"><a class="wd" href="/assets/wiring/hitachi_wjc1_1_box_usb.webp" target="_blank" rel="noopener"><img src="/assets/wiring/hitachi_wjc1_1_box_usb.webp" width="1100" height="885" loading="lazy" alt="Wiring diagram: Hitachi WJ C1, 1 box usb"></a><a class="wd" href="/assets/wiring/hitachi_wjc1_2_adapter_rs485.webp" target="_blank" rel="noopener"><img src="/assets/wiring/hitachi_wjc1_2_adapter_rs485.webp" width="1100" height="885" loading="lazy" alt="Wiring diagram: Hitachi WJ C1, 2 adapter rs485"></a><a class="wd" href="/assets/wiring/hitachi_wjc1_3_box_rs485.webp" target="_blank" rel="noopener"><img src="/assets/wiring/hitachi_wjc1_3_box_rs485.webp" width="1100" height="885" loading="lazy" alt="Wiring diagram: Hitachi WJ C1, 3 box rs485"></a><a class="wd" href="/assets/wiring/hitachi_wjc1_4_usb_direct.webp" target="_blank" rel="noopener"><img src="/assets/wiring/hitachi_wjc1_4_usb_direct.webp" width="1100" height="885" loading="lazy" alt="Wiring diagram: Hitachi WJ C1, 4 usb direct"></a></div>
 <h2>What you can do with it in ServMod</h2>
 <ul><li>Read all parameters and save them as a backup file on the phone. Free.</li><li>Compare a backup with a drive and see every difference. Free.</li><li>Watch live values and fault history, and look up fault causes. Free.</li><li>Edit parameters, restore a backup to a new drive, run the motor manually and reset faults. Part of the Pro plan.</li></ul>
 <h2>Good to know</h2>
-<ul><li>Reads 546 parameters (WJ200 parameter list).</li><li>Do not plug the phone straight into the micro-USB port: the drive loses the link right after connecting. Use the Box USB host or RS-485.</li><li>ServMod is an independent tool. It is not made, approved or supported by Hitachi.</li></ul>
+<ul><li>Reads 546 parameters (WJ200 parameter list).</li><li>Direct phone USB also shows the EzSQ programs of the drive.</li><li>ServMod is an independent tool. It is not made, approved or supported by Hitachi.</li></ul>
 <p>Same brand: <a href="/equipment/hitachi-wl200.html">Hitachi WL200</a>, <a href="/equipment/hitachi-wj200.html">Hitachi WJ200</a>.</p>
 <p>Using a different drive? <a href="/requests.html">Tell us which one you need</a>. See also the <a href="/connect.html#cables">cables and adapters</a> you need.</p>
 </div></div>
