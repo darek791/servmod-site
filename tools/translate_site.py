@@ -28,6 +28,9 @@ import argparse, hashlib, html, json, os, re, sys, time, urllib.request, urllib.
 OLLAMA = os.environ.get("OLLAMA_URL", "http://127.0.0.1:11434").rstrip("/")
 MODEL = os.environ.get("OLLAMA_MODEL", "qwen2.5:14b")
 SITE = "https://servmod.com"
+PV = 2   # translation recipe version: cache entries made with an older recipe are translated again
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import translate_data as D
 LANGS = {"pl": "Polish", "de": "German", "es": "Spanish", "pt": "Brazilian Portuguese", "fr": "French", "it": "Italian"}
 NOTICE = {  # shown on every translated page
     "pl": "Ta strona została przetłumaczona automatycznie. Obowiązująca jest wersja angielska.",
@@ -49,7 +52,7 @@ SKIP_BLOCKS = re.compile(r"<(script|style|svg|pre|textarea)\b.*?</\1>", re.S | r
 TOKEN = re.compile(r"(<!--.*?-->|<(?:script|style|svg|pre|textarea)\b.*?</(?:script|style|svg|pre|textarea)>|<[^>]+>)", re.S | re.I)
 ATTRS = re.compile(r'(\s(?:alt|title|placeholder|aria-label)=")([^"]*)(")', re.I)
 META = re.compile(r'(<meta\s[^>]*?(?:name="(?:description|twitter:title|twitter:description)"|property="og:(?:title|description)")[^>]*?content=")([^"]*)(")', re.I)
-CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]")
+CJK = re.compile(r"[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0400-\u04ff]")
 PH = re.compile(r"\[/?\d+\]|\[br\]")
 
 RULES = """You are a professional technical translator for a website about maintenance tools for industrial electricians and
@@ -64,7 +67,12 @@ Rules:
 - Placeholders like [1], [/1], [2], [/2], [br] mark inline formatting or links. Keep every placeholder exactly once, in a sensible
   position, with the text of that link/bold part between its opening and closing placeholder. Never add or remove placeholders.
 - Do not translate or touch HTML entities, and do not add quotes, notes or explanations.
-- Answer ONLY in {lang}. Never use Chinese, Japanese or Korean characters."""
+- Short strings (one to four words) are menu items, headings, buttons or table labels: translate them as such, not as sentences.
+- "Drive" means a variable frequency drive (VFD, inverter), never a car drive, a disk or a power supply. "Box" is the ServMod Box
+  (our hardware module); keep "ServMod Box" and do not inflect it. "Draft" is a status label (module not yet tried on real hardware).
+- Use exactly these terms every time:
+{glossary}
+- Answer ONLY in {lang}. Never use Chinese, Japanese, Korean or Cyrillic characters. Never mix in words from another language."""
 
 
 def http(url, data=None, headers=None, timeout=600):
@@ -153,6 +161,42 @@ def _attr(val, cb):
 
 
 # ---------------------------------------------------------------- translation
+def clean(src, tr):
+    """small mechanical fixes of typical model slips"""
+    tr = tr.strip()
+    if not re.search(r"\[\d+\] ", src): tr = re.sub(r"(\[\d+\]) +", r"\1", tr)
+    if not re.search(r" \[/\d+\]", src): tr = re.sub(r" +(\[/\d+\])", r"\1", tr)
+    for ch in "{}":
+        if ch not in src: tr = tr.replace(ch, "")
+    tr = re.sub(r"(\d+(?:[.,]\d+)?) ?£", r"£\1", tr)
+    return re.sub(r"  +", " ", tr)
+
+
+def rule(en, lang):
+    """hand-made correction or sentence template (no model); None when the model has to do it"""
+    o = D.OVERRIDES.get(en, {}).get(lang)
+    if o: return o
+    P = D.PHRASES[lang]
+    m = re.match(r"^(.+?) parameter backup and restore from an Android phone( - ServMod)?$", en)
+    if m: return P["backup"].format(m.group(1)) + (m.group(2) or "")
+    m = re.match(r"^Wiring diagram: (.+?), (?:(\d) )?(box|adapter|usb)(?: (\w+))?$", en)
+    if m:
+        name, n, kind, proto = m.groups()
+        kt = {"box": "ServMod Box", "adapter": P["adapter"], "usb": "USB"}[kind]
+        pt = ""
+        if proto: pt = P["direct"] if proto == "direct" else {"rs485": "RS-485", "usb": "USB", "can": "CAN", "db9": "DB9"}.get(proto, proto)
+        return "%s: %s, %s" % (P["wd"], name, " ".join(x for x in (n, kt, pt) if x))
+    m = re.match(r"^\[1\]Supported equipment\[/1\] / (.+)$", en)
+    if m: return "[1]%s[/1] / %s" % (P["se"], m.group(1))
+    m = re.match(r"^Same brand: (.+)\.$", en)
+    if m: return "%s: %s." % (P["sb"], m.group(1))
+    m = re.match(r"^([^\[\]]{2,60}?) \[1\](Tested on a drive|Not yet tried on a drive)\[/1\]( \[2\]Device page\[/2\])?$", en)
+    if m: return "%s [1]%s[/1]%s" % (m.group(1), P[D.STATUS[m.group(2)]], (" [2]%s[/2]" % P["page"]) if m.group(3) else "")
+    if re.match(r"^(\[\d\](%s)\[/\d\])+$" % "|".join(D.STATUS), en):
+        return re.sub(r"\[(\d)\]([^\[]+)\[/\d\]", lambda x: "[%s]%s[/%s]" % (x.group(1), P[D.STATUS[x.group(2)]], x.group(1)), en)
+    return None
+
+
 def valid(src, tr, lang):
     if not tr or not tr.strip(): return False
     if sorted(PH.findall(src)) != sorted(PH.findall(tr)): return False
@@ -163,7 +207,7 @@ def valid(src, tr, lang):
 
 def translate_batch(segs, lang):
     """segs: list of source strings -> dict src -> translation (only valid ones)."""
-    sysmsg = RULES.format(lang=LANGS[lang])
+    sysmsg = RULES.format(lang=LANGS[lang], glossary="\n".join("  %s = %s" % kv for kv in D.GLOSSARY[lang].items()))
     res = {}
     if len(segs) > 1:
         payload = {str(i + 1): s for i, s in enumerate(segs)}
@@ -174,7 +218,7 @@ def translate_batch(segs, lang):
             obj = json.loads(raw)
             for i, s in enumerate(segs):
                 t = obj.get(str(i + 1))
-                if isinstance(t, str) and valid(s, t.strip(), lang): res[s] = t.strip()
+                if isinstance(t, str) and valid(s, clean(s, t), lang): res[s] = clean(s, t)
         except Exception as e:
             print("   batch failed (%s), going one by one" % e)
     for s in segs:
@@ -184,6 +228,7 @@ def translate_batch(segs, lang):
                 t = ollama([{"role": "system", "content": sysmsg}, {"role": "user", "content": s}]).strip().strip('"')
             except Exception as e:
                 print("   single failed: %s" % e); time.sleep(2); continue
+            t = clean(s, t)
             if valid(s, t, lang): res[s] = t; break
         else:
             print("   kept in English: %s" % s[:70])
@@ -296,16 +341,21 @@ def main():
     for lang in langs:
         cpath = os.path.join(a.cache, lang + ".json")
         cache = {} if (a.retranslate or not os.path.exists(cpath)) else json.load(open(cpath, encoding="utf-8"))
-        todo = [s for s in order if key_of(s) not in cache]
+        nrule = 0
+        for s in order:                      # hand-made fixes and templates always win
+            r = rule(s, lang)
+            if r:
+                cache[key_of(s)] = {"en": s, "tr": clean(s, r), "v": PV, "rule": 1}; nrule += 1
+        todo = [s for s in order if key_of(s) not in cache or cache[key_of(s)].get("v") != PV]
         if a.limit: todo = todo[:a.limit]
-        print("== %s: %d cached, %d to translate" % (lang, len(cache), len(todo)))
+        print("== %s: %d cached, %d by rules/overrides, %d to translate" % (lang, len(cache), nrule, len(todo)))
         t0, done = time.time(), 0
         while todo:
             group, chars = [], 0
             while todo and len(group) < a.batch and chars < 1800:
                 s = todo.pop(0); group.append(s); chars += len(s)
             tr = translate_batch(group, lang)
-            for s, t in tr.items(): cache[key_of(s)] = {"en": s, "tr": t}
+            for s, t in tr.items(): cache[key_of(s)] = {"en": s, "tr": t, "v": PV}
             done += len(group)
             json.dump(cache, open(cpath, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
             print("   %d/%d  %.0fs" % (done, done + len(todo), time.time() - t0))
