@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Backup e ripristino dei parametri di Hitachi WJ200 da un telefono Android - ServMod</title>
-<meta name="description" content="Hitachi WJ200: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Partly tested: the WJ C1 (same parameter list) is tested over RS-485 and the Box, and a restore over USB was checked on a WJ200 in November 2026. Us">
+<meta name="description" content="Hitachi WJ200: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l&#x27;app ServMod. Parzialmente testato: il WJ C1 (stessa lista di parametri) è stato testato su RS-485 e la ServMod Box, e un ripristino tramite USB è stato verificato su un WJ200 nel novembre 2026.">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://servmod.com/it/equipment/hitachi-wj200.html">
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
-<meta property="og:title" content="Backup e ripristino dei parametri di Hitachi WJ200 da un telefono Android - ServMod"><meta property="og:description" content="Hitachi WJ200: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Partly tested: the WJ C1 (same parameter list) is tested over RS-485 and the Box, and a restore over USB was checked on a WJ200 in November 2026. Us">
+<meta property="og:title" content="Backup e ripristino dei parametri di Hitachi WJ200 da un telefono Android - ServMod"><meta property="og:description" content="Hitachi WJ200: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l&#x27;app ServMod. Parzialmente testato: il WJ C1 (stessa lista di parametri) è stato testato su RS-485 e la ServMod Box, e un ripristino tramite USB è stato verificato su un WJ200 nel novembre 2026.">
 <meta property="og:url" content="https://servmod.com/equipment/hitachi-wj200.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -28,16 +28,16 @@
 <p class="hint"><a href="/it/equipment.html">Apparecchiature supportate</a> / Hitachi WJ200</p>
 <h1>Backup e ripristino dei parametri di Hitachi WJ200 da un telefono Android</h1>
 <p class="intro">Esegui il backup delle impostazioni di un Hitachi WJ200 sul tuo telefono, quindi ripristinale su un inverter sostitutivo in pochi minuti. Nessun laptop, nessun segnale mobile e nessun software da installare su un PC.</p>
-<p><span class="st test">Partly tested</span> Partly tested: the WJ C1 (same parameter list) is tested over RS-485 and the Box, and a restore over USB was checked on a WJ200 in November 2026. Use on production drives is at your own risk.</p>
+<p><span class="st test">Parzialmente testato</span> Parzialmente testato: il WJ C1 (stessa lista parametri) è stato testato tramite RS-485 e la ServMod Box, ed è stato verificato un ripristino tramite USB su un WJ200 a novembre 2026. L'uso su inverter di produzione è a tuo rischio.</p>
 <p class="actions"><a class="btn" data-dl href="/it/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Scarica gratis per Android</a><a class="btn ghost" href="/it/connect.html#hitachi-wj200">Tutti gli schemi di collegamento</a></p>
 <h2>Come collegarlo</h2>
-<ul><li>USB cable to the mini-USB port on the keypad. If the phone cannot power the drive, use the Box USB host or RS-485.</li><li>Adattatore USB-RS485 sui morsetti di comando SP e SN.</li><li>ServMod Box host USB o canale RS-485.</li></ul>
+<ul><li>Cavo USB alla porta mini-USB sul tastierino dell'inverter. Se il telefono non alimenta l'inverter, usa l'host USB della ServMod Box o RS-485.</li><li>Adattatore USB-RS485 sui morsetti di comando SP e SN.</li><li>ServMod Box host USB o canale RS-485.</li></ul>
 <p class="hint">I nomi dei morsetti variano a seconda della partita di produzione. Controlla i nomi stampati sulla tua unità prima di effettuare qualsiasi collegamento e prova su una macchina di test prima di intervenire su un impianto in produzione.</p>
 <div class="wgrid"><a class="wd" href="/assets/wiring/hitachi_wj200_1_usb_direct.webp" target="_blank" rel="noopener"><img src="/assets/wiring/hitachi_wj200_1_usb_direct.webp" width="1100" height="898" loading="lazy" alt="Schema di collegamento: Hitachi WJ200, 1 USB diretto"></a><a class="wd" href="/assets/wiring/hitachi_wj200_2_box_usb.webp" target="_blank" rel="noopener"><img src="/assets/wiring/hitachi_wj200_2_box_usb.webp" width="1100" height="898" loading="lazy" alt="Schema di collegamento: Hitachi WJ200, 2 ServMod Box USB"></a><a class="wd" href="/assets/wiring/hitachi_wj200_3_adapter_rs485.webp" target="_blank" rel="noopener"><img src="/assets/wiring/hitachi_wj200_3_adapter_rs485.webp" width="1100" height="863" loading="lazy" alt="Schema di collegamento: Hitachi WJ200, 3 adattatore RS-485"></a><a class="wd" href="/assets/wiring/hitachi_wj200_4_box_rs485.webp" target="_blank" rel="noopener"><img src="/assets/wiring/hitachi_wj200_4_box_rs485.webp" width="1100" height="863" loading="lazy" alt="Schema di collegamento: Hitachi WJ200, 4 ServMod Box RS-485"></a></div>
 <h2>Cosa puoi fare con ServMod</h2>
 <ul><li>Leggi tutti i parametri e salvali come file di backup sul telefono. Free.</li><li>Confronta un backup con un inverter e visualizza ogni differenza. Free.</li><li>Visualizza i valori in tempo reale e la cronologia dei guasti, e cerca le cause dei guasti. Free.</li><li>Modifica i parametri, ripristina un backup su un nuovo inverter, avvia il motore manualmente e resetta i guasti. Parte del piano Pro.</li></ul>
 <h2>Da sapere</h2>
-<ul><li>Uses the same 546-parameter list as the WJ C1, which has been tested and which the app treats as a WJ200.</li><li>ServMod è uno strumento indipendente. Non è prodotto, approvato o supportato da Hitachi.</li></ul>
+<ul><li>Utilizza la stessa lista di 546 parametri del WJ C1, che è stata testata e trattata dall'app come un WJ200.</li><li>ServMod è uno strumento indipendente. Non è prodotto, approvato o supportato da Hitachi.</li></ul>
 <p>Stessa marca: <a href="/it/equipment/hitachi-wl200.html">Hitachi WL200</a>, <a href="/it/equipment/hitachi-wj-c1.html">Hitachi WJ C1</a>.</p><p>Codici di guasto: <a href="/fault-codes/wj200/">tutti i codici di guasto Hitachi WJ200 con significato e verifiche</a>.</p>
 <p>Utilizzi un inverter diverso? <a href="/it/requests.html">Comunicacelo</a>. Consulta anche i <a href="/it/connect.html#cables">cavi e gli adattatori</a> necessari.</p>
 </div></div>
@@ -45,7 +45,7 @@
 <footer><div class="wrap">
   <div class="block">
     <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Service toolbox per Android, progettato per tecnici della manutenzione.</p></div>
-    <div><h4>Prodotto</h4><ul><li><a href="/it/equipment.html">Inverter</a></li><li><a href="/it/features.html">Tools and modules</a></li><li><a href="/it/connect.html">Connect: cables and wiring</a></li><li><a href="/modbox.html">Costruisci la tua ServMod Box (Pro)</a></li><li><a href="/it/pricing.html">Prezzi</a></li><li><a href="/it/download.html">Scarica</a></li><li><a href="/whats-new.html">Novità</a></li></ul></div>
+    <div><h4>Prodotto</h4><ul><li><a href="/it/equipment.html">Inverter</a></li><li><a href="/it/features.html">Strumenti e moduli</a></li><li><a href="/it/connect.html">Connetti: cavi e collegamenti</a></li><li><a href="/modbox.html">Costruisci la tua ServMod Box (Pro)</a></li><li><a href="/it/pricing.html">Prezzi</a></li><li><a href="/it/download.html">Scarica</a></li><li><a href="/whats-new.html">Novità</a></li></ul></div>
     <div><h4>Aiuto</h4><ul><li><a href="/it/support.html">Assistenza</a></li><li><a href="/it/support.html#faq">FAQ</a></li><li><a href="/it/requests.html">Richieste</a></li><li><a href="/it/about.html">Chi siamo</a></li></ul></div>
     <div><h4>Legale</h4><ul><li><a href="/terms.html">Termini di utilizzo</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/app-privacy.html">Privacy dell'app</a></li><li><a href="/delete-data.html">Elimina dati</a></li><li><a href="/refunds.html">Rimborsi</a></li><li><a href="/licence.html">Licenza</a></li></ul></div>
   </div>
