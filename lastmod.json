@@ -1,7 +1,7 @@
 {
 "/": {
-"d": "2026-12-01",
-"h": "33390ee9b2fd"
+"d": "2026-12-02",
+"h": "690c7b82acf4"
 },
 "/about.html": {
 "d": "2026-12-01",
@@ -12,12 +12,12 @@
 "h": "f6d1a6aca1dd"
 },
 "/connect.html": {
-"d": "2026-12-01",
-"h": "e8058da87f37"
+"d": "2026-12-02",
+"h": "9ad58f670413"
 },
 "/de/": {
-"d": "2026-12-01",
-"h": "07ecb6427719"
+"d": "2026-12-02",
+"h": "004863d3fdef"
 },
 "/de/about.html": {
 "d": "2026-12-01",
@@ -25,35 +25,43 @@
 },
 "/de/connect.html": {
 "d": "2026-12-02",
-"h": "f65ae9d2b136"
+"h": "cac2607ed070"
 },
 "/de/download.html": {
 "d": "2026-12-01",
 "h": "aa8df4841bb9"
 },
 "/de/equipment.html": {
-"d": "2026-12-01",
-"h": "48432b3b175b"
+"d": "2026-12-02",
+"h": "89eb17d9643d"
 },
 "/de/equipment/abb-acs355.html": {
 "d": "2026-12-01",
 "h": "2fd5271066fd"
 },
+"/de/equipment/allen-bradley-powerflex-40.html": {
+"d": "2026-12-02",
+"h": "e66b960aad7a"
+},
 "/de/equipment/allen-bradley-powerflex-525.html": {
-"d": "2026-12-01",
-"h": "0fcf439855bc"
+"d": "2026-12-02",
+"h": "2f213b135c68"
 },
 "/de/equipment/danfoss-fc-280.html": {
-"d": "2026-12-01",
-"h": "a55f3e7cc6de"
+"d": "2026-12-02",
+"h": "891624166b6d"
 },
 "/de/equipment/danfoss-fc-51.html": {
-"d": "2026-12-01",
-"h": "a96da56b6c3d"
+"d": "2026-12-02",
+"h": "240185ebb745"
+},
+"/de/equipment/danfoss-ic2-micro.html": {
+"d": "2026-12-02",
+"h": "e4074a74e38d"
 },
 "/de/equipment/danfoss-vlt-2800.html": {
-"d": "2026-12-01",
-"h": "0db000b370ea"
+"d": "2026-12-02",
+"h": "9406314c6749"
 },
 "/de/equipment/delta-ms300.html": {
 "d": "2026-12-01",
@@ -79,6 +87,10 @@
 "d": "2026-12-01",
 "h": "699ea5dcd76e"
 },
+"/de/equipment/jumo-safetym-701150.html": {
+"d": "2026-12-02",
+"h": "4d9e14903479"
+},
 "/de/equipment/lenze-8400.html": {
 "d": "2026-12-01",
 "h": "c5d588777c8b"
@@ -99,13 +111,21 @@
 "d": "2026-12-01",
 "h": "221b7e3f8795"
 },
+"/de/equipment/siemens-micromaster-420.html": {
+"d": "2026-12-02",
+"h": "fb5e695b1014"
+},
 "/de/equipment/siemens-op17.html": {
-"d": "2026-12-01",
-"h": "b47ef1518897"
+"d": "2026-12-02",
+"h": "14c36fd600e8"
+},
+"/de/equipment/siemens-simovert-p-6se21.html": {
+"d": "2026-12-02",
+"h": "1a93bf378983"
 },
 "/de/equipment/siemens-sinamics-v20.html": {
-"d": "2026-12-01",
-"h": "714f209fe46b"
+"d": "2026-12-02",
+"h": "6bc6f9bc7dae"
 },
 "/de/equipment/yaskawa-ga500.html": {
 "d": "2026-12-01",
@@ -136,28 +156,36 @@
 "h": "db7f6745ad97"
 },
 "/equipment.html": {
-"d": "2026-12-01",
-"h": "273da4319890"
+"d": "2026-12-02",
+"h": "5812bf8c3984"
 },
 "/equipment/abb-acs355.html": {
 "d": "2026-12-01",
 "h": "cb223b10a77d"
 },
+"/equipment/allen-bradley-powerflex-40.html": {
+"d": "2026-12-02",
+"h": "39ca7a7b4448"
+},
 "/equipment/allen-bradley-powerflex-525.html": {
-"d": "2026-12-01",
-"h": "2540e8ed704b"
+"d": "2026-12-02",
+"h": "2dac099041ed"
 },
 "/equipment/danfoss-fc-280.html": {
-"d": "2026-12-01",
-"h": "93cb4ac86bf4"
+"d": "2026-12-02",
+"h": "4414910354ed"
 },
 "/equipment/danfoss-fc-51.html": {
-"d": "2026-12-01",
-"h": "6df3577003a6"
+"d": "2026-12-02",
+"h": "9fabd7a840be"
+},
+"/equipment/danfoss-ic2-micro.html": {
+"d": "2026-12-02",
+"h": "c62b99f6a29d"
 },
 "/equipment/danfoss-vlt-2800.html": {
-"d": "2026-12-01",
-"h": "c8ca3c53b1ea"
+"d": "2026-12-02",
+"h": "8e39d6556aa6"
 },
 "/equipment/delta-ms300.html": {
 "d": "2026-12-01",
@@ -183,6 +211,10 @@
 "d": "2026-12-01",
 "h": "d2bc585679bd"
 },
+"/equipment/jumo-safetym-701150.html": {
+"d": "2026-12-02",
+"h": "5e67de05fb3a"
+},
 "/equipment/lenze-8400.html": {
 "d": "2026-12-01",
 "h": "c5f21c3aa6f6"
@@ -203,13 +235,21 @@
 "d": "2026-12-01",
 "h": "24195593f7b7"
 },
+"/equipment/siemens-micromaster-420.html": {
+"d": "2026-12-02",
+"h": "07f8af78fab7"
+},
 "/equipment/siemens-op17.html": {
-"d": "2026-12-01",
-"h": "b360e0eda2f2"
+"d": "2026-12-02",
+"h": "9061f0d9b0a9"
+},
+"/equipment/siemens-simovert-p-6se21.html": {
+"d": "2026-12-02",
+"h": "af66365e3e69"
 },
 "/equipment/siemens-sinamics-v20.html": {
-"d": "2026-12-01",
-"h": "ee303454e725"
+"d": "2026-12-02",
+"h": "a697ccf2ecc4"
 },
 "/equipment/yaskawa-ga500.html": {
 "d": "2026-12-01",
@@ -217,7 +257,7 @@
 },
 "/es/": {
 "d": "2026-12-02",
-"h": "ef41b4930b1d"
+"h": "85f0f3884fbb"
 },
 "/es/about.html": {
 "d": "2026-12-02",
@@ -225,7 +265,7 @@
 },
 "/es/connect.html": {
 "d": "2026-12-02",
-"h": "a88cb170fcbb"
+"h": "277be5c78d31"
 },
 "/es/download.html": {
 "d": "2026-12-02",
@@ -233,27 +273,35 @@
 },
 "/es/equipment.html": {
 "d": "2026-12-02",
-"h": "adf311b8574f"
+"h": "b073fc2793f3"
 },
 "/es/equipment/abb-acs355.html": {
 "d": "2026-12-02",
 "h": "5699c68abc47"
 },
+"/es/equipment/allen-bradley-powerflex-40.html": {
+"d": "2026-12-02",
+"h": "c0393d75ba74"
+},
 "/es/equipment/allen-bradley-powerflex-525.html": {
 "d": "2026-12-02",
-"h": "c55df168046d"
+"h": "d2409fe25e0f"
 },
 "/es/equipment/danfoss-fc-280.html": {
 "d": "2026-12-02",
-"h": "49c60cfc8abc"
+"h": "4d6f00b1dd2c"
 },
 "/es/equipment/danfoss-fc-51.html": {
 "d": "2026-12-02",
-"h": "4a17baca9b0d"
+"h": "24851df34e7b"
+},
+"/es/equipment/danfoss-ic2-micro.html": {
+"d": "2026-12-02",
+"h": "181f56dbd292"
 },
 "/es/equipment/danfoss-vlt-2800.html": {
 "d": "2026-12-02",
-"h": "feab50323c18"
+"h": "42bd78de04c7"
 },
 "/es/equipment/delta-ms300.html": {
 "d": "2026-12-02",
@@ -279,6 +327,10 @@
 "d": "2026-12-02",
 "h": "4a8d59651d27"
 },
+"/es/equipment/jumo-safetym-701150.html": {
+"d": "2026-12-02",
+"h": "1513fd189c94"
+},
 "/es/equipment/lenze-8400.html": {
 "d": "2026-12-02",
 "h": "11a36a68ae15"
@@ -299,13 +351,21 @@
 "d": "2026-12-02",
 "h": "fc9af9ed7ede"
 },
+"/es/equipment/siemens-micromaster-420.html": {
+"d": "2026-12-02",
+"h": "4409b10c6845"
+},
 "/es/equipment/siemens-op17.html": {
 "d": "2026-12-02",
-"h": "f402af8dc2bb"
+"h": "73d228baa5c9"
+},
+"/es/equipment/siemens-simovert-p-6se21.html": {
+"d": "2026-12-02",
+"h": "9d717a0a6dbb"
 },
 "/es/equipment/siemens-sinamics-v20.html": {
 "d": "2026-12-02",
-"h": "7c0e62c79efd"
+"h": "d7e643958458"
 },
 "/es/equipment/yaskawa-ga500.html": {
 "d": "2026-12-02",
@@ -1053,7 +1113,7 @@
 },
 "/fr/": {
 "d": "2026-12-02",
-"h": "232553120db1"
+"h": "33f78943a267"
 },
 "/fr/about.html": {
 "d": "2026-12-02",
@@ -1061,7 +1121,7 @@
 },
 "/fr/connect.html": {
 "d": "2026-12-02",
-"h": "b0d933c045fb"
+"h": "20c6645f009d"
 },
 "/fr/download.html": {
 "d": "2026-12-02",
@@ -1069,27 +1129,35 @@
 },
 "/fr/equipment.html": {
 "d": "2026-12-02",
-"h": "abbb2f3689ef"
+"h": "a76c82cf6dec"
 },
 "/fr/equipment/abb-acs355.html": {
 "d": "2026-12-02",
 "h": "140346bc3f60"
 },
+"/fr/equipment/allen-bradley-powerflex-40.html": {
+"d": "2026-12-02",
+"h": "c600f815f1b7"
+},
 "/fr/equipment/allen-bradley-powerflex-525.html": {
 "d": "2026-12-02",
-"h": "80914356fca8"
+"h": "8649ffaebf7b"
 },
 "/fr/equipment/danfoss-fc-280.html": {
 "d": "2026-12-02",
-"h": "9b000797b069"
+"h": "7fd74e9ded44"
 },
 "/fr/equipment/danfoss-fc-51.html": {
 "d": "2026-12-02",
-"h": "6e63723da5d4"
+"h": "44c8a77c102f"
+},
+"/fr/equipment/danfoss-ic2-micro.html": {
+"d": "2026-12-02",
+"h": "5e8ba05d5802"
 },
 "/fr/equipment/danfoss-vlt-2800.html": {
 "d": "2026-12-02",
-"h": "6084ac9f8777"
+"h": "6da3594bfaf4"
 },
 "/fr/equipment/delta-ms300.html": {
 "d": "2026-12-02",
@@ -1115,6 +1183,10 @@
 "d": "2026-12-02",
 "h": "b7af1a99e3f6"
 },
+"/fr/equipment/jumo-safetym-701150.html": {
+"d": "2026-12-02",
+"h": "301c0f278deb"
+},
 "/fr/equipment/lenze-8400.html": {
 "d": "2026-12-02",
 "h": "17fcd0d95b3b"
@@ -1135,13 +1207,21 @@
 "d": "2026-12-02",
 "h": "d74360b1f83f"
 },
+"/fr/equipment/siemens-micromaster-420.html": {
+"d": "2026-12-02",
+"h": "db905b76daba"
+},
 "/fr/equipment/siemens-op17.html": {
 "d": "2026-12-02",
-"h": "0dacb3b64a32"
+"h": "4a8ac2387c8f"
+},
+"/fr/equipment/siemens-simovert-p-6se21.html": {
+"d": "2026-12-02",
+"h": "40436143bb53"
 },
 "/fr/equipment/siemens-sinamics-v20.html": {
 "d": "2026-12-02",
-"h": "337673b28132"
+"h": "599334488f2b"
 },
 "/fr/equipment/yaskawa-ga500.html": {
 "d": "2026-12-02",
@@ -1165,7 +1245,7 @@
 },
 "/it/": {
 "d": "2026-12-02",
-"h": "380b61a9e38f"
+"h": "c238344cf6da"
 },
 "/it/about.html": {
 "d": "2026-12-02",
@@ -1173,7 +1253,7 @@
 },
 "/it/connect.html": {
 "d": "2026-12-02",
-"h": "61ee07e4a348"
+"h": "aa73ab2cdc35"
 },
 "/it/download.html": {
 "d": "2026-12-02",
@@ -1181,27 +1261,35 @@
 },
 "/it/equipment.html": {
 "d": "2026-12-02",
-"h": "3721c59fdc6a"
+"h": "e4d753ef3c85"
 },
 "/it/equipment/abb-acs355.html": {
 "d": "2026-12-02",
 "h": "766d1765b38e"
 },
+"/it/equipment/allen-bradley-powerflex-40.html": {
+"d": "2026-12-02",
+"h": "981f31d2602f"
+},
 "/it/equipment/allen-bradley-powerflex-525.html": {
 "d": "2026-12-02",
-"h": "d7ad36732faf"
+"h": "2dc54de1e6e8"
 },
 "/it/equipment/danfoss-fc-280.html": {
 "d": "2026-12-02",
-"h": "bcc2d68286b1"
+"h": "c8f253b44c9e"
 },
 "/it/equipment/danfoss-fc-51.html": {
 "d": "2026-12-02",
-"h": "503d6a95baf7"
+"h": "8723339646d4"
+},
+"/it/equipment/danfoss-ic2-micro.html": {
+"d": "2026-12-02",
+"h": "e84eb5b6657f"
 },
 "/it/equipment/danfoss-vlt-2800.html": {
 "d": "2026-12-02",
-"h": "32a339669301"
+"h": "26eb5cb02218"
 },
 "/it/equipment/delta-ms300.html": {
 "d": "2026-12-02",
@@ -1227,6 +1315,10 @@
 "d": "2026-12-02",
 "h": "ccc07dcbaf5f"
 },
+"/it/equipment/jumo-safetym-701150.html": {
+"d": "2026-12-02",
+"h": "1a99d3f93bd2"
+},
 "/it/equipment/lenze-8400.html": {
 "d": "2026-12-02",
 "h": "10ce4ab47596"
@@ -1247,13 +1339,21 @@
 "d": "2026-12-02",
 "h": "b9ac38493d17"
 },
+"/it/equipment/siemens-micromaster-420.html": {
+"d": "2026-12-02",
+"h": "2b8de687ea79"
+},
 "/it/equipment/siemens-op17.html": {
 "d": "2026-12-02",
-"h": "4abf42934a60"
+"h": "af1b0acc09a7"
+},
+"/it/equipment/siemens-simovert-p-6se21.html": {
+"d": "2026-12-02",
+"h": "72beb06b16cb"
 },
 "/it/equipment/siemens-sinamics-v20.html": {
 "d": "2026-12-02",
-"h": "fb8e154cb5cf"
+"h": "a850e5e8a6d8"
 },
 "/it/equipment/yaskawa-ga500.html": {
 "d": "2026-12-02",
@@ -1305,7 +1405,7 @@
 },
 "/pl/": {
 "d": "2026-12-02",
-"h": "dfdd71dd293c"
+"h": "5dab5112b204"
 },
 "/pl/about.html": {
 "d": "2026-12-02",
@@ -1313,7 +1413,7 @@
 },
 "/pl/connect.html": {
 "d": "2026-12-02",
-"h": "f1572075ca90"
+"h": "8177f926ff38"
 },
 "/pl/download.html": {
 "d": "2026-12-02",
@@ -1321,27 +1421,35 @@
 },
 "/pl/equipment.html": {
 "d": "2026-12-02",
-"h": "66bd0d82d6e0"
+"h": "6866ae0ac3cf"
 },
 "/pl/equipment/abb-acs355.html": {
 "d": "2026-12-02",
 "h": "6544dcb5cc16"
 },
+"/pl/equipment/allen-bradley-powerflex-40.html": {
+"d": "2026-12-02",
+"h": "ef924847001a"
+},
 "/pl/equipment/allen-bradley-powerflex-525.html": {
 "d": "2026-12-02",
-"h": "479714a8a761"
+"h": "ebac4f44d19f"
 },
 "/pl/equipment/danfoss-fc-280.html": {
 "d": "2026-12-02",
-"h": "911fec143535"
+"h": "4482161df3ec"
 },
 "/pl/equipment/danfoss-fc-51.html": {
 "d": "2026-12-02",
-"h": "8213ba1612d2"
+"h": "dca0a36b6ac7"
+},
+"/pl/equipment/danfoss-ic2-micro.html": {
+"d": "2026-12-02",
+"h": "6e285aa78b51"
 },
 "/pl/equipment/danfoss-vlt-2800.html": {
 "d": "2026-12-02",
-"h": "fdad2c7e262c"
+"h": "c282392ecf6c"
 },
 "/pl/equipment/delta-ms300.html": {
 "d": "2026-12-02",
@@ -1367,6 +1475,10 @@
 "d": "2026-12-02",
 "h": "7252b9de20c1"
 },
+"/pl/equipment/jumo-safetym-701150.html": {
+"d": "2026-12-02",
+"h": "0d5386a16e4e"
+},
 "/pl/equipment/lenze-8400.html": {
 "d": "2026-12-02",
 "h": "8c32bcf43019"
@@ -1387,13 +1499,21 @@
 "d": "2026-12-02",
 "h": "e510ec00f946"
 },
+"/pl/equipment/siemens-micromaster-420.html": {
+"d": "2026-12-02",
+"h": "72417021c1fe"
+},
 "/pl/equipment/siemens-op17.html": {
 "d": "2026-12-02",
-"h": "14b537ffc342"
+"h": "122d2a214b07"
+},
+"/pl/equipment/siemens-simovert-p-6se21.html": {
+"d": "2026-12-02",
+"h": "02bd782092f1"
 },
 "/pl/equipment/siemens-sinamics-v20.html": {
 "d": "2026-12-02",
-"h": "e1f1b2e6c125"
+"h": "4640201b91b4"
 },
 "/pl/equipment/yaskawa-ga500.html": {
 "d": "2026-12-02",
@@ -1425,7 +1545,7 @@
 },
 "/pt/": {
 "d": "2026-12-02",
-"h": "dd313592310c"
+"h": "90a32d1f3333"
 },
 "/pt/about.html": {
 "d": "2026-12-02",
@@ -1433,7 +1553,7 @@
 },
 "/pt/connect.html": {
 "d": "2026-12-02",
-"h": "15dea2f693f1"
+"h": "176370120540"
 },
 "/pt/download.html": {
 "d": "2026-12-02",
@@ -1441,27 +1561,35 @@
 },
 "/pt/equipment.html": {
 "d": "2026-12-02",
-"h": "196daff23787"
+"h": "ea7abaddc311"
 },
 "/pt/equipment/abb-acs355.html": {
 "d": "2026-12-02",
 "h": "87481cda437b"
 },
+"/pt/equipment/allen-bradley-powerflex-40.html": {
+"d": "2026-12-02",
+"h": "72a3edc78469"
+},
 "/pt/equipment/allen-bradley-powerflex-525.html": {
 "d": "2026-12-02",
-"h": "666c504a1ae1"
+"h": "e089d34922ce"
 },
 "/pt/equipment/danfoss-fc-280.html": {
 "d": "2026-12-02",
-"h": "8df867145ce1"
+"h": "f075fd5a5243"
 },
 "/pt/equipment/danfoss-fc-51.html": {
 "d": "2026-12-02",
-"h": "8e50e0d5a91f"
+"h": "f122091d8435"
+},
+"/pt/equipment/danfoss-ic2-micro.html": {
+"d": "2026-12-02",
+"h": "4bc694b11314"
 },
 "/pt/equipment/danfoss-vlt-2800.html": {
 "d": "2026-12-02",
-"h": "fbf14763a071"
+"h": "4d0a42d957c3"
 },
 "/pt/equipment/delta-ms300.html": {
 "d": "2026-12-02",
@@ -1487,6 +1615,10 @@
 "d": "2026-12-02",
 "h": "17b2c37212ff"
 },
+"/pt/equipment/jumo-safetym-701150.html": {
+"d": "2026-12-02",
+"h": "7a2813780883"
+},
 "/pt/equipment/lenze-8400.html": {
 "d": "2026-12-02",
 "h": "faa09a540f41"
@@ -1507,13 +1639,21 @@
 "d": "2026-12-02",
 "h": "08b8ec317912"
 },
+"/pt/equipment/siemens-micromaster-420.html": {
+"d": "2026-12-02",
+"h": "f605dd7e5852"
+},
 "/pt/equipment/siemens-op17.html": {
 "d": "2026-12-02",
-"h": "8ba80650050e"
+"h": "38e5912b36d8"
+},
+"/pt/equipment/siemens-simovert-p-6se21.html": {
+"d": "2026-12-02",
+"h": "4089bba8ab2a"
 },
 "/pt/equipment/siemens-sinamics-v20.html": {
 "d": "2026-12-02",
-"h": "b6467e25c3ee"
+"h": "f75ced39520b"
 },
 "/pt/equipment/yaskawa-ga500.html": {
 "d": "2026-12-02",

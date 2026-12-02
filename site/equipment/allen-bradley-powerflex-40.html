@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Allen-Bradley PowerFlex 40 parameter backup and restore from an Android phone - ServMod</title>
+<meta name="description" content="Allen-Bradley PowerFlex 40: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a PowerFlex 40 (22B-D4P0N104): read, restore of a backup and control, with a USB-RS485 adapter and with the ServMod Box.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://servmod.com/equipment/allen-bradley-powerflex-40.html">
+<link rel="icon" href="/assets/favicon.ico" sizes="48x48">
+<link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/assets/icon-180.png">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
+<meta property="og:title" content="Allen-Bradley PowerFlex 40 parameter backup and restore from an Android phone - ServMod"><meta property="og:description" content="Allen-Bradley PowerFlex 40: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a PowerFlex 40 (22B-D4P0N104): read, restore of a backup and control, with a USB-RS485 adapter and with the ServMod Box.">
+<meta property="og:url" content="https://servmod.com/equipment/allen-bradley-powerflex-40.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preload" href="/fonts/saira-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/ibm-plex-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css?v=3fcf1340"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "ServMod", "item": "https://servmod.com/"}, {"@type": "ListItem", "position": 2, "name": "Supported equipment", "item": "https://servmod.com/equipment.html"}, {"@type": "ListItem", "position": 3, "name": "Allen-Bradley PowerFlex 40", "item": "https://servmod.com/equipment/allen-bradley-powerflex-40.html"}]}</script>
+<link rel="alternate" hreflang="pl" href="https://servmod.com/pl/equipment/allen-bradley-powerflex-40.html"><link rel="alternate" hreflang="de" href="https://servmod.com/de/equipment/allen-bradley-powerflex-40.html"><link rel="alternate" hreflang="es" href="https://servmod.com/es/equipment/allen-bradley-powerflex-40.html"><link rel="alternate" hreflang="pt" href="https://servmod.com/pt/equipment/allen-bradley-powerflex-40.html"><link rel="alternate" hreflang="fr" href="https://servmod.com/fr/equipment/allen-bradley-powerflex-40.html"><link rel="alternate" hreflang="it" href="https://servmod.com/it/equipment/allen-bradley-powerflex-40.html"><link rel="alternate" hreflang="en" href="https://servmod.com/equipment/allen-bradley-powerflex-40.html"><link rel="alternate" hreflang="x-default" href="https://servmod.com/equipment/allen-bradley-powerflex-40.html"></head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="ServMod home"><img src="/assets/logo-wide.png" srcset="/assets/logo-wide.png 1x,/assets/logo-wide@2x.png 2x" width="172" height="30" alt="ServMod"></a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+  <nav class="nav" id="nav" aria-label="Main"><a href="/equipment.html" aria-current=page>Drives</a><a href="/features.html">Tools</a><a href="/connect.html">Connect</a><a href="/fault-codes/">Fault codes</a><a href="/pricing.html">Pricing</a><a class="btn" data-dl href="/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download</a></nav>
+  <a class="acct" id="acct-link" href="/account/">Sign in</a><details class="lang"><summary aria-label="Language"><img src="/assets/flags/gb.svg" width="22" height="15" alt=""></summary><div><strong><img src="/assets/flags/gb.svg" width="22" height="15" alt="">English</strong><a href="/pl/equipment/allen-bradley-powerflex-40.html" hreflang="pl" lang="pl"><img src="/assets/flags/pl.svg" width="22" height="15" alt="">Polski</a><a href="/de/equipment/allen-bradley-powerflex-40.html" hreflang="de" lang="de"><img src="/assets/flags/de.svg" width="22" height="15" alt="">Deutsch</a><a href="/es/equipment/allen-bradley-powerflex-40.html" hreflang="es" lang="es"><img src="/assets/flags/es.svg" width="22" height="15" alt="">Español</a><a href="/pt/equipment/allen-bradley-powerflex-40.html" hreflang="pt" lang="pt"><img src="/assets/flags/br.svg" width="22" height="15" alt="">Português (Brasil)</a><a href="/fr/equipment/allen-bradley-powerflex-40.html" hreflang="fr" lang="fr"><img src="/assets/flags/fr.svg" width="22" height="15" alt="">Français</a><a href="/it/equipment/allen-bradley-powerflex-40.html" hreflang="it" lang="it"><img src="/assets/flags/it.svg" width="22" height="15" alt="">Italiano</a></div></details>
+</div></header>
+<main id="main">
+<div class="wrap page"><div class="prose" style="max-width:none">
+<p class="hint"><a href="/equipment.html">Supported equipment</a> / Allen-Bradley PowerFlex 40</p>
+<h1>Allen-Bradley PowerFlex 40 parameter backup and restore from an Android phone</h1>
+<p class="intro">Back up the settings of a Allen-Bradley PowerFlex 40 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.</p>
+<p><span class="st test">Tested on a drive</span> Tested on a PowerFlex 40 (22B-D4P0N104): read, restore of a backup and control, with a USB-RS485 adapter and with the ServMod Box.</p>
+<p class="actions"><a class="btn" data-dl href="/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download free for Android</a><a class="btn ghost" href="/connect.html#pf40">All wiring diagrams</a></p>
+<h2>How to connect it</h2>
+<ul><li>USB-RS485 adapter on the DSI port (RJ45), pins 4 and 5 only. This is not an Ethernet port: never plug an Ethernet cable into it.</li><li>ServMod Box RS-485 channel to the same pins.</li></ul>
+<p class="hint">Terminal names differ between production batches. Check the names printed on your unit before you wire anything, and bench-test before you touch a production machine.</p>
+<div class="wgrid"><a class="wd" href="/assets/wiring/pf40_1_adapter_rs485.webp" target="_blank" rel="noopener"><img src="/assets/wiring/pf40_1_adapter_rs485.webp" width="1100" height="984" loading="lazy" alt="Wiring diagram: Allen-Bradley PowerFlex 40, adapter rs485"></a><a class="wd" href="/assets/wiring/pf40_2_box_rs485.webp" target="_blank" rel="noopener"><img src="/assets/wiring/pf40_2_box_rs485.webp" width="1100" height="1024" loading="lazy" alt="Wiring diagram: Allen-Bradley PowerFlex 40, box rs485"></a></div>
+<h2>What you can do with it in ServMod</h2>
+<ul><li>Read all parameters and save them as a backup file on the phone. Free.</li><li>Compare a backup with a drive and see every difference. Free.</li><li>Watch live values and fault history, and look up fault causes. Free.</li><li>Edit parameters, restore a backup to a new drive, run the motor manually and reset faults. Part of the Pro plan.</li></ul>
+<h2>Good to know</h2>
+<ul><li>Modbus RTU, 9600 8N1, node 100. Set A103 = 3, A104 = 100 and A107 = 0 in the drive and cycle the power.</li><li>150 parameters (d001-d029, P031-P043, A051-A167).</li><li>Control needs P036 = 5 and P038 = 5. The app sets them when you enable control and puts the old values back when you leave Control or disconnect.</li><li>At most 32 registers are read at a time. The PowerFlex 4 (22A) is not supported.</li><li>The app tells a PowerFlex 40 from a 520/525 by itself.</li><li>ServMod is an independent tool. It is not made, approved or supported by Allen-Bradley.</li></ul>
+<p>Same brand: <a href="/equipment/allen-bradley-powerflex-525.html">Allen-Bradley PowerFlex 525</a>.</p>
+<p>Using a different drive? <a href="/requests.html">Tell us which one you need</a>. See also the <a href="/connect.html#cables">cables and adapters</a> you need.</p>
+</div></div>
+</main>
+<footer><div class="wrap">
+  <div class="block">
+    <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Service toolbox for Android, made for maintenance engineers.</p></div>
+    <div><h4>Product</h4><ul><li><a href="/equipment.html">Drives</a></li><li><a href="/features.html">Tools and modules</a></li><li><a href="/connect.html">Connect: cables and wiring</a></li><li><a href="/modbox.html">Build your own Box (Pro)</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/whats-new.html">What's new</a></li></ul></div>
+    <div><h4>Help</h4><ul><li><a href="/support.html">Support</a></li><li><a href="/support.html#faq">FAQ</a></li><li><a href="/requests.html">Requests</a></li><li><a href="/about.html">About</a></li></ul></div>
+    <div><h4>Legal</h4><ul><li><a href="/terms.html">Terms of use</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/app-privacy.html">App privacy</a></li><li><a href="/delete-data.html">Delete data</a></li><li><a href="/refunds.html">Refunds</a></li><li><a href="/licence.html">Licence</a></li></ul></div>
+  </div>
+  <p class="fine">ServMod is an independent tool. It is not made, approved or supported by Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell or any other manufacturer. Product and company names belong to their owners. Use it at your own risk and bench-test before working on production equipment; it is not a safety function and not an emergency stop. App release 0.99.296, in testing. Created by Dariusz Grabowski, United Kingdom.</p>
+</div><p class="fine langs" style="text-align:center">Language: <strong>English</strong> · <a href="/pl/equipment/allen-bradley-powerflex-40.html" hreflang="pl" lang="pl">Polski</a> · <a href="/de/equipment/allen-bradley-powerflex-40.html" hreflang="de" lang="de">Deutsch</a> · <a href="/es/equipment/allen-bradley-powerflex-40.html" hreflang="es" lang="es">Español</a> · <a href="/pt/equipment/allen-bradley-powerflex-40.html" hreflang="pt" lang="pt">Português (Brasil)</a> · <a href="/fr/equipment/allen-bradley-powerflex-40.html" hreflang="fr" lang="fr">Français</a> · <a href="/it/equipment/allen-bradley-powerflex-40.html" hreflang="it" lang="it">Italiano</a></p></footer>
+<script src="/site.js?v=ae200504" defer></script>
+</body>
+</html>

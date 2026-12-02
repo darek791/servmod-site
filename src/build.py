@@ -687,6 +687,11 @@ WIRING = [
  ("v20", "Siemens SINAMICS V20", "N", ["siemens_v20_1_adapter_rs485", "siemens_v20_2_box_rs485"]),
  ("delta", "Delta MS300", "N", ["delta_ms300_1_adapter_rs485", "delta_ms300_2_box_rs485"]),
  ("invt", "INVT GD200A", "N", ["invt_gd200a_1_adapter_rs485", "invt_gd200a_2_box_rs485"]),
+ ("pf40", "Allen-Bradley PowerFlex 40", "T", ["pf40_1_adapter_rs485", "pf40_2_box_rs485"]),
+ ("mm420", "Siemens MICROMASTER 420", "T", ["mm420_1_adapter_rs485", "mm420_2_box_rs485"]),
+ ("p6se21", "Siemens SIMOVERT P 6SE21", "N", ["p6se21_1_adapter_rs485", "p6se21_2_box_rs485"]),
+ ("ic2", "Danfoss iC2-Micro", "N", ["danfoss_ic2_1_adapter_rs485", "danfoss_ic2_2_box_rs485"]),
+ ("jumo", "JUMO safetyM STB/STW 701150", "F", ["jumo_usb"]),
  ("abb", "ABB ACS355", "N", ["abb355_1_adapter_rs485", "abb355_2_box_rs485"]),
  ("inovance", "Inovance MD500", "N", ["inovance_md500_1_adapter_rs485", "inovance_md500_2_box_rs485"]),
  ("yaskawa", "Yaskawa GA500", "N", ["yaskawa_ga500_1_adapter_rs485", "yaskawa_ga500_2_box_rs485"]),
@@ -695,7 +700,7 @@ WIRING = [
  ("cj1m", "Omron CJ1M PLC", "N", ["omron_cj1m_1_adapter_rs232", "omron_cj1m_2_box_ftdi_rs232"]),
  ("op17", "Siemens OP17 operator panel", "D", ["op17_1_adapter_rs232", "op17_2_box_ftdi_rs232"]),
 ]
-PBADGE = {"T": '<span class="st test">Tested on a drive</span>', "P": '<span class="st test">Partly tested</span>', "N": '<span class="st draft">Not yet tried on a drive</span>', "D": '<span class="st draft">Draft, spare panels only</span>'}
+PBADGE = {"F": '<span class="st test">In field testing</span>', "T": '<span class="st test">Tested on a drive</span>', "P": '<span class="st test">Partly tested</span>', "N": '<span class="st draft">Not yet tried on a drive</span>', "D": '<span class="st draft">Draft, spare panels only</span>'}
 CONNECT_EXTRA = {
  "hitachi-wl200": '<div class="photos">' + HITACHI_PH + '</div><dl class="kv"><dt>WL200</dt><dd>USB cable (mini-USB) from the drive, or a USB-RS485 adapter on the RS-485 terminals</dd><dt>WJ200</dt><dd>USB-RS485 adapter on the RS-485 terminals, or the mini-USB port. If the phone cannot power the drive over USB, use the ServMod Box USB host or RS-485.</dd><dt>Defaults</dt><dd>Slave 1, 9600 baud, 8-N-1</dd></dl>',
  "danfoss-fc280": '<div class="photos">' + DANFOSS_PH + '</div><dl class="kv"><dt>Adapter A (D+)</dt><dd>to terminal 68 (P)</dd><dt>Adapter B (D-)</dt><dd>to terminal 69 (N)</dd><dt>Defaults</dt><dd>Address 1, 9600 baud, 8 data bits, even parity, 1 stop bit (8-E-1)</dd></dl><p>Use an isolated adapter if you can, and check the drive\'s bus parameters (group 8) if it does not answer.</p>',
@@ -742,7 +747,7 @@ import faults as FAULTS
 def device_pages():
     out = {}
     badge = {**PBADGE, "D": '<span class="st draft">Draft</span>'}
-    kindword = {"drive": "drive", "thermo": "controller", "panel": "panel"}
+    kindword = {"drive": "drive", "thermo": "controller", "limiter": "module", "panel": "panel"}
     for d in DEVICES:
         n, kw = d["name"], kindword[d["kind"]]
         path = f"/equipment/{d['slug']}.html"
@@ -752,7 +757,10 @@ def device_pages():
             figs += f'<a class="wd" href="/assets/wiring/{f}.webp" target="_blank" rel="noopener"><img src="/assets/wiring/{f}.webp" width="{w}" height="{h}" loading="lazy" alt="Wiring diagram: {n}, {f.split("_",2)[-1].replace("_", " ")}"></a>'
         ways = "".join(f"<li>{x}</li>" for x in d["ways"])
         facts = "".join(f"<li>{x}</li>" for x in d["facts"])
-        if d["kind"] == "drive":
+        if d["kind"] == "limiter":
+            title = f"{n}: backup and write from an Android phone"
+            do, intro = d["do"], d["intro"]
+        elif d["kind"] == "drive":
             title = f"{n} parameter backup and restore from an Android phone"
             do = "<li>Read all parameters and save them as a backup file on the phone. Free.</li><li>Compare a backup with a drive and see every difference. Free.</li><li>Watch live values and fault history, and look up fault causes. Free.</li><li>Edit parameters, restore a backup to a new drive, run the motor manually and reset faults. Part of the Pro plan.</li>"
             intro = f"Back up the settings of a {n} on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC."
