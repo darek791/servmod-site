@@ -31615,5 +31615,10 @@
 "en": "ServMod ist ein unabhängiges Werkzeug. Es wird nicht von Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell oder einem anderen Hersteller hergestellt, unterstützt oder genehmigt. Produkt- und Firmennamen gehören ihren jeweiligen Eigentümern. Verwenden Sie es auf eigenes Risiko und testen Sie es an einer Prüfbank, bevor Sie an Produktionsanlagen arbeiten; es ist keine Sicherheitsfunktion und kein Not-Aus. App-Version 0.99.296, in der Testphase. Autor: Dariusz Grabowski, Vereinigtes Königreich.",
 "tr": "ServMod jest narzędziem niezależnym. Nie jest produkowany, zatwierdzony ani wspierany przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell lub jakiegokolwiek innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłączenie awaryjne. Wersja aplikacji 0.99.296, w fazie testów. Autor: Dariusz Grabowski, Wielka Brytania.",
 "v": 3
+},
+"973bf1f1b5a93dc0": {
+"en": "[1]One app.[/1] 25 tools.",
+"tr": "[1]Jedna aplikacja.[/1] 25 narzędzi.",
+"v": 3
 }
 }

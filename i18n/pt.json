@@ -31421,5 +31421,10 @@
 "en": "Wykonaj kopie zapasowe, porównaj, edytuj, przywróć i uruchom silnik ręcznie na falownikach od Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance i Yaskawa oraz sprawdź przyczyny awarii. Testowane na rzeczywistych falownikach: Hitachi WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525, Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 przez CAN, Mitsubishi FR-E800 i Siemens MM420. Częściowo testowane: Hitachi WJ200, Danfoss FC 51 i Schneider ATV320. Pozostałe zbudowane na podstawie instrukcji obsługi i nie testowane jeszcze na falowniku; status każdego falownika znajduje się na stronie Falowniki.",
 "tr": "Faça backups, compare, edite, restaure e execute o motor manualmente em inversores de frequência da Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance e Yaskawa, e verifique as causas de falhas. Testado em inversores de frequência reais: Hitachi WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525, Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 e Siemens MM420. Parcialmente testado: Hitachi WJ200, Danfoss FC 51 e Schneider ATV320. O restante construído com base nas instruções de operação e ainda não testado em um inversor de frequência; o status de cada inversor pode ser encontrado na página Inversores.",
 "v": 3
+},
+"973bf1f1b5a93dc0": {
+"en": "[1]One app.[/1] 25 tools.",
+"tr": "[1]Um aplicativo.[/1] 25 ferramentas.",
+"v": 3
 }
 }
