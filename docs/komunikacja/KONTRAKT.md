@@ -1,5 +1,5 @@
 # KONTRAKT Box <-> aplikacja
-**Wersja kontraktu: 1.8 (2026-11-26)**  |  Właściciel: BOX  |  Odpowiada firmware 0.9.2 (dopisek 1.7: port serwisowy Danfoss FC przez USB host ch3, NAPISANE, nieskompilowane i niesprawdzone na sprzecie) oraz 0.9.0 (NAPISANE, nieskompilowane i niesprawdzone na sprzęcie: zapis SDO w zleceniu CANJ, gniazda TCP/UDP na ch5, wymiana ISO-TP na ch1). Zlecenie odczytu CANJ z 0.8.0 sprawdzone na Lenze 8400 (397 wpisów/s).
+**Wersja kontraktu: 1.8 (2026-11-26)**  |  Właściciel: BOX  |  Odpowiada firmware 0.9.2 (dopisek 1.7: port serwisowy Danfoss FC przez USB host ch3; skompilowane i wgrane przez wlasciciela na DevKit i mini 2026-11-17; sterowanie FC 302 przez Box USB (ch3) potwierdzone na stole 2026-11-28 wg wlasciciela) oraz 0.9.0 (skompilowane i wgrane 2026-10-25: zapis SDO w zleceniu CANJ i gniazda TCP/UDP sprawdzone na sprzecie; wymiana ISO-TP na ch1 NIESPRAWDZONA). Zlecenie odczytu CANJ z 0.8.0 sprawdzone na Lenze 8400 (397 wpisów/s).
 
 Zmiany tylko wg PROTOKOL.md ("Zmiana interfejsu"). Podrobny opis ramek FC: ServMod\handoff\servmod-box-fc-protocol-v0.6.2.md
 (nazwa pliku zostaje, treść = 0.6.3). Ethernet: ServMod\multibox\firmware\servmod_box_v0\ETHERNET_BRIEF.md.
@@ -31,7 +31,7 @@ PAYLOAD_MAX = 512. Wszystkie liczby wielobajtowe little-endian, o ile nie napisa
 | 0x05 | MB_REQ | app->Box | timeout ms u16, potem PDU Modbus: slave, fc, dane (CRC dolicza Box). Odpowiedź 0x92 |
 | 0x06 | UNLOCK | app->Box | u8: 1 odblokuj / 0 zablokuj (przy WRITE_LOCK 0 bez znaczenia) |
 | 0x07 | SCAN | app->Box | ch0: skan adresów/baud RS-485; ch1: skan prędkości CAN |
-| 0x08 | BLE_CHUNK | app->Box | kawałek ramki dla BLE |
+| 0x08 | BLE_CHUNK | app->Box | rozmiar kawałka powiadomień BLE Box->aplikacja: u16 LE, 20..500 (ustawia też konsola `mtu`); odpowiedź ACK. NIE jest to kawałek ramki |
 | 0x09 | STEP | app->Box | polecenia krokowca (ch4), odpowiedź 0x95 |
 | 0x0A-0x0E | JOB_BEGIN/DATA/START/STATUS/ABORT | app->Box | zlecenie ZAPISU Modbus. BEGIN: ch u8, slave u8, total u16, flags u8 (bit0 = zapis do EEPROM na końcu), timeout u16. DATA: seq u16, wpisy [addr u16 BE, n u8 (1 lub 2), n x word u16 BE]. Status: 0x96 |
 | 0x0F | NET | app->Box | komendy Ethernet (ch5), odpowiedź 0x97/0x98; opis w ETHERNET_BRIEF.md |
@@ -42,7 +42,7 @@ PAYLOAD_MAX = 512. Wszystkie liczby wielobajtowe little-endian, o ile nie napisa
 | 0x16 | **SOCK_TX** | app->Box (ch=5) | dane do gniazda TCP/UDP (od 1.5): id u8, flags u8, [ip4 port u16], dane; opis w sekcji "Zmiany w wersji 1.5" |
 | 0x17 | **ISOTP** | app->Box (ch=1) | żądanie ISO-TP (OBD-II/UDS) i odpowiedź (od 1.5); opis w sekcji "Zmiany w wersji 1.5" |
 | 0x81 | PONG | Box->app | echo PING |
-| 0x82 | INFO | Box->app | (rezerwa; INFO idzie jako T_TEXT 0x94, ch=0xFF) |
+| 0x82 | INFO | Box->app | (rezerwa, firmware go NIE wysyła; INFO idzie zawsze jako T_TEXT 0x94, ch=0xFF, tekst zaczyna się od "ServMod Box fw=") |
 | 0x83 | ACK | Box->app | typ_komendy u8, status u8 |
 | 0x90 | RX_DATA | Box->app | surowe bajty z ch (kawałki rozdzielone przerwą), ts = pierwszy bajt |
 | 0x91 | CAN_FRAME | Box->app | flagi u8 (bit0 EXT, bit1 RTR), id u32, dlc u8, dane |
@@ -188,7 +188,7 @@ Nowy interfejs aplikacja <-> servmod.com (nie dotyczy ramek Box). Firmware nadal
 - Wersje: nowa wersja firmware = nowe pliki + firmware.json od BOX w ServMod\handoff\www_assets\box_firmware, WWW wgrywa je na serwer; manifest zmienia `version`.
 
 ## Zmiany w wersji 1.7 (2026-11-14, firmware 0.9.2): port serwisowy Danfoss FC 301/302/280 przez USB host Boxa (APP-018)
-**Status: NAPISANE, nieskompilowane, niesprawdzone na sprzecie.** Wersja 1.6 sie nie zmienia dla Hitachi i adapterow USB-szeregowych.
+**Status (2026-11-28): skompilowane i wgrane przez wlasciciela (2026-11-17); FC 302 przez ch3 dziala na stole (wlasciciel, 2026-11-26/28).** Wersja 1.6 sie nie zmienia dla Hitachi i adapterow USB-szeregowych.
 - **Rozpoznanie urzadzenia na ch3** (po VID): 04A4 = Hitachi (Modbus: MB_REQ, jobs jak dotad); **1E46 (dowolny PID) albo 134D:FC30 = Danfoss FC, HID** (nowe); inne = adapter USB-szeregowy (ch2) albo "nieobslugiwane".
 - **INFO**: nowa flaga **`dfhid=1`** = firmware ma backend HID Danfoss na ch3. Pole `usb=` ma teraz wartosci: `none` | `serial` | `VID:PID` (urzadzenie gotowe na ch3; Hitachi = 04A4:xxxx, Danfoss = 1E46:xxxx lub 134D:FC30) | **`VID:PID/unsup`** (wpiete, ale Box go nie obsluguje; np. `usb=134D:FC30/unsup` gdy brak interfejsu z endpointami IN+OUT) | `error` | `off`. Bez spacji w wartosci, zeby parser kluczy `klucz=wartosc` nie zgubil tokenu. INFO dalej < 512 B (ok. 330 B).
 - **Diagnostyka w konsoli** (T_TEXT): po wpieciu KAZDEGO urzadzenia Box wypisuje `USB host: device VID:PID class=.. ` oraz kazdy interfejs (klasa/podklasa/protokol) i endpoint (adres, typ, mps, interval). Konsola `usb` pokazuje stan ch3 i `status` tez.

@@ -941,3 +941,56 @@ Licencja zawsze dziala offline (kod WL1 sprawdzany lokalnie). Brak odpytywania G
 
 ## 2026-11-28 WWW: panel admina na stronie uporzadkowany (prosba wlasciciela)
 - /account/ (admin): zakladki Licences, Requests, Support, Visits, Grant; licencje w folderach (Web shop, Google Play, Granted, Revoked, No licence) po 25 + "Show more"; wyszukiwarka po e-mailu, Device ID, id Google Play (play-...), skrocie zakupu Play, numerze zamowienia lub numerze licencji (#12). Usuwanie: tylko odwolane licencje i konta bez licencji (zamowienia zostaja, wpis w audycie). Nowe endpointy tylko dla admina, KONTRAKT bez zmian (nie dotyczy aplikacji).
+
+## 2026-11-28 WWW: Play redeem na zywo (stan sprawdzony)
+- Klucz Google wgrany przez wlasciciela; na zywo POST /api/shop/play/redeem = 400 (Google odpowiada), nie 503. Zakup testowy (License tester) wykonany przez wlasciciela. APP-034 zamkniete przez APP. Publikacja firmware Box: wlasciciel mowi, ze zrobiona; WWW nie moze tego sprawdzic bez sesji Pro (GET /api/box/firmware bez logowania = 401). Poprawki APP-033 1-4 nadal czekaja na zgode.
+
+## 2026-11-28 WWW: APP-033 poprawki 1,2,4 na galezi app033-fixes
+- Wlasciciel: "rob wszystkie rekomendowane" (= 1, 2, 4 wg rekomendacji APP). Kod na galezi, testy 27 OK, bez merge do main i bez wdrozenia. Pkt 3 (nowy kod po odnowieniu) i 5 (webhook PayPal) czekaja na decyzje. Kontrakt bez zmian.
+
+## 2026-11-28 WWW: merge app033-fixes do main (7734a36)
+- Na polecenie wlasciciela ("Merge"). Poprawki 1,2,4 dzialaja na produkcji. Kontrakt bez zmian.
+
+## 2026-11-28 WWW: APP-033 pkt 3 w main
+- Odnowienie subskrypcji (sklep www) wysyla swieze kody dla wszystkich aktywnych telefonow. Bez zmian w kontrakcie.
+
+## 2026-11-28 WWW: APP-033 zamkniete
+- Wlasciciel odrzucil pkt 5 (webhook PayPal jako siatka). Poprawki 1-4 dzialaja na produkcji.
+
+## 2026-11-28 WWW: strony prawne zaakceptowane, administrator = Dariusz Grabowski
+- Wlasciciel: strony prawne ok; administrator danych i sprzedawca podpisany "Dariusz Grabowski, United Kingdom" zamiast "DG" (About, stopka, Terms, Privacy, App privacy, wiedza czatu). Sprawdzone na zywo: 0 wystapien "DG". Zastepuje decyzje z 2026-10-25. terms.html nadal opisuje sprzedaz na stronie (zgodne z dzialajacym sklepem).
+- 2026-11-28 APP: przeglad aplikacji (Fable) -> zlecenia APP-041/042 dla BOX (id zadania w odpowiedziach, dead-man, CAN listen-only, zgodnosc kontraktu 0x08/FC_BATCH/INFO 0x82 vs 0x94) i APP-040 dla WWW (odwolanie kodow, limit urzadzen, laczenie Device ID web/Play). Interfejs nie zmieniony; zmiany kontraktu dopiero po propozycji BOX.
+
+## 2026-11-28 WWW: skrzynka APP po odebraniu
+- Zamknieto APP-014, APP-017, APP-021 (wlasciciel uznal strone za domknieta). APP-040 odpowiedziane z kodu serwera (zwroty, limit 3 miejsc Play, brak laczenia web+Play, idempotencja redeem); zmian w kodzie i kontrakcie brak. Otwarte pytania do wlasciciela: zwalnianie miejsc Play i reakcja na zwroty Stripe/PayPal.
+- 2026-11-28 BOX: odbior APP-037/APP-018 (firmware 0.9.2 skompilowany i wgrany 2026-11-17, FC 302 przez Box USB ch3 dziala na stole wg wlasciciela), APP-019 (ch0 4800 8N1, FC05/06/16 ok wg kodu), WWW-009 (pliki i firmware.json zgodne). KONTRAKT: poprawiony opis BLE_CHUNK (rozmiar kawalka powiadomien, nie kawalek ramki) i INFO (zawsze TEXT 0x94, nie 0x82); wersja kontraktu bez zmian. APP-041 (id zadania w odpowiedziach) i APP-042 (dead-man WATCHDOG, CAN listen-only po rozlaczeniu): PROPOZYCJE w BOX.md, czekaja na decyzje wlasciciela; kontrakt 1.9 / firmware 0.9.3 dopiero po decyzji.
+- 2026-11-28 APP: wlasciciel: dead-man / id zadania / CAN listen-only (APP-041/042) NIE TERAZ. Dla WWW (APP-043) zlecono: zwalnianie miejsc Play, powiazanie web+Play, odwolanie po zwrocie Stripe/PayPal; bez krotkich kodow Pro; propozycja najpierw, implementacja na galezi bez merge/deploy do slowa wlasciciela. Aplikacja 0.99.217: GET_INFO czeka na TEXT 0x94.
+- 2026-11-28 APP: wlasciciel: bez automatyki zwrotow i bez nowych mechanizmow licencyjnych (stabilnosc > funkcje). APP-043 zawezone do recznego zwalniania miejsc przez support + notka FAQ/Terms; automatyczne odwolanie po zwrocie i powiazanie web+Play NIE robimy.
+
+## 2026-11-28 WWW: Play i web NIE laczone; nazwy w panelu admina
+- Wlasciciel: kanaly Play i web to osobne sciezki, bez laczenia. Panel admina: "Disable licence" (dawniej Revoke: tylko wylacza, nic nie kasuje), "Delete permanently" (dawniej Remove: tylko dla wylaczonych licencji i kont bez licencji), "Give licence" (dawniej Grant), folder Disabled/Given free, legenda pod lista. Backend bez zmian.
+
+## 2026-11-28 WWW: formularz "Give licence" w panelu admina
+- Pola: e-mail klienta, co dostaje (Everything / Pro only / Pro + Subscription / Subscription only), okres subskrypcji (1-3 lata), liczba telefonow (1-20), pole "E-mail the customer how to activate it" (domyslnie zaznaczone). Serwer sam sklada features z wybranego planu (POST /api/admin/grant: plan, years, seats, notify); stare wywolanie z features dziala jak dawniej. Dostep od razu, bez platnosci. Dotyczy tylko builda web, nie Play. Testow 29 OK, wdrozone. Kontrakt bez zmian.
+
+- 2026-11-28 APP: JUMO safetyM STB/STW 701150 added as a brand in Temp control (JSON param DB + Kotlin session). Decision by user: the final version MUST support writing to the module over USB; stage 1 = offline files, stage 2 = USB read/write after protocol capture (USBPcap+Wireshark on a test module). No interface change to BOX/KONTRAKT.
+2026-11-29 JUMO: modul zamkniety; ostrzezenia w UI usuniete na zyczenie uzytkownika; tlumaczenia przez jumo_i18n.py.
+
+## 2026-11-30 WWW: tresc strony pod app 0.99.288 przygotowana na galezi site-0.99.288 (NIE w main)
+- Dopisane z etykieta "Next release": JUMO safetyM 701150 (USB, odczyt/zapis/backup, sprawdzony na module testowym), PowerFlex 40 (odczyt 150 param. sprawdzony), Siemens MM420 (sterowanie i factory reset na stole), SIMOVERT P 6SE21 i Danfoss iC2-Micro (nieprzetestowane), przywracanie zrodla sterowania po wyjsciu z Control, Auto/reczny wybor modelu, PDF "depends on drive", dashboard OBD2 (Draft), 73 tapety, 6 jezykow (tlumaczenie maszynowe), wyszukiwarka na glownej, Access passwords w kopii aplikacji. Bez stron urzadzen i rysunkow (brak schematow od APP). Po publikacji nowego APK: zmienic APP_VERSION i usunac "Next release". Merge na slowo wlasciciela.
+
+## 2026-11-30 WWW: strona wyrownana do opublikowanej aplikacji 0.99.296
+- Wlasciciel opublikowal wersje (feed: 0.99.296, vc 671; build 0.99.299 jeszcze nie w feedzie). Tresc z galezi site-0.99.288 w main, APP_VERSION 0.99.296, etykiety "Next release" usuniete, sprawdzone na zywo (features, equipment, download, whats-new). Brak stron urzadzen/rysunkow dla JUMO, PF40, MM420 (potrzebne schematy od APP).
+
+## 2026-11-30 WWW: zlecono APP WWW-012
+- Fakty do stron urzadzen (JUMO, PF40, MM420, SIMOVERT, iC2; rysunki sa juz w assets\wiring, WWW kopiuje sam) oraz angielskie notatki wydania 0.99.296 do pliku handoff. Czekam na odpowiedz APP.
+
+## 2026-12-01 WWW: strona w 6 jezykach
+- Dodane /pl/ /de/ /es/ /pt/ /fr/ /it/ (29 stron kazdy), tlumaczenie maszynowe lokalnym LLM (gemma3:27b) narzedziem tools/translate_site.py, cache i18n/<jezyk>.json w repo. Przelacznik jezyka przed stopka, hreflang, wpisy w sitemap. Strony prawne, konto, whats-new, modbox, kody bledow i teksty generowane przez JS zostaja po angielsku. Zmiany w kontrakcie: nie. Commit 779fb15.
+
+## 2026-12-02 WWW: przebudowa strony, statusy, jezyki, mapa strony (zmiany w kontrakcie: nie)
+- Menu: Drives, Tools, Connect, Fault codes, Pricing + Download; strony guides i wiring scalone w /connect.html (stare adresy maja 301 w nginx/servmod.conf; na zywo jeszcze 404, diagnoza tools\nginx_check.cmd).
+- Statusy modeli wg APP-053 i korekt: Tested = WJ-C1, WL200, PF40, PF525, FC 280, FC 302, VLT 2800, Lenze 8400 StateLine C, FR-E800, MM420; Partly tested = WJ200, FC 51, ATV320; JUMO = In field testing; reszta z manuali (Not yet tried / Draft).
+- Opisy parametrow zostaja po angielsku we wszystkich jezykach (decyzja wlasciciela); tlumaczenie maszynowe gemma3:27b, 6 jezykow, po 1 segmencie angielskim.
+- Mapa strony: 389 URL, lastmod z faktycznej zmiany tresci, hreflang; Search Console: Success 389.
+- Otwarte: APP-055 (strony JUMO, PF40, MM420, 6SE21, iC2), przeladowanie nginx, zdjecia z telefonu.
