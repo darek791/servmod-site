@@ -26755,5 +26755,2525 @@
 "en": "ServMod es una herramienta independiente. No está fabricada, aprobada o soportada por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni ningún otro fabricante. Los nombres de productos y empresas pertenecen a sus respectivos propietarios. Úselo bajo su propio riesgo y pruébelo en un banco de pruebas antes de trabajar con equipos de producción; no es una función de seguridad ni un paro de emergencia. Versión de la aplicación 0.99.296, en pruebas. Creado por Dariusz Grabowski, Reino Unido.",
 "tr": "ServMod est un outil indépendant. Il n’est ni fabriqué, approuvé ni supporté par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ou tout autre fabricant. Les noms de produits et d’entreprises appartiennent à leurs propriétaires respectifs. Utilisez-le à vos propres risques et testez-le sur un banc d'essai avant de travailler avec des équipements de production ; ce n’est pas une fonction de sécurité ni un arrêt d’urgence. Version de l’application 0.99.296, en test terrain. Créé par Dariusz Grabowski, Royaume-Uni.",
 "v": 3
+},
+"56661c07cf29410b": {
+"en": "Contato",
+"tr": "Contact",
+"v": 3
+},
+"d8a53e1f6d9bf68d": {
+"en": "Contacto",
+"tr": "Contacto",
+"v": 3
+},
+"1afd65f4cd02b1f0": {
+"en": "Contatti",
+"tr": "Contatti",
+"v": 3
+},
+"2d9a62a79d9990c3": {
+"en": "Lo que necesitas",
+"tr": "Ce dont vous avez besoin",
+"v": 3
+},
+"78c18dc9cee6cc56": {
+"en": "Was Sie benötigen",
+"tr": "Was Sie benötigen",
+"v": 3
+},
+"9f372a1decd692a7": {
+"en": "Outils et modules",
+"tr": "Outils et modules",
+"v": 3
+},
+"0df2b125322fc63c": {
+"en": "Mehr als Umrichter",
+"tr": "Plus que des variateurs",
+"v": 3
+},
+"043431c1a8d1551c": {
+"en": "Más que variadores",
+"tr": "Más que variadores",
+"v": 3
+},
+"267f8cc9bc8d0e5a": {
+"en": "Di cui hai bisogno",
+"tr": "Ce dont vous avez besoin",
+"v": 3
+},
+"49a8c7a767ec654d": {
+"en": "Più di un inverter",
+"tr": "Plus d'un variateur",
+"v": 3
+},
+"28992289b986eb79": {
+"en": "Strumenti e moduli",
+"tr": "Outils et modules",
+"v": 3
+},
+"38bc0c5593b81708": {
+"en": "O que você precisa",
+"tr": "Ce dont vous avez besoin",
+"v": 3
+},
+"0c4c08cb8c114d3b": {
+"en": "Werkzeuge und Module",
+"tr": "Outils et modules",
+"v": 3
+},
+"04f7c42ceff49280": {
+"en": "Diseño, idioma y OBD2",
+"tr": "Conception, langue et OBD2",
+"v": 3
+},
+"f3986ce28ce4a795": {
+"en": "Layout, lingua e OBD2",
+"tr": "Disposition, langue et OBD2",
+"v": 3
+},
+"c58dffc8d5b0269e": {
+"en": "Ferramentas e módulos",
+"tr": "Outils et modules",
+"v": 3
+},
+"8d8cf9ac3bf2f8c4": {
+"en": "Layout, idioma e OBD2",
+"tr": "Disposition, langue et OBD2",
+"v": 3
+},
+"25ca5f5df0aada74": {
+"en": "Herramientas y módulos",
+"tr": "Outils et modules",
+"v": 3
+},
+"58d024f578ec649b": {
+"en": "Plus que des variateurs",
+"tr": "Plus que des variateurs",
+"v": 3
+},
+"ac672287e722aa47": {
+"en": "Layout, Sprache und OBD2",
+"tr": "Disposition, langue et OBD2",
+"v": 3
+},
+"ce3b597f38600c27": {
+"en": "Ce dont vous avez besoin",
+"tr": "Ce dont vous avez besoin",
+"v": 3
+},
+"a6d183864c6ac3bc": {
+"en": "[1]Outils et modules[/1]",
+"tr": "[1]Outils et modules[/1]",
+"v": 3
+},
+"c30f06b80fc4b69d": {
+"en": "Conectar: cabos e fiação",
+"tr": "Connecter : câbles et câblage",
+"v": 3
+},
+"adb1d2bcd65abdc4": {
+"en": "[1]Strumenti e moduli[/1]",
+"tr": "[1]Outils et modules[/1]",
+"v": 3
+},
+"76cf6aec26a40222": {
+"en": "[1]Werkzeuge und Module[/1]",
+"tr": "[1]Outils et modules[/1]",
+"v": 3
+},
+"d942381797a31367": {
+"en": "Conectar: cables y cableado",
+"tr": "Connecter : câbles et câblage",
+"v": 3
+},
+"1c69568871a20a74": {
+"en": "Outils et modules - ServMod",
+"tr": "Outils et modules - ServMod",
+"v": 3
+},
+"8fc2404b36ba3e4b": {
+"en": "Disposition, langue et OBD2",
+"tr": "Disposition, langue et OBD2",
+"v": 3
+},
+"b9b41e13f1078022": {
+"en": "Strumenti e moduli - ServMod",
+"tr": "Outils et modules - ServMod",
+"v": 3
+},
+"ac762a9d9ceb5680": {
+"en": "Narzędzia i moduły - ServMod",
+"tr": "Outils et modules - ServMod",
+"v": 3
+},
+"f7f36ad967d31d43": {
+"en": "[1]Ferramentas e módulos[/1]",
+"tr": "[1]Ferramentas e módulos[/1]",
+"v": 3
+},
+"90bf8588663927ba": {
+"en": "[1]Herramientas y módulos[/1]",
+"tr": "[1]Herramientas y módulos[/1]",
+"v": 3
+},
+"4596b2dd5064ce2a": {
+"en": "Connecter : câbles et câblage",
+"tr": "Connecter : câbles et câblage",
+"v": 3
+},
+"77d2b627fc05185b": {
+"en": "Connessioni: cavi e cablaggio",
+"tr": "Connexions : câbles et câblage",
+"v": 3
+},
+"0bb12bf69200a9d3": {
+"en": "Werkzeuge und Module - ServMod",
+"tr": "Outils et modules - ServMod",
+"v": 3
+},
+"c5f5d29d9e400e91": {
+"en": "[1]Kabel und Anschlusspläne[/1]",
+"tr": "[1]Câbles et schémas de câblage[/1]",
+"v": 3
+},
+"fcd710a9de1c5a53": {
+"en": "Ferramentas e módulos - ServMod",
+"tr": "Ferramentas e módulos - ServMod",
+"v": 3
+},
+"6656900ad296f066": {
+"en": "Verbinden: Kabel und Verdrahtung",
+"tr": "Connecter : câbles et câblage",
+"v": 3
+},
+"8fad3fb24c71433f": {
+"en": "Herramientas y módulos - ServMod",
+"tr": "Herramientas y módulos - ServMod",
+"v": 3
+},
+"4a104b8e9b1f976f": {
+"en": "[1]Conectar: cabos e ligação[/1]",
+"tr": "[1]Connecter : câbles et câblage[/1]",
+"v": 3
+},
+"82c5013c0b423fc8": {
+"en": "Livre para usar, Pro para escrever",
+"tr": "Libre pour utiliser, Pro pour écrire",
+"v": 3
+},
+"1e2290610007155c": {
+"en": "Frei zur Nutzung, Pro zum Schreiben",
+"tr": "Gratuit pour l'utilisation, Pro pour l'écriture",
+"v": 3
+},
+"8087496cdd9cbad2": {
+"en": "Gratis para usar, Pro para escribir",
+"tr": "Gratis para usar, Pro para escribir",
+"v": 3
+},
+"e6ed0e863630845e": {
+"en": "[1]Câbles et schémas de câblage[/1]",
+"tr": "[1]Câbles et schémas de câblage[/1]",
+"v": 3
+},
+"02ba13c7b043f32e": {
+"en": "[1]Cabos e diagramas de ligação[/1]",
+"tr": "[1]Cabos e diagramas de ligação[/1]",
+"v": 3
+},
+"98c8e76647ba1d9d": {
+"en": "Como funcionam os rótulos de status",
+"tr": "Comment fonctionnent les étiquettes d'état",
+"v": 3
+},
+"98ef3b0cd3f9a7ea": {
+"en": "[1]Cables y esquemas de conexión[/1]",
+"tr": "[1]Cables y esquemas de conexión[/1]",
+"v": 3
+},
+"a73b9f9eb114bda5": {
+"en": "[1]Conectar: cables y conexiones[/1]",
+"tr": "[1]Connecter : câbles et connexions[/1]",
+"v": 3
+},
+"2d8bfdaf8567883f": {
+"en": "[1]Connecter : câbles et câblage[/1]",
+"tr": "[1]Connecter : câbles et câblage[/1]",
+"v": 3
+},
+"012188829c1e8f36": {
+"en": "[1]Cavi e schemi di collegamento[/1]",
+"tr": "[1]Câbles et schémas de raccordement[/1]",
+"v": 3
+},
+"aaffbf1330a85f6c": {
+"en": "[1]Connetti: cavi e collegamenti[/1]",
+"tr": "[1]Connecter : câbles et connexions[/1]",
+"v": 3
+},
+"b4cbe72f8a965987": {
+"en": "Mais do que inversores de frequência",
+"tr": "Plus que des variateurs de fréquence",
+"v": 3
+},
+"60cd5ce856bed965": {
+"en": "Come funzionano le etichette di stato",
+"tr": "Comment fonctionnent les étiquettes d'état",
+"v": 3
+},
+"6dab647ed9cdaabb": {
+"en": "A lista de inversores no mesmo layout",
+"tr": "La liste des variateurs dans la même disposition",
+"v": 3
+},
+"3ed470b4e01048cb": {
+"en": "Cómo funcionan las etiquetas de estado",
+"tr": "Cómo funcionan las etiquetas de estado",
+"v": 3
+},
+"06171d75f8cfa7cb": {
+"en": "Libero per l'uso, Pro per la scrittura",
+"tr": "Libre pour l’utilisation, Pro pour l’écriture",
+"v": 3
+},
+"d1459b46d3953c59": {
+"en": "[1]Verbinden: Kabel und Verdrahtung[/1]",
+"tr": "[1]Connecter : câble et câblage[/1]",
+"v": 3
+},
+"d416b4a4435022f6": {
+"en": "[1]Plus d'écrans et tous les outils[/1]",
+"tr": "[1]Plus d'écrans et tous les outils[/1]",
+"v": 3
+},
+"79585786013816dd": {
+"en": "Fonctionnement des étiquettes de statut",
+"tr": "Fonctionnement des étiquettes de statut",
+"v": 3
+},
+"ec83cc81bbf4882a": {
+"en": "Libre d'utilisation, Pro pour l'écriture",
+"tr": "Libre d'utilisation, Pro pour l'écriture",
+"v": 3
+},
+"9d6cbd2b55c26376": {
+"en": "[1]Mais telas e todas as ferramentas[/1]",
+"tr": "[1]Mais telas e todas as ferramentas[/1]",
+"v": 3
+},
+"26e86895aec727db": {
+"en": "O FR-E700 usa o mesmo perfil do FR-D700.",
+"tr": "Le FR-E700 utilise le même profil que le FR-D700.",
+"v": 3
+},
+"35d2c758f3d7d5bc": {
+"en": "La lista de variadores en el mismo diseño",
+"tr": "La liste des variateurs de conception similaire",
+"v": 3
+},
+"91e61480a8f25530": {
+"en": "Wie die Statusbeschriftungen funktionieren",
+"tr": "Fonctionnement des étiquettes de statut",
+"v": 3
+},
+"7dd0c62170b18be7": {
+"en": "Die Liste der Umrichter im gleichen Layout",
+"tr": "La liste des variateurs dans la même disposition",
+"v": 3
+},
+"82e5943dee8e3ee2": {
+"en": "73 sfondi integrati, luminosità regolabile",
+"tr": "73 fonds d'écran intégrés, luminosité réglable",
+"v": 3
+},
+"68aa6ab5c409a976": {
+"en": "La lista degli inverter nello stesso layout",
+"tr": "La liste des variateurs dans la même disposition",
+"v": 3
+},
+"b7ba1dd477fe51d3": {
+"en": "[1]Altre schermate e tutti gli strumenti[/1]",
+"tr": "[1]Autres écrans et tous les outils[/1]",
+"v": 3
+},
+"83e8b7ccaa6685e3": {
+"en": "[1]Weitere Bildschirme und alle Werkzeuge[/1]",
+"tr": "[1]Plus d'écrans et tous les outils[/1]",
+"v": 3
+},
+"10d1abf0a0566a0f": {
+"en": "Verbinden: Kabel und Anschlusspläne - ServMod",
+"tr": "Connecter : câbles et schémas de câblage - ServMod",
+"v": 3
+},
+"4974d13831f063d2": {
+"en": "[1]Im Feldtest (JUMO); Omron E5CN Entwurf[/1]",
+"tr": "[1]En test terrain (JUMO); Omron E5CN Brouillon[/1]",
+"v": 3
+},
+"09457598c6adfb4e": {
+"en": "[1]Más pantallas y todas las herramientas[/1]",
+"tr": "[1]Más pantallas y todas las herramientas[/1]",
+"v": 3
+},
+"d4334ce8081becea": {
+"en": "73 fonds d'écran intégrés, gradation réglable",
+"tr": "73 fonds d'écran intégrés, luminosité réglable",
+"v": 3
+},
+"8bdf7d28bd3b22a5": {
+"en": "Startbildschirm im optionalen Drehregler-Layout",
+"tr": "Écran d'accueil avec la disposition optionnelle du potentiomètre",
+"v": 3
+},
+"647d0911a4d32aed": {
+"en": "CAN via la ServMod Box ou un adaptateur USB-CAN",
+"tr": "CAN via la ServMod Box ou un adaptateur USB-CAN",
+"v": 3
+},
+"ddf696e0d82b06e3": {
+"en": "Conecte: cabos e diagramas de ligação - ServMod",
+"tr": "Connectez : câbles et schémas de câblage - ServMod",
+"v": 3
+},
+"e53075717d6ca9eb": {
+"en": "Adaptador RS-485. O FR-E700 usa o mesmo perfil.",
+"tr": "Adaptateur RS-485. Le FR-E700 utilise le même profil.",
+"v": 3
+},
+"6fd81a33c0410bf9": {
+"en": "La liste des variateurs dans la même disposition",
+"tr": "La liste des variateurs dans la même disposition",
+"v": 3
+},
+"436526819cc43b9b": {
+"en": "73 papéis de parede integrados, brilho ajustável",
+"tr": "73 fonds d'écran intégrés, luminosité réglable",
+"v": 3
+},
+"dbf3b630fb0efdb1": {
+"en": "Conexión: cables y esquemas de conexión - ServMod",
+"tr": "Connexion : câbles et schémas de câblage - ServMod",
+"v": 3
+},
+"ca04d1c05bfbd85e": {
+"en": "Le FR-E700 utilise le même profil que le FR-D700.",
+"tr": "Le FR-E700 utilise le même profil que le FR-D700.",
+"v": 3
+},
+"b9eef7ceab76da91": {
+"en": "Schermata iniziale con layout a rotella opzionale",
+"tr": "Écran d'accueil avec disposition à molette optionnelle",
+"v": 3
+},
+"cd89e4642c27d825": {
+"en": "El FR-E700 utiliza el mismo perfil que el FR-D700.",
+"tr": "Le FR-E700 utilise le même profil que le FR-D700.",
+"v": 3
+},
+"ebe741707de459cc": {
+"en": "73 fondos de pantalla integrados, brillo ajustable",
+"tr": "73 fonds d'écran intégrés, luminosité réglable",
+"v": 3
+},
+"a076c9bb6fd08e64": {
+"en": "Connectez : câbles et schémas de câblage - ServMod",
+"tr": "Connectez : câbles et schéma de câblage - ServMod",
+"v": 3
+},
+"3fa8ba942272ce11": {
+"en": "CAN tramite la ServMod Box o un adattatore USB-CAN",
+"tr": "CAN via la ServMod Box ou un adaptateur USB-CAN",
+"v": 3
+},
+"8abe24d8bbef6aa4": {
+"en": "L'FR-E700 utilizza lo stesso profilo dell'FR-D700.",
+"tr": "Le FR-E700 utilise le même profil que le FR-D700.",
+"v": 3
+},
+"e185b619eb422cbc": {
+"en": "[1]In prova sul campo (JUMO); Omron E5CN Bozza[/1]",
+"tr": "[1]En test terrain (JUMO); Omron E5CN Brouillon[/1]",
+"v": 3
+},
+"430c8c4b5438abe9": {
+"en": "CAN através da ServMod Box ou um adaptador USB-CAN",
+"tr": "CAN via la ServMod Box ou un adaptateur USB-CAN",
+"v": 3
+},
+"0c3d695b9d0325a3": {
+"en": "CAN über die ServMod Box oder einen USB-CAN-Adapter",
+"tr": "CAN via la ServMod Box ou un adaptateur USB-CAN",
+"v": 3
+},
+"e7fe46da2946530d": {
+"en": "Alle Funktionen der App auf einem Testmodul geprüft",
+"tr": "Toutes les fonctions de l'application ont été testées sur un module de test",
+"v": 3
+},
+"49269871ef2c283e": {
+"en": "CAN a través del ServMod Box o un adaptador USB-CAN",
+"tr": "CAN a través del ServMod Box o un adaptador USB-CAN",
+"v": 3
+},
+"b65b4d06220079d2": {
+"en": "[1]En test terrain (JUMO); Brouillon Omron E5CN[/1]",
+"tr": "[1]En test terrain (JUMO); Brouillon Omron E5CN[/1]",
+"v": 3
+},
+"4edd2f4fecb3ee0d": {
+"en": "Tela inicial no layout opcional com roda de polegar",
+"tr": "Écran d'accueil avec disposition optionnelle et molette tactile",
+"v": 3
+},
+"3c8b705b942a0896": {
+"en": "Connessione: cavi e schemi di collegamento - ServMod",
+"tr": "Connexion : câbles et schémas de câblage - ServMod",
+"v": 3
+},
+"0efd34729eaa79b1": {
+"en": "[1]Em teste de campo (JUMO); Omron E5CN Rascunho[/1]",
+"tr": "[1]En test terrain (JUMO); Brouillon Omron E5CN[/1]",
+"v": 3
+},
+"5983cfaf13db8e92": {
+"en": "Tela de falhas com causas e notas de reset do manual",
+"tr": "Écran des défauts avec causes et notes de réinitialisation du manuel",
+"v": 3
+},
+"8bc026fb77b406ff": {
+"en": "Adaptador RS-485. El FR-E700 utiliza el mismo perfil.",
+"tr": "Adaptateur RS-485. Le FR-E700 utilise le même profil.",
+"v": 3
+},
+"d6eb7d2430adeab6": {
+"en": "Adaptador USB-RS485 en los bornes de control SP y SN.",
+"tr": "Adaptateur USB-RS485 sur les bornes de commande SP et SN.",
+"v": 3
+},
+"287f6d1b39949376": {
+"en": "Adaptateur RS-485. Le FR-E700 utilise le même profil.",
+"tr": "Adaptateur RS-485. Le FR-E700 utilise le même profil.",
+"v": 3
+},
+"b618f23553fb2c4c": {
+"en": "RS-485 Adapter. Der FR-E700 verwendet dasselbe Profil.",
+"tr": "Adaptateur RS-485. Der FR-E700 verwendet dasselbe Profil.",
+"v": 3
+},
+"94bfa7e0aa232fa3": {
+"en": "Der FR-E700 verwendet dasselbe Profil wie der FR-D700.",
+"tr": "Der FR-E700 verwendet dasselbe Profil wie der FR-D700.",
+"v": 3
+},
+"79c889569d2916e8": {
+"en": "[1]En pruebas de campo (JUMO); Omron E5CN Borrador[/1]",
+"tr": "[1]En test terrain (JUMO); Omron E5CN Brouillon[/1]",
+"v": 3
+},
+"585972ba2778b972": {
+"en": "Schermata guasti con cause e note di reset dal manuale",
+"tr": "Écran des défauts avec causes et notes de réinitialisation du manuel",
+"v": 3
+},
+"d55c12f1b1673eb3": {
+"en": "Pantalla principal con la disposición opcional del dial",
+"tr": "Écran principal avec disposition optionnelle du cadran",
+"v": 3
+},
+"f88d4cf0c7d45bcb": {
+"en": "Aparência: escolha ícones, lista ou roda para cada tela",
+"tr": "Apparence : choisissez des icônes, une liste ou une roue pour chaque écran",
+"v": 3
+},
+"9ead1ca4885c6aea": {
+"en": "73 integrierte Hintergrundbilder, Helligkeit einstellbar",
+"tr": "73 fonds d'écran intégrés, luminosité réglable",
+"v": 3
+},
+"32eaea11c5279333": {
+"en": "Menú Escáner OBD2 (Borrador, aún no probado en un coche)",
+"tr": "Menu Scanner OBD2 (Brouillon, non encore testé sur un véhicule)",
+"v": 3
+},
+"6adfa258842c4089": {
+"en": "Aspetto: scegli icone, elenco o rotella per ogni schermo",
+"tr": "Aspetto: scegli icone, elenco o rotella per ogni schermo",
+"v": 3
+},
+"bad7c05cd5ee387f": {
+"en": "Adattatore RS-485. Il FR-E700 utilizza lo stesso profilo.",
+"tr": "Adaptateur RS-485. Le FR-E700 utilise le même profil.",
+"v": 3
+},
+"6093ae550cdba3cd": {
+"en": "Hitachi WJ200 [1]Teilweise getestet[/1] [2]Geräteseite[/2]",
+"tr": "Hitachi WJ200 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"a06a5ad53afd74b3": {
+"en": "Apariencia: elige iconos, lista o rueda para cada pantalla",
+"tr": "Apariencia: elige iconos, lista o rueda para cada pantalla",
+"v": 3
+},
+"1af199c9f0b4d475": {
+"en": "Écran d'accueil avec la disposition optionnelle du molette",
+"tr": "Écran d'accueil avec la disposition optionnelle de la molette",
+"v": 3
+},
+"f5b8f9a2c5878634": {
+"en": "Tutte le funzioni dell'app verificate su un modulo di test",
+"tr": "Toutes les fonctions de l'application vérifiées sur un module de test",
+"v": 3
+},
+"e0da18018e0a4779": {
+"en": "Menu Scanner OBD2 (Bozza, non ancora testato su un veicolo)",
+"tr": "Menu Scanner OBD2 (Brouillon, non encore testé sur un véhicule)",
+"v": 3
+},
+"9e72bdd1739d5a5e": {
+"en": "Menu Scanner OBD2 (Rascunho, ainda não testado em um carro)",
+"tr": "Menu Scanner OBD2 (Brouillon, pas encore testé sur une voiture)",
+"v": 3
+},
+"f1e6510cc1b17188": {
+"en": "Pantalla de fallos con causas y notas de reinicio del manual",
+"tr": "Écran des défauts avec causes et remarques pour le réarmement manuel",
+"v": 3
+},
+"d2f829fcc4de3fb0": {
+"en": "Schneider ATV320 [1]Teilweise getestet[/1] [2]Geräteseite[/2]",
+"tr": "Schneider ATV320 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"9345a25ed95d7c9f": {
+"en": "Menu Scanner OBD2 (Brouillon, pas encore testé sur une voiture)",
+"tr": "Menu Scanner OBD2 (Brouillon, pas encore testé sur une voiture)",
+"v": 3
+},
+"9e720dcb537849d5": {
+"en": "Todas las funciones de la app comprobadas en un módulo de prueba",
+"tr": "Toutes les fonctions de l'application vérifiées sur un module de test",
+"v": 3
+},
+"1251c62357ccc8d3": {
+"en": "Todas as funções do aplicativo verificadas em um módulo de teste",
+"tr": "Toutes les fonctions de l’application vérifiées sur un module de test",
+"v": 3
+},
+"3272583d767bb34d": {
+"en": "OBD2 Scanner Menü (Entwurf, noch nicht in einem Fahrzeug getestet)",
+"tr": "Menu Scanner OBD2 (Brouillon, non encore testé sur un véhicule)",
+"v": 3
+},
+"a96ad5d38b78d1f3": {
+"en": "Hitachi WJ200 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"tr": "Hitachi WJ200 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"77ad5dc67541cdb9": {
+"en": "Perguntas? Veja [1]Conexões: cabos e fiação[/1] ou [2]suporte[/2].",
+"tr": "Questions ? Consultez [1]Connexions : câbles et câblage[/1] ou [2]assistance[/2].",
+"v": 3
+},
+"47ae0b501a096b3e": {
+"en": "RS-485 tramite un adattatore USB-RS485. Profilo creato dal manuale.",
+"tr": "RS-485 via un adaptateur USB-RS485. Profil créé à partir du manuel.",
+"v": 3
+},
+"6b2e31fd221b19c2": {
+"en": "Écran des défauts avec causes et notes de réinitialisation du manuel",
+"tr": "Écran des défauts avec causes et notes de réinitialisation du manuel",
+"v": 3
+},
+"7b736a75d1a0d661": {
+"en": "Idioma de la interfaz: siete, traducido por máquina y aún no revisado",
+"tr": "Langue de l’interface : sept, traduit par machine et non encore vérifié",
+"v": 3
+},
+"e95659a8fde16ee6": {
+"en": "Schneider ATV320 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"tr": "Schneider ATV320 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"28316ca9be0a2c85": {
+"en": "Toutes les fonctions de l'application vérifiées sur un module de test",
+"tr": "Toutes les fonctions de l'application vérifiées sur un module de test",
+"v": 3
+},
+"df698c4e80a3dc2e": {
+"en": "Backup e ripristino dei parametri dell'inverter da smartphone Android",
+"tr": "Sauvegarde et restauration des paramètres du variateur depuis un smartphone Android",
+"v": 3
+},
+"e40c5e9328a9b873": {
+"en": "USB diretto del telefono mostra anche i programmi EzSQ dell'inverter.",
+"tr": "La connexion USB directe du téléphone affiche également les programmes EzSQ du variateur.",
+"v": 3
+},
+"c9a0813980745eb6": {
+"en": "Idioma da interface: sete, traduzido por máquina e ainda não revisado",
+"tr": "Langue de l'interface : sept, traduite par machine et non encore révisée",
+"v": 3
+},
+"7da653bdceab4976": {
+"en": "RS-485 über einen USB-RS485-Adapter. Profil aus dem Handbuch erstellt.",
+"tr": "RS-485 via un adaptateur USB-RS485. Profil créé à partir du manuel.",
+"v": 3
+},
+"47d0454523a490a6": {
+"en": "Interface-Sprache: sieben, maschinell übersetzt und noch nicht geprüft",
+"tr": "Langue de l'interface : sept, traduite par machine et non encore révisée",
+"v": 3
+},
+"2bd07dd9820b44dd": {
+"en": "Hitachi WJ200 [1]Parcialmente testado[/1] [2]Página do dispositivo[/2]",
+"tr": "Hitachi WJ200 [1]Partiellement testé[/1] [2]Page de l’appareil[/2]",
+"v": 3
+},
+"0c8397bf64fd4e13": {
+"en": "Direct USB vom Telefon zeigt auch die EzSQ Programme des Umrichters an.",
+"tr": "La connexion USB directe du téléphone affiche également les programmes EzSQ du variateur.",
+"v": 3
+},
+"281b7f651e72032f": {
+"en": "Hitachi WJ200 [1]Parcialmente probado[/1] [2]Página del dispositivo[/2]",
+"tr": "Hitachi WJ200 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"bfde3d99cf256b6b": {
+"en": "Hitachi WJ200 [1]Parzialmente testato[/1] [2]Pagina del dispositivo[/2]",
+"tr": "Hitachi WJ200 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"8495eeb9fa539cbc": {
+"en": "Fragen? Siehe [1]Connect: Kabel und Verdrahtung[/1] oder [2]Support[/2].",
+"tr": "Des questions ? Consultez [1]Connect : câbles et câblage[/1] ou [2]Assistance[/2].",
+"v": 3
+},
+"9378177b1af36682": {
+"en": "Panel virtual OBD2 en paisaje, mostrado inactivo sin un coche (Borrador)",
+"tr": "Panneau virtuel OBD2 en paysage, affiché inactif sans véhicule (Brouillon)",
+"v": 3
+},
+"ac08068c99f2812b": {
+"en": "RS-485 via un adaptateur USB-RS485. Profil construit à partir du manuel.",
+"tr": "RS-485 via un adaptateur USB-RS485. Profil construit à partir du manuel.",
+"v": 3
+},
+"1dca19c72bbf92ff": {
+"en": "Painel virtual OBD2 em paisagem, exibido inativo sem um carro (Rascunho)",
+"tr": "Painel virtual OBD2 em paisagem, exibido inativo sem um carro (Rascunho)",
+"v": 3
+},
+"8464413df4683e23": {
+"en": "Schneider ATV320 [1]Parcialmente testado[/1] [2]Página do dispositivo[/2]",
+"tr": "Schneider ATV320 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"0c857e11676b06ab": {
+"en": "Danfoss VLT Micro Drive FC 51 [1]Teilweise getestet[/1] [2]Geräteseite[/2]",
+"tr": "Danfoss VLT Micro Drive FC 51 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"35119bdff9ad028d": {
+"en": "OBD2 virtuelles Armaturenbrett im Querformat, leer ohne Fahrzeug (Entwurf)",
+"tr": "Tableaux de bord virtuels OBD2 au format paysage, vide sans véhicule (Brouillon)",
+"v": 3
+},
+"1427cf67fc54e01e": {
+"en": "Schneider ATV320 [1]Parcialmente probado[/1] [2]Página del dispositivo[/2]",
+"tr": "Schneider ATV320 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"4e2a6e090176a260": {
+"en": "Schneider ATV320 [1]Parzialmente testato[/1] [2]Pagina del dispositivo[/2]",
+"tr": "Schneider ATV320 [1]Partiellement testato[/1] [2]Pagina del dispositivo[/2]",
+"v": 3
+},
+"eee154b1d21aec8d": {
+"en": "Darstellung: wählen Sie Symbole, Liste oder Drehregler für jeden Bildschirm",
+"tr": "Affichage : choisissez des symboles, une liste ou un potentiomètre pour chaque écran",
+"v": 3
+},
+"447181f9864b8bd9": {
+"en": "Domande? Consulta [1]Connessioni: cavi e cablaggio[/1] o [2]assistenza[/2].",
+"tr": "Questions ? Consultez [1]Connexions: câbles et câblage[/1] ou [2]assistance[/2].",
+"v": 3
+},
+"a27ea5ab529048c2": {
+"en": "El USB directo del teléfono también muestra los programas EzSQ del variador.",
+"tr": "La connexion USB directe du téléphone affiche également les programmes EzSQ du variateur.",
+"v": 3
+},
+"143699dbd1894488": {
+"en": "Langue de l'interface : sept, traduite automatiquement et non encore révisée",
+"tr": "Langue de l'interface : sept, traduite automatiquement et non encore révisée",
+"v": 3
+},
+"a79893ee77f98558": {
+"en": "Questions ? Consultez [1]Connect: câbles et câblage[/1] ou [2]assistance[/2].",
+"tr": "Questions ? Consultez [1]Connexions: câbles et câblage[/1] ou [2]assistance[/2].",
+"v": 3
+},
+"dafd3c368b4dafa7": {
+"en": "Apparence : choisissez des icônes, une liste ou une molette pour chaque écran",
+"tr": "Apparence : choisissez des icônes, une liste ou une molette pour chaque écran",
+"v": 3
+},
+"a59db97f2981f36a": {
+"en": "RS-485 através de um adaptador USB-RS485. Perfil construído a partir do manual.",
+"tr": "RS-485 via un adaptateur USB-RS485. Profil construit à partir du manuel.",
+"v": 3
+},
+"1e0cbaa6c0089c86": {
+"en": "Dashboard virtuale OBD2 in orizzontale, visualizzata inattiva senza auto (Bozza)",
+"tr": "Tableau de bord virtuel OBD2 en mode paysage, affiché inactif sans véhicule (Brouillon)",
+"v": 3
+},
+"f27ad8e659046e4a": {
+"en": "Cabo USB direto do telefone (OTG) para a porta micro-USB sob a tampa do teclado.",
+"tr": "Câble USB direct depuis le téléphone (OTG) vers la prise micro-USB sous le clavier.",
+"v": 3
+},
+"f14b1f7cd3f59e61": {
+"en": "Störungen Bildschirm mit Ursachen und Reset-Hinweisen aus der Bedienungsanleitung",
+"tr": "Écran des défauts avec causes et instructions de réinitialisation tirées du manuel d'utilisation",
+"v": 3
+},
+"10b29dc0d9381e99": {
+"en": "RS-485 a través de un adaptador USB-RS485. Perfil construido a partir del manual.",
+"tr": "RS-485 via un adaptateur USB-RS485. Profil construit à partir du manuel.",
+"v": 3
+},
+"a2f61dcb1395371b": {
+"en": "Lingua dell'interfaccia: sette, tradotta automaticamente e non ancora revisionata",
+"tr": "Langue de l'interface : sept, traduite automatiquement et non encore révisée",
+"v": 3
+},
+"4e15da5ab1614802": {
+"en": "USB direto do telefone também mostra os programas EzSQ do inversor de frequência.",
+"tr": "USB direct depuis le téléphone affiche également les programmes EzSQ du variateur.",
+"v": 3
+},
+"eb4a2b2b9d2915fa": {
+"en": "Danfoss VLT Micro Drive FC 51 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"tr": "Danfoss VLT Micro Drive FC 51 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"b5ca8985f5ab3da6": {
+"en": "Impostazioni aspetto ServMod: per ogni schermo scegli un layout normale o la ruota",
+"tr": "Paramètres d'apparence ServMod : pour chaque écran, choisissez une disposition normale ou la rotation.",
+"v": 3
+},
+"32ed06b528db0cb3": {
+"en": "Cable USB (mini-USB) desde el variador, o un adaptador USB-RS485 en los bornes RS-485",
+"tr": "Câble USB (mini-USB) depuis le variateur, ou un adaptateur USB-RS485 sur les bornes RS-485",
+"v": 3
+},
+"a415faba27f7a754": {
+"en": "Sauvegarde et restauration des paramètres du variateur depuis votre téléphone Android",
+"tr": "Sauvegarde et restauration des paramètres du variateur depuis votre téléphone Android",
+"v": 3
+},
+"bf0f373b91857d48": {
+"en": "Tableau de bord virtuel OBD2 en paysage, affiché au ralenti sans véhicule (Brouillon)",
+"tr": "Tableau de bord virtuel OBD2 en paysage, affiché au ralenti sans véhicule (Brouillon)",
+"v": 3
+},
+"280b7c1c3101c293": {
+"en": "Cavo USB (mini-USB) dall'inverter, oppure un adattatore USB-RS485 sui morsetti RS-485",
+"tr": "Câble USB (mini-USB) depuis le variateur, ou un adaptateur USB-RS485 sur les bornes RS-485",
+"v": 3
+},
+"569a738a06bada97": {
+"en": "Copia de seguridad y restauración de parámetros del variador desde tu teléfono Android",
+"tr": "Sauvegarde et restauration des paramètres du variateur depuis votre téléphone Android",
+"v": 3
+},
+"c39ce37b69aac69f": {
+"en": "¿Preguntas? Consulte [1]Conexiones: cables y esquema de conexión[/1] o [2]soporte[/2].",
+"tr": "Questions ? Consultez [1]Connexions : câbles et schéma de câblage[/1] ou [2]assistance[/2].",
+"v": 3
+},
+"166f7930c7f4e976": {
+"en": "Danfoss VLT Micro Drive FC 51 [1]Parcialmente testado[/1] [2]Página do dispositivo[/2]",
+"tr": "Danfoss VLT Micro Drive FC 51 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"ae815883c44d2dd0": {
+"en": "USB-Kabel direkt vom Telefon (OTG) zum Micro-USB-Anschluss unter der Tastaturabdeckung.",
+"tr": "Câble USB directement du téléphone (OTG) vers le port Micro-USB sous le clavier.",
+"v": 3
+},
+"481311292de6c8b0": {
+"en": "Danfoss VLT Micro Drive FC 51 [1]Parcialmente probado[/1] [2]Página del dispositivo[/2]",
+"tr": "Danfoss VLT Micro Drive FC 51 [1]Parzialmente probado[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"53a2ec19be6a9fe0": {
+"en": "Danfoss VLT Micro Drive FC 51 [1]Parzialmente testato[/1] [2]Pagina del dispositivo[/2]",
+"tr": "Danfoss VLT Micro Drive FC 51 [1]Parzialmente testato[/1] [2]Pagina del dispositivo[/2]",
+"v": 3
+},
+"79b084fc10376ca1": {
+"en": "Backup e restaurar parâmetros do inversor de frequência a partir do seu celular Android",
+"tr": "Sauvegarde et restauration des paramètres du variateur de fréquence depuis votre téléphone Android",
+"v": 3
+},
+"6346d2d929eab16c": {
+"en": "Un telefono Android 7.0 o successivo con host USB (OTG). Il resto dipende dall'inverter.",
+"tr": "Un téléphone Android 7.0 ou ultérieur avec USB Host (OTG). Le reste dépend du variateur.",
+"v": 3
+},
+"43daf4be295f12ab": {
+"en": "Ein Android 7.0 oder neueres Telefon mit USB Host (OTG). Der Rest hängt vom Umrichter ab.",
+"tr": "Ein Android 7.0 oder neueres Telefon mit USB Host (OTG). Der Rest hängt vom Umrichter ab.",
+"v": 3
+},
+"6fcc2bd44273624a": {
+"en": "Un teléfono Android 7.0 o más reciente con USB host (OTG). El resto depende del variador.",
+"tr": "Un teléfono Android 7.0 o más reciente con USB host (OTG). El resto depende del variador.",
+"v": 3
+},
+"2aba1f4a4a6ccc39": {
+"en": "Configurações de aparência do ServMod: para cada tela, escolha um layout normal ou a roda",
+"tr": "Configurations d'apparence du ServMod : pour chaque écran, choisissez une disposition normale ou la roue",
+"v": 3
+},
+"c7e6e93a8e55aa11": {
+"en": "Un téléphone Android 7.0 ou plus récent avec USB host (OTG). Le reste dépend du variateur.",
+"tr": "Un téléphone Android 7.0 ou plus récent avec USB host (OTG). Le reste dépend du variateur.",
+"v": 3
+},
+"11aafe36f1ff9993": {
+"en": "Câble USB (mini-USB) depuis le variateur, ou un adaptateur USB-RS485 sur les bornes RS-485",
+"tr": "Câble USB (mini-USB) depuis le variateur, ou un adaptateur USB-RS485 sur les bornes RS-485",
+"v": 3
+},
+"1c0d8a02977b56e7": {
+"en": "La connexion USB directe par téléphone affiche également les programmes EzSQ du variateur.",
+"tr": "La connexion USB directe par téléphone affiche également les programmes EzSQ du variateur.",
+"v": 3
+},
+"69f49ec37c608734": {
+"en": "Cabo USB (mini-USB) do inversor de frequência, ou um adaptador USB-RS485 nos bornes RS-485",
+"tr": "Câble USB (mini-USB) du variateur de fréquence, ou un adaptateur USB-RS485 sur les bornes RS-485",
+"v": 3
+},
+"53b42c23a57d177b": {
+"en": "USB-Kabel (Mini-USB) vom Frequenzumrichter oder ein USB-RS485 Adapter an den RS-485 Klemmen",
+"tr": "Câble USB (Mini-USB) provenant du variateur de fréquence ou un adaptateur USB-RS485 aux bornes RS-485",
+"v": 3
+},
+"094dd2ef38383e33": {
+"en": "Um telefone Android 7.0 ou mais recente com USB host (OTG). O restante depende do inversor.",
+"tr": "Un téléphone Android 7.0 ou plus récent avec USB host (OTG). Le reste dépend du variateur.",
+"v": 3
+},
+"1a1c8c38bbaae913": {
+"en": "El cableado para cada variador y los cables que necesita están en la página [1]Conectar[/1].",
+"tr": "Le câblage pour chaque variateur et les câbles dont vous avez besoin se trouvent sur la page [1]Connecter[/1].",
+"v": 3
+},
+"9b5e5fc85fe0200f": {
+"en": "Ajustes de apariencia de ServMod: para cada pantalla, elija una disposición normal o la rueda",
+"tr": "Réglages d'apparence de ServMod : pour chaque écran, choisissez une disposition normale ou la roue",
+"v": 3
+},
+"6d31314102bc2647": {
+"en": "Inverter con porta USB, come Hitachi WL200 e Danfoss FC 280: un cavo USB e un adattatore OTG.",
+"tr": "Variateur avec port USB, comme Hitachi WL200 et Danfoss FC 280 : un câble USB et un adaptateur OTG.",
+"v": 3
+},
+"82ef61fbc3760a41": {
+"en": "Sicherung und Wiederherstellung von Frequenzumrichter-Parametern von Ihrem Android-Telefon aus",
+"tr": "Sauvegarde et restauration des paramètres du variateur depuis votre téléphone Android",
+"v": 3
+},
+"d3d224c326aa8d5f": {
+"en": "ServMod Anzeigeeinstellungen: Wählen Sie für jeden Bildschirm ein normales Layout oder das Rad.",
+"tr": "Réglages d'affichage de ServMod : pour chaque écran, choisissez une disposition normale ou la roue.",
+"v": 3
+},
+"7f6de75f081bca10": {
+"en": "Escrito en paneles y placas de repuesto; úselo en máquinas de producción bajo su propio riesgo.",
+"tr": "Écrit sur les panneaux et cartes de rechange ; utilisez-les dans les machines de production à vos propres risques.",
+"v": 3
+},
+"4fb6db7cf615cf01": {
+"en": "Cable USB directamente desde el teléfono (OTG) al puerto micro-USB bajo la cubierta del teclado.",
+"tr": "Câble USB directement depuis le téléphone (OTG) vers le port micro-USB sous le cache du clavier.",
+"v": 3
+},
+"9008e28944450b97": {
+"en": "Câble USB directement depuis le téléphone (OTG) vers le port micro-USB sous le cache du clavier.",
+"tr": "Câble USB directement depuis le téléphone (OTG) vers le port micro-USB sous le cache du clavier.",
+"v": 3
+},
+"6d9ae8bbe6234171": {
+"en": "Cavo USB direttamente dal telefono (OTG) alla porta micro-USB sotto la copertura del tastierino.",
+"tr": "Cavo USB direttamente dal telefono (OTG) alla porta micro-USB sotto la copertura del tastierino.",
+"v": 3
+},
+"93fcf62d096084f4": {
+"en": "Inversores com porta USB, como o Hitachi WL200 e Danfoss FC 280: um cabo USB e um adaptador OTG.",
+"tr": "Variateurs avec port USB, comme le Hitachi WL200 et le Danfoss FC 280 : un câble USB et un adaptateur OTG.",
+"v": 3
+},
+"eff4dd9046794897": {
+"en": "Cabo USB diretamente no telefone (OTG), adaptador USB-RS485 nos bornes SP e SN, ou o ServMod Box",
+"tr": "Câble USB directement sur le téléphone (OTG), adaptateur USB-RS485 aux bornes SP et SN, ou la ServMod Box",
+"v": 3
+},
+"16710cdae10c3b21": {
+"en": "Tela Idioma ServMod listando Automático, Inglês, Polski, Francais, Portugues, Italiano e Espanol",
+"tr": "Écran Langues ServMod listant Automatique, Anglais, Polski, Francais, Portugues, Italiano et Espanol",
+"v": 3
+},
+"3344ef5c0fae58b9": {
+"en": "Variadores con RS-485: un adaptador USB-RS485 (chip FTDI, CP210x, CH34x o CH343), o el ServMod Box.",
+"tr": "Variateurs avec RS-485 : un adaptateur USB-RS485 (puce FTDI, CP210x, CH34x ou CH343), ou la ServMod Box.",
+"v": 3
+},
+"92864836a6ae36b6": {
+"en": "Variadores con puerto USB, como el Hitachi WL200 y Danfoss FC 280: un cable USB y un adaptador OTG.",
+"tr": "Variateurs avec port USB, comme le Hitachi WL200 et le Danfoss FC 280 : un câble USB et un adaptateur OTG.",
+"v": 3
+},
+"907e7baa68abd484": {
+"en": "Le câblage pour chaque variateur et les câbles nécessaires se trouvent sur la page [1]Connexion[/1].",
+"tr": "Le câblage pour chaque variateur et les câbles nécessaires se trouvent sur la page [1]Connexion[/1].",
+"v": 3
+},
+"a70cfd555713682e": {
+"en": "Écran Langues ServMod listant Automatique, Anglais, Polski, Francais, Portugues, Italiano et Espanol",
+"tr": "Écran Langues ServMod listant Automatique, Anglais, Polski, Francais, Portugues, Italiano et Espanol",
+"v": 3
+},
+"00a75a642e78cf36": {
+"en": "Cable USB directamente al teléfono (OTG), adaptador USB-RS485 en los bornes SP y SN, o el ServMod Box",
+"tr": "Câble USB directement au téléphone (OTG), adaptateur USB-RS485 aux bornes SP et SN, ou la ServMod Box",
+"v": 3
+},
+"c1d2a53e400c61d8": {
+"en": "Paramètres d'apparence ServMod : pour chaque écran, choisissez une disposition normale ou la roulette",
+"tr": "Paramètres d'apparence ServMod : pour chaque écran, choisissez une disposition normale ou la roulette",
+"v": 3
+},
+"8273fd493cc545ae": {
+"en": "Cavo USB direttamente al telefono (OTG), adattatore USB-RS485 sui terminali SP e SN, o il ServMod Box",
+"tr": "Câble USB directement au téléphone (OTG), adaptateur USB-RS485 sur les bornes SP et SN, ou la ServMod Box",
+"v": 3
+},
+"8cb14e5a7cccc525": {
+"en": "USB-Kabel direkt an das Telefon (OTG), USB-RS485-Adapter an den Klemmen SP und SN oder die ServMod Box",
+"tr": "Câble USB directement au téléphone (OTG), adaptateur USB-RS485 sur les bornes SP et SN, ou la ServMod Box",
+"v": 3
+},
+"7eff9e7b961e6b54": {
+"en": "A fiação para cada inversor de frequência e os cabos que você precisa estão na página [1]Conectar[/1].",
+"tr": "Le câblage pour chaque variateur de fréquence et les câbles dont vous avez besoin se trouvent sur la page [1]Connecter[/1].",
+"v": 3
+},
+"669ef76114db9a18": {
+"en": "Inverter con RS-485: un adattatore USB-RS485 (chip FTDI, CP210x, CH34x o CH343), oppure il ServMod Box.",
+"tr": "Variateurs avec RS-485 : un adaptateur USB-RS485 (puce FTDI, CP210x, CH34x ou CH343), ou la ServMod Box.",
+"v": 3
+},
+"3eacf776e741ee43": {
+"en": "Pantalla de idioma ServMod que lista Automático, Inglés, Polski, Francais, Portugues, Italiano y Espanol",
+"tr": "Écran de langue ServMod qui liste Automatique, Anglais, Polski, Francais, Portugues, Italien et Espagnol",
+"v": 3
+},
+"293c7b5e3dc1e78d": {
+"en": "Variateurs avec RS-485 : un adaptateur USB-RS485 (puce FTDI, CP210x, CH34x ou CH343), ou la ServMod Box.",
+"tr": "Variateurs avec RS-485 : un adaptateur USB-RS485 (puce FTDI, CP210x, CH34x ou CH343), ou la ServMod Box.",
+"v": 3
+},
+"d57d376952a3c298": {
+"en": "Schermata Lingua ServMod che elenca Automatico, Inglese, Polski, Francais, Portugues, Italiano e Espanol",
+"tr": "Écran de langue ServMod qui liste Automatique, Anglais, Polski, Francais, Portugues, Italien et Espagnol",
+"v": 3
+},
+"2df3ff8e7f28a91d": {
+"en": "Utiliza a mesma lista de 546 parâmetros do WJ C1, que foi testada e tratada pelo aplicativo como um WJ200.",
+"tr": "Utilisez la même liste de 546 paramètres que le WJ C1, qui a été testée et traitée par l'application comme un WJ200.",
+"v": 3
+},
+"12d33d2e3f72de3d": {
+"en": "Utilizza la stessa lista di 546 parametri del WJ C1, che è stata testata e trattata dall'app come un WJ200.",
+"tr": "Utilizza la stessa lista di 546 parametri del WJ C1, che è stata testata e trattata dall'app come un WJ200.",
+"v": 3
+},
+"5c385fae31e70e58": {
+"en": "[1]Kabel und Adapter[/1] [2]Anschlussplan für Ihren Umrichter[/2] [3]Erstellen Sie Ihre eigene Box (Pro)[/3]",
+"tr": "[1]Câble et adaptateur[/1] [2]Schéma de câblage pour votre variateur[/2] [3]Créez votre propre ServMod Box (Pro)[/3]",
+"v": 3
+},
+"a03cc4c93b525f3a": {
+"en": "Selezione sfondo ServMod con cursori per la regolazione della luminosità e una griglia di sfondi predefiniti",
+"tr": "Sélectionnez le fond d'écran ServMod avec des curseurs pour régler la luminosité et une grille de fonds d'écran prédéfinis",
+"v": 3
+},
+"4e73f420fad8e0c3": {
+"en": "Die Verkabelung für jeden Frequenzumrichter und die benötigten Kabel finden Sie auf der [1]Connect Seite[/1].",
+"tr": "Le schéma de câblage pour chaque variateur et les câbles nécessaires se trouvent sur la page [1]Connect[/1].",
+"v": 3
+},
+"c70cde0331924010": {
+"en": "Sélectionneur de fond d'écran ServMod avec curseurs pour la gradation et une grille de fonds d'écran intégrés",
+"tr": "Sélectionneur de fond d'écran ServMod avec curseurs pour la gradation et une grille de fonds d'écran intégrés",
+"v": 3
+},
+"2efe9e71bcde9b3a": {
+"en": "Lo schema di collegamento per ogni inverter e i cavi necessari sono disponibili nella pagina [1]Connetti[/1].",
+"tr": "Lo schema di collegamento per ogni inverter e i cavi necessari sono disponibili nella pagina [1]Connetti[/1].",
+"v": 3
+},
+"29cceab291c8c2b6": {
+"en": "Menu do ServMod OBD2 Scanner com Conectar, Dados ao vivo, Gravar, Códigos, Módulos, Veículo, Painel e Terminal",
+"tr": "Menu du scanner OBD2 ServMod avec Connecter, Données en direct, Enregistrer, Codes, Modules, Véhicule, Panneau et Terminal",
+"v": 3
+},
+"44ba6afe8691d997": {
+"en": "Menú del escáner ServMod OBD2 con Conectar, Datos en vivo, Grabar, Códigos, Módulos, Vehículo, Panel y Terminal",
+"tr": "Menu du scanner ServMod OBD2 avec Connecter, Données en direct, Enregistrer, Codes, Modules, Véhicule, Panneau et Terminal",
+"v": 3
+},
+"00f74c94586471b5": {
+"en": "ServMod lista de inversores no layout de roda: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi e mais",
+"tr": "ServMod liste de variateurs sans disposition de roue : Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi et plus",
+"v": 3
+},
+"79561a7cb1d7c731": {
+"en": "Ejecute el motor manualmente desde la pantalla de Control; la fuente de control original se restablece al salir.",
+"tr": "Exécutez le moteur manuellement depuis l'écran de Contrôle ; la source de contrôle originale est rétablie à la fermeture.",
+"v": 3
+},
+"20393b506c9b57a6": {
+"en": "Variateurs avec un port USB, tels que le Hitachi WL200 et le Danfoss FC 280 : un câble USB et un adaptateur OTG.",
+"tr": "Variateurs avec un port USB, tels que le Hitachi WL200 et le Danfoss FC 280 : un câble USB et un adaptateur OTG.",
+"v": 3
+},
+"8a7040dd7fe070c9": {
+"en": "Utilise la même liste de 546 paramètres que le WJ C1, qui a été testé et traité comme un WJ200 par l'application.",
+"tr": "Utilise la même liste de 546 paramètres que le WJ C1, qui a été testé et traité comme un WJ200 par l'application.",
+"v": 3
+},
+"622ef6189a4a1fd3": {
+"en": "Adaptador USB-RS485 nos terminais SP e SN, a porta mini-USB ou o ServMod Box. Mesma lista de parâmetros do WJ-C1.",
+"tr": "Adaptateur USB-RS485 sur les bornes SP et SN, le port mini-USB ou la ServMod Box. Même liste de paramètres du WJ-C1.",
+"v": 3
+},
+"aecd33c49a52e39d": {
+"en": "Frequenzumrichter mit RS-485: Ein USB-RS485-Adapter (FTDI-, CP210x-, CH34x- oder CH343-Chip) oder die ServMod Box.",
+"tr": "Variateurs avec RS-485 : Un adaptateur USB-RS485 (puce FTDI, CP210x, CH34x ou CH343) ou la ServMod Box.",
+"v": 3
+},
+"4dce98d294434365": {
+"en": "Câble USB directement connecté au téléphone (OTG), adaptateur USB-RS485 sur les bornes SP et SN, ou la ServMod Box",
+"tr": "Câble USB directement connecté au téléphone (OTG), adaptateur USB-RS485 sur les bornes SP et SN, ou la ServMod Box",
+"v": 3
+},
+"ee642e6bc6fdebad": {
+"en": "Inversores de frequência com RS-485: um adaptador USB-RS485 (chip FTDI, CP210x, CH34x ou CH343), ou o ServMod Box.",
+"tr": "Variateurs de fréquence avec RS-485 : un adaptateur USB-RS485 (puce FTDI, CP210x, CH34x ou CH343), ou la ServMod Box.",
+"v": 3
+},
+"4ed8e39c40e72def": {
+"en": "Execute o motor manualmente a partir da tela Controle; a fonte de controle original é restaurada quando você sair.",
+"tr": "Faites fonctionner le moteur manuellement à partir de l'écran Contrôle ; la source de commande d'origine est restaurée lorsque vous quittez.",
+"v": 3
+},
+"e0628b548c86c747": {
+"en": "ServMod Sprachbildschirm mit den Einträgen Automatisch, Englisch, Polski, Francais, Portugues, Italiano und Espanol",
+"tr": "Écran linguistique ServMod avec les entrées Automatique, Anglais, Polski, Francais, Portugues, Italiano et Espanol",
+"v": 3
+},
+"14b72c5db393e452": {
+"en": "ServMod Hintergrundbildauswahl mit Schiebereglern für die Helligkeit und einem Raster integrierter Hintergrundbilder",
+"tr": "Sélection du fond d'écran ServMod avec des curseurs pour la luminosité et une grille de fonds d'écran intégrés",
+"v": 3
+},
+"cdf68c91db178e75": {
+"en": "[1]Cables y adaptadores[/1] [2]Esquema de conexión para su variador[/2] [3]Construya su propia ServMod Box (Pro)[/3]",
+"tr": "[1]Câbles et adaptateurs[/1] [2]Schéma de câblage pour votre variateur[/2] [3]Construisez votre propre ServMod Box (Pro)[/3]",
+"v": 3
+},
+"8a2a0f27737f48f3": {
+"en": "Lista ServMod degli inverter con layout a rotella: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi e altri",
+"tr": "Liste ServMod des variateurs avec disposition à roulette : Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi et autres",
+"v": 3
+},
+"ca2098a933f44122": {
+"en": "Utiliza la misma lista de 546 parámetros que el WJ C1, que ha sido probado y tratado como un WJ200 por la aplicación.",
+"tr": "Utilise la même liste de 546 paramètres que le WJ C1, qui a été testé et traité comme un WJ200 par l'application.",
+"v": 3
+},
+"392af9e77304c0a7": {
+"en": "[1]Cavi e adattatori[/1] [2]Schema di collegamento per il tuo inverter[/2] [3]Costruisci la tua ServMod Box (Pro)[/3]",
+"tr": "[1]Câbles et adaptateurs[/1] [2]Schéma de câblage pour votre variateur[/2] [3]Construisez votre propre ServMod Box (Pro)[/3]",
+"v": 3
+},
+"c0441c7d61df1c6a": {
+"en": "Menu ServMod OBD2 Scanner con Connetti, Dati in tempo reale, Registra, Codici, Moduli, Veicolo, Cruscotto e Terminale",
+"tr": "Menu ServMod Scanner OBD2 avec Connecter, Données en temps réel, Enregistrer, Codes, Modules, Véhicule, Tableau de bord et Terminal",
+"v": 3
+},
+"b774ae912860379b": {
+"en": "ServMod OBD2 Scanner Menü mit Verbinden, Live-Daten, Aufzeichnen, Codes, Module, Fahrzeug, Armaturenbrett und Terminal",
+"tr": "ServMod OBD2 Scanner Menu mit Verbinden, Live-Daten, Aufzeichnen, Codes, Module, Fahrzeug, Armaturenbrett und Terminal",
+"v": 3
+},
+"44dc71fa2c351a43": {
+"en": "Paga con carta o PayPal. Ogni licenza è legata alla tua email, quindi uno smartphone smarrito non ti costa la licenza.",
+"tr": "Payez par carte ou PayPal. Chaque licence est liée à votre adresse e-mail, donc un smartphone perdu ne vous coûte pas la licence.",
+"v": 3
+},
+"5a52788a76282b6e": {
+"en": "Adattatore USB-RS485 sui terminali SP e SN, la porta mini-USB oppure il ServMod Box. Stessa lista parametri del WJ-C1.",
+"tr": "Adaptateur USB-RS485 sur les bornes SP et SN, le port mini-USB ou la ServMod Box. Même liste de paramètres que le WJ-C1.",
+"v": 3
+},
+"e5e08b920edb19cc": {
+"en": "Frequenzumrichter mit einem USB-Anschluss, wie der Hitachi WL200 und Danfoss FC 280: ein USB-Kabel und ein OTG-Adapter.",
+"tr": "Frequenzumrichter mit einem USB-Anschluss, wie der Hitachi WL200 und Danfoss FC 280: ein USB-Kabel und ein OTG-Adapter.",
+"v": 3
+},
+"aa41340aa57f9a50": {
+"en": "Adaptador USB-RS485 en los bornes SP y SN, el puerto mini-USB o el ServMod Box. Misma lista de parámetros que la WJ-C1.",
+"tr": "Adaptador USB-RS485 en los bornes SP y SN, el puerto mini-USB o el ServMod Box. Misma lista de parámetros que la WJ-C1.",
+"v": 3
+},
+"5b1bb4bdb16f8a2c": {
+"en": "Adaptateur USB-RS485 sur les bornes SP et SN, le port mini-USB ou la ServMod Box. Même liste de paramètres que le WJ-C1.",
+"tr": "Adaptateur USB-RS485 sur les bornes SP et SN, le port mini-USB ou la ServMod Box. Même liste de paramètres que le WJ-C1.",
+"v": 3
+},
+"473c512068fd3ab9": {
+"en": "Seletor de papel de parede ServMod com controles deslizantes para dimerização e uma grade de papéis de parede integrados",
+"tr": "Sélecteur de fond d'écran ServMod avec curseurs pour la gradation et une grille de fonds d'écran intégrés",
+"v": 3
+},
+"9737eec92348cc0f": {
+"en": "USB-RS485-Adapter an den Klemmen SP und SN, der Mini-USB-Port oder die ServMod Box. Gleiche Parameterliste wie beim WJ-C1.",
+"tr": "Adaptateur USB-RS485 sur les bornes SP et SN, le port Mini-USB ou la ServMod Box. Même liste de paramètres que pour le WJ-C1.",
+"v": 3
+},
+"71997167ba893d14": {
+"en": "ServMod Liste der Frequenzumrichter im Daumenradlayout: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi und mehr",
+"tr": "ServMod Liste des variateurs en disposition à molette : Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi et plus",
+"v": 3
+},
+"5008a1550afa7e37": {
+"en": "Painel virtual ServMod OBD2 em paisagem com três medidores e duas barras, todos inativos porque nenhum carro está conectado",
+"tr": "Panneau virtuel ServMod OBD2 en paysage avec trois compteurs et deux barres, tous inactifs car aucune voiture n'est connectée",
+"v": 3
+},
+"724dabe466efcf56": {
+"en": "ServMod lista de variadores en el diseño de rueda giratoria: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi y más",
+"tr": "ServMod liste des variateurs dans la disposition de roue tournante : Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi et plus",
+"v": 3
+},
+"3ea46a081dae5e82": {
+"en": "[1]Câbles et adaptateurs[/1] [2]Schéma de câblage pour votre variateur[/2] [3]Construisez votre propre ServMod Box (Pro)[/3]",
+"tr": "[1]Câbles et adaptateurs[/1] [2]Schéma de câblage pour votre variateur[/2] [3]Construisez votre propre ServMod Box (Pro)[/3]",
+"v": 3
+},
+"cfb06bbd1e33e55c": {
+"en": "Selector de fondo de pantalla ServMod con controles deslizantes para atenuar y una cuadrícula de fondos de pantalla integrados",
+"tr": "Sélecteur de fond d'écran ServMod avec curseurs pour atténuer et une grille de fonds d'écran intégrés",
+"v": 3
+},
+"04e4f81608e8d7d0": {
+"en": "Avviare il motore manualmente dalla schermata Controllo; la sorgente di controllo originale viene ripristinata quando si esce.",
+"tr": "Démarrer le moteur manuellement depuis l'écran Contrôle ; la source de contrôle originale est restaurée à la sortie.",
+"v": 3
+},
+"eb3d6e9a73029136": {
+"en": "[1]Cabos e adaptadores[/1] [2]Diagrama de ligação para seu inversor de frequência[/2] [3]Crie sua própria ServMod Box (Pro)[/3]",
+"tr": "[1]Cabos e adaptadores[/1] [2]Diagrama de ligação para seu inversor de frequência[/2] [3]Crie sua própria ServMod Box (Pro)[/3]",
+"v": 3
+},
+"03587baf822a80cf": {
+"en": "Pague com cartão ou PayPal. Cada licença está vinculada ao seu e-mail, portanto, a perda do telefone não custa a você a licença.",
+"tr": "Payez par carte ou PayPal. Chaque licence est liée à votre adresse e-mail, donc la perte du téléphone ne vous coûte pas la licence.",
+"v": 3
+},
+"90bdd37285e129d9": {
+"en": "Verwendet die gleiche Parameterliste mit 546 Einträgen wie der WJ C1, welcher getestet wurde und den die App als WJ200 behandelt.",
+"tr": "Utilise la même liste de paramètres avec 546 entrées que le WJ C1, qui a été testé et que l'application traite comme un WJ200.",
+"v": 3
+},
+"c45ba4909935e9b3": {
+"en": "Panel virtual OBD2 de ServMod en modo horizontal con tres indicadores y dos barras, todos inactivos porque no hay coche conectado",
+"tr": "Panneau virtuel OBD2 de ServMod en mode paysage avec trois indicateurs et deux barres, tous inactifs car aucun véhicule n'est connecté",
+"v": 3
+},
+"ef6a832a9ea9bd5f": {
+"en": "Menu du scanner ServMod OBD2 avec Connecter, Données en direct, Enregistrer, Codes, Modules, Véhicule, Tableau de bord et Terminal",
+"tr": "Menu du scanner ServMod OBD2 avec Connecter, Données en direct, Enregistrer, Codes, Modules, Véhicule, Tableau de bord et Terminal",
+"v": 3
+},
+"1de12cf9634a6070": {
+"en": "Faites tourner le moteur manuellement depuis l'écran Contrôle ; la source de contrôle d'origine est rétablie lorsque vous quittez.",
+"tr": "Faites tourner le moteur manuellement depuis l'écran Contrôle ; la source de contrôle d'origine est rétablie lorsque vous quittez.",
+"v": 3
+},
+"f59f33051f06a239": {
+"en": "ServMod OBD2 virtuelles Dashboard im Querformat mit drei Anzeigen und zwei Balken, alle inaktiv, da kein Fahrzeug angeschlossen ist",
+"tr": "Tableau de bord virtuel ServMod OBD2 en mode paysage avec trois affichages et deux barres, tous inactifs car aucun véhicule n'est connecté",
+"v": 3
+},
+"dd7b3a3e50e9a0e9": {
+"en": "Paiement par carte ou PayPal. Chaque licence est liée à votre adresse e-mail, donc un téléphone perdu ne vous coûte pas la licence.",
+"tr": "Paiement par carte ou PayPal. Chaque licence est liée à votre adresse e-mail, donc un téléphone perdu ne vous coûte pas la licence.",
+"v": 3
+},
+"a35372238dd47cde": {
+"en": "Liste ServMod des variateurs avec disposition en molette : Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi et plus encore",
+"tr": "Liste ServMod des variateurs avec disposition en molette : Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi et plus encore",
+"v": 3
+},
+"caacd1c14a2374bd": {
+"en": "Tableau de bord virtuel ServMod OBD2 en paysage avec trois jauges et deux barres, tous au ralenti car aucune voiture n’est connectée",
+"tr": "Tableau de bord virtuel ServMod OBD2 en paysage avec trois jauges et deux barres, tous au ralenti car aucune voiture n’est connectée",
+"v": 3
+},
+"458ee9c1c81b47c0": {
+"en": "JUMO safetyM STB/STW 701150 via USB: ler, editar, fazer backup, comparar e escrever, todas as funções funcionam em um módulo de teste",
+"tr": "JUMO safetyM STB/STW 701150 via USB : lire, éditer, faire une sauvegarde, comparer et écrire, toutes les fonctions fonctionnent sur un module de test",
+"v": 3
+},
+"366c5fbd01342739": {
+"en": "Dashboard virtuale ServMod OBD2 in modalità orizzontale con tre indicatori e due barre, tutti inattivi perché nessuna auto è collegata",
+"tr": "Tableau de bord virtuel ServMod OBD2 en mode paysage avec trois indicateurs et deux barres, tous inactifs car aucune voiture n’est connectée",
+"v": 3
+},
+"6258b3076bb666f9": {
+"en": "Compre Pro no aplicativo (Configurações, Assinatura, Comprar) ou nesta página. A assinatura opcional é oferecida após a compra do Pro.",
+"tr": "Achetez Pro dans l'application (Paramètres, Abonnement, Acheter) ou sur cette page. L'abonnement optionnel est proposé après l'achat du Pro.",
+"v": 3
+},
+"ffeaad2def60834c": {
+"en": "Le modèle peut être laissé sur Auto ou choisi manuellement ; le rapport PDF indique les valeurs qui dépendent de la taille du variateur.",
+"tr": "Le modèle peut être laissé sur Auto ou choisi manuellement ; le rapport PDF indique les valeurs qui dépendent de la taille du variateur.",
+"v": 3
+},
+"23f589e8f8f32781": {
+"en": "Paga con tarjeta o PayPal. Cada licencia está vinculada a tu correo electrónico, por lo que perder el teléfono no te costará la licencia.",
+"tr": "Payez par carte ou PayPal. Chaque licence est liée à votre adresse e-mail, donc perdre votre téléphone ne vous coûtera pas la licence.",
+"v": 3
+},
+"4f08310e0e142512": {
+"en": "El modelo puede dejarse en Automático o seleccionarse manualmente; el informe PDF marca los valores que dependen del tamaño del variador.",
+"tr": "Le modèle peut être laissé sur Automatique ou sélectionné manuellement ; le rapport PDF marque les valeurs qui dépendent de la taille du variateur.",
+"v": 3
+},
+"f15ebffdebb25658": {
+"en": "Cable USB al puerto mini-USB del teclado (del variador). Si el teléfono no puede alimentar el variador, use el host USB de la Box o RS-485.",
+"tr": "Câble USB vers le port mini-USB du clavier (du variateur). Si le téléphone ne peut pas alimenter le variateur, utilisez l'hôte USB de la ServMod Box ou RS-485.",
+"v": 3
+},
+"bc8e026940ab16a6": {
+"en": "[1]Testado em um inversor[/1] Testado em um inversor real via RS-485, através do host USB da ServMod Box e diretamente do telefone via USB.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un variateur réel via RS-485, via l'hôte USB de la ServMod Box et directement depuis le téléphone via USB.",
+"v": 3
+},
+"7c9ae347a08feab6": {
+"en": "JUMO safetyM STB/STW 701150 tramite USB: lettura, modifica, backup, confronto e scrittura, tutte le funzioni funzionano su un modulo di test",
+"tr": "JUMO safetyM STB/STW 701150 via USB : lecture, modification, sauvegarde, comparaison et écriture, toutes les fonctions fonctionnent sur un module de test",
+"v": 3
+},
+"562b8bc4e9993fac": {
+"en": "O modelo pode ser deixado em Auto ou escolhido manualmente; o relatório PDF marca valores que dependem do tamanho do inversor de frequência.",
+"tr": "Le modèle peut être laissé en Auto ou choisi manuellement ; le rapport PDF marque les valeurs qui dépendent de la taille du variateur de fréquence.",
+"v": 3
+},
+"ef2115e53c62790a": {
+"en": "Compre Pro dentro de la aplicación (Ajustes, Suscripción, Comprar) o en esta página. La suscripción opcional se ofrece una vez que posee Pro.",
+"tr": "Achetez Pro dans l'application (Réglages, Abonnement, Acheter) ou sur cette page. L'abonnement optionnel est proposé une fois que vous possédez Pro.",
+"v": 3
+},
+"8863d1cb9f7c017e": {
+"en": "Cavo USB alla porta mini-USB sul tastierino dell'inverter. Se il telefono non alimenta l'inverter, usa l'host USB della ServMod Box o RS-485.",
+"tr": "Câble USB au port mini-USB sur le clavier du variateur. Si le téléphone n'alimente pas le variateur, utilisez l'hôte USB de la ServMod Box ou RS-485.",
+"v": 3
+},
+"4bf3a0d227d3d420": {
+"en": "Il modello può essere lasciato su Auto oppure scelto manualmente; il report PDF indica i valori che dipendono dalla dimensione dell'inverter.",
+"tr": "Le modèle peut être laissé en Auto ou choisi manuellement ; le rapport PDF indique les valeurs qui dépendent de la taille du variateur.",
+"v": 3
+},
+"31c9f4372b8cc938": {
+"en": "JUMO safetyM STB/STW 701150 via USB : lire, modifier, sauvegarder, comparer et écrire, toutes les fonctions fonctionnent sur un module de test",
+"tr": "JUMO safetyM STB/STW 701150 via USB : lire, modifier, sauvegarder, comparer et écrire, toutes les fonctions fonctionnent sur un module de test",
+"v": 3
+},
+"1e1e195df3aa7993": {
+"en": "Bezahlen Sie per Karte oder PayPal. Jede Lizenz ist an Ihre E-Mail-Adresse gebunden, sodass der Verlust Ihres Telefons Sie keine Lizenz kostet.",
+"tr": "Payez par carte ou PayPal. Chaque licence est liée à votre adresse e-mail, de sorte que la perte de votre téléphone ne vous coûte pas de licence.",
+"v": 3
+},
+"da9db06ea64554e4": {
+"en": "Den Motor manuell über den Bildschirm 'Steuerung' laufen lassen; die ursprüngliche Steuerquelle wird wiederhergestellt, wenn Sie ihn verlassen.",
+"tr": "Faire fonctionner le moteur manuellement via l'écran 'Contrôle'; la source de contrôle d'origine est restaurée lorsque vous quittez.",
+"v": 3
+},
+"0989e17ea8feeac6": {
+"en": "Acquista Pro nell'app (Impostazioni, Abbonamento, Acquista) o in questa pagina. L'abbonamento opzionale viene offerto dopo aver acquistato Pro.",
+"tr": "Achetez Pro dans l'application (Paramètres, Abonnement, Acheter) ou sur cette page. L'abonnement optionnel est proposé après avoir acheté Pro.",
+"v": 3
+},
+"68dce4007a86bd27": {
+"en": "Das Modell kann auf Auto belassen oder manuell ausgewählt werden; der PDF-Bericht kennzeichnet Werte, die von der Größe des Umrichters abhängen.",
+"tr": "Le modèle peut être laissé sur Auto ou sélectionné manuellement ; le rapport PDF indique les valeurs qui dépendent de la taille du variateur.",
+"v": 3
+},
+"5bbad8910d3a9721": {
+"en": "JUMO safetyM STB/STW 701150 por USB: leer, editar, copia de seguridad, comparar y escribir, todas las funciones funcionan en un módulo de prueba",
+"tr": "JUMO safetyM STB/STW 701150 par USB : effacer, éditer, sauvegarde, comparer et écrire, toutes les fonctions fonctionnent sur un module de test",
+"v": 3
+},
+"91b308cf600ae883": {
+"en": "[1]An einem Umrichter getestet[/1] An einem echten Umrichter über RS-485, über den ServMod Box USB-Host und direkt vom Telefon über USB getestet.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un variateur réel via RS-485, via l'hôte USB de la ServMod Box et directement depuis le téléphone via USB.",
+"v": 3
+},
+"44cc0b3785cbad28": {
+"en": "Modbus RTU, slave 1, 19200 baud, 8E1. Impostare ADD, tbr e tFO nell'inverter e ciclare l'alimentazione. Funziona con un profilo dispositivo JSON.",
+"tr": "Modbus RTU, esclave 1, 19200 baud, 8E1. Définir ADD, tbr et tFO dans le variateur et cycler l'alimentation. Fonctionne avec un profil de périphérique JSON.",
+"v": 3
+},
+"fda1f47f642a8c21": {
+"en": "[1]Testé sur un variateur[/1] Testé sur un variateur réel via RS-485, via l'hôte USB de la ServMod Box et directement depuis le téléphone via USB.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un variateur réel via RS-485, via l'hôte USB de la ServMod Box et directement depuis le téléphone via USB.",
+"v": 3
+},
+"b85cd6d177c99101": {
+"en": "Modbus RTU, escravo 1, 19200 baud, 8E1. Defina ADD, tbr e tFO no inversor e ligue/desligue a alimentação. Executa em um perfil de dispositivo JSON.",
+"tr": "Modbus RTU, escravo 1, 19200 baud, 8E1. Defina ADD, tbr e tFO no inversor e ligue/desligue a alimentação. Executa em um perfil de dispositivo JSON.",
+"v": 3
+},
+"0b4ed0543bfb855a": {
+"en": "USB-Kabel zum Mini-USB-Port am Bedienfeld. Wenn das Telefon den Umrichter nicht mit Strom versorgen kann, verwenden Sie den Box USB Host oder RS-485.",
+"tr": "Câble USB vers le port mini-USB du clavier (du variateur). Si le téléphone ne peut pas alimenter le variateur, utilisez l'hôte USB de la ServMod Box ou RS-485.",
+"v": 3
+},
+"af540e6a86d538bf": {
+"en": "Kaufen Sie Pro in der App (Einstellungen, Abonnement, Kaufen) oder auf dieser Seite. Das optionale Abonnement wird angeboten, sobald Sie Pro besitzen.",
+"tr": "Achetez Pro dans l’application (Paramètres, Abonnement, Acheter) ou sur cette page. L’abonnement optionnel est proposé une fois que vous possédez Pro.",
+"v": 3
+},
+"5abb7efd5ce13715": {
+"en": "Achetez Pro dans l’application (Paramètres, Abonnement, Acheter) ou sur cette page. L’abonnement optionnel est proposé une fois que vous possédez Pro.",
+"tr": "Achetez Pro dans l’application (Paramètres, Abonnement, Acheter) ou sur cette page. L’abonnement optionnel est proposé une fois que vous possédez Pro.",
+"v": 3
+},
+"40e5b64d9925899f": {
+"en": "Câble USB vers le port mini-USB du clavier (du variateur). Si le téléphone ne peut pas alimenter le variateur, utilisez l'hôte USB de la Box ou RS-485.",
+"tr": "Câble USB vers le port mini-USB du clavier (du variateur). Si le téléphone ne peut pas alimenter le variateur, utilisez l'hôte USB de la ServMod Box ou RS-485.",
+"v": 3
+},
+"0a5bd47f7ad3dfbe": {
+"en": "Modbus RTU, esclave 1, 19200 bauds, 8E1. Définir ADD, tbr et tFO dans le variateur et cycler l'alimentation. Fonctionne avec un profil d'appareil JSON.",
+"tr": "Modbus RTU, esclave 1, 19200 bauds, 8E1. Définir ADD, tbr et tFO dans le variateur et cycler l'alimentation. Fonctionne avec un profil d'appareil JSON.",
+"v": 3
+},
+"6ff19fdd36a0c934": {
+"en": "Cabo USB para a porta mini-USB no teclado (do inversor). Se o telefone não alimentar o inversor de frequência, use o host USB da ServMod Box ou RS-485.",
+"tr": "Cabo USB para a porta mini-USB no teclado (do inversor). Se o telefone não alimentar o inversor de frequência, use o host USB da ServMod Box ou RS-485.",
+"v": 3
+},
+"dee155bc72d7e9e9": {
+"en": "Modbus RTU, esclavo 1, 19200 baudios, 8E1. Establezca ADD, tbr y tFO en el variador y cicle la alimentación. Funciona con un perfil de dispositivo JSON.",
+"tr": "Modbus RTU, esclavo 1, 19200 baudios, 8E1. Establezca ADD, tbr y tFO en el variador y cicle la alimentación. Funciona con un perfil de dispositivo JSON.",
+"v": 3
+},
+"681c5b1878016e55": {
+"en": "Do que são feitas as conexões abaixo. A maioria dos telefones precisa do adaptador OTG primeiro, depois o cabo ou adaptador para o inversor de frequência.",
+"tr": "Voici comment sont réalisées les connexions ci-dessous. La plupart des téléphones nécessitent l'adaptateur OTG avant le câble ou l'adaptateur vers le variateur.",
+"v": 3
+},
+"a352bcced0a082c7": {
+"en": "JUMO safetyM STB/STW 701150 über USB: lesen, bearbeiten, Sicherung erstellen, vergleichen und schreiben – alle Funktionen funktionieren auf einem Testmodul.",
+"tr": "JUMO safetyM STB/STW 701150 via USB : lecture, édition, création de sauvegarde, comparaison et écriture – toutes les fonctions fonctionnent sur un module de test.",
+"v": 3
+},
+"42894fe8a574784d": {
+"en": "Mesma conexão CAN que a StateLine. O aplicativo seleciona a tabela de fábrica por modelo (Automático, ou escolha manualmente). BaseLine C é apenas do manual.",
+"tr": "La même connexion CAN que StateLine. L'application sélectionne la table d'usine par modèle (Automatique, ou choisissez manuellement). BaseLine C est uniquement manuel.",
+"v": 3
+},
+"3f4136131897ba5a": {
+"en": "Woraus die unten aufgeführten Verbindungen bestehen. Die meisten Telefone benötigen zuerst den OTG-Adapter, dann das Kabel oder den Adapter für den Umrichter.",
+"tr": "D'où proviennent les connexions listées ci-dessous. La plupart des téléphones nécessitent un adaptateur OTG, puis le câble ou l'adaptateur pour le variateur.",
+"v": 3
+},
+"3ea2a7337c5d51b2": {
+"en": "[1]Testato su un inverter[/1] Testato su un inverter reale tramite RS-485, attraverso l'host USB della ServMod Box e direttamente dallo smartphone tramite USB.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un variateur réel via RS-485, via l'hôte USB de la ServMod Box et directement depuis le smartphone via USB.",
+"v": 3
+},
+"e6b5fc74dab5e63a": {
+"en": "Adattatore USB-RS485 o la ServMod Box sulla porta DSI (nodo 100 di default). Tutti e 150 parametri letti, controllo e auto-rilevamento verificati su un inverter.",
+"tr": "Adaptateur USB-RS485 ou la ServMod Box sur le port DSI (nœud 100 par défaut). Les 150 paramètres ont été lus, le contrôle et la détection automatique vérifiés sur un variateur.",
+"v": 3
+},
+"e421b33b0fd31297": {
+"en": "Ainda preso? Envie o modelo do inversor e o que a tela exibe através do [1]formulário de suporte[/1]. Precisa de um inversor? [2]Nos diga o que você precisa[/2].",
+"tr": "Toujours bloqué ? Envoyez le modèle du variateur et ce qui s'affiche à l'écran via le [1]formulaire d'assistance[/1]. Besoin d'un variateur ? [2]Dites-nous ce dont vous avez besoin[/2].",
+"v": 3
+},
+"77505cbc4d769573": {
+"en": "Questi inverter sono stati letti, salvati e riscritti su apparecchiature attive. Ogni altro inverter è elencato nella pagina [1]Inverter[/1] con uno stato onesto.",
+"tr": "Ces variateurs ont été lus, sauvegardés et réécrits sur du matériel actif. Chaque autre variateur est listé sur la page [1]Variateurs[/1] avec un statut honnête.",
+"v": 3
+},
+"7808a41224edd9c2": {
+"en": "La misma conexión CAN que StateLine. La aplicación selecciona la tabla de fábrica por modelo (Automático, o elige manualmente). BaseLine C es solo desde el manual.",
+"tr": "La même connexion CAN que StateLine. L'application sélectionne la table d'usine par modèle (Automatique, ou choisissez manuellement). BaseLine C est uniquement manuel.",
+"v": 3
+},
+"155c12fbbab37793": {
+"en": "Di cosa sono fatti i collegamenti sottostanti. La maggior parte dei telefoni necessita prima dell'adattatore OTG, quindi del cavo o dell'adattatore per l'inverter.",
+"tr": "De quoi sont faits les branchements ci-dessous. La plupart des téléphones nécessitent d'abord l'adaptateur OTG, puis le câble ou l'adaptateur pour le variateur.",
+"v": 3
+},
+"a0308ecbaa8d27b2": {
+"en": "USB-RS485 Adapter oder die ServMod Box, USS Protokoll. 466 Parameter, Sicherung, Vergleich, Wiederherstellung, Steuerung und Werksreset auf einem Umrichter geprüft.",
+"tr": "Adaptateur USB-RS485 ou la ServMod Box, protocole USS. 466 paramètres, sauvegarde, comparaison, restauration, contrôle et réinitialisation usine vérifiés sur un variateur.",
+"v": 3
+},
+"22f54cd3b5f99bdc": {
+"en": "Adaptador USB-RS485 o el ServMod Box en el puerto DSI (nodo 100 por defecto). Se leen los 150 parámetros, se comprueba el control y la autodetección en un variador.",
+"tr": "Adaptateur USB-RS485 ou la ServMod Box sur le port DSI (nœud 100 par défaut). Les 150 paramètres sont lus, le contrôle et l'autodétection sont vérifiés sur un variateur.",
+"v": 3
+},
+"f5c73e43cdcd7fa3": {
+"en": "[1]Probado en un variador[/1] Probado en un variador real a través de RS-485, mediante el host USB del ServMod Box y directamente desde el teléfono a través de USB.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un variateur réel via RS-485, en utilisant l'hôte USB de la ServMod Box et directement depuis le téléphone via USB.",
+"v": 3
+},
+"7c4baa2e1afe1ba6": {
+"en": "Modbus RTU, Slave 1, 19200 Baud, 8E1. Stellen Sie ADD, tbr und tFO im Umrichter ein und schalten Sie die Stromversorgung zyklisch. Läuft mit einem JSON-Geräteprofil.",
+"tr": "Modbus RTU, Esclave 1, 19200 Baud, 8E1. Définissez ADD, tbr et tFO dans le variateur et cyclez l'alimentation. Fonctionne avec un profil d'appareil JSON.",
+"v": 3
+},
+"2e4b19f93221a4c5": {
+"en": "Ancora bloccato? Invii il modello dell'inverter e cosa mostra lo schermo tramite il [1]modulo di assistenza[/1]. Manca il suo inverter? [2]Ci dica cosa le serve[/2].",
+"tr": "Toujours bloqué ? Envoyez le modèle du variateur et ce que montre l'écran via le [1]module d'assistance[/1]. Votre variateur manque-t-il ? [2]Dites-nous ce dont vous avez besoin[/2].",
+"v": 3
+},
+"a14edda28532f931": {
+"en": "ServMod Box CAN-Kanal oder ein USB-CAN-Adapter am Telefon an die X1-Klemmen CH, CL und CG (CAN-High, CAN-Low, Masse). Verdrilltes Paar, an beiden Enden abgeschlossen.",
+"tr": "Canal CAN de la ServMod Box ou un adaptateur USB-CAN sur le téléphone aux bornes X1 CH, CL et CG (CAN-High, CAN-Low, Masse). Paire torsadée, terminée aux deux extrémités.",
+"v": 3
+},
+"ccb4b9eb3c167077": {
+"en": "Tela inicial do ServMod no layout opcional de roda: Inversores, Configuração, Troca e Controle de temperatura em uma roda curva, com uma caixa de Ferramentas de Busca",
+"tr": "Écran d'accueil du ServMod avec la disposition optionnelle en roue : Variateurs, Configuration, Basculement et Contrôle de température dans une roue incurvée, avec une boîte à outils de recherche",
+"v": 3
+},
+"a472f36af079e4d1": {
+"en": "Ce dont sont constituées les connexions ci-dessous. La plupart des téléphones nécessitent l’adaptateur OTG en premier, puis le câble ou l’adaptateur pour le variateur.",
+"tr": "Ce dont sont constituées les connexions ci-dessous. La plupart des téléphones nécessitent l’adaptateur OTG en premier, puis le câble ou l’adaptateur pour le variateur.",
+"v": 3
+},
+"091e3dcd7ae03448": {
+"en": "Adattatore USB-RS485 o la ServMod Box, protocollo USS. 466 parametri, backup, confronto, ripristino, controllo e reset ai valori di fabbrica verificati su un inverter.",
+"tr": "Adaptateur USB-RS485 ou la ServMod Box, protocole USS. 466 paramètres, sauvegarde, comparaison, restaurer, contrôler et réinitialisation aux valeurs d'usine vérifiées sur un variateur.",
+"v": 3
+},
+"79c0b7086a09f1df": {
+"en": "Die gleiche CAN-Verbindung wie beim StateLine. Die App wählt die Werkstabelle anhand des Modells aus (Automatisch oder manuell). BaseLine C stammt nur aus dem Handbuch.",
+"tr": "La même connexion CAN que pour StateLine. L’application sélectionne la table d’usine par modèle (Automatique ou manuel). BaseLine C provient uniquement du manuel.",
+"v": 3
+},
+"8700b6e90a4aaa98": {
+"en": "ServMod Startbildschirm im optionalen Drehregler-Layout: Frequenzumrichter, Einrichtung, Swap und Temperaturregelung auf einem gebogenen Rad, mit einer Suchwerkzeug-Box",
+"tr": "Écran de démarrage ServMod avec disposition optionnelle à molette rotative : variateur, configuration, Swap et régulateur de température sur une roue incurvée, avec une boîte d'outil de recherche.",
+"v": 3
+},
+"a1b78bafd2dd9f2b": {
+"en": "Même connexion CAN que la StateLine. L’application sélectionne la table d’usine par modèle (Auto, ou choisissez manuellement). BaseLine C est uniquement issu du manuel.",
+"tr": "Même connexion CAN que la StateLine. L’application sélectionne la table d’usine par modèle (Auto, ou choisissez manuellement). BaseLine C est uniquement issu du manuel.",
+"v": 3
+},
+"c6b14e5df5c6fbfd": {
+"en": "Adaptador USB-RS485 ou o ServMod Box, protocolo USS. 466 parâmetros, backup, comparar, restaurar, controlar e reset de fábrica verificados em um inversor de frequência.",
+"tr": "Adaptateur USB-RS485 ou la ServMod Box, protocole USS. 466 paramètres, sauvegarde, comparer, restaurer, contrôler et réinitialisation d'usine vérifiés sur un variateur de fréquence.",
+"v": 3
+},
+"7c7078f87f16a084": {
+"en": "Su teléfono es la herramienta. Un adaptador USB a RS485, un cable USB o el ServMod Box lo conectan al variador. Pruebe en banco antes de tocar una máquina en producción.",
+"tr": "Votre téléphone est l'outil. Un adaptateur USB vers RS485, un câble USB ou la ServMod Box le connectent au variateur. Testez sur banc avant de toucher une machine en production.",
+"v": 3
+},
+"bf22556917a2d890": {
+"en": "Votre téléphone est l'outil. Un adaptateur USB-RS485, un câble USB ou la ServMod Box le relient au variateur. Testez sur banc avant de toucher une machine en production.",
+"tr": "Votre téléphone est l'outil. Un adaptateur USB-RS485, un câble USB ou la ServMod Box le relient au variateur. Testez sur banc avant de toucher une machine en production.",
+"v": 3
+},
+"9f105a7311e58bf2": {
+"en": "Adaptateur USB-RS485 sur les bornes RS-485 ou le port mini-USB. Si le téléphone ne peut pas alimenter le variateur via USB, utilisez l'hôte USB ou RS-485 du ServMod Box.",
+"tr": "Adaptateur USB-RS485 sur les bornes RS-485 ou le port mini-USB. Si le téléphone ne peut pas alimenter le variateur via USB, utilisez l'hôte USB ou RS-485 du ServMod Box.",
+"v": 3
+},
+"d92f6c0be1e28d1c": {
+"en": "Para variadores, un adaptador USB-RS485 con un chip FTDI, CP210x, CH34x o CH343. Para impresoras, un adaptador USB-C Ethernet. Ver Conectar: cables y esquema de conexión.",
+"tr": "Pour variateurs, un adaptateur USB-RS485 avec une puce FTDI, CP210x, CH34x ou CH343. Pour imprimantes, un adaptateur USB-C Ethernet. Voir Connecter : câbles et schéma de connexion.",
+"v": 3
+},
+"bffa0cfc3c7de08f": {
+"en": "Adattatore USB-RS485 sui morsetti RS-485 o sulla mini porta USB. Se il telefono non può alimentare l'inverter tramite USB, usa la porta host USB o RS-485 del ServMod Box.",
+"tr": "Adaptateur USB-RS485 sur les bornes RS-485 ou le port mini-USB. Si le téléphone ne peut pas alimenter l'inverter via USB, utilisez la porte hôte USB ou RS-485 du ServMod Box.",
+"v": 3
+},
+"466fb2efad50fc49": {
+"en": "Adaptateur USB-RS485 ou la ServMod Box, protocole USS. 466 paramètres, sauvegarde, comparaison, restauration, contrôle et réinitialisation usine vérifiés sur un variateur.",
+"tr": "Adaptateur USB-RS485 ou la ServMod Box, protocole USS. 466 paramètres, sauvegarde, comparaison, restauration, contrôle et réinitialisation usine vérifiés sur un variateur.",
+"v": 3
+},
+"b0402a3eba51411e": {
+"en": "Adaptador USB-RS485 nos terminais RS-485 ou na porta mini-USB. Se o telefone não puder alimentar o inversor de frequência via USB, use o host USB ou RS-485 do ServMod Box.",
+"tr": "Adaptador USB-RS485 nos terminais RS-485 ou na porta mini-USB. Se o telefone não puder alimentar o inversor de frequência via USB, use o host USB ou RS-485 do ServMod Box.",
+"v": 3
+},
+"ce778f13b5c4a519": {
+"en": "Para inversores de frequência, um adaptador USB-RS485 com chip FTDI, CP210x, CH34x ou CH343. Para impressoras, um adaptador USB-C Ethernet. Veja Conectar: cabos e ligação.",
+"tr": "Pour variateurs de fréquence, un adaptateur USB-RS485 avec une puce FTDI, CP210x, CH34x ou CH343. Pour imprimantes, un adaptateur USB-C Ethernet. Voir Connecter : câbles et schéma de connexion.",
+"v": 3
+},
+"abb91e23db6605c7": {
+"en": "Toujours bloqué ? Envoyez le modèle du variateur et ce qui s’affiche à l’écran via le [1]formulaire d’assistance[/1]. Variateur manquant ? [2]Indiquez-nous vos besoins[/2].",
+"tr": "Toujours bloqué ? Envoyez le modèle du variateur et ce qui s’affiche à l’écran via le [1]formulaire d’assistance[/1]. Variateur manquant ? [2]Indiquez-nous vos besoins[/2].",
+"v": 3
+},
+"3cb6567dfd8df1b8": {
+"en": "Canal CAN del ServMod Box o un adaptador USB-CAN en el teléfono a los terminales X1 CH, CL y CG (CAN-High, CAN-Low, tierra). Par trenzado, con terminación en ambos extremos.",
+"tr": "Canal CAN du ServMod Box ou un adaptateur USB-CAN sur le téléphone aux bornes X1 CH, CL et CG (CAN-High, CAN-Low, terre). Paire torsadée, avec terminaison aux deux extrémités.",
+"v": 3
+},
+"395011e9cd368de6": {
+"en": "Adaptador USB-RS485 en los bornes RS-485 o en el puerto mini-USB. Si el teléfono no puede alimentar el variador a través de USB, utilice el host USB del ServMod Box o RS-485.",
+"tr": "Adaptateur USB-RS485 sur les bornes RS-485 ou sur le port mini-USB. Si le téléphone ne peut pas alimenter le variateur via USB, utilisez l'hôte USB du ServMod Box ou RS-485.",
+"v": 3
+},
+"8ee007ee70dc65b4": {
+"en": "¿Todavía atascado? Envíe el modelo del variador y lo que muestra la pantalla a través del [1]formulario de soporte[/1]. ¿Falta su variador? [2]Indíquenos lo que necesita[/2].",
+"tr": "Toujours bloqué ? Envoyez le modèle du variateur et ce qui s’affiche à l’écran via le [1]formulaire d'assistance[/1]. Votre variateur manque-t-il ? [2]Indiquez ce dont vous avez besoin[/2].",
+"v": 3
+},
+"13a7047fe4704841": {
+"en": "Adaptateur USB-RS485 ou la ServMod Box sur le port DSI (nœud 100 par défaut). Les 150 paramètres sont lus, la commande et la détection automatique vérifiées sur un variateur.",
+"tr": "Adaptateur USB-RS485 ou la ServMod Box sur le port DSI (nœud 100 par défaut). Les 150 paramètres sont lus, la commande et la détection automatique vérifiées sur un variateur.",
+"v": 3
+},
+"4dbbda56b73dd795": {
+"en": "Il tuo telefono è lo strumento. Un adattatore USB-RS485, un cavo USB o la ServMod Box lo collegano all'inverter. Testa su una macchina non in produzione prima di intervenire.",
+"tr": "Votre téléphone est l'outil. Un adaptateur USB-RS485, un câble USB ou la ServMod Box le connectent au variateur. Testez sur une machine non en production avant d’intervenir.",
+"v": 3
+},
+"2ec751fd15d9da56": {
+"en": "Adaptador USB-RS485 ou o ServMod Box na porta DSI (nó 100 por padrão). Todos os 150 parâmetros lidos, controle e detecção automática verificados em um inversor de frequência.",
+"tr": "Adaptador USB-RS485 ou o ServMod Box na porta DSI (nó 100 por padrão). Todos os 150 parâmetros lidos, controle e detecção automática verificados em um inversor de frequência.",
+"v": 3
+},
+"1a60fd0ef428664a": {
+"en": "Für Frequenzumrichter ein USB-RS485 Adapter mit einem FTDI-, CP210x-, CH34x- oder CH343-Chip. Für Drucker ein USB-C Ethernet Adapter. Siehe Verbinden: Kabel und Anschlussplan.",
+"tr": "Für Frequenzumrichter ein USB-RS485 Adapter mit einem FTDI-, CP210x-, CH34x- oder CH343-Chip. Für Drucker ein USB-C Ethernet Adapter. Siehe Verbinden: Kabel und Anschlussplan.",
+"v": 3
+},
+"f03e2b431349d9f0": {
+"en": "De qué están hechos los conectores que se muestran a continuación. La mayoría de los teléfonos necesitan primero el adaptador OTG, luego el cable o adaptador para el variador.",
+"tr": "De quoi sont faits les connecteurs présentés ci-dessous. La plupart des téléphones nécessitent d’abord l’adaptateur OTG, puis le câble ou l’adaptateur pour le variateur.",
+"v": 3
+},
+"98f1478c0c51b161": {
+"en": "Stessa connessione CAN dello StateLine. L'app seleziona la tabella di fabbrica in base al modello (Auto, oppure scegli manualmente). BaseLine C è disponibile solo dal manuale.",
+"tr": "Même connexion CAN que StateLine. L'application sélectionne la table d'usine en fonction du modèle (Auto, ou choisissez manuellement). BaseLine C est disponible uniquement dans le manuel.",
+"v": 3
+},
+"9e810e31546e3fc6": {
+"en": "Canal CAN da ServMod Box ou adaptador USB-CAN no telefone para os terminais X1 CH, CL e CG (CAN-Alto, CAN-Baixo, terra). Par trançado, com terminação em ambas as extremidades.",
+"tr": "Canal CAN de la ServMod Box ou adaptateur USB-CAN sur le téléphone vers les bornes X1 CH, CL et CG (CAN-Haut, CAN-Bas, masse). Paire torsadée, avec terminaison aux deux extrémités.",
+"v": 3
+},
+"46ded44ffdabd15f": {
+"en": "Adattatore RS-485, Modbus RTU. Lettura e controllo di avvio/arresto, velocità e reset guasto verificati su un inverter di prova; backup e ripristino completi non ancora testati.",
+"tr": "Adaptateur RS-485, Modbus RTU. Lecture et contrôle de démarrage/arrêt, vitesse et réinitialisation défaut vérifiés sur un variateur de test ; sauvegarde et restauration complètes non encore testées.",
+"v": 3
+},
+"2bf9cb3d58afe338": {
+"en": "Seu telefone é a ferramenta. Um adaptador USB-RS485, um cabo USB ou o ServMod Box o conecta ao inversor de frequência. Teste em bancada antes de tocar em uma máquina em produção.",
+"tr": "Votre téléphone est l'outil. Un adaptateur USB-RS485, un câble USB ou la ServMod Box le connecte au variateur. Testez sur banc d'essai avant de toucher à une machine en production.",
+"v": 3
+},
+"0ed4781cd968e6b8": {
+"en": "Canal CAN de la ServMod Box, ou un adaptateur USB-CAN sur le téléphone, vers les bornes X1 CH, CL et CG (CAN-Haut, CAN-Bas, masse). Paire torsadée, à terminer aux deux extrémités.",
+"tr": "Canal CAN de la ServMod Box, ou un adaptateur USB-CAN sur le téléphone, vers les bornes X1 CH, CL et CG (CAN-Haut, CAN-Bas, masse). Paire torsadée, à terminer aux deux extrémités.",
+"v": 3
+},
+"91d87d071b5a2e1c": {
+"en": "Adaptador USB-RS485 o el ServMod Box, protocolo USS. 466 parámetros, copia de seguridad, comparación, restauración, control y restablecimiento de fábrica comprobados en un variador.",
+"tr": "Adaptateur USB-RS485 ou la ServMod Box, protocole USS. 466 paramètres, sauvegarde, comparaison, restauration, contrôle et réinitialisation d'usine vérifiés sur un variateur.",
+"v": 3
+},
+"a5101e4f919bd715": {
+"en": "USB-RS485 Adapter oder die ServMod Box am DSI Port (standardmäßig Knoten 100). Alle 150 Parameter ausgelesen, Steuerung und automatische Erkennung an einem Frequenzumrichter überprüft.",
+"tr": "Adaptateur USB-RS485 ou la ServMod Box au port DSI (par défaut nœud 100). Tous les 150 paramètres lus, commande et détection automatique vérifiées sur un variateur.",
+"v": 3
+},
+"4149a0a82f4e7498": {
+"en": "Pour les variateurs, un adaptateur USB-RS485 avec une puce FTDI, CP210x, CH34x ou CH343. Pour les imprimantes, un adaptateur USB-C Ethernet. Voir Connect : câbles et schéma de câblage.",
+"tr": "Pour les variateurs, un adaptateur USB-RS485 avec une puce FTDI, CP210x, CH34x ou CH343. Pour les imprimantes, un adaptateur USB-C Ethernet. Voir Connect : câbles et schéma de câblage.",
+"v": 3
+},
+"aa4a071efc9e89ce": {
+"en": "Diese Frequenzumrichter wurden ausgelesen, gesichert und auf Betriebsanlagen geschrieben. Jeder andere Umrichter ist mit seinem ehrlichen Status auf der Seite [1]Umrichter[/1] gelistet.",
+"tr": "Ces variateurs ont été lus, sauvegardés et écrits sur des installations en fonctionnement. Chaque autre variateur est listé avec son statut réel sur la page [1]Variateurs[/1].",
+"v": 3
+},
+"d490ae0a492ed1c9": {
+"en": "Schermata iniziale di ServMod con layout opzionale a ruota: Inverter, Configurazione, Sostituzione e controllo della temperatura su una ruota curva, con una casella Strumenti di ricerca",
+"tr": "Écran d'accueil de ServMod avec une disposition optionnelle à roue : Variateur, Configuration, Remplacement et contrôle de la température sur une roue incurvée, avec une boîte Outils de recherche.",
+"v": 3
+},
+"aea059aba76526d6": {
+"en": "O botão Terminais em um backup salvo desenha um diagrama de ligação do inversor antigo (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); ainda não testado em todos os inversores.",
+"tr": "Le bouton Bornes dans une sauvegarde dessinée représente un schéma de câblage de l'ancien variateur (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525) ; pas encore testé sur tous les variateurs.",
+"v": 3
+},
+"73819ad27e343df7": {
+"en": "USB-RS485 Adapter an den RS-485 Klemmen oder den Mini-USB-Port. Wenn das Telefon den Umrichter nicht über USB mit Strom versorgen kann, verwenden Sie den ServMod Box USB Host oder RS-485.",
+"tr": "Adaptateur USB-RS485 aux bornes RS-485 ou au port Mini-USB. Si le téléphone ne peut pas alimenter le variateur via USB, utilisez l'hôte USB ou RS-485 de la ServMod Box.",
+"v": 3
+},
+"486c982bd660ec52": {
+"en": "Come connettere a ServMod app inverter Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens e altri, PLC e pannelli: cavi, adattatori USB-RS485, la ServMod Box e schemi di collegamento.",
+"tr": "Comment connecter l'application ServMod aux variateurs Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens et autres, aux automates programmables et aux panneaux : câbles, adaptateurs USB-RS485, la ServMod Box et schémas de câblage.",
+"v": 3
+},
+"24f60c5140d60efc": {
+"en": "RS-485-Adapter, Modbus RTU. Auslesen und Ansteuerung, Stopp, Geschwindigkeit und Fehlerquittierung an einem Prüfumrichter getestet; vollständige Sicherung und Wiederherstellung noch nicht.",
+"tr": "Adaptateur RS-485, Modbus RTU. Lecture et commande, arrêt, vitesse et accusé réception des défauts testés sur un variateur banc ; sauvegarde et restauration complètes non encore disponibles.",
+"v": 3
+},
+"45ebd1f4c1d2b961": {
+"en": "Ces variateurs ont été lus, sauvegardés et reprogrammés sur du matériel en fonctionnement. Tous les autres variateurs sont répertoriés sur la page [1]Variateurs[/1] avec un statut honnête.",
+"tr": "Ces variateurs ont été lus, sauvegardés et reprogrammés sur du matériel en fonctionnement. Tous les autres variateurs sont répertoriés sur la page [1]Variateurs[/1] avec un statut honnête.",
+"v": 3
+},
+"9e7da4dffacbd550": {
+"en": "Adaptador RS-485, Modbus RTU. Lectura y ejecución, parada, velocidad y reinicio de fallo comprobados en un variador de banco; copia de seguridad y restauración completas aún no disponibles.",
+"tr": "Adaptateur RS-485, Modbus RTU. Lecture et exécution, arrêt, vitesse et réinitialisation de défaut vérifiés sur un variateur banc ; sauvegarde et restauration complètes non encore disponibles.",
+"v": 3
+},
+"ba87f82d9a8cf4e8": {
+"en": "Écran d'accueil ServMod avec la disposition optionnelle à molette : Variateurs, Configuration, Swap et Contrôle de température sur une molette incurvée, avec une boîte à outils de recherche",
+"tr": "Écran d'accueil ServMod avec la disposition optionnelle à molette : variateurs, Configuration, Swap et Contrôle de température sur une molette incurvée, avec une boîte à outils de recherche",
+"v": 3
+},
+"a97cf7a0b2ff4d53": {
+"en": "Canale CAN della ServMod Box, o un adattatore USB-CAN sullo smartphone, ai terminali X1 CH, CL e CG (CAN-High, CAN-Low, massa). Coppia intrecciata, con terminazione ad entrambe le estremità.",
+"tr": "Canal CAN de la ServMod Box, ou un adaptateur USB-CAN sur le smartphone, aux bornes X1 CH, CL et CG (CAN-High, CAN-Low, masse). Câble pair torsadé, avec terminaison aux deux extrémités.",
+"v": 3
+},
+"2a3b998b3cf22cf0": {
+"en": "Pantalla de inicio de ServMod con la disposición opcional del dial: Variadores, Configuración, Intercambio y Control de temperatura en un dial curvo, con una caja de herramientas de búsqueda.",
+"tr": "Écran d'accueil ServMod avec la disposition optionnelle du cadran : variateurs, Configuration, Swap et Contrôle de température sur un cadran incurvé, avec une boîte à outils de recherche.",
+"v": 3
+},
+"5b2523362e2e6a1e": {
+"en": "Estes inversores de frequência foram lidos, tiveram o backup feito e foram reescritos em equipamentos ativos. Todos os outros estão listados na página [1]Inversores[/1] com um status honesto.",
+"tr": "Ces variateurs ont été lus, leur sauvegarde a été effectuée et ils ont été réécrits sur des équipements actifs. Tous les autres sont listés sur la page [1]Variateurs[/1] avec un statut honnête.",
+"v": 3
+},
+"2e1ac1797dd571ad": {
+"en": "Estos variadores han sido leídos, se ha realizado una copia de seguridad y se han escrito en equipos reales. Cada otro variador está listado en la página [1]Variadores[/1] con un estado honesto.",
+"tr": "Ces variateurs ont été lus, une sauvegarde a été réalisée et ils ont été écrits sur des équipements réels. Chaque autre variateur est listé sur la page [1]Variateurs[/1] avec un état honnête.",
+"v": 3
+},
+"b6a9cb23d11973fa": {
+"en": "Como conectar inversores Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens e outros, PLCs e painéis ao aplicativo ServMod: cabos, adaptadores USB-RS485, o ServMod Box e diagramas de ligação.",
+"tr": "Comment connecter les variateurs Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens et autres, les PLCs et les panneaux à l'application ServMod : câbles, adaptateurs USB-RS485, la ServMod Box et schémas de câblage.",
+"v": 3
+},
+"22dd01830403837e": {
+"en": "Immer noch festgefahren? Senden Sie das Modell des Umrichters und was auf dem Bildschirm steht, über das [1]Support-Formular[/1]. Fehlt Ihr Umrichter? [2]Teilen Sie uns mit, was Sie benötigen[/2].",
+"tr": "Toujours bloqué ? Envoyez le modèle du variateur et ce qui s'affiche sur l'écran via le [1]Formulaire d'assistance[/1]. Votre variateur manque-t-il ? [2]Faites-nous savoir ce dont vous avez besoin[/2].",
+"v": 3
+},
+"22db1d130544cc3d": {
+"en": "Il pulsante Morsetti A su un backup salvato disegna uno schema di collegamento del vecchio inverter (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); non ancora verificato su ogni inverter",
+"tr": "Le bouton Bornes A sur une sauvegarde dessinée affiche un schéma de câblage de l'ancien variateur (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); non encore vérifié sur chaque variateur",
+"v": 3
+},
+"6a4c2f58489c6502": {
+"en": "Cosa fa ServMod oggi (28 strumenti). Le etichette di stato sono sincere: la versione 0.99.296 è in prova e i moduli contrassegnati come Bozza non sono ancora stati testati su apparecchiature reali.",
+"tr": "Ce que fait ServMod aujourd'hui (28 outils). Les étiquettes d'état sont sincères : la version 0.99.296 est en test et les modules marqués comme Brouillon n'ont pas encore été testés sur du matériel réel.",
+"v": 3
+},
+"58490dd4bd4fb075": {
+"en": "Cómo conectar Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens y otros variadores, PLCs y paneles a la aplicación ServMod: cables, adaptadores USB-RS485, el ServMod Box y esquemas de conexión.",
+"tr": "Comment connecter Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens et d'autres variateurs, PLCs et panneaux à l'application ServMod : câbles, adaptateurs USB-RS485, la ServMod Box et schémas de connexion.",
+"v": 3
+},
+"3c585afa31aed32c": {
+"en": "Le bouton Bornes A sur une sauvegarde enregistrée dessine un schéma de câblage de l'ancien variateur (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525) ; pas encore vérifié sur chaque variateur.",
+"tr": "Le bouton Bornes A sur une sauvegarde enregistrée dessine un schéma de câblage de l'ancien variateur (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525) ; pas encore vérifié sur chaque variateur.",
+"v": 3
+},
+"81b08d00a0cbdf97": {
+"en": "Ein Button \"Klemmen\" bei einer gespeicherten Sicherung zeichnet einen Anschlussplan des alten Umrichters (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); noch nicht an jedem Umrichter geprüft.",
+"tr": "Un bouton \"Bornes\" dans une sauvegarde dessinera un schéma de câblage de l'ancien variateur (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); non encore vérifié sur chaque variateur.",
+"v": 3
+},
+"aff7f4f39d892190": {
+"en": "Ihr Telefon ist das Werkzeug. Ein USB-RS485-Adapter, ein USB-Kabel oder die ServMod Box verbindet es mit dem Umrichter. Testen Sie zuerst an einem Prüfstand, bevor Sie eine Produktionsmaschine berühren.",
+"tr": "Votre téléphone est l'outil. Un adaptateur USB-RS485, un câble USB ou la ServMod Box le connecte au variateur. Testez d'abord sur un banc d'essai avant de toucher une machine en production.",
+"v": 3
+},
+"463949ff38c4aa96": {
+"en": "Adaptador RS-485, Modbus RTU. Leitura e execução de partida, parada, velocidade e reset de falha verificados em um inversor de frequência em bancada; backup e restauração completos ainda não realizados.",
+"tr": "Adaptateur RS-485, Modbus RTU. Lecture et exécution de démarrage, arrêt, vitesse et réinitialisation de défaut vérifiés sur un variateur de fréquence sur banc d'essai ; la sauvegarde et la restauration complètes ne sont pas encore réalisées.",
+"v": 3
+},
+"f78160b55cdf2f3b": {
+"en": "El botón Terminales en una copia de seguridad guardada dibuja un esquema de conexión del antiguo variador (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); aún no se ha comprobado en cada variador.",
+"tr": "Le bouton Terminales dans une sauvegarde enregistrée dessine un schéma de connexion de l'ancien variateur (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); n'a pas encore été vérifié sur chaque variateur.",
+"v": 3
+},
+"7fa36e8ab826ce6e": {
+"en": "So verbinden Sie Hitachi-, Danfoss-, Allen-Bradley-, Lenze-, Omron-, Siemens- und andere Frequenzumrichter, SPSen und Panels mit der ServMod App: Kabel, USB-RS485-Adapter, die ServMod Box und Anschlusspläne.",
+"tr": "Comment connecter Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens et d'autres variateurs, PLCs et panneaux à l'application ServMod : câbles, adaptateurs USB-RS485, la ServMod Box et schémas de connexion.",
+"v": 3
+},
+"6cda2ac7fb096216": {
+"en": "[1]Testado em um inversor[/1] Testado em um inversor de frequência real através do ServMod Box e um adaptador USB-CAN: backup, salvar na memória, comparar, controle manual, reset de falha e reset de fábrica.",
+"tr": "[1]Testado em um inversor[/1] Testado em um variateur de frequência real através do ServMod Box e um adaptador USB-CAN: sauvegarde, enregistrer dans la mémoire, comparer, contrôle manuel, réinitialisation de défaut et réinitialisation d'usine.",
+"v": 3
+},
+"506c190901679921": {
+"en": "Adaptateur RS-485, Modbus RTU. Lecture et exécution, arrêt, vitesse et réinitialisation de défaut vérifiés sur un variateur d'essai ; la sauvegarde et la restauration complètes ne sont pas encore disponibles.",
+"tr": "Adaptateur RS-485, Modbus RTU. Lecture et exécution, arrêt, vitesse et réinitialisation de défaut vérifiés sur un variateur d'essai ; la sauvegarde et la restauration complètes ne sont pas encore disponibles.",
+"v": 3
+},
+"577858e777757ffe": {
+"en": "Os nomes dos bornes variam entre os lotes de produção, portanto, verifique os nomes impressos na sua unidade antes de fazer qualquer ligação. Não trabalhe em uma máquina em produção antes de testá-la em uma bancada.",
+"tr": "Os nomes dos bornes variam entre os lotes de produção, portanto, verifique os nomes impressos na sua unidade antes de fazer qualquer ligação. Não trabalhe em uma máquina em produção antes de testá-la em uma bancada.",
+"v": 3
+},
+"718abff207ffe439": {
+"en": "Los nombres de los bornes varían entre lotes de producción, así que verifique los nombres impresos en su unidad antes de conectar nada. No trabaje en una máquina de producción antes de probarla en un banco de pruebas.",
+"tr": "Los nombres de los bornes varían entre lotes de producción, así que verifique los nombres impresos en su unidad antes de conectar nada. No trabaje en una máquina de producción antes de probarla en un banco de pruebas.",
+"v": 3
+},
+"2271f2547047e4fe": {
+"en": "Danfoss VLT FC 280: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado em um inversor real via RS-485, USB e o Box.",
+"tr": "Danfoss VLT FC 280: comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et faire une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Testado em um inversor real via RS-485, USB e o Box.",
+"v": 3
+},
+"3c788ab10b417fcb": {
+"en": "Omron 3G3MX2 (MX2): cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real.",
+"tr": "Omron 3G3MX2 (MX2): comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et faire une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Aún no probado en un variador real.",
+"v": 3
+},
+"15477005af79687e": {
+"en": "Faça o backup das configurações de um Mitsubishi FR-D700 / FR-E700 no seu telefone e restaure-as para um inversor de frequência reserva em minutos. Sem laptop, sem sinal de celular e sem software para instalar em um PC.",
+"tr": "Faça o backup das configurações de um Mitsubishi FR-D700 / FR-E700 no seu telefone e restaure-as para um inversor de frequência reserva em minutos. Sem laptop, sem sinal de celular e sem software para instalar em um PC.",
+"v": 3
+},
+"05085a0cd387eb90": {
+"en": "INVT GD200A : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore testé sur un variateur réel.",
+"tr": "INVT GD200A : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore testé sur un variateur réel.",
+"v": 3
+},
+"28e2c05cfd00ea76": {
+"en": "[1]Testato su un inverter[/1] Testato su un inverter reale tramite la ServMod Box e un adattatore USB-CAN: backup, salvataggio in memoria, confronto, controllo manuale, reset guasto e ripristino impostazioni di fabbrica.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un variateur réel via la ServMod Box et un adaptateur USB-CAN : sauvegarde, enregistrement en mémoire, comparaison, contrôle manuel, réinitialisation défaut et restauration des paramètres d'usine.",
+"v": 3
+},
+"14e753d448e60718": {
+"en": "Siemens SINAMICS V20: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Non ancora testato su un inverter reale.",
+"tr": "Siemens SINAMICS V20 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et effectuer la sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore testé sur un variateur réel.",
+"v": 3
+},
+"5919165ab4706c43": {
+"en": "Siemens SINAMICS V20: como conectá-lo a um telefone Android (ligação, adaptador, bornes) e fazer backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Ainda não testado em um inversor de frequência real.",
+"tr": "Siemens SINAMICS V20 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Encore non testé sur un variateur réel.",
+"v": 3
+},
+"f1b63925c7b7dfb5": {
+"en": "[1]Probado en un variador[/1] Probado en un variador real a través del ServMod Box y un adaptador USB-CAN: copia de seguridad, guardar en memoria, comparar, control manual, reinicio de fallo y restablecimiento de fábrica.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un variateur réel via la ServMod Box et un adaptateur USB-CAN : sauvegarde, enregistrement en mémoire, comparaison, contrôle manuel, réinitialisation défaut et restauration des paramètres d'usine.",
+"v": 3
+},
+"f8d209e058a87648": {
+"en": "Les noms des bornes peuvent varier selon les lots de production. Vérifiez donc les noms imprimés sur votre unité avant tout câblage. Ne travaillez pas sur une machine en production avant d'avoir testé sur un banc d'essai.",
+"tr": "Les noms des bornes peuvent varier selon les lots de production. Vérifiez donc les noms imprimés sur votre unité avant tout câblage. Ne travaillez pas sur une machine en production avant d'avoir testé sur un banc d'essai.",
+"v": 3
+},
+"0668d8724f5345aa": {
+"en": "Delta MS300 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore essayé sur un variateur réel.",
+"tr": "Delta MS300 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore essayé sur un variateur réel.",
+"v": 3
+},
+"0940feb4c6dd967c": {
+"en": "Mitsubishi FR-D700 / FR-E700: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Non ancora testato su un inverter reale.",
+"tr": "Mitsubishi FR-D700 / FR-E700: comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et effectuer la sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore testé sur un variateur réel.",
+"v": 3
+},
+"182e0320e91bbc27": {
+"en": "INVT GD200A: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Jeszcze nie testowano na rzeczywistym falowniku.",
+"tr": "INVT GD200A : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et effectuer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Encore non testé sur un variateur réel.",
+"v": 3
+},
+"7b302fafdc0a2a75": {
+"en": "Realice una copia de seguridad de la configuración de un Mitsubishi FR-D700 / FR-E700 en su teléfono y luego restáurelas a un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"tr": "Effectuez une sauvegarde de la configuration d'un Mitsubishi FR-D700 / FR-E700 sur votre téléphone, puis restaurez-la sur un variateur de rechange en quelques minutes. Pas d'ordinateur portable, pas de signal mobile et aucun logiciel à installer sur un PC.",
+"v": 3
+},
+"b02f19cbf7eb23da": {
+"en": "Omron 3G3MX2 (MX2) : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore testé sur un variateur réel.",
+"tr": "Omron 3G3MX2 (MX2) : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Encore en mode Brouillon.",
+"v": 3
+},
+"23b1b1e491caafe0": {
+"en": "Mitsubishi FR-D700 / FR-E700: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real.",
+"tr": "Mitsubishi FR-D700 / FR-E700: comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et effectuer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Encore en mode Brouillon.",
+"v": 3
+},
+"e913daf34bfc0d8b": {
+"en": "I nomi dei morsetti variano tra i lotti di produzione, quindi controlla i nomi stampati sulla tua unità prima di collegare qualsiasi cosa. Non lavorare su una macchina in produzione finché non l'hai provata su un banco di prova.",
+"tr": "Les noms des bornes varient selon les lots de production, vérifiez donc les noms imprimés sur votre unité avant de connecter quoi que ce soit. Ne travaillez pas sur une machine en production tant que vous ne l'avez pas testée sur un banc d'essai.",
+"v": 3
+},
+"27c10d078194063e": {
+"en": "Mitsubishi FR-D700 / FR-E700: como conectá-lo a um telefone Android (ligação, adaptador, bornes) e fazer backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Ainda não testado em um inversor de frequência real.",
+"tr": "Mitsubishi FR-D700 / FR-E700: como conectá-lo a um telefone Android (ligação, adaptador, bornes) e fazer backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Ainda não testado em um variateur de fréquence real.",
+"v": 3
+},
+"d50f0d99f45ca9d3": {
+"en": "[1]An einem Umrichter getestet[/1] An einem echten Umrichter über die ServMod Box und einen USB-CAN Adapter getestet: Sicherung, Speichern im Speicher, Vergleichen, manuelle Steuerung, Störungsrückstellung und Werkseinstellungen.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un véritable variateur via la ServMod Box et un adaptateur USB-CAN : sauvegarde, stockage dans la mémoire, comparaison, contrôle manuel, remise à zéro des défauts et paramètres d'usine.",
+"v": 3
+},
+"c8a05917c1c31145": {
+"en": "Esegui il backup delle impostazioni di un Mitsubishi FR-D700 / FR-E700 sul tuo telefono, quindi ripristinale su un inverter sostitutivo in pochi minuti. Nessun laptop, nessun segnale mobile e nessun software da installare su un PC.",
+"tr": "Effectuez une sauvegarde des réglages d'un Mitsubishi FR-D700 / FR-E700 sur votre téléphone, puis restaurez-les sur un variateur de rechange en quelques minutes. Pas d'ordinateur portable, pas de signal mobile et aucun logiciel à installer sur un PC.",
+"v": 3
+},
+"cd7841047f1c9524": {
+"en": "[1]Testé sur un variateur[/1] Testé sur un variateur réel via la ServMod Box et un adaptateur USB-CAN : sauvegarde, enregistrement dans la mémoire, comparaison, contrôle manuel, réinitialisation des défauts et réinitialisation d'usine.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un variateur réel via la ServMod Box et un adaptateur USB-CAN : sauvegarde, enregistrement dans la mémoire, comparaison, contrôle manuel, réinitialisation des défauts et réinitialisation d'usine.",
+"v": 3
+},
+"6f110b2307800588": {
+"en": "Cuéntanos qué estabas haciendo, qué variador o impresora era y qué decía la pantalla. Una respuesta breve de tu parte ahorra un intercambio largo. ¿Quieres que se añada un variador o una función? Utiliza la [1]página de solicitudes[/1].",
+"tr": "Dites-nous ce que vous faisiez, quel variateur ou quelle imprimante était utilisé et ce qui s’affichait à l’écran. Une réponse concise de votre part évite un échange long. Vous souhaitez ajouter un variateur ou une fonction ? Utilisez la [1]page de demandes[/1].",
+"v": 3
+},
+"78f8a455a5a2768f": {
+"en": "Mitsubishi FR-D700 / FR-E700 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore testé sur un variateur réel.",
+"tr": "Mitsubishi FR-D700 / FR-E700 : comment le connecter à un téléphone Android (schéma de câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore testé sur un variateur réel.",
+"v": 3
+},
+"2b5f4d26bd1f5ded": {
+"en": "Sauvegardez les paramètres d'un Mitsubishi FR-D700 / FR-E700 sur votre téléphone, puis restaurez-les sur un variateur de rechange en quelques minutes. Pas d'ordinateur portable, pas de signal mobile et aucun logiciel à installer sur un PC.",
+"tr": "Sauvegardez les paramètres d’un Mitsubishi FR-D700 / FR-E700 sur votre téléphone, puis restaurez-les sur un variateur de rechange en quelques minutes. Pas d’ordinateur portable, pas de signal mobile et aucun logiciel à installer sur un PC.",
+"v": 3
+},
+"c62eb229a857d451": {
+"en": "Android zeigt einige Warnungen an, da ServMod noch nicht auf Google Play verfügbar ist. Diese erscheinen bei jeder App, die außerhalb des Stores installiert wird. In jedem Screenshot unten markiert der orangefarbene Rahmen, wo man tippen soll.",
+"tr": "Android affiche certains avertissements car ServMod n'est pas encore disponible sur Google Play. Ceux-ci apparaissent pour toute application installée en dehors du magasin. Sur chaque capture d'écran ci-dessous, le cadre orange indique où appuyez sur.",
+"v": 3
+},
+"2be8b74c48e58797": {
+"en": "Mitsubishi FR-D700 / FR-E700: So verbinden Sie ihn mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und sichern, vergleichen und stellen Sie seine Parameter mit der ServMod App wieder her. Noch nicht an einem echten Umrichter getestet.",
+"tr": "Mitsubishi FR-D700 / FR-E700: comment le connecter à un téléphone Android (schéma de câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore testé sur un variateur réel.",
+"v": 3
+},
+"22ca182056f43601": {
+"en": "[1]Parcialmente testado[/1] Parcialmente testado em um inversor de frequência sem motor (2026-11-01): conectar, ler parâmetros e executar, parar, reset de velocidade e falha via CiA402. Backup e restauração completos ainda não foram verificados.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé sur un variateur de fréquence sans moteur (2026-11-01): connexion, lecture des paramètres et exécution, arrêt, réinitialisation de la vitesse et du défaut via CiA402. La sauvegarde et la restauration complètes n'ont pas encore été vérifiées.",
+"v": 3
+},
+"a5493fd89b634af3": {
+"en": "[1]Parzialmente testato[/1] Parzialmente testato su un inverter di prova senza motore (2026-11-01): connessione, lettura parametri ed esecuzione, arresto, reset velocità e guasto tramite CiA402. Backup e ripristino completi non ancora verificati.",
+"tr": "[1]Partiellement testato[/1] Partiellement testé sur un variateur de fréquence sans moteur (2026-11-01): connexion, lecture des paramètres et exécution, arrêt, réinitialisation de la vitesse et du défaut via CiA402. La sauvegarde et la restauration complètes n'ont pas encore été vérifiées.",
+"v": 3
+},
+"56f1154857f9ba40": {
+"en": "Sichern Sie die Einstellungen eines Mitsubishi FR-D700 / FR-E700 auf Ihrem Telefon und stellen Sie sie dann in Minuten auf einen Ersatz-Frequenzumrichter wieder her. Kein Laptop, kein mobiles Signal und keine Software zur Installation auf einem PC.",
+"tr": "Sauvegardez les paramètres d'un Mitsubishi FR-D700 / FR-E700 sur votre téléphone et restaurez-les en quelques minutes sur un variateur de fréquence de rechange. Pas besoin de PC portable, de signal mobile ni de logiciel à installer.",
+"v": 3
+},
+"01b6ff1449ff4f77": {
+"en": "Android affiche quelques avertissements car ServMod n'est pas encore sur Google Play. Ils apparaissent pour chaque application installée en dehors du magasin. Sur chaque capture d'écran ci-dessous, le cadre orange indique ce qu'il faut appuyez sur.",
+"tr": "Android affiche quelques avertissements car ServMod n'est pas encore disponible sur Google Play. Ils apparaissent pour chaque application installée en dehors du magasin. Sur chaque capture d'écran ci-dessous, le cadre orange indique ce qu'il faut appuyez sur.",
+"v": 3
+},
+"c08209cfd56c8f87": {
+"en": "Comment connecter les variateurs Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens et autres, ainsi que les automates programmables (PLC) et panneaux à l'application ServMod : câbles, adaptateurs USB-RS485, la ServMod Box et schémas de câblage.",
+"tr": "Comment connecter les variateurs Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens et autres, ainsi que les automates programmables (PLC) et panneaux à l'application ServMod : câbles, adaptateurs USB-RS485, la ServMod Box et schémas de câblage.",
+"v": 3
+},
+"1632d50b7c7d1aee": {
+"en": "[1]Parzialmente testato[/1] Parzialmente testato su un inverter reale (2026-11-20): lettura, backup, confronto e scrittura funzionano tramite adattatore USB-RS485. Avvio/arresto, Setup (8 layout) e utilizzo tramite ServMod Box non sono ancora stati provati.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé sur un variateur réel (2026-11-20) : lecture, sauvegarde, comparaison et écriture fonctionnent via adaptateur USB-RS485. Démarrage/arrêt, configuration (8 agencements) et utilisation via la ServMod Box n'ont pas encore été testés.",
+"v": 3
+},
+"042fb54cb21a6d6c": {
+"en": "Backup, note e password rimangono sul telefono. Solo due funzionalità opzionali vanno online quando le scegli: la copia di backup crittografata nella tua cartella cloud e Targhetta, che invia una foto della targa del motore a Google Gemini con la tua chiave.",
+"tr": "La sauvegarde, les notes et les mots de passe restent sur le téléphone. Seules deux fonctionnalités optionnelles vont en ligne lorsque vous les choisissez : la copie de sauvegarde chiffrée dans votre dossier cloud et Étiquette, qui envoie une photo de la plaque signalétique du moteur à Google Gemini avec votre clé.",
+"v": 3
+},
+"397c83e1d0b70992": {
+"en": "[1]Parzialmente testato[/1] Parzialmente testato: il WJ C1 (stessa lista parametri) è stato testato tramite RS-485 e la ServMod Box, ed è stato verificato un ripristino tramite USB su un WJ200 a novembre 2026. L'uso su inverter di produzione è a tuo rischio.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé : le WJ C1 (même liste de paramètres) a été testé via RS-485 et la ServMod Box, et une restauration via USB sur un WJ200 a été vérifiée en novembre 2026. L'utilisation sur des variateurs de production est à vos risques et périls.",
+"v": 3
+},
+"d4d8c0389223bbd6": {
+"en": "[1]Teilweise getestet[/1] Teilweise auf einem Prüfumrichter ohne Motor getestet (2026-11-01): Verbinden, Parameter auslesen und Starten, Stoppen, Drehzahl und Fehler zurücksetzen über CiA402. Vollständige Sicherung und Wiederherstellung sind noch nicht geprüft.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé sur un variateur de test sans moteur (2026-11-01) : connexion, lecture des paramètres et démarrage, arrêt, réglage de la vitesse et réinitialisation des défauts via CiA402. La sauvegarde et la restauration complètes n'ont pas encore été vérifiées.",
+"v": 3
+},
+"532a1065c9b5b51d": {
+"en": "Ci dica cosa stava facendo, quale inverter o stampante ha utilizzato e cosa mostrava lo schermo. Una breve risposta da parte sua può risparmiare una lunga conversazione. Vuole che venga aggiunto un inverter o una funzionalità? Utilizzi la pagina [1]richieste[/1].",
+"tr": "Indiquez ce que vous faisiez, quel variateur ou imprimante d'étiquettes vous avez utilisé et ce qui s'affichait à l'écran. Une brève réponse de votre part peut éviter une longue conversation. Souhaitez-vous qu'un variateur ou une fonctionnalité soit ajouté ? Utilisez la page [1]demandes[/1].",
+"v": 3
+},
+"840c54e480e6c02e": {
+"en": "[1]Parcialmente probado[/1] Parcialmente probado en un variador de banco sin motor (2026-11-01): conectar, leer parámetros y ejecutar, parar, restablecer velocidad y fallo a través de CiA402. La copia de seguridad y restauración completas aún no se han comprobado.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé sur un variateur de banc d'essai sans moteur (2026-11-01) : connexion, lecture des paramètres et exécution, arrêt, réinitialisation de la vitesse et défaut via CiA402. La sauvegarde et restauration complètes n’ont pas encore été vérifiées.",
+"v": 3
+},
+"8b9a264a0211bcc4": {
+"en": "Tocca [1]Scarica la versione gratuita[/1] e attendi il file. Chrome avvisa che il file potrebbe essere dannoso, come fa per ogni APK. Tocca [2]Scarica comunque[/2]. Se l'hai scaricato prima, Chrome chiede \"Scarica di nuovo il file?\": tocca [3]Scarica di nuovo[/3].",
+"tr": "Appuyez sur [1]Télécharger la version gratuite[/1] et attendez le fichier. Chrome peut avertir que le fichier est dangereux, comme il le fait pour tous les APK. Appuyez sur [2]Télécharger quand même[/2]. Si vous l'avez déjà téléchargé, Chrome demandera « Télécharger à nouveau le fichier ? » : appuyez sur [3]Télécharger à nouveau[/3].",
+"v": 3
+},
+"fca23a91e66555b2": {
+"en": "[1]Probado en un variador:[/1] leído, escrito y restaurado en equipos reales. [2]Parcialmente probado:[/2] algunas funciones comprobadas en un variador, el resto aún no. [3]Aún no probado en un variador:[/3] construido únicamente a partir del manual del fabricante.",
+"tr": "[1]Testé sur un variateur:[/1] lu, écrit et restauré sur du matériel réel. [2]Partiellement testé:[/2] certaines fonctions vérifiées sur un variateur, le reste non encore. [3]Non encore essayé sur un variateur:[/3] construit uniquement à partir du manuel du fabricant.",
+"v": 3
+},
+"dea01527d0a949a0": {
+"en": "[1]Testato su un inverter:[/1] letto, scritto e ripristinato su apparecchiature attive. [2]Parzialmente testato:[/2] alcune funzioni verificate su un inverter, il resto non ancora. [3]Non ancora provato su un inverter:[/3] costruito solo dal manuale del produttore.",
+"tr": "[1]Testato su un inverter:[/1] letto, scritto e ripristinato su apparecchiature attive. [2]Parzialmente testato:[/2] alcune funzioni verificate su un inverter, il resto non ancora. [3]Non ancora provato su un inverter:[/3] costruito solo dal manuale del produttore.",
+"v": 3
+},
+"6d74878d07a4e214": {
+"en": "Toque em [1]Download free version[/1] e aguarde o arquivo. O Chrome pode avisar que o arquivo é perigoso, como faz com todos os APKs. Toque em [2]Download anyway[/2]. Se você já baixou antes, o Chrome perguntará \"Download file again?\": toque em [3]Download again[/3].",
+"tr": "Appuyez sur [1]Download free version[/1] et attendez le fichier. Chrome peut avertir que le fichier est dangereux, comme il le fait pour tous les APKs. Appuyez sur [2]Download anyway[/2]. Si vous l'avez déjà téléchargé, Chrome demandera « Download file again? » : appuyez sur [3]Download again[/3].",
+"v": 3
+},
+"19726bcf03d132e6": {
+"en": "[1]Testé sur un variateur:[/1] lu, écrit et restauré sur du matériel réel. [2]Partiellement testé:[/2] certaines fonctions vérifiées sur un variateur, le reste non encore. [3]Non encore essayé sur un variateur:[/3] construit uniquement à partir du manuel du fabricant.",
+"tr": "[1]Testé sur un variateur:[/1] lu, écrit et restauré sur du matériel réel. [2]Partiellement testé:[/2] certaines fonctions vérifiées sur un variateur, le reste non encore. [3]Non encore essayé sur un variateur:[/3] construit uniquement à partir du manuel du fabricant.",
+"v": 3
+},
+"48420b8fc877c020": {
+"en": "[1]Testado em um inversor:[/1] lido, gravado e restaurado em equipamentos reais. [2]Parcialmente testado:[/2] algumas funções verificadas em um inversor, o restante ainda não. [3]Ainda não testado em um inversor:[/3] construído apenas a partir do manual do fabricante.",
+"tr": "[1]Testado em um inversor:[/1] lido, gravado e restaurado em equipamentos reais. [2]Parcialmente testado:[/2] algumas funções verificadas em um inversor, o restante ainda não. [3]Ainda não testado em um inversor:[/3] construído apenas a partir do manual do fabricante.",
+"v": 3
+},
+"a5203b875d417d4f": {
+"en": "Indiquez ce que vous faisiez, quel variateur ou imprimante était concerné et ce qui s'affichait à l'écran. Une réponse concise de votre part évite un long échange. Souhaitez-vous qu'un variateur ou une fonctionnalité soit ajoutée ? Utilisez la [1]page des demandes[/1].",
+"tr": "Indiquez ce que vous faisiez, quel variateur ou imprimante était concerné et ce qui s'affichait à l'écran. Une réponse concise de votre part évite un long échange. Souhaitez-vous qu'un variateur ou une fonctionnalité soit ajoutée ? Utilisez la [1]page des demandes[/1].",
+"v": 3
+},
+"c948f2d543cb0aaf": {
+"en": "Nos diga o que você estava fazendo, qual inversor de frequência ou impressora estava usando e o que a tela mostrava. Uma resposta curta sua economiza uma longa troca de mensagens. Quer adicionar um inversor de frequência ou recurso? Use a [1]página de solicitações[/1].",
+"tr": "Indiquez ce que vous faisiez, quel variateur ou imprimante était concerné et ce qui s'affichait à l'écran. Une réponse concise de votre part évite un long échange. Souhaitez-vous qu'un variateur ou une fonctionnalité soit ajoutée ? Utilisez la [1]page des demandes[/1].",
+"v": 3
+},
+"4f7c119b1bd7af96": {
+"en": "[1]Parcialmente testado[/1] Parcialmente testado: o WJ C1 (mesma lista de parâmetros) foi testado via RS-485 e o ServMod Box, e uma restauração via USB foi verificada em um WJ200 em novembro de 2026. O uso em inversores de frequência em produção é por sua conta e risco.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé : le WJ C1 (même liste de paramètres) a été testé via RS-485 et la ServMod Box, et une restauration via USB a été vérifiée sur un WJ200 en novembre 2026. L'utilisation sur des variateurs en production est à vos propres risques.",
+"v": 3
+},
+"76bddc8f21f086e5": {
+"en": "Los sensores y la cámara del teléfono también funcionan sin conexión: nivel, magnetómetro, tacómetro, cámara lenta, lupa, estroboscopio, detector de fugas y más. Los esquemas de conexión para cada variador y los cables que necesita se encuentran más abajo en esta página.",
+"tr": "Les capteurs et la caméra du téléphone fonctionnent également hors ligne : niveau, magnétomètre, tachymètre, ralenti, loupe, stroboscope, détecteur de fuites et plus encore. Les schémas de câblage pour chaque variateur et les câbles dont vous avez besoin se trouvent en bas de cette page.",
+"v": 3
+},
+"699af62e635d8fae": {
+"en": "[1]Partiellement testé[/1] Partiellement testé : le WJ C1 (même liste de paramètres) a été testé via RS-485 et la ServMod Box, et une restauration via USB a été vérifiée sur un WJ200 en novembre 2026. L'utilisation sur des variateurs en production est à vos propres risques.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé : le WJ C1 (même liste de paramètres) a été testé via RS-485 et la ServMod Box, et une restauration via USB a été vérifiée sur un WJ200 en novembre 2026. L'utilisation sur des variateurs en production est à vos propres risques.",
+"v": 3
+},
+"7ce92ff6c39bdc0b": {
+"en": "Leia todos os parâmetros de um inversor de frequência, mantenha o backup no seu telefone, compare-o com o drive e escreva-o no substituto em minutos. USB ou RS-485, sem laptop, sem sinal de celular, sem software para PC. Fiação e códigos de falha também estão no aplicativo.",
+"tr": "Lisez tous les paramètres d'un variateur, conservez la sauvegarde sur votre téléphone, comparez-la avec le variateur et écrivez-la sur le panneau de rechange en quelques minutes. USB ou RS-485, pas d'ordinateur portable, pas de signal cellulaire, pas de logiciel pour PC. Le câblage et les codes défaut sont également dans l'application.",
+"v": 3
+},
+"75859c390d74ae33": {
+"en": "[1]Parcialmente probado[/1] Parcialmente probado: el WJ C1 (misma lista de parámetros) se ha probado a través de RS-485 y con el ServMod Box, y se comprobó una restauración por USB en un WJ200 en noviembre de 2026. El uso en variadores de producción es bajo su propio riesgo.",
+"tr": "[1]Partiellement probado[/1] Partiellement testé : le WJ C1 (même liste de paramètres) a été testé via RS-485 et la ServMod Box, et une restauration via USB a été vérifiée sur un WJ200 en novembre 2026. L'utilisation sur des variateurs en production est à vos propres risques.",
+"v": 3
+},
+"3fbd6218859d1836": {
+"en": "[1]Parcialmente testado[/1] Parcialmente testado em um inversor de frequência real (2026-11-20): leitura, backup, comparação e gravação funcionam através de um adaptador USB-RS485. Partida/parada, Configuração (8 layouts) e uso através do ServMod Box ainda não foram testados.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé sur un variateur de fréquence réel (2026-11-20) : la lecture, la sauvegarde, la comparaison et l'écriture fonctionnent via un adaptateur USB-RS485. Le démarrage/arrêt, la Configuration (8 agencements) et l’utilisation via la ServMod Box n’ont pas encore été testés.",
+"v": 3
+},
+"db38fc3d4b79a6c0": {
+"en": "[1]Parcialmente probado[/1] Parcialmente probado en un variador real (2026-11-20): leer, copia de seguridad, comparar y escribir funcionan a través de un adaptador USB-RS485. Aún no se han probado el inicio/parada, la Configuración (8 diseños) y el uso a través del ServMod Box.",
+"tr": "[1]Parcialmente probado[/1] Partiellement testé sur un variateur réel (2026-11-20) : lire, sauvegarde, comparer et écrire fonctionnent via un adaptateur USB-RS485. Le démarrage/arrêt, la Configuration (8 agencements) et l’utilisation via la ServMod Box n’ont pas encore été testés.",
+"v": 3
+},
+"bf9818b12acaf3ae": {
+"en": "Cavo USB, adattatore USB-RS485 o la ServMod Box (la sua porta host USB). Leggi, modifica, esegui il backup, ripristina, confronta, reset di fabbrica, avvia/arresta e Configurazione verificata su un inverter tramite USB, RS-485 e la Box. Safe Stop richiede 24 V sul terminale 37.",
+"tr": "Câble USB, adaptateur USB-RS485 ou la ServMod Box (son port hôte USB). Lecture, modification, sauvegarde, restaurer, comparer, réinitialisation d'usine, démarrage/arrêt et Configuration vérifiés sur un variateur via USB, RS-485 et la Box. Safe Stop nécessite 24 V sur la borne 37.",
+"v": 3
+},
+"be942fdd03b75155": {
+"en": "Die eigenen Sensoren und die Kamera des Telefons funktionieren auch ohne Verbindung: Füllstand, Magnetometer, Drehzahlmesser, Zeitlupe, Lupe, Stroboskop, Leckagesucher und mehr. Anschlusspläne für jeden Umrichter und die benötigten Kabel finden Sie weiter unten auf dieser Seite.",
+"tr": "Les propres capteurs du téléphone et la caméra fonctionnent également sans connexion : niveau de remplissage, magnétomètre, tachymètre, ralenti, loupe, stroboscope, détecteur de fuites et plus encore. Vous trouverez les schémas de câblage pour chaque variateur et les câbles nécessaires plus bas sur cette page.",
+"v": 3
+},
+"5abc0d77ceaeb989": {
+"en": "Teilen Sie uns mit, was Sie getan haben, welchen Umrichter oder Drucker Sie verwendet haben und was auf dem Bildschirm stand. Eine kurze Antwort von Ihnen spart einen langen Austausch. Möchten Sie einen Umrichter oder eine Funktion hinzufügen? Nutzen Sie die [1]Anfrageseite[/1].",
+"tr": "Indiquez-nous ce que vous avez fait, quel variateur ou imprimante vous avez utilisé et ce qui s'affichait à l'écran. Une brève réponse de votre part évite un long échange. Souhaitez-vous ajouter un variateur ou une fonction ? Utilisez la [1]page de demande[/1].",
+"v": 3
+},
+"f95065abe28f32d5": {
+"en": "Se hai pagato nell'app, torna indietro: si attiva da solo in pochi secondi. Se hai pagato in questa pagina, inserisci il tuo ID dispositivo (app: Impostazioni, Abbonamento) e il codice di attivazione verrà inviato via email immediatamente e mostrato nella tua pagina dell'account.",
+"tr": "Si vous avez payé dans l’application, revenez en arrière : elle s’active automatiquement en quelques secondes. Si vous avez payé sur cette page, entrez votre ID d'appareil (app : Paramètres, Abonnement) et le code d'activation sera envoyé par e-mail immédiatement et affiché sur votre page de compte.",
+"v": 3
+},
+"8e55affbba410b27": {
+"en": "[1]Teilweise getestet[/1] Teilweise getestet: Der WJ C1 (gleiche Parameterliste) wurde über RS-485 und die ServMod Box getestet, und eine Wiederherstellung über USB wurde im November 2026 an einem WJ200 überprüft. Die Verwendung an Produktions-Umrichtern erfolgt auf eigene Gefahr.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé : le WJ C1 (même liste de paramètres) a été testé via RS-485 et la ServMod Box, et une restauration via USB a été vérifiée en novembre 2026 sur un WJ200. L'utilisation sur des variateurs de production se fait à vos propres risques.",
+"v": 3
+},
+"a09aede5f8cec6d1": {
+"en": "Die Klemmenbezeichnungen können sich zwischen Produktionschargen unterscheiden. Überprüfen Sie daher die auf Ihrem Gerät gedruckten Bezeichnungen, bevor Sie etwas anschließen. Arbeiten Sie nicht an einer Produktionsmaschine, bevor Sie diese nicht zuerst am Prüfstand getestet haben.",
+"tr": "Les désignations des bornes peuvent varier d'un lot de production à l'autre. Vérifiez donc les désignations imprimées sur votre appareil avant de connecter quoi que ce soit. Ne travaillez pas sur une machine en production avant de l'avoir testée sur un banc d'essai.",
+"v": 3
+},
+"fef52d887fe83ac8": {
+"en": "Si pagó en la aplicación, vuelva a ella: se activa sola en unos segundos. Si pagó en esta página, introduzca su ID de dispositivo (aplicación: Configuración, Suscripción) y el código de activación se enviará por correo electrónico inmediatamente y se mostrará en su página de cuenta.",
+"tr": "Si vous avez payé dans l'application, retournez-y : elle s'active automatiquement dans quelques secondes. Si vous avez payé sur cette page, entrez votre ID d'appareil (application : Configuration, Abonnement) et le code d'activation sera envoyé par e-mail immédiatement et affiché sur votre page de compte.",
+"v": 3
+},
+"a62095d635017fd8": {
+"en": "Leggi ogni parametro di un inverter, conserva il backup sul tuo telefono, confrontalo con l'inverter e scrivilo nel dispositivo sostitutivo in pochi minuti. USB o RS-485, nessun laptop, nessun segnale mobile, nessun software per PC. Cablaggi e codici di guasto sono inclusi nell'app.",
+"tr": "Lisez chaque paramètre d'un variateur, conservez la sauvegarde sur votre téléphone, comparez-la avec le variateur et écrivez-la dans le dispositif de remplacement en quelques minutes. USB ou RS-485, pas d'ordinateur portable, pas de signal mobile, pas de logiciel pour PC. Les schémas de câblage et les codes de défaut sont inclus dans l'application.",
+"v": 3
+},
+"f40872d6f424fed0": {
+"en": "[1]Teilweise getestet[/1] Teilweise auf einem echten Frequenzumrichter (2026-11-20) getestet: Lesen, Sicherung, Vergleichen und Schreiben funktionieren über einen USB-RS485-Adapter. Start/Stopp, Einrichtung (8 Layouts) und Verwendung über die ServMod Box wurden noch nicht ausprobiert.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé sur un variateur réel (2026-11-20) : la lecture, la sauvegarde, la comparaison et l'écriture fonctionnent via un adaptateur USB-RS485. Le démarrage/arrêt, la configuration (8 agencements) et l'utilisation via la ServMod Box n'ont pas encore été essayés.",
+"v": 3
+},
+"bd2789ef25344a86": {
+"en": "Hitachi WJ C1: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado em um inversor de frequência real via RS-485, através do host USB da ServMod Box e diretamente do telefone via USB.",
+"tr": "Hitachi WJ C1 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur de fréquence réel via RS-485, via l'hôte USB du ServMod Box et directement depuis le téléphone via USB.",
+"v": 3
+},
+"e721fe543c82ac18": {
+"en": "[1]Partiellement testé[/1] Partiellement testé sur un variateur de banc d'essai sans moteur (2026-11-01) : connexion, lecture des paramètres et exécution, arrêt, vitesse et réinitialisation des défauts via CiA402. La sauvegarde et la restauration complètes ne sont pas encore vérifiées.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé sur un variateur de banc d'essai sans moteur (2026-11-01) : connexion, lecture des paramètres et exécution, arrêt, vitesse et réinitialisation des défauts via CiA402. La sauvegarde et la restauration complètes ne sont pas encore vérifiées.",
+"v": 3
+},
+"8edba21c4b5f8506": {
+"en": "Se você pagou no aplicativo, volte para ele: ele é ativado automaticamente em alguns segundos. Se você pagou nesta página, insira seu ID do Dispositivo (aplicativo: Configurações, Assinatura) e o código de ativação será enviado por e-mail imediatamente e exibido na sua página de conta.",
+"tr": "Si vous avez payé dans l'application, retournez-y : elle s'active automatiquement en quelques secondes. Si vous avez payé sur cette page, entrez votre ID d'appareil (application : Configuration, Abonnement) et le code d'activation sera envoyé par e-mail immédiatement et affiché sur votre page de compte.",
+"v": 3
+},
+"ef29f7e420e8eacf": {
+"en": "Hitachi WJ C1 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur réel via RS-485, via l'hôte USB de la ServMod Box et directement depuis le téléphone via USB.",
+"tr": "Hitachi WJ C1 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur réel via RS-485, via l'hôte USB de la ServMod Box et directement depuis le téléphone via USB.",
+"v": 3
+},
+"3156540d6c90308c": {
+"en": "Los mismos esquemas que están dentro de la app. Cada variador tiene un esquema por forma de conexión: un adaptador USB-RS485 en el teléfono, el ServMod Box (inalámbrico al teléfono) o un cable USB directo donde el variador tenga puerto USB. Toca un diagrama para abrirlo a tamaño completo.",
+"tr": "Les mêmes schémas que dans l'application. Chaque variateur a un schéma par type de connexion : un adaptateur USB-RS485 sur le téléphone, la ServMod Box (sans fil vers le téléphone) ou un câble USB direct si le variateur possède un port USB. Appuyez sur un diagramme pour l'ouvrir en taille réelle.",
+"v": 3
+},
+"b98f53aa67e805fb": {
+"en": "[1]Suscripción, £20 al año (opcional).[/1] Un complemento para propietarios de Pro: módulos y marcas de variadores lanzados después de su compra, y listas y perfiles de parámetros actualizados. No se puede comprar sin Pro. Pro permanece con la versión que posee, y Free no necesita código.",
+"tr": "[1]Abonnement, £20 par an (facultatif).[/1] Un complément pour les propriétaires de Pro : modules et marques de variateurs lancés après votre achat, ainsi que des listes et profils de paramètres mis à jour. Ne peut pas être acheté sans Pro. Pro conserve la version que vous possédez, et Free n'a pas besoin de code.",
+"v": 3
+},
+"3e62f876db4bcf69": {
+"en": "Cabo USB, adaptador USB-RS485 ou o ServMod Box (sua porta USB host). Leia, edite, faça backup, restaure, compare, resete para as configurações de fábrica, inicie/pare e configure parâmetros verificados em um inversor de frequência, via USB, RS-485 e a Box. Safe Stop requer 24 V no borne 37.",
+"tr": "Câble USB, adaptateur USB-RS485 ou ServMod Box (son port hôte USB). Lisez, modifiez, sauvegardez, restaurez, comparez, réinitialisez aux paramètres d'usine, démarrez/arrêtez et configurez les paramètres vérifiés sur un variateur de fréquence via USB, RS-485 et la Box. Safe Stop nécessite 24 V sur la borne 37.",
+"v": 3
+},
+"eff8afef1d11787a": {
+"en": "Si vous avez payé dans l'application, retournez-y : elle s'active automatiquement en quelques secondes. Si vous avez payé sur cette page, entrez votre ID d'appareil (app: Paramètres, Abonnement) et le code d'activation sera envoyé par e-mail immédiatement et affiché sur votre page de compte.",
+"tr": "Si vous avez payé dans l'application, retournez-y : elle s'active automatiquement en quelques secondes. Si vous avez payé sur cette page, entrez votre ID d'appareil (app: Paramètres, Abonnement) et le code d'activation sera envoyé par e-mail immédiatement et affiché sur votre page de compte.",
+"v": 3
+},
+"66b32e4756712863": {
+"en": "Backups, notas e senhas permanecem no telefone. Apenas dois recursos opcionais acessam a internet quando você os escolhe: a cópia criptografada do backup para sua própria pasta na nuvem e Placa de identificação, que envia uma foto da placa do motor para o Google Gemini com sua própria chave.",
+"tr": "Les sauvegardes, notes et mots de passe restent sur le téléphone. Seules deux fonctions optionnelles accèdent à internet lorsque vous les choisissez : la copie chiffrée de la sauvegarde vers votre propre dossier dans le cloud et Plaque signalétique, qui envoie une photo d'une plaque moteur à Google Gemini avec votre propre clé.",
+"v": 3
+},
+"d586f6c5666e23b0": {
+"en": "Las copias de seguridad, notas y contraseñas permanecen en el teléfono. Solo dos funciones opcionales se conectan a internet cuando las eliges: la copia de seguridad cifrada a tu propia carpeta en la nube y Nameplate, que envía una foto de una placa motriz a Google Gemini con tu propia clave.",
+"tr": "Les sauvegardes, notes et mots de passe restent sur le téléphone. Seules deux fonctions optionnelles se connectent à internet lorsque vous les choisissez : la sauvegarde chiffrée vers votre propre dossier dans le cloud et Plaque signalétique, qui envoie une photo d'une plaque moteur à Google Gemini avec votre propre clé.",
+"v": 3
+},
+"2cf0672a6f88aea0": {
+"en": "Cable USB, adaptador USB-RS485 o el ServMod Box (su puerto host USB). Lectura, edición, copia de seguridad, restauración, comparación, restablecimiento de fábrica, inicio/parada y Configuración comprobados en un variador, a través de USB, RS-485 y la Box. Safe Stop necesita 24 V en el borne 37.",
+"tr": "Câble USB, adaptateur USB-RS485 ou la ServMod Box (son port hôte USB). Lecture, édition, copie de sauvegarde, restauration, comparaison, réinitialisation d'usine, démarrage/arrêt et configuration vérifiés sur un variateur, via USB, RS-485 et la Box. Safe Stop nécessite 24 V sur la borne 37.",
+"v": 3
+},
+"a51f501c8caccf69": {
+"en": "Sicherungen, Notizen und Passwörter bleiben auf dem Telefon. Nur zwei optionale Funktionen gehen online, wenn Sie diese auswählen: die verschlüsselte Sicherungskopie in Ihren eigenen Cloud-Ordner und Namensschild, das ein Foto einer Motortafel mit Ihrem eigenen Schlüssel an Google Gemini sendet.",
+"tr": "Les fusibles, les notes et les mots de passe restent sur le téléphone. Seules deux fonctions optionnelles vont en ligne si vous les sélectionnez : la sauvegarde chiffrée dans votre propre dossier Cloud et Nom d'équipement qui envoie une photo d'un tableau moteur avec votre propre clé à Google Gemini.",
+"v": 3
+},
+"75212fa26f2aabb0": {
+"en": "USB-Kabel, USB-RS485-Adapter oder die ServMod Box (ihr USB-Hostport). Lesen, bearbeiten, Sicherung erstellen, wiederherstellen, vergleichen, Werkseinstellungen zurücksetzen, Start/Stopp und Einrichtung an einem Umrichter über USB, RS-485 und die Box geprüft. Safe Stop benötigt 24 V an Klemme 37.",
+"tr": "Câble USB, adaptateur USB-RS485 ou la ServMod Box (son port hôte USB). Lecture, édition, création de sauvegarde, restauration, comparaison, réinitialisation des paramètres d'usine, démarrage/arrêt et configuration vérifiés sur un variateur via USB, RS-485 et la Box. Safe Stop nécessite 24 V sur la borne 37.",
+"v": 3
+},
+"a2d06ef513f2046b": {
+"en": "Les mêmes schémas que dans l'application. Chaque variateur a un schéma par mode de connexion : un adaptateur USB-RS485 sur le téléphone, la ServMod Box (sans fil vers le téléphone) ou un câble USB direct si le variateur dispose d'un port USB. Appuyez sur un schéma pour l'ouvrir en pleine taille.",
+"tr": "Les mêmes schémas que dans l'application. Chaque variateur a un schéma par mode de connexion : un adaptateur USB-RS485 sur le téléphone, la ServMod Box (sans fil vers le téléphone) ou un câble USB direct si le variateur dispose d'un port USB. Appuyez sur un schéma pour l'ouvrir en pleine taille.",
+"v": 3
+},
+"7ac336546659e516": {
+"en": "I sensori e la fotocamera del telefono funzionano anche senza alcuna connessione: livello, magnetometro, contagiri, slow motion, lente d'ingrandimento, stroboscopio, rilevatore di perdite e altro. Gli schemi di collegamento per ogni inverter e i cavi necessari sono più in basso in questa pagina.",
+"tr": "Les capteurs et la caméra du téléphone fonctionnent également sans aucune connexion : niveau, magnétomètre, compte-tours, ralenti, loupe, stroboscope, détecteur de fuites et plus encore. Les schémas de câblage pour chaque variateur et les câbles nécessaires sont plus bas dans cette page.",
+"v": 3
+},
+"2e7f2d23de5de21e": {
+"en": "Lea cada parámetro de un variador de frecuencia, mantenga la copia de seguridad en su teléfono, compárela con el variador y escríbala en el de repuesto en minutos. USB o RS-485, sin portátil, sin señal móvil, sin software para PC. El cableado y los códigos de fallo también están en la aplicación.",
+"tr": "Lisez chaque paramètre d'un variateur de fréquence, conservez la sauvegarde sur votre téléphone, comparez-la avec le variateur et écrivez-la sur le panneau de rechange en quelques minutes. USB ou RS-485, sans ordinateur portable, sans signal mobile, sans logiciel pour PC. Le câblage et les codes de défaut sont également dans l'application.",
+"v": 3
+},
+"fd98aef0c7e19343": {
+"en": "Hitachi WJ C1: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Testato su un inverter reale tramite RS-485, attraverso l'host USB della ServMod Box e direttamente dal telefono tramite USB.",
+"tr": "Hitachi WJ C1 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur réel via RS-485, via le port hôte USB de la ServMod Box et directement depuis le téléphone via USB.",
+"v": 3
+},
+"826ef4d5dc71b0e3": {
+"en": "Os sensores e a câmera do próprio telefone também funcionam sem nenhuma conexão: nível, magnetômetro, tacômetro, câmera lenta, lupa, estroboscópio, detector de vazamentos e muito mais. Diagramas de ligação para cada inversor de frequência e os cabos que você precisa estão mais abaixo nesta página.",
+"tr": "Les capteurs et la caméra du téléphone fonctionnent également sans aucune connexion : niveau, magnétomètre, tachymètre, ralenti, loupe, stroboscope, détecteur de fuites et bien plus encore. Les schémas de câblage pour chaque variateur et les câbles dont vous avez besoin se trouvent plus bas sur cette page.",
+"v": 3
+},
+"07d5b32387d55b53": {
+"en": "[1]Assinatura, £20 por ano (opcional).[/1] Um complemento para proprietários do Pro: módulos e marcas de inversores lançados após a sua compra, e listas e perfis de parâmetros atualizados. Não pode ser comprado sem o Pro. O Pro permanece com a versão que você possui, e o Free não precisa de código.",
+"tr": "[1]Abonnement, £20 par an (facultatif).[/1] Un complément pour les propriétaires du Pro : modules et marques de variateurs lancés après votre achat, ainsi que des listes et profils de paramètres mis à jour. Ne peut pas être acheté sans le Pro. Le Pro conserve la version que vous possédez, et le Free n'a pas besoin de code.",
+"v": 3
+},
+"3aa5c4138fe11d48": {
+"en": "[1]An einem Umrichter getestet:[/1] gelesen, geschrieben und auf Live-Geräten wiederhergestellt. [2]Teilweise getestet:[/2] Einige Funktionen an einem Umrichter geprüft, der Rest noch nicht. [3]Noch nicht an einem Umrichter ausprobiert:[/3] Ausschließlich anhand der Herstellerdokumentation erstellt.",
+"tr": "[1]Testé sur un variateur:[/1] lu, écrit et restauré sur des appareils en fonctionnement. [2]Partiellement testé:[/2] Certaines fonctions ont été vérifiées sur un variateur, le reste non. [3]Non testé sur un variateur:[/3] Créé uniquement à partir de la documentation du fabricant.",
+"v": 3
+},
+"6bd21cf4240cdf53": {
+"en": "Câble USB, adaptateur USB-RS485 ou la ServMod Box (son port hôte USB). Lisez, modifiez, sauvegardez, restaurez, comparez, réinitialisez aux valeurs d'usine, démarrez/arrêtez et configurez les paramètres vérifiés sur un variateur, via USB, RS-485 et la Box. Le Safe Stop nécessite 24 V sur la borne 37.",
+"tr": "Câble USB, adaptateur USB-RS485 ou la ServMod Box (son port hôte USB). Lisez, modifiez, sauvegardez, restaurez, comparez, réinitialisez aux valeurs d'usine, démarrez/arrêtez et configurez les paramètres vérifiés sur un variateur, via USB, RS-485 et la Box. Le Safe Stop nécessite 24 V sur la borne 37.",
+"v": 3
+},
+"c74d280cde15f4b2": {
+"en": "[1]Partiellement testé[/1] Partiellement testé sur un variateur réel (2026-11-20) : la lecture, la sauvegarde, la comparaison et l'écriture fonctionnent via un adaptateur USB-RS485. Le démarrage/arrêt, la configuration (8 mises en page) et l'utilisation via la ServMod Box n'ont pas encore été testés.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé sur un variateur réel (2026-11-20) : la lecture, la sauvegarde, la comparaison et l'écriture fonctionnent via un adaptateur USB-RS485. Le démarrage/arrêt, la configuration (8 mises en page) et l'utilisation via la ServMod Box n'ont pas encore été testés.",
+"v": 3
+},
+"0b44fd93b250d986": {
+"en": "Les capteurs et la caméra du téléphone fonctionnent également sans aucune connexion : niveau, magnétomètre, tachymètre, ralenti, loupe, stroboscope, détecteur de fuites et plus encore. Les schémas de câblage pour chaque variateur et les câbles dont vous avez besoin se trouvent plus bas sur cette page.",
+"tr": "Les capteurs et la caméra du téléphone fonctionnent également sans aucune connexion : niveau, magnétomètre, tachymètre, ralenti, loupe, stroboscope, détecteur de fuites et plus encore. Les schémas de câblage pour chaque variateur et les câbles dont vous avez besoin se trouvent plus bas sur cette page.",
+"v": 3
+},
+"820db49b436a61bd": {
+"en": "[1]Abbonamento, £20 all'anno (opzionale).[/1] Un componente aggiuntivo per i possessori di Pro: moduli e marche di inverter rilasciati dopo l'acquisto, ed elenchi e profili di parametri aggiornati. Non può essere acquistato senza Pro. Pro rimane con la versione che possiedi, e Free non richiede codice.",
+"tr": "[1]Abonnement, £20 par an (facultatif).[/1] Un module complémentaire pour les détenteurs de Pro : modules et marques de variateurs publiés après votre achat, ainsi que des listes et profils de paramètres mis à jour. Il ne peut pas être acheté sans Pro. Pro conserve la version que vous possédez, et Free ne nécessite aucun code.",
+"v": 3
+},
+"ceec55d4c01ecd73": {
+"en": "Toca [1]Descargar versión gratuita[/1] y espera a que se descargue el archivo. Chrome indica que el archivo podría ser dañino, como ocurre con cada APK. Toca [2]Descargar de todos modos[/2]. Si ya lo has descargado antes, Chrome pregunta \"¿Volver a descargar el archivo?\": toca [3]Volver a descargar[/3].",
+"tr": "Appuyez sur [1]Télécharger la version gratuite[/1] et attendez le téléchargement du fichier. Chrome indique que le fichier pourrait être dangereux, comme pour chaque APK. Appuyez sur [2]Télécharger quand même[/2]. Si vous l'avez déjà téléchargé auparavant, Chrome demande « Télécharger à nouveau le fichier ? » : appuyez sur [3]Retélécharger[/3].",
+"v": 3
+},
+"9adcc74177fd240c": {
+"en": "Hitachi WJ C1: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un variador real a través de RS-485, a través del host USB del ServMod Box y directamente desde el teléfono a través de USB.",
+"tr": "Hitachi WJ C1 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et effectuer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur réel via RS-485, via l'hôte USB du ServMod Box et directement depuis le téléphone via USB.",
+"v": 3
+},
+"cbff74f84688e224": {
+"en": "Free não precisa de conta ou código: conecte, leia, faça backup, compare, códigos de falha, diagrama de ligação e as ferramentas de campo. Pro, £40 uma vez, desbloqueia escrita, restaurar, controle manual e resets. Uma Assinatura opcional de £20 por ano adiciona módulos e marcas de inversor lançados após a sua compra.",
+"tr": "Free n’a pas besoin de compte ni de code : connectez, lisez, faites une sauvegarde, comparez, codes de défaut, schéma de câblage et les outils de terrain. Pro, £40 une fois, débloque l'écriture, la restauration, le contrôle manuel et les réinitialisations. Un Abonnement facultatif de £20 par an ajoute des modules et marques de variateur lancés après votre achat.",
+"v": 3
+},
+"b4eb6def0cf0f5fc": {
+"en": "Os mesmos diagramas que estão dentro do aplicativo. Cada inversor de frequência tem um diagrama por forma de conexão: um adaptador USB-RS485 no telefone, o ServMod Box (sem fio para o telefone) ou um cabo USB direto onde o inversor de frequência possui uma porta USB. Toque em um diagrama para abri-lo em tamanho máximo.",
+"tr": "Les mêmes schémas que dans l’application. Chaque variateur de fréquence a un schéma par type de connexion : un adaptateur USB-RS485 sur le téléphone, la ServMod Box (sans fil pour le téléphone) ou un câble USB direct si le variateur de fréquence possède un port USB. Appuyez sur un schéma pour l'ouvrir en taille maximale.",
+"v": 3
+},
+"b7d3136c1ba792a7": {
+"en": "[1]Abonnement, £20 pro Jahr (optional).[/1] Ein Add-on für Pro-Besitzer: Module und Umrichtermarken, die nach Ihrem Kauf veröffentlicht werden, sowie aktualisierte Parameterlisten und -profile. Es kann nicht ohne Pro erworben werden. Pro bleibt bei der von Ihnen besessenen Version bestehen, und Free benötigt keinen Code.",
+"tr": "[1]Abonnement, £20 par an (facultatif).[/1] Un module complémentaire pour les détenteurs de Pro : modules et marques de variateurs publiés après votre achat, ainsi que des listes et profils de paramètres mis à jour. Il ne peut pas être acheté sans Pro. Pro conserve la version que vous possédez, et Free ne nécessite aucun code.",
+"v": 3
+},
+"b84c7fcb4e0ba0c5": {
+"en": "Wenn Sie in der App bezahlt haben, kehren Sie dorthin zurück: Die Aktivierung erfolgt automatisch innerhalb weniger Sekunden. Wenn Sie auf dieser Seite bezahlt haben, geben Sie Ihre Geräte-ID (App: Einstellungen, Abonnement) ein und der Aktivierungscode wird sofort per E-Mail versendet und auf Ihrer Kontoseite angezeigt.",
+"tr": "Si vous avez payé dans l’application, retournez-y : l’activation se fait automatiquement en quelques secondes. Si vous avez payé sur cette page, entrez votre ID d’appareil (Application : Paramètres, Abonnement) et le code d’activation sera envoyé immédiatement par e-mail et affiché sur votre page de compte.",
+"v": 3
+},
+"fbb2d0f6b12606b2": {
+"en": "Lenze 8400 StateLine C: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado em um inversor real através da ServMod Box e um adaptador USB-CAN: backup, salvar na memória, comparar, controle manual, reset de falha e fato.",
+"tr": "Lenze 8400 StateLine C : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur réel via la ServMod Box et un adaptateur USB-CAN : sauvegarde, enregistrement en mémoire, comparaison, contrôle manuel, réinitialisation de défaut et fait.",
+"v": 3
+},
+"471ffc48b9708249": {
+"en": "La stessa app contiene 28 strumenti per la borsa di servizio: stampanti ed etichette, controlli Wi-Fi ed Ethernet, vibrazioni e suono, strumenti sensore telefono, calcolatrici, note, password crittografate, un caricatore ESP32 e uno scanner OBD2. Ogni strumento riporta uno stato onesto. [1]Tutti gli strumenti con stati[/1]",
+"tr": "La même application contient 28 outils pour la trousse de service : imprimantes et étiquettes, contrôles Wi-Fi et Ethernet, vibrations et son, outils capteur téléphone, calculatrices, notes, mots de passe chiffrés, un chargeur ESP32 et un scanner OBD2. Chaque outil indique un état honnête. [1]Tous les outils avec l'état[/1]",
+"v": 3
+},
+"2b62d08e92570b09": {
+"en": "Die gleiche App enthält 28 Werkzeuge für die Service-Tasche: Drucker und Etiketten, Wi-Fi- und Ethernet-Prüfungen, Vibration und Schall, Telefon-Sensorwerkzeuge, Rechner, Notizen, verschlüsselte Passwörter, ein ESP32-Loader und ein OBD2-Scanner. Jedes Werkzeug trägt einen ehrlichen Status. [1]Alle Werkzeuge mit dem Status[/1]",
+"tr": "La même application contient 28 outils pour la trousse de service : imprimantes et étiquettes, contrôles Wi-Fi et Ethernet, vibrations et son, outils capteur téléphone, calculatrices, notes, mots de passe chiffrés, un chargeur ESP32 et un scanner OBD2. Chaque outil indique un état honnête. [1]Tous les outils avec l'état[/1]",
+"v": 3
+},
+"7173d5eb539b87be": {
+"en": "Les sauvegardes, notes et mots de passe restent sur votre téléphone. Seules deux fonctionnalités optionnelles vont en ligne lorsque vous les choisissez : la copie de sauvegarde chiffrée vers votre propre dossier cloud, et Nameplate, qui envoie une photo d'une plaque signalétique de moteur à Google Gemini avec votre propre clé.",
+"tr": "Les sauvegardes, notes et mots de passe restent sur votre téléphone. Seules deux fonctionnalités optionnelles vont en ligne lorsque vous les choisissez : la copie de sauvegarde chiffrée vers votre propre dossier cloud, et Nameplate, qui envoie une photo d’une plaque signalétique de moteur à Google Gemini avec votre propre clé.",
+"v": 3
+},
+"98e7c605cdb3af31": {
+"en": "[1]Abonnement, £20 par an (facultatif).[/1] Un module complémentaire pour les propriétaires de Pro : modules et marques de variateurs sortis après votre achat, ainsi que des listes et profils de paramètres mis à jour. Il ne peut pas être acheté sans Pro. Pro reste avec la version que vous possédez, et Free n'a pas besoin de code.",
+"tr": "[1]Abonnement, £20 par an (facultatif).[/1] Un module complémentaire pour les propriétaires de Pro : modules et marques de variateurs sortis après votre achat, ainsi que des listes et profils de paramètres mis à jour. Il ne peut pas être acheté sans Pro. Pro reste avec la version que vous possédez, et Free n'a pas besoin de code.",
+"v": 3
+},
+"f75c60041a035718": {
+"en": "Hitachi WJ200: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Parcialmente testado: o WJ C1 (mesma lista de parâmetros) é testado via RS-485 e o ServMod Box, e uma restauração via USB foi verificada em um WJ200 em novembro de 2026. Nós",
+"tr": "Hitachi WJ200 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et effectuer la sauvegarde, comparer et restaurer ses paramètres avec l’application ServMod. Partiellement testé : le WJ C1 (même liste de paramètres) est testé via RS-485 et la ServMod Box, et une restauration via USB a été vérifiée sur un WJ200 en novembre 2026. Nous",
+"v": 3
+},
+"84a3b682126bcd89": {
+"en": "Schneider ATV320: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Parcialmente testado em um inversor de bancada sem motor (2026-11-01): conectar, ler parâmetros e executar, parar, velocidade e reset de falha via CiA402. Backup completo.",
+"tr": "Schneider ATV320 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et effectuer la sauvegarde, comparer et restaurer ses paramètres avec l’application ServMod. Partiellement testé sur un variateur de banc sans moteur (2026-11-01) : connexion, lecture des paramètres et exécution, arrêt, vitesse et réinitialisation de défaut via CiA402. Sauvegarde complète.",
+"v": 3
+},
+"5ecf648ff6ee6e6a": {
+"en": "O mesmo aplicativo contém 28 ferramentas para a bolsa de serviço: impressoras e etiquetas, verificações Wi-Fi e Ethernet, vibração e som, ferramentas de sensor de telefone, calculadoras, notas, senhas criptografadas, um carregador ESP32 e um scanner OBD2. Cada ferramenta carrega um status honesto. [1]Todas as ferramentas com status[/1]",
+"tr": "La même application contient 28 outils pour la trousse de service : imprimantes et étiquettes, vérifications Wi-Fi et Ethernet, vibration et son, outils de capteur de téléphone, calculatrices, notes, mots de passe cryptés, un chargeur ESP32 et un scanner OBD2. Chaque outil affiche un statut honnête. [1]Tous les outils avec le statut[/1]",
+"v": 3
+},
+"540d5902e1cea334": {
+"en": "Lesen Sie jeden Parameter eines Frequenzumrichters, speichern Sie die Sicherung auf Ihrem Smartphone, vergleichen Sie sie mit dem Umrichter und schreiben Sie sie in wenigen Minuten in das Ersatzgerät. USB oder RS-485, kein Laptop, kein Mobilfunknetz, keine PC-Software. Anschlusspläne und Störungscodes sind ebenfalls in der App enthalten.",
+"tr": "Lisez chaque paramètre d’un variateur, enregistrez la sauvegarde sur votre smartphone, comparez-la avec le variateur et écrivez-la dans l'appareil de rechange en quelques minutes. USB ou RS-485, pas d’ordinateur portable, pas de réseau cellulaire, pas de logiciel PC. Schémas de câblage et codes de défaut sont également inclus dans l’application.",
+"v": 3
+},
+"8d532896d4364240": {
+"en": "Tippen Sie auf [1]Kostenlose Version herunterladen[/1] und warten Sie, bis die Datei fertig ist. Chrome warnt, dass die Datei schädlich sein könnte, wie bei jeder APK-Datei. Tippen Sie auf [2]Download anyway[/2]. Wenn Sie sie bereits heruntergeladen haben, fragt Chrome: \"Datei erneut herunterladen?\": tippen Sie auf [3]Download again[/3].",
+"tr": "Appuyez sur [1]Télécharger la version gratuite[/1] et attendez que le fichier soit terminé. Chrome avertit que le fichier pourrait être dangereux, comme pour tout fichier APK. Appuyez sur [2]Télécharger quand même[/2]. Si vous l'avez déjà téléchargé, Chrome demande : « Télécharger à nouveau ? » : appuyez sur [3]Retélécharger[/3].",
+"v": 3
+},
+"41ed507d5baad0cc": {
+"en": "Free non richiede account o codice: connettiti, leggi, esegui il backup, confronta, codici di guasto, schema di collegamento e gli strumenti sul campo. Pro, £40 una tantum, sblocca la scrittura, ripristinare, controllo manuale e reset. Un abbonamento opzionale da £20 all'anno aggiunge moduli e marche di inverter rilasciate dopo l'acquisto.",
+"tr": "Free ne nécessite pas de compte ni de code : connectez-vous, lisez, sauvegardez, comparez, codes de défaut, schéma de câblage et les outils sur le terrain. Pro, £40 à vie, débloque l’écriture, restaurer, contrôle manuel et réinitialisation. Un abonnement optionnel de £20 par an ajoute des modules et marques de variateurs sortis après l'achat.",
+"v": 3
+},
+"22e3ead4e96cc3d3": {
+"en": "Lenze 8400 StateLine C: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Testato su un inverter reale tramite la ServMod Box e un adattatore USB-CAN: backup, salvataggio in memoria, confronto, controllo manuale, reset guasto e fact.",
+"tr": "Lenze 8400 StateLine C : comment le connecter à un téléphone Android (schéma de câblage, adaptateur, bornes) et effectuer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur réel via la ServMod Box et un adaptateur USB-CAN : sauvegarde, stockage en mémoire, comparaison, contrôle manuel, réinitialisation défaut et fact.",
+"v": 3
+},
+"3519ce2d17fbe0b6": {
+"en": "Free ne nécessite ni compte ni code : connectez-vous, lisez, sauvegardez, comparez, codes défauts, câblage et outils de terrain. Pro, £40 une fois, déverrouille l'écriture, la restauration, le contrôle manuel et les réinitialisations. Un abonnement optionnel de £20 par an ajoute des modules et des marques de variateurs sortis après votre achat.",
+"tr": "Free ne nécessite ni compte ni code : connectez-vous, lisez, sauvegardez, comparez, codes défauts, schéma de câblage et outils de terrain. Pro, £40 une fois, déverrouille l'écriture, la restauration, le contrôle manuel et les réinitialisations. Un abonnement optionnel de £20 par an ajoute des modules et des marques de variateurs sortis après votre achat.",
+"v": 3
+},
+"67610b88e5231b77": {
+"en": "La misma app contiene 28 herramientas para el equipo de servicio: impresoras y etiquetas, comprobaciones Wi-Fi y Ethernet, vibración y sonido, herramientas de sensores del teléfono, calculadoras, notas, contraseñas encriptadas, un cargador ESP32 y un escáner OBD2. Cada herramienta lleva un estado honesto. [1]Todas las herramientas con estados[/1]",
+"tr": "La même application contient 28 outils pour l’équipe de service : imprimantes et étiquettes, vérifications Wi-Fi et Ethernet, vibration et son, outils de capteurs du téléphone, calculatrices, notes, mots de passe chiffrés, un chargeur ESP32 et un scanner OBD2. Chaque outil indique un statut honnête. [1]Tous les outils avec états[/1]",
+"v": 3
+},
+"eca48a90d78ffe34": {
+"en": "Appuyez sur [1]Télécharger la version gratuite[/1] et attendez que le fichier se charge. Chrome indique que le fichier peut être dangereux, comme c'est le cas pour chaque APK. Appuyez sur [2]Télécharger quand même[/2]. Si vous l'avez déjà téléchargé, Chrome demande « Télécharger à nouveau le fichier ? » : appuyez sur [3]Télécharger à nouveau[/3].",
+"tr": "Appuyez sur [1]Télécharger la version gratuite[/1] et attendez que le fichier se charge. Chrome indique que le fichier peut être dangereux, comme c'est le cas pour chaque APK. Appuyez sur [2]Télécharger quand même[/2]. Si vous l'avez déjà téléchargé, Chrome demande « Télécharger à nouveau le fichier ? » : appuyez sur [3]Télécharger à nouveau[/3].",
+"v": 3
+},
+"d5fbbaa2de2ae2d7": {
+"en": "Hitachi WJ200 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Partiellement testé : le WJ C1 (même liste de paramètres) est testé via RS-485 et la ServMod Box, et une restauration via USB a été vérifiée sur un WJ200 en novembre 2026. Nous.",
+"tr": "Hitachi WJ200 : comment le connecter à un téléphone Android (schéma de câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Partiellement testé : le WJ C1 (même liste de paramètres) est testé via RS-485 et la ServMod Box, et une restauration via USB a été vérifiée sur un WJ200 en novembre 2026. Nous.",
+"v": 3
+},
+"3f9f7fd71c758eb3": {
+"en": "Free no necesita cuenta ni código: conecte, lea, haga una copia de seguridad, compare, códigos de fallo, esquema de conexión y las herramientas de campo. Pro, £40 una vez, desbloquea la escritura, restaurar, control manual y restablecimientos. Una Suscripción opcional de £20 al año añade módulos y marcas de variadores lanzadas después de su compra.",
+"tr": "Free ne nécessite ni compte ni code: connectez, lisez, effectuez une sauvegarde, comparez, codes de défaut, schéma de câblage et les outils de terrain. Pro, £40 une fois, déverrouille l'écriture, restaurer, contrôle manuel et réinitialisations. Un abonnement optionnel de £20 par an ajoute des modules et des marques de variateurs lancés après votre achat.",
+"v": 3
+},
+"d1f778ec8393118a": {
+"en": "La même application contient 28 outils pour la trousse d'intervention : imprimantes et étiquettes, vérifications Wi-Fi et Ethernet, vibrations et son, outils de capteurs téléphoniques, calculatrices, notes, mots de passe chiffrés, un chargeur ESP32 et un scanner OBD2. Chaque outil indique un statut honnête. [1]Tous les outils avec leurs statuts[/1]",
+"tr": "La même application contient 28 outils pour la trousse d'intervention : imprimantes et étiquettes, vérifications Wi-Fi et Ethernet, vibrations et son, outils de capteurs téléphoniques, calculatrices, notes, mots de passe chiffrés, un chargeur ESP32 et un scanner OBD2. Chaque outil indique un statut honnête. [1]Tous les outils avec leurs statuts[/1]",
+"v": 3
+},
+"82d5a574e5a41ea5": {
+"en": "Hitachi WJ200: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Parzialmente testato: il WJ C1 (stessa lista di parametri) è stato testato su RS-485 e la ServMod Box, e un ripristino tramite USB è stato verificato su un WJ200 nel novembre 2026.",
+"tr": "Hitachi WJ200 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et effectuer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Partiellement testé : le WJ C1 (même liste de paramètres) a été testé sur RS-485 et la ServMod Box, et une restauration via USB a été vérifiée sur un WJ200 en novembre 2026.",
+"v": 3
+},
+"799ab96cc63927d1": {
+"en": "Lenze 8400 StateLine C : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur réel via la ServMod Box et un adaptateur USB-CAN : sauvegarde, enregistrement en mémoire, comparaison, contrôle manuel, réinitialisation de défaut et fait.",
+"tr": "Lenze 8400 StateLine C : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur réel via la ServMod Box et un adaptateur USB-CAN : sauvegarde, enregistrement en mémoire, comparaison, contrôle manuel, réinitialisation de défaut et fait.",
+"v": 3
+},
+"d5463f3aa0508e67": {
+"en": "Lenze 8400 StateLine C: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un variador real a través del ServMod Box y un adaptador USB-CAN: copia de seguridad, guardar en memoria, comparar, control manual, reinicio de fallo y hecho.",
+"tr": "Lenze 8400 StateLine C: comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et effectuer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur réel via la ServMod Box et un adaptateur USB-CAN : sauvegarde, enregistrement en mémoire, comparaison, contrôle manuel, réinitialisation de défaut et fait.",
+"v": 3
+},
+"0c9777bc9c7a4fe3": {
+"en": "Lisez chaque paramètre d'un variateur de fréquence, conservez la sauvegarde sur votre téléphone, comparez-la au variateur et écrivez-la dans le variateur de rechange en quelques minutes. USB ou RS-485, pas d'ordinateur portable, pas de signal mobile, pas de logiciel PC. Les schémas de câblage et les codes défaut sont également disponibles dans l'application.",
+"tr": "Lisez chaque paramètre d'un variateur (de fréquence), conservez la sauvegarde sur votre téléphone, comparez-la au variateur et écrivez-la dans le variateur de rechange en quelques minutes. USB ou RS-485, pas d'ordinateur portable, pas de signal mobile, pas de logiciel PC. Les schémas de câblage et les codes défaut sont également disponibles dans l'application.",
+"v": 3
+},
+"b4426c3824c7b1cc": {
+"en": "Free benötigt kein Konto und keinen Code: verbinden, auslesen, Sicherung erstellen, vergleichen, Störungscodes, Anschlussplan und die Werkzeuge vor Ort. Pro, einmalig £40, ermöglicht Schreiben, Wiederherstellen, manuelle Steuerung und Reset. Ein optionales Jahresabonnement für £20 fügt Module und Umrichtermarken hinzu, die nach Ihrem Kauf veröffentlicht wurden.",
+"tr": "Free ne nécessite ni compte ni code : connecter, lire, créer une sauvegarde, comparer, codes défaut, schéma de câblage et outils sur site. Pro, paiement unique de £40, permet d’écrire, restaurer, contrôler manuellement et réinitialiser. Un abonnement annuel optionnel de £20 ajoute des modules et des marques de variateurs publiés après votre achat.",
+"v": 3
+},
+"defb02538fa0840b": {
+"en": "Schneider ATV320: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Parzialmente testato su un inverter di banco senza motore (2026-11-01): connessione, lettura dei parametri ed esecuzione, arresto, velocità e reset guasto tramite CiA402. Backup completo.",
+"tr": "Schneider ATV320 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et effectuer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Partiellement testé sur un variateur d'essai sans moteur (2026-11-01) : connexion, lecture des paramètres et marche, arrêt, vitesse et réinitialisation de défaut via CiA402. Sauvegarde complète.",
+"v": 3
+},
+"28e25940c31953fa": {
+"en": "Schneider ATV320 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Partiellement testé sur un variateur d'essai sans moteur (2026-11-01) : connexion, lecture des paramètres et marche, arrêt, vitesse et réinitialisation de défaut via CiA402. Sauvegarde complète",
+"tr": "Schneider ATV320 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Partiellement testé sur un variateur d'essai sans moteur (2026-11-01) : connexion, lecture des paramètres et marche, arrêt, vitesse et réinitialisation de défaut via CiA402. Sauvegarde complète",
+"v": 3
+},
+"cc1a320acc2b5ee9": {
+"en": "Hitachi WJ200: Wie verbinde ich ihn mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Teilweise getestet: Der WJ C1 (gleiche Parameterliste) wurde über RS-485 und die Box getestet, und eine Wiederherstellung über USB wurde im November 2026 an einem WJ200 überprüft.",
+"tr": "Hitachi WJ200: comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et effectuer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Partiellement testé : le WJ C1 (la même liste de paramètres) a été testé via RS-485 et la ServMod Box, et une restauration via USB a été vérifiée sur un WJ200 en novembre 2026.",
+"v": 3
+},
+"d0aaca4eb60fcb02": {
+"en": "Schneider ATV320: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Parcialmente probado en un variador de banco sin motor (2026-11-01): conectar, leer parámetros y ejecutar, detener, velocidad y reinicio de fallo a través de CiA402. Copia de seguridad completa",
+"tr": "Schneider ATV320: comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et effectuer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Partiellement testé sur un variateur d'essai sans moteur (2026-11-01): connecter, lire les paramètres et exécuter, arrêter, vitesse et réinitialisation de défaut via CiA402. Sauvegarde complète",
+"v": 3
+},
+"35fdfde55801bab0": {
+"en": "Hitachi WJ200: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Parcialmente probado: el WJ C1 (la misma lista de parámetros) se probó a través de RS-485 y el ServMod Box, y se comprobó una restauración a través de USB en un WJ200 en noviembre de 2026. Nosotros",
+"tr": "Hitachi WJ200: comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et effectuer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Partiellement testé : le WJ C1 (la même liste de paramètres) a été testé via RS-485 et la ServMod Box, et une restauration via USB a été vérifiée sur un WJ200 en novembre 2026. Nous",
+"v": 3
+},
+"6b87bcd010c66fe0": {
+"en": "Schneider ATV320: Wie verbinde ich ihn mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Teilweise auf einem Prüfumrichter ohne Motor getestet (2026-11-01): Verbinden, Parameter lesen und laufen, stoppen, Geschwindigkeit und Störungsrückstellung über CiA402. Volle Sicherung",
+"tr": "Schneider ATV320 : Comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et créer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Partiellement testé sur un variateur de test sans moteur (2026-11-01) : connexion, lecture des paramètres et fonctionnement, arrêt, vitesse et réinitialisation des défauts via CiA402. Sauvegarde complète.",
+"v": 3
+},
+"ecb8e645efaabe28": {
+"en": "Lenze 8400 StateLine C: Wie verbinde ich ihn mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Auf einem realen Umrichter über die ServMod Box und einen USB-CAN-Adapter getestet: Sicherung, Speichern im Speicher, Vergleichen, manuelle Steuerung, Störungsrückstellung und Fakt.",
+"tr": "Lenze 8400 StateLine C : Comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et créer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur réel via la ServMod Box et un adaptateur USB-CAN : sauvegarde, stockage en mémoire, comparaison, contrôle manuel, réinitialisation des défauts et Facteur.",
+"v": 3
+},
+"7f2482c81a9fd4ee": {
+"en": "Omron E5CN Temperaturregler über RS-485 auslesen und einstellen: Istwert, Sollwert, Alarme und Parameter. JUMO safetyM STB/STW 701150 über den USB mini-B Anschluss: einzelne Parameter lesen, bearbeiten, Sicherung erstellen, vergleichen und die gesamte Datei schreiben. JUMO: Alle Funktionen der App funktionieren an einem Testmodul. Omron E5CN: nur am Prüfstand, noch nicht an einem Regler getestet.",
+"tr": "Lecture et configuration du régulateur de température Omron E5CN via RS-485 : valeur actuelle, consigne, alarmes et paramètres. JUMO safetyM STB/STW 701150 via le port USB mini-B : lecture de paramètres individuels, modification, création d'une sauvegarde, comparaison et écriture du fichier complet. JUMO : toutes les fonctions de l'application fonctionnent sur un module de test. Omron E5CN : uniquement sur banc d'essai, pas encore testé sur un régulateur.",
+"v": 3
+},
+"c803ef864f7e36e0": {
+"en": "Leia e configure controladores de temperatura Omron E5CN via RS-485: valor presente, setpoint, alarmes e parâmetros. JUMO safetyM STB/STW 701150 através da sua porta USB mini-B: leia, edite parâmetros individuais, faça backup, compare e escreva o arquivo inteiro. JUMO: todas as funções do aplicativo funcionam em um módulo de teste. Omron E5CN: apenas em bancada, ainda não testado em um controlador.",
+"tr": "Lire et configurer les contrôleurs de température Omron E5CN via RS-485 : valeur présente, consigne, alarmes et paramètres. JUMO safetyM STB/STW 701150 via sa porte USB mini-B : lire, éditer des paramètres individuels, faire une sauvegarde, comparer et écrire le fichier entier. JUMO : toutes les fonctions de l'application fonctionnent sur un module de test. Omron E5CN : uniquement en banc d'essai, pas encore testé sur un contrôleur.",
+"v": 3
+},
+"381d19e51a8af25e": {
+"en": "Leer y configurar controladores de temperatura Omron E5CN sobre RS-485: valor presente, consigna, alarmas y parámetros. JUMO safetyM STB/STW 701150 a través de su puerto USB mini-B: leer, editar parámetros individuales, copia de seguridad, comparar y escribir todo el archivo. JUMO: todas las funciones de la aplicación funcionan en un módulo de prueba. Omron E5CN: solo en banco, aún no probado en un controlador.",
+"tr": "Leer y configurar controladores de temperatura Omron E5CN sobre RS-485: valor presente, consigna, alarmas y parámetros. JUMO safetyM STB/STW 701150 a través de su puerto USB mini-B: leer, editar parámetros individuales, copia de seguridad, comparar y escribir todo el archivo. JUMO: todas las funciones de la aplicación funcionan en un módulo de prueba. Omron E5CN: solo en banco, aún no probado en un controlador.",
+"v": 3
+},
+"236f636b5eea13a3": {
+"en": "Lire et définir les régulateurs de température Omron E5CN via RS-485 : valeur présente, consigne, alarmes et paramètres. JUMO safetyM STB/STW 701150 via son port USB mini-B : lire, modifier des paramètres uniques, sauvegarde, comparer et écrire tout le fichier. JUMO : toutes les fonctions de l’application fonctionnent sur un module de test. Omron E5CN : uniquement en banc d'essai, pas encore essayé sur un régulateur.",
+"tr": "Lire et définir les régulateurs de température Omron E5CN via RS-485 : valeur présente, consigne, alarmes et paramètres. JUMO safetyM STB/STW 701150 via son port USB mini-B : lire, modifier des paramètres uniques, sauvegarde, comparer et écrire tout le fichier. JUMO : toutes les fonctions de l’application fonctionnent sur un module de test. Omron E5CN : uniquement en banc d'essai, pas encore essayé sur un régulateur.",
+"v": 3
+},
+"c8ecb204b604e432": {
+"en": "Layout opcional para uso com o polegar em telas iniciais, Ferramentas, Peças e listas de inversores, além da escolha do idioma da interface (inglês, polonês, alemão, espanhol, português, francês e italiano; as traduções são feitas por máquina). Também 73 papéis de parede integrados para a tela inicial ou todas as telas, e uma busca na tela inicial que encontra marcas, modelos e ferramentas dentro dos blocos. Funciona em um telefone; as traduções não foram revisadas.",
+"tr": "Disposition optionnelle pour utilisation avec le pouce sur les écrans d’accueil, Outils, Pièces et listes de variateurs, ainsi que le choix de la langue de l’interface (anglais, polonais, allemand, espagnol, portugais, français et italien ; les traductions sont faites par machine). Également 73 fonds d’écran intégrés pour l’écran d’accueil ou tous les écrans, et une recherche sur l’écran d’accueil qui trouve des marques, modèles et outils dans les blocs. Fonctionne sur un téléphone ; les traductions n'ont pas été révisées.",
+"v": 3
+},
+"67191979cdc0dbef": {
+"en": "Optionales Einhand-Daumenradlayout für den Startbildschirm, Werkzeuge, Teile und die Umrichterlisten sowie eine Auswahl der Schnittstellensprache (Englisch, Polnisch, Deutsch, Spanisch, Portugiesisch, Französisch und Italienisch; die Übersetzungen sind maschinell erstellt). Außerdem 73 integrierte Hintergrundbilder für den Startbildschirm oder alle Bildschirme und eine Startsuche, die Marken, Modelle und Werkzeuge innerhalb der Kacheln findet. Läuft auf einem Telefon; die Übersetzungen wurden nicht geprüft.",
+"tr": "Disposition optionnelle à molette pour une seule main pour l’écran d’accueil, Outils, Pièces et les listes de variateurs, ainsi qu’un choix de langue d’interface (anglais, polonais, allemand, espagnol, portugais, français et italien ; les traductions sont automatiques). Également 73 fonds d’écran intégrés pour l’écran d’accueil ou tous les écrans, et une recherche sur la page d’accueil qui trouve des marques, modèles et outils dans les tuiles. Cela fonctionne sur un téléphone ; les traductions n'ont pas été vérifiées.",
+"v": 3
+},
+"97b1555dd3c0e410": {
+"en": "Disposition optionnelle à molette pour une seule main pour l’écran d’accueil, Outils, Pièces et les listes de variateurs, ainsi qu'un choix de langue d’interface (anglais, polonais, allemand, espagnol, portugais, français et italien ; les traductions sont automatiques). Également 73 fonds d’écran intégrés pour l’écran d’accueil ou tous les écrans, et une recherche sur la page d’accueil qui trouve des marques, des modèles et des outils dans les tuiles. Cela fonctionne sur un téléphone ; les traductions ne sont pas vérifiées.",
+"tr": "Disposition optionnelle à molette pour une seule main pour l’écran d’accueil, Outils, Pièces et les listes de variateurs, ainsi qu’un choix de langue d’interface (anglais, polonais, allemand, espagnol, portugais, français et italien ; les traductions sont automatiques). Également 73 fonds d’écran intégrés pour l’écran d’accueil ou tous les écrans, et une recherche sur la page d’accueil qui trouve des marques, modèles et outils dans les tuiles. Cela fonctionne sur un téléphone ; les traductions ne sont pas vérifiées.",
+"v": 3
+},
+"c32113464250774f": {
+"en": "Opcional diseño de rueda de pulgar para usar con una sola mano para la pantalla principal, Herramientas, Piezas y las listas de variadores, y una elección de idioma de interfaz (inglés, polaco, alemán, español, portugués, francés e italiano; las traducciones son automáticas). También 73 fondos de pantalla integrados para la pantalla principal o todas las pantallas, y una búsqueda en la página principal que encuentra marcas, modelos y herramientas dentro de los mosaicos. Se ejecuta en un teléfono; las traducciones no se han revisado.",
+"tr": "Conception de roue de pouce optionnelle pour une utilisation à une seule main avec l'écran principal, les outils, les pièces et les listes de variateurs, ainsi qu’un choix de langue d’interface (anglais, polonais, allemand, espagnol, portugais, français et italien ; les traductions sont automatiques). Inclut également 73 fonds d'écran intégrés pour l'écran principal ou tous les écrans, et une recherche sur la page principale qui trouve des marques, des modèles et des outils dans les tuiles. S’exécute sur un téléphone ; les traductions n’ont pas été vérifiées.",
+"v": 3
+},
+"0adfa2f740b2e416": {
+"en": "Testado em inversores reais: Hitachi WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525 (também através do ServMod Box), Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 e Siemens MM420. Parcialmente testado: Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Construído a partir dos manuais e ainda não testado em um inversor: Omron MX2 e JX, Mitsubishi FR-D700 e FR-E700, Siemens V20 e SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine e TopLine.",
+"tr": "Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525 (également via la ServMod Box), Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Construit à partir des manuels et pas encore essayé sur un variateur : Omron MX2 et JX, Mitsubishi FR-D700 et FR-E700, Siemens V20 et SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine et TopLine.",
+"v": 3
+},
+"2cd8fe51f5ddd700": {
+"en": "Probado en variadores reales: Hitachi WL200 y WJ-C1, Allen-Bradley PowerFlex 40 y 525 (también a través del ServMod Box), Danfoss FC 280, FC 302 y VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 y Siemens MM420. Parcialmente probado: Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Construido a partir de los manuales y aún no probado en un variador: Omron MX2 y JX, Mitsubishi FR-D700 y FR-E700, Siemens V20 y SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine y TopLine.",
+"tr": "Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525 (également via la ServMod Box), Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Construit à partir des manuels et pas encore essayé sur un variateur : Omron MX2 et JX, Mitsubishi FR-D700 et FR-E700, Siemens V20 et SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine et TopLine.",
+"v": 3
+},
+"9d62486ef8bea2c9": {
+"en": "Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525 (également via la ServMod Box), Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Construit à partir des manuels et pas encore essayé sur un variateur : Omron MX2 et JX, Mitsubishi FR-D700 et FR-E700, Siemens V20 et SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine et TopLine.",
+"tr": "Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525 (également via la ServMod Box), Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Construit à partir des manuels et pas encore essayé sur un variateur : Omron MX2 et JX, Mitsubishi FR-D700 et FR-E700, Siemens V20 et SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine et TopLine.",
+"v": 3
+},
+"74b45d4e3030e4a1": {
+"en": "Getestet an realen Umrichtern: Hitachi WL200 und WJ-C1, Allen-Bradley PowerFlex 40 und 525 (auch über die ServMod Box), Danfoss FC 280, FC 302 und VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 und Siemens MM420. Teilweise getestet: Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Erstellt aus den Handbüchern und noch nicht an einem Umrichter ausprobiert: Omron MX2 und JX, Mitsubishi FR-D700 und FR-E700, Siemens V20 und SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine und TopLine.",
+"tr": "Testé sur les variateurs : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525 (également via la ServMod Box), Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Créé à partir des manuels et non encore essayé sur un variateur : Omron MX2 et JX, Mitsubishi FR-D700 et FR-E700, Siemens V20 et SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine et TopLine.",
+"v": 3
+},
+"7a39c02f888a4c9c": {
+"en": "Cada variador y cada herramienta lleva una etiqueta que indica hasta dónde se ha comprobado. [1]Probado en un variador[/1] significa leído, escrito y restaurado en equipo real. [2]Parcialmente probado[/2] significa que algunas funciones se comprobaron en un variador y el resto no todavía. [3]Aún no probado en un variador[/3] y [4]Borrador[/4] significan que se construyó a partir del manual del fabricante o que solo se probó en un banco de pruebas. [5]En pruebas de campo[/5] y [6]Listo[/6] describen las herramientas de la aplicación. Si una etiqueta aquí alguna vez parece incorrecta, díganoslo.",
+"tr": "Chaque variateur et chaque outil porte une étiquette indiquant son niveau de vérification. [1]Testé sur un variateur[/1] signifie lu, écrit et restauré sur du matériel en fonctionnement. [2]Partiellement testé[/2] signifie que certaines fonctions ont été vérifiées sur un variateur et le reste non encore. [3]Pas encore essayé sur un variateur[/3] et [4]Brouillon[/4] signifient qu'il a été construit à partir du manuel du fabricant ou testé uniquement sur banc d'essai. [5]En test terrain[/5] et [6]Prêt[/6] décrivent les outils de l'application. Si une étiquette ici vous semble incorrecte, prévenez-nous.",
+"v": 3
+},
+"24a9ad7d0a7eb3fc": {
+"en": "Chaque variateur et chaque outil porte une étiquette indiquant son niveau de vérification. [1]Testé sur un variateur[/1] signifie lu, écrit et restauré sur du matériel en fonctionnement. [2]Partiellement testé[/2] signifie que certaines fonctions ont été vérifiées sur un variateur et le reste non encore. [3]Pas encore essayé sur un variateur[/3] et [4]Brouillon[/4] signifient qu'il a été construit à partir du manuel du fabricant ou testé uniquement sur banc d'essai. [5]En test terrain[/5] et [6]Prêt[/6] décrivent les outils de l'application. Si une étiquette ici vous semble incorrecte, prévenez-nous.",
+"tr": "Chaque variateur et chaque outil porte une étiquette indiquant son niveau de vérification. [1]Testé sur un variateur[/1] signifie lu, écrit et restauré sur du matériel en fonctionnement. [2]Partiellement testé[/2] signifie que certaines fonctions ont été vérifiées sur un variateur et le reste non encore. [3]Pas encore essayé sur un variateur[/3] et [4]Brouillon[/4] signifient qu'il a été construit à partir du manuel du fabricant ou testé uniquement sur banc d'essai. [5]En test terrain[/5] et [6]Prêt[/6] décrivent les outils de l'application. Si une étiquette ici vous semble incorrecte, prévenez-nous.",
+"v": 3
+},
+"2fc84486ce5d13b4": {
+"en": "Cada inversor de frequência e cada ferramenta carrega uma etiqueta que indica o quão longe foi a verificação. [1]Testado em um inversor de frequência[/1] significa lido, gravado e restaurado em equipamento ativo. [2]Parcialmente testado[/2] significa que algumas funções foram verificadas em um inversor de frequência e o restante ainda não. [3]Ainda não testado em um inversor de frequência[/3] e [4]Rascunho[/4] significam que foi construído a partir do manual do fabricante ou testado apenas em bancada. [5]Em teste de campo[/5] e [6]Pronto[/6] descrevem as ferramentas do aplicativo. Se uma etiqueta aqui parecer incorreta, nos avise.",
+"tr": "Chaque variateur et chaque outil porte une étiquette indiquant son niveau de vérification. [1]Testé sur un variateur[/1] signifie lu, écrit et restauré sur du matériel en fonctionnement. [2]Partiellement testé[/2] signifie que certaines fonctions ont été vérifiées sur un variateur et le reste non encore. [3]Pas encore essayé sur un variateur[/3] et [4]Brouillon[/4] signifient qu'il a été construit à partir du manuel du fabricant ou testé uniquement sur banc d'essai. [5]En test terrain[/5] et [6]Prêt[/6] décrivent les outils de l'application. Si une étiquette ici vous semble incorrecte, prévenez-nous.",
+"v": 3
+},
+"613dfa2b4712173c": {
+"en": "Faça backup, compare, edite, restaure e execute o motor manualmente em inversores de frequência da Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance e Yaskawa, e procure as causas de falhas. Testado em inversores reais: Hitachi WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525, Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 e Siemens MM420. Parcialmente testado: Hitachi WJ200, Danfoss FC 51 e Schneider ATV320. O restante é construído a partir dos manuais e ainda não foi testado em um inversor; cada inversor tem seu próprio status na página de Inversores.",
+"tr": "Effectuez une sauvegarde, comparez, modifiez, restaurez et exécutez le moteur manuellement sur les variateurs de fréquence Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance et Yaskawa, et recherchez les causes des défauts. Testé sur variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525, Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51 et Schneider ATV320. Le reste est construit à partir des manuels et n'a pas encore été testé sur un variateur ; chaque variateur a son propre statut sur la page Inversores.",
+"v": 3
+},
+"43ee0befdc5c6d10": {
+"en": "ServMod ist ein unabhängiges Werkzeug. Es wird nicht von Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell oder einem anderen Hersteller hergestellt, unterstützt oder genehmigt. Produkt- und Firmennamen gehören ihren jeweiligen Eigentümern. Verwenden Sie es auf eigenes Risiko und testen Sie es an einer Prüfbank, bevor Sie an Produktionsanlagen arbeiten; es ist keine Sicherheitsfunktion und kein Not-Aus. App-Version 0.99.296, in der Testphase. Erstellt von Dariusz Grabowski, Vereinigtes Königreich.",
+"tr": "ServMod est un outil indépendant. Il n’est ni fabriqué, ni supporté, ni approuvé par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ou tout autre fabricant. Les noms de produits et d’entreprises appartiennent à leurs propriétaires respectifs. Utilisez-le à vos propres risques et testez-le sur un banc d'essai avant de travailler sur des installations de production ; ce n'est pas une fonction de sécurité ni un arrêt d'urgence. Version de l'application 0.99.296, en phase de test. Créé par Dariusz Grabowski, Royaume-Uni.",
+"v": 3
+},
+"326a396f871f7a62": {
+"en": "Jeder Frequenzumrichter und jedes Werkzeug trägt ein Etikett, das angibt, wie weit es überprüft wurde. [1]An einem Umrichter getestet[/1] bedeutet gelesen, geschrieben und an betriebsbereiter Hardware wiederhergestellt. [2]Teilweise getestet[/2] bedeutet, dass einige Funktionen an einem Umrichter geprüft wurden und der Rest noch nicht. [3]Noch nicht an einem Umrichter ausprobiert[/3] und [4]Entwurf[/4] bedeuten, dass es nur anhand der Herstellerdokumentation erstellt oder am Prüfstand getestet wurde. [5]Im Feldtest[/5] und [6]Fertig[/6] beschreiben die Werkzeuge der App. Wenn ein Etikett hier falsch aussieht, teilen Sie uns dies bitte mit.",
+"tr": "Chaque variateur et chaque outil porte une étiquette indiquant le niveau de vérification effectué. [1]Testé sur un variateur[/1] signifie lu, écrit et restauré sur du matériel opérationnel. [2]Partiellement testé[/2] signifie que certaines fonctions ont été vérifiées sur un variateur et que le reste n'a pas encore été testé. [3]Pas encore essayé sur un variateur[/3] et [4]Brouillon[/4] signifient qu’il a été construit uniquement à partir de la documentation du fabricant ou testé sur un banc d’essai. [5]En test terrain[/5] et [6]Prêt[/6] décrivent les outils de l'application. Si une étiquette semble incorrecte ici, veuillez nous le signaler.",
+"v": 3
+},
+"f72801173dde060e": {
+"en": "Realice copias de seguridad, compare, edite, restaure y ejecute el motor manualmente en variadores de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance y Yaskawa, y busque las causas de los fallos. Probado en variadores reales: Hitachi WL200 y WJ-C1, Allen-Bradley PowerFlex 40 y 525, Danfoss FC 280, FC 302 y VLT 2800, Lenze 8400 a través de CAN, Mitsubishi FR-E800 y Siemens MM420. Parcialmente probado: Hitachi WJ200, Danfoss FC 51 y Schneider ATV320. El resto se ha construido a partir de los manuales y aún no se ha probado en un variador; cada variador tiene su propio estado en la página de Variadores.",
+"tr": "Effectuez des sauvegardes, comparez, éditez, restaurez et actionnez manuellement le moteur sur les variateurs de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance et Yaskawa, et recherchez les causes des défauts. Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525, Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51 et Schneider ATV320. Le reste a été construit à partir des manuels et n'a pas encore été testé sur un variateur ; chaque variateur a son propre statut sur la page Variateurs.",
+"v": 3
+},
+"539d2723632a6634": {
+"en": "Sichern, vergleichen, bearbeiten, wiederherstellen und den Motor manuell auf Umrichtern von Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance und Yaskawa betreiben sowie Störungsursachen nachschlagen. Getestet an realen Umrichtern: Hitachi WL200 und WJ-C1, Allen-Bradley PowerFlex 40 und 525, Danfoss FC 280, FC 302 und VLT 2800, Lenze 8400 über CAN, Mitsubishi FR-E800 und Siemens MM420. Teilweise getestet: Hitachi WJ200, Danfoss FC 51 und Schneider ATV320. Der Rest wurde anhand der Handbücher erstellt und noch nicht an einem Umrichter ausprobiert; jeder Umrichter hat seinen eigenen Status auf der Seite Umrichter.",
+"tr": "Sauvegardez, comparez, éditez, restaurez et actionnez manuellement le moteur sur les variateurs de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance et Yaskawa, ainsi que recherchez les causes des défauts. Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525, Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51 et Schneider ATV320. Le reste a été construit à partir des manuels et n'a pas encore été essayé sur un variateur ; chaque variateur a son propre statut sur la page Variateurs.",
+"v": 3
+},
+"4cb50c6f1761eaea": {
+"en": "Effectuez une sauvegarde, comparez, modifiez, restaurez et faites fonctionner le moteur manuellement sur les variateurs de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance et Yaskawa, et recherchez les causes des défauts. Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525, Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51 et Schneider ATV320. Le reste est construit à partir des manuels et n'a pas encore été essayé sur un variateur ; chaque variateur a son propre statut sur la page Variateurs.",
+"tr": "Effectuez une sauvegarde, comparez, modifiez, restaurez et faites fonctionner le moteur manuellement sur les variateurs de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance et Yaskawa, et recherchez les causes des défauts. Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525, Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51 et Schneider ATV320. Le reste est construit à partir des manuels et n'a pas encore été essayé sur un variateur ; chaque variateur a son propre statut sur la page Variateurs.",
+"v": 3
 }
 }
