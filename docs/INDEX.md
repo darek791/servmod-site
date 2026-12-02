@@ -240,3 +240,8 @@ All POST/DELETE need header `X-Requested-With: servmod` and same-origin. SQLite 
 
 ## 2026-12-01 – Sitemap
 - `sitemap.xml` (389 URLs, old /guides.html and /wiring.html gone): `lastmod` is now the day the page text last changed (hashes in `lastmod.json`, committed with the site), not the build day; translated pages carry `xhtml:link` hreflang alternates (en, pl, de, es, pt, fr, it, x-default). `priority` dropped (Google ignores it). Re-submit in Search Console after deploy.
+
+## 2026-12-02 – Translations complete, redirects pending
+- i18n: pl, de, es, pt, fr, it imported (second pass after last text changes); 1 segment per language still English. Parameter names/descriptions stay English by owner decision.
+- nginx redirects /guides.html and /wiring.html -> /connect.html (and language variants) are in nginx/servmod.conf but return 404 live; diagnose with tools/nginx_check.cmd (read-only).
+- Open: APP-055 (device pages JUMO, PF40, MM420, SIMOVERT 6SE21, iC2-Micro), phone screenshots (hero, Download steps, About, Connect photos, module shots).
