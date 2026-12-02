@@ -2,7 +2,8 @@
 "57f5f5efbc5990f5": {
 "en": "Menu",
 "tr": "Menu",
-"v": 3
+"v": 3,
+"rule": 1
 },
 "62bce9422ff2d14f": {
 "en": "Main",
@@ -589,8 +590,9 @@
 },
 "b7837eb0655474cb": {
 "en": "Carrier frequency",
-"tr": "Fréquence de porteur",
-"v": 3
+"tr": "Carrier frequency",
+"v": 3,
+"rule": 1
 },
 "cfcfb477137c32f2": {
 "en": "Careful by design",
@@ -759,13 +761,15 @@
 },
 "0908b51c5b632cee": {
 "en": "Acceleration time 1",
-"tr": "Temps d'accélération 1",
-"v": 3
+"tr": "Acceleration time 1",
+"v": 3,
+"rule": 1
 },
 "7676baa1391e742b": {
 "en": "Deceleration time 1",
-"tr": "Temps de décélération 1",
-"v": 3
+"tr": "Deceleration time 1",
+"v": 3,
+"rule": 1
 },
 "5d4031161ac10a19": {
 "en": "Printers and labels",
@@ -29274,6 +29278,2158 @@
 "4cb50c6f1761eaea": {
 "en": "Effectuez une sauvegarde, comparez, modifiez, restaurez et faites fonctionner le moteur manuellement sur les variateurs de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance et Yaskawa, et recherchez les causes des défauts. Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525, Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51 et Schneider ATV320. Le reste est construit à partir des manuels et n'a pas encore été essayé sur un variateur ; chaque variateur a son propre statut sur la page Variateurs.",
 "tr": "Effectuez une sauvegarde, comparez, modifiez, restaurez et faites fonctionner le moteur manuellement sur les variateurs de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance et Yaskawa, et recherchez les causes des défauts. Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525, Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51 et Schneider ATV320. Le reste est construit à partir des manuels et n'a pas encore été essayé sur un variateur ; chaque variateur a son propre statut sur la page Variateurs.",
+"v": 3
+},
+"579952a68acf223e": {
+"en": "Wiring diagram: Danfoss iC2-Micro, 2 box rs485",
+"tr": "Schéma de câblage: Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"02e0644ae53e6836": {
+"en": "Same brand: [1]Allen-Bradley PowerFlex 40[/1].",
+"tr": "Même marque: [1]Allen-Bradley PowerFlex 40[/1].",
+"v": 3,
+"rule": 1
+},
+"fc307e894fe8d05d": {
+"en": "[1]Supported equipment[/1] / Danfoss iC2-Micro",
+"tr": "[1]Équipements pris en charge[/1] / Danfoss iC2-Micro",
+"v": 3,
+"rule": 1
+},
+"4a5842a116492438": {
+"en": "Same brand: [1]Allen-Bradley PowerFlex 525[/1].",
+"tr": "Même marque: [1]Allen-Bradley PowerFlex 525[/1].",
+"v": 3,
+"rule": 1
+},
+"b0963dc661623796": {
+"en": "Wiring diagram: JUMO safetyM STB/STW 701150, usb",
+"tr": "Schéma de câblage: JUMO safetyM STB/STW 701150, USB",
+"v": 3,
+"rule": 1
+},
+"9b98793b4e8d0da2": {
+"en": "Wiring diagram: Siemens MICROMASTER 420, box rs485",
+"tr": "Schéma de câblage: Siemens MICROMASTER 420, ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"34a46419cac89712": {
+"en": "Wiring diagram: Danfoss iC2-Micro, 1 adapter rs485",
+"tr": "Schéma de câblage: Danfoss iC2-Micro, 1 adaptateur RS-485",
+"v": 3,
+"rule": 1
+},
+"8ed524d6bd44e9e5": {
+"en": "Wiring diagram: Siemens SIMOVERT P 6SE21, box rs485",
+"tr": "Schéma de câblage: Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"3dce0009b01a716d": {
+"en": "[1]Supported equipment[/1] / Siemens MICROMASTER 420",
+"tr": "[1]Équipements pris en charge[/1] / Siemens MICROMASTER 420",
+"v": 3,
+"rule": 1
+},
+"912c87c0b0d3fde1": {
+"en": "Wiring diagram: Allen-Bradley PowerFlex 40, box rs485",
+"tr": "Schéma de câblage: Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"v": 3,
+"rule": 1
+},
+"3b9edfbd891a7427": {
+"en": "[1]Supported equipment[/1] / Siemens SIMOVERT P 6SE21",
+"tr": "[1]Équipements pris en charge[/1] / Siemens SIMOVERT P 6SE21",
+"v": 3,
+"rule": 1
+},
+"44bc0a222854081f": {
+"en": "Wiring diagram: Siemens MICROMASTER 420, adapter rs485",
+"tr": "Schéma de câblage: Siemens MICROMASTER 420, adaptateur RS-485",
+"v": 3,
+"rule": 1
+},
+"e6f9896c198767f5": {
+"en": "Wiring diagram: Siemens SIMOVERT P 6SE21, adapter rs485",
+"tr": "Schéma de câblage: Siemens SIMOVERT P 6SE21, adaptateur RS-485",
+"v": 3,
+"rule": 1
+},
+"3ca80b853c5f3a3b": {
+"en": "[1]Supported equipment[/1] / Allen-Bradley PowerFlex 40",
+"tr": "[1]Équipements pris en charge[/1] / Allen-Bradley PowerFlex 40",
+"v": 3,
+"rule": 1
+},
+"00fbb8b916885701": {
+"en": "Wiring diagram: Allen-Bradley PowerFlex 40, adapter rs485",
+"tr": "Schéma de câblage: Allen-Bradley PowerFlex 40, adaptateur RS-485",
+"v": 3,
+"rule": 1
+},
+"d6546de9bca2f45a": {
+"en": "Siemens MICROMASTER 420 [1]Tested on a drive[/1] [2]Device page[/2]",
+"tr": "Siemens MICROMASTER 420 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3,
+"rule": 1
+},
+"b30961fb9ca0d448": {
+"en": "Danfoss iC2-Micro [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "Danfoss iC2-Micro [1]Pas encore testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3,
+"rule": 1
+},
+"bea909d6b7a20b18": {
+"en": "Danfoss iC2-Micro parameter backup and restore from an Android phone",
+"tr": "Sauvegarde et restauration des paramètres du Danfoss iC2-Micro depuis un téléphone Android",
+"v": 3,
+"rule": 1
+},
+"770d3a7e73e5499c": {
+"en": "Wiring diagram: JUMO safetyM STB/STW 701150 temperature limiter, usb",
+"tr": "Schéma de câblage: JUMO safetyM STB/STW 701150 temperature limiter, USB",
+"v": 3,
+"rule": 1
+},
+"d32efe3c6202f5ea": {
+"en": "Allen-Bradley PowerFlex 40 [1]Tested on a drive[/1] [2]Device page[/2]",
+"tr": "Allen-Bradley PowerFlex 40 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3,
+"rule": 1
+},
+"0c5fdfecf542a081": {
+"en": "Siemens MICROMASTER 420 parameter backup and restore from an Android phone",
+"tr": "Sauvegarde et restauration des paramètres du Siemens MICROMASTER 420 depuis un téléphone Android",
+"v": 3,
+"rule": 1
+},
+"d5d71cdce4c7d1d4": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Not yet tried on a drive[/1] [2]Device page[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Pas encore testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3,
+"rule": 1
+},
+"443c7f8879119a19": {
+"en": "Siemens SIMOVERT P 6SE21 parameter backup and restore from an Android phone",
+"tr": "Sauvegarde et restauration des paramètres du Siemens SIMOVERT P 6SE21 depuis un téléphone Android",
+"v": 3,
+"rule": 1
+},
+"fcbaa1941202a6cc": {
+"en": "[1]Supported equipment[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
+"tr": "[1]Équipements pris en charge[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
+"v": 3,
+"rule": 1
+},
+"c7f49948375e9de2": {
+"en": "Allen-Bradley PowerFlex 40 parameter backup and restore from an Android phone",
+"tr": "Sauvegarde et restauration des paramètres du Allen-Bradley PowerFlex 40 depuis un téléphone Android",
+"v": 3,
+"rule": 1
+},
+"b1d764ccc09197dd": {
+"en": "Danfoss iC2-Micro parameter backup and restore from an Android phone - ServMod",
+"tr": "Sauvegarde et restauration des paramètres du Danfoss iC2-Micro depuis un téléphone Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"9283e5a4ebb04e8c": {
+"en": "Siemens MICROMASTER 420 parameter backup and restore from an Android phone - ServMod",
+"tr": "Sauvegarde et restauration des paramètres du Siemens MICROMASTER 420 depuis un téléphone Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"51712a65cd275f0c": {
+"en": "Siemens SIMOVERT P 6SE21 parameter backup and restore from an Android phone - ServMod",
+"tr": "Sauvegarde et restauration des paramètres du Siemens SIMOVERT P 6SE21 depuis un téléphone Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"a3aa1c00c1efceb0": {
+"en": "Allen-Bradley PowerFlex 40 parameter backup and restore from an Android phone - ServMod",
+"tr": "Sauvegarde et restauration des paramètres du Allen-Bradley PowerFlex 40 depuis un téléphone Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"ab118e67be7904db": {
+"en": "Same brand: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3,
+"rule": 1
+},
+"857d4c3b523bc10e": {
+"en": "Same brand: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3,
+"rule": 1
+},
+"cba04389118aae22": {
+"en": "Same brand: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"tr": "Même marque: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"v": 3,
+"rule": 1
+},
+"5d7e6ed9b1895ac0": {
+"en": "Same brand: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3,
+"rule": 1
+},
+"6ff1d28ba8bd709f": {
+"en": "Same brand: [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque: [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3,
+"rule": 1
+},
+"b5905b60bacb26ee": {
+"en": "Same brand: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens MICROMASTER 420[/3].",
+"tr": "Même marque: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens MICROMASTER 420[/3].",
+"v": 3,
+"rule": 1
+},
+"5a9b94ae0d0bf51b": {
+"en": "Same brand: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3,
+"rule": 1
+},
+"52271f4700ab8ca6": {
+"en": "Same brand: [1]Siemens OP17 operator panel[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque: [1]Siemens OP17 operator panel[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3,
+"rule": 1
+},
+"3156b707ccf0e9e8": {
+"en": "[1]Danfoss iC2-Micro[/1]",
+"tr": "[1]Danfoss iC2-Micro[/1]",
+"v": 3
+},
+"da841591896d7508": {
+"en": "[1]Siemens MICROMASTER 420[/1]",
+"tr": "[1]Siemens MICROMASTER 420[/1]",
+"v": 3
+},
+"951093f08a54da44": {
+"en": "[1]Siemens SIMOVERT P 6SE21[/1]",
+"tr": "[1]Siemens SIMOVERT P 6SE21[/1]",
+"v": 3
+},
+"dee329d70146d7df": {
+"en": "[1]Allen-Bradley PowerFlex 40[/1]",
+"tr": "[1]Allen-Bradley PowerFlex 40[/1]",
+"v": 3
+},
+"3ac74100ffca9ee3": {
+"en": "[1]JUMO safetyM STB/STW 701150[/1]",
+"tr": "[1]JUMO safetyM STB/STW 701150[/1]",
+"v": 3
+},
+"740810cb5d9fd870": {
+"en": "[1]Kable i schematy podłączenia[/1]",
+"tr": "[1]Câbles et schémas de câblage[/1]",
+"v": 3
+},
+"f1362f29883c5329": {
+"en": "Lista falowników w tym samym układzie",
+"tr": "Liste des variateurs dans le même système",
+"v": 3
+},
+"831a97b2d4688b41": {
+"en": "[1]Podłączanie: kable i połączenia[/1]",
+"tr": "[1]Raccordement : câbles et connexions[/1]",
+"v": 3
+},
+"aca7d7f6fa11aa38": {
+"en": "Parameter descriptions stay in English.",
+"tr": "Les descriptions des paramètres restent en anglais.",
+"v": 3
+},
+"14395ed10d8df338": {
+"en": "73 wbudowane tapety, regulacja jasności",
+"tr": "73 fonds d'écran intégrés, réglage de la luminosité",
+"v": 3
+},
+"ab03cb60786fb4b9": {
+"en": "CAN przez ServMod Box lub adapter USB-CAN",
+"tr": "CAN via ServMod Box ou adaptateur USB-CAN",
+"v": 3
+},
+"864b802a19103a7b": {
+"en": "[1]Więcej ekranów i wszystkie narzędzia[/1]",
+"tr": "[1]Plus d'écrans et tous les outils[/1]",
+"v": 3
+},
+"c4472f3bae31a982": {
+"en": "FR-E700 używa tego samego profilu co FR-D700.",
+"tr": "Le FR-E700 utilise le même profil que le FR-D700.",
+"v": 3
+},
+"2dfeab888c1755de": {
+"en": "[1]Unterstützte Geräte[/1] / Danfoss iC2-Micro",
+"tr": "[1]Appareils pris en charge[/1] / Danfoss iC2-Micro",
+"v": 3
+},
+"874912e0a531947f": {
+"en": "[1]Equipos compatibles[/1] / Danfoss iC2-Micro",
+"tr": "[1]Equipos compatibles[/1] / Danfoss iC2-Micro",
+"v": 3
+},
+"085eed0c04cfc10a": {
+"en": "Anschlussplan: JUMO safetyM STB/STW 701150, USB",
+"tr": "Schéma de câblage : JUMO safetyM STB/STW 701150, USB",
+"v": 3
+},
+"49db32a9e05eb43f": {
+"en": "Misma marca: [1]Allen-Bradley PowerFlex 40[/1].",
+"tr": "Même marque : [1]Allen-Bradley PowerFlex 40[/1].",
+"v": 3
+},
+"0c0c44a623658c6e": {
+"en": "Même marque: [1]Allen-Bradley PowerFlex 40[/1].",
+"tr": "Même marque : [1]Allen-Bradley PowerFlex 40[/1].",
+"v": 3
+},
+"26b44f2be1614d60": {
+"en": "Ekran główny w opcjonalnym układzie z pokrętłem",
+"tr": "Écran principal avec disposition optionnelle et potentiomètre",
+"v": 3
+},
+"4e17bbb6044c6206": {
+"en": "Mesma marca: [1]Allen-Bradley PowerFlex 40[/1].",
+"tr": "Même marque : [1]Allen-Bradley PowerFlex 40[/1].",
+"v": 3
+},
+"4b9f1965dbc43e40": {
+"en": "Misma marca: [1]Allen-Bradley PowerFlex 525[/1].",
+"tr": "Même marque : [1]Allen-Bradley PowerFlex 525[/1].",
+"v": 3
+},
+"c5b4b9f06bc289b6": {
+"en": "Même marque: [1]Allen-Bradley PowerFlex 525[/1].",
+"tr": "Même marque : [1]Allen-Bradley PowerFlex 525[/1].",
+"v": 3
+},
+"4cf293083cdf47fe": {
+"en": "Stessa marca: [1]Allen-Bradley PowerFlex 40[/1].",
+"tr": "Même marque : [1]Allen-Bradley PowerFlex 40[/1].",
+"v": 3
+},
+"c2d009f9d4f0613e": {
+"en": "Mesma marca: [1]Allen-Bradley PowerFlex 525[/1].",
+"tr": "Même marque : [1]Allen-Bradley PowerFlex 525[/1].",
+"v": 3
+},
+"639eed5eea331707": {
+"en": "150 parameters (d001-d029, P031-P043, A051-A167).",
+"tr": "150 paramètres (d001-d029, P031-P043, A051-A167).",
+"v": 3
+},
+"3ac6f96579447014": {
+"en": "Gleiche Marke: [1]Allen-Bradley PowerFlex 40[/1].",
+"tr": "Même marque : [1]Allen-Bradley PowerFlex 40[/1].",
+"v": 3
+},
+"a63d28da6b0e4ce4": {
+"en": "Stessa marca: [1]Allen-Bradley PowerFlex 525[/1].",
+"tr": "Même marque : [1]Allen-Bradley PowerFlex 525[/1].",
+"v": 3
+},
+"d73151e35868a6fa": {
+"en": "Ta sama marka: [1]Allen-Bradley PowerFlex 40[/1].",
+"tr": "Même marque : [1]Allen-Bradley PowerFlex 40[/1].",
+"v": 3
+},
+"2562136431de1a38": {
+"en": "[1]Obsługiwane urządzenia[/1] / Danfoss iC2-Micro",
+"tr": "[1]Appareils pris en charge[/1] / Danfoss iC2-Micro",
+"v": 3
+},
+"7dd2a8a91a7e6f57": {
+"en": "Anschlussplan: Danfoss iC2-Micro, 1 Adapter RS-485",
+"tr": "Schéma de câblage : Danfoss iC2-Micro, 1 adaptateur RS-485",
+"v": 3
+},
+"99b03241269545c9": {
+"en": "Gleiche Marke: [1]Allen-Bradley PowerFlex 525[/1].",
+"tr": "Même marque : [1]Allen-Bradley PowerFlex 525[/1].",
+"v": 3
+},
+"5b4c2a9fd8460bfe": {
+"en": "Połączenia: kable i schematy podłączenia - ServMod",
+"tr": "Connexions : câbles et schémas de câblage - ServMod",
+"v": 3
+},
+"4df74aa823e7206f": {
+"en": "Ta sama marka: [1]Allen-Bradley PowerFlex 525[/1].",
+"tr": "La même marque : [1]Allen-Bradley PowerFlex 525[/1].",
+"v": 3
+},
+"cc290d65584ec2c8": {
+"en": "Schéma de câblage: JUMO safetyM STB/STW 701150, USB",
+"tr": "Schéma de câblage: JUMO safetyM STB/STW 701150, USB",
+"v": 3
+},
+"e926afe00a80aad5": {
+"en": "[1]Equipamentos compatíveis[/1] / Danfoss iC2-Micro",
+"tr": "[1]Équipements compatibles[/1] / Danfoss iC2-Micro",
+"v": 3
+},
+"e43f79898c2d7c8a": {
+"en": "[1]Unterstützte Geräte[/1] / Siemens MICROMASTER 420",
+"tr": "[1]Appareils pris en charge[/1] / Siemens MICROMASTER 420",
+"v": 3
+},
+"b7feba13b54c98d5": {
+"en": "[1]Equipos compatibles[/1] / Siemens MICROMASTER 420",
+"tr": "[1]Équipos compatibles[/1] / Siemens MICROMASTER 420",
+"v": 3
+},
+"9d6594252c8db813": {
+"en": "[1]Unterstützte Geräte[/1] / Siemens SIMOVERT P 6SE21",
+"tr": "[1]Appareils pris en charge[/1] / Siemens SIMOVERT P 6SE21",
+"v": 3
+},
+"f2f930c6c3c5f8de": {
+"en": "Esquema de conexión: JUMO safetyM STB/STW 701150, USB",
+"tr": "Schéma de connexion: JUMO safetyM STB/STW 701150, USB",
+"v": 3
+},
+"925ca35b53f5ba58": {
+"en": "[1]Equipos compatibles[/1] / Siemens SIMOVERT P 6SE21",
+"tr": "[1]Équipements compatibles[/1] / Siemens SIMOVERT P 6SE21",
+"v": 3
+},
+"b80273c112dbe536": {
+"en": "[1]Équipements pris en charge[/1] / Danfoss iC2-Micro",
+"tr": "[1]Équipements pris en charge[/1] / Danfoss iC2-Micro",
+"v": 3
+},
+"13380bd755dfe571": {
+"en": "[1]Apparecchiature supportate[/1] / Danfoss iC2-Micro",
+"tr": "[1]Équipements pris en charge[/1] / Danfoss iC2-Micro",
+"v": 3
+},
+"27de6d97bc182aec": {
+"en": "Schemat podłączenia: JUMO safetyM STB/STW 701150, USB",
+"tr": "Schéma de câblage : JUMO safetyM STB/STW 701150, USB",
+"v": 3
+},
+"bc6b9bd2a7b01b7c": {
+"en": "Diagrama de ligação: JUMO safetyM STB/STW 701150, USB",
+"tr": "Schéma de câblage : JUMO safetyM STB/STW 701150, USB",
+"v": 3
+},
+"21a4aff68ba0c60f": {
+"en": "Anschlussplan: Siemens MICROMASTER 420, Adapter RS-485",
+"tr": "Schéma de câblage : Siemens MICROMASTER 420, Adaptateur RS-485",
+"v": 3
+},
+"26f6ef14d567603e": {
+"en": "Anschlussplan: Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"tr": "Schéma de câblage : Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"v": 3
+},
+"38a8ec031b5d63a8": {
+"en": "[1]JUMO safetyM STB/STW 701150 temperature limiter[/1]",
+"tr": "[1]Limiteur de température JUMO safetyM STB/STW 701150[/1]",
+"v": 3
+},
+"37ae5e8675ae663f": {
+"en": "The app tells a PowerFlex 40 from a 520/525 by itself.",
+"tr": "L'application identifie un PowerFlex 40 par rapport à un 520/525 automatiquement.",
+"v": 3
+},
+"33f0b77dd59bdffc": {
+"en": "Anschlussplan: Siemens SIMOVERT P 6SE21, Adapter RS-485",
+"tr": "Schéma de câblage : Siemens SIMOVERT P 6SE21, Adaptateur RS-485",
+"v": 3
+},
+"7396246109c989cd": {
+"en": "[1]Unterstützte Geräte[/1] / Allen-Bradley PowerFlex 40",
+"tr": "[1]Appareils pris en charge[/1] / Allen-Bradley PowerFlex 40",
+"v": 3
+},
+"a060b76fb1799e9b": {
+"en": "[1]Equipos compatibles[/1] / Allen-Bradley PowerFlex 40",
+"tr": "[1]Equipos compatibles[/1] / Allen-Bradley PowerFlex 40",
+"v": 3
+},
+"c34b7b46594e0a91": {
+"en": "[1]Obsługiwane urządzenia[/1] / Siemens MICROMASTER 420",
+"tr": "[1]Obsługiwane urządzenia[/1] / Siemens MICROMASTER 420",
+"v": 3
+},
+"3daaded339d24405": {
+"en": "USS protocol, 9600 8E1 (P22 = 2), address in P21 (0-30).",
+"tr": "Protocole USS, 9600 8E1 (P22 = 2), adresse dans P21 (0-30).",
+"v": 3
+},
+"9f0938789811ffe9": {
+"en": "Schema di collegamento: JUMO safetyM STB/STW 701150, USB",
+"tr": "Schéma de collegamento : JUMO safetyM STB/STW 701150, USB",
+"v": 3
+},
+"271181482148be5b": {
+"en": "Schemat podłączenia: Danfoss iC2-Micro, 1 adapter RS-485",
+"tr": "Schemat podłączenia: Danfoss iC2-Micro, 1 adaptateur RS-485",
+"v": 3
+},
+"1b0b99f3f4aec394": {
+"en": "[1]Obsługiwane urządzenia[/1] / Siemens SIMOVERT P 6SE21",
+"tr": "[1]Obsługiwane urządzenia[/1] / Siemens SIMOVERT P 6SE21",
+"v": 3
+},
+"499c05be6b4ff02d": {
+"en": "Wygląd: wybierz ikony, listę lub koło dla każdego ekranu",
+"tr": "Apparence : choisissez des icônes, une liste ou un cercle pour chaque écran",
+"v": 3
+},
+"4b685b611e446558": {
+"en": "Anschlussplan: Allen-Bradley PowerFlex 40, Adapter RS-485",
+"tr": "Schéma de câblage : Allen-Bradley PowerFlex 40, Adaptateur RS-485",
+"v": 3
+},
+"1f162ace6fc4a711": {
+"en": "Schéma de câblage: Danfoss iC2-Micro, 1 adaptateur RS-485",
+"tr": "Schéma de câblage : Danfoss iC2-Micro, 1 adaptateur RS-485",
+"v": 3
+},
+"41579a72c0a53d05": {
+"en": "Wszystkie funkcje aplikacji sprawdzone na module testowym",
+"tr": "Toutes les fonctions de l'application vérifiées sur le module test",
+"v": 3
+},
+"e78aeea06b2221d3": {
+"en": "[1]Equipamentos compatíveis[/1] / Siemens MICROMASTER 420",
+"tr": "[1]Équipements compatibles[/1] / Siemens MICROMASTER 420",
+"v": 3
+},
+"7c89a46a2cbd4746": {
+"en": "Anschlussplan: Siemens MICROMASTER 420, ServMod Box RS-485",
+"tr": "Schéma de câblage : Siemens MICROMASTER 420, ServMod Box RS-485",
+"v": 3
+},
+"e583c1ad45429567": {
+"en": "Esquema de conexión: Danfoss iC2-Micro, 1 adaptador RS-485",
+"tr": "Schéma de connexion : Danfoss iC2-Micro, 1 adaptateur RS-485",
+"v": 3
+},
+"77e3134119b93887": {
+"en": "Schéma de câblage: Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"tr": "Schéma de câblage : Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"v": 3
+},
+"15747cfce50ae2ce": {
+"en": "[1]Obsługiwane urządzenia[/1] / Allen-Bradley PowerFlex 40",
+"tr": "[1]Appareils pris en charge[/1] / Allen-Bradley PowerFlex 40",
+"v": 3
+},
+"c170ca42c7c1e84f": {
+"en": "Diagrama de ligação: Danfoss iC2-Micro, 1 adaptador RS-485",
+"tr": "Schéma de câblage : Danfoss iC2-Micro, 1 adaptateur RS-485",
+"v": 3
+},
+"6f56ac65da3d9067": {
+"en": "[1]Equipamentos compatíveis[/1] / Siemens SIMOVERT P 6SE21",
+"tr": "[1]Équipements pris en charge[/1] / Siemens SIMOVERT P 6SE21",
+"v": 3
+},
+"e044903298cfb0ae": {
+"en": "Anschlussplan: Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"tr": "Schéma de câblage : Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"v": 3
+},
+"7069b92f557d54a3": {
+"en": "[1]Équipements pris en charge[/1] / Siemens MICROMASTER 420",
+"tr": "[1]Équipements pris en charge[/1] / Siemens MICROMASTER 420",
+"v": 3
+},
+"75ff4f9e553eadbf": {
+"en": "[1]Apparecchiature supportate[/1] / Siemens MICROMASTER 420",
+"tr": "[1]Équipements pris en charge[/1] / Siemens MICROMASTER 420",
+"v": 3
+},
+"ae0b7a04f3307276": {
+"en": "Esquema de conexión: Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"tr": "Schéma de connexion : Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"v": 3
+},
+"98eb0fc79b354bbd": {
+"en": "[1]Équipements pris en charge[/1] / Siemens SIMOVERT P 6SE21",
+"tr": "[1]Équipements pris en charge[/1] / Siemens SIMOVERT P 6SE21",
+"v": 3
+},
+"7c77ef997e8f4f88": {
+"en": "[1]Apparecchiature supportate[/1] / Siemens SIMOVERT P 6SE21",
+"tr": "[1]Équipements supportés[/1] / Siemens SIMOVERT P 6SE21",
+"v": 3
+},
+"e9e2bb3cf6ff0279": {
+"en": "Schemat podłączenia: Siemens MICROMASTER 420, adapter RS-485",
+"tr": "Schéma de câblage : Siemens MICROMASTER 420, adaptateur RS-485",
+"v": 3
+},
+"cb9357af07311bba": {
+"en": "Schemat podłączenia: Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"tr": "Schéma de câblage : Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"v": 3
+},
+"6bce3a510173b86e": {
+"en": "[1]W testach w terenie (JUMO); Omron E5CN Wersja robocza[/1]",
+"tr": "[1]En test terrain (JUMO); Omron E5CN Version Brouillon[/1]",
+"v": 3
+},
+"fe642c151c05f668": {
+"en": "Diagrama de ligação: Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"tr": "Diagrama de ligação : Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"v": 3
+},
+"6402a9770d1aef86": {
+"en": "[1]Equipamentos compatíveis[/1] / Allen-Bradley PowerFlex 40",
+"tr": "[1]Équipements compatibles[/1] / Allen-Bradley PowerFlex 40",
+"v": 3
+},
+"df5dfb8d8e27a179": {
+"en": "Anschlussplan: Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"tr": "Schéma de câblage : Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"v": 3
+},
+"1023eca214f75da3": {
+"en": "USS protocol, not Modbus. 9600 8E1, address 0 (P2010, P2011).",
+"tr": "Protocole USS, pas Modbus. 9600 8E1, adresse 0 (P2010, P2011).",
+"v": 3
+},
+"96eee0249c2ad7d4": {
+"en": "Writing P0700 resets the digital input functions P0701-P0703.",
+"tr": "L'écriture de P0700 réinitialise les fonctions d'entrée numérique P0701-P0703.",
+"v": 3
+},
+"d04c41cd1b9ec9d5": {
+"en": "Schéma de câblage: Siemens MICROMASTER 420, adaptateur RS-485",
+"tr": "Schéma de câblage: Siemens MICROMASTER 420, adaptateur RS-485",
+"v": 3
+},
+"40dd5d879bbeb589": {
+"en": "Schemat podłączenia: Siemens SIMOVERT P 6SE21, adapter RS-485",
+"tr": "Schémat podłączenia: Siemens SIMOVERT P 6SE21, adapter RS-485",
+"v": 3
+},
+"c22a5b2e0aa25966": {
+"en": "Adapter RS-485. Falownik FR-E700 wykorzystuje ten sam profil.",
+"tr": "Adaptateur RS-485. Le variateur FR-E700 utilise le même profil.",
+"v": 3
+},
+"5225fa2f75bf6f09": {
+"en": "377 parameters, addressed by menu index (for example 5.5.3.7).",
+"tr": "377 paramètres, adressés par l'index de menu (par exemple 5.5.3.7).",
+"v": 3
+},
+"a00848a567f59b32": {
+"en": "Compare a backup with a module and see every difference. Free.",
+"tr": "Comparez une sauvegarde avec un module et voyez chaque différence. Free.",
+"v": 3
+},
+"cf57859260f835c1": {
+"en": "Esquema de conexión: Siemens MICROMASTER 420, adaptador RS-485",
+"tr": "Esquema de conexión: Siemens MICROMASTER 420, adaptador RS-485",
+"v": 3
+},
+"9fa6c46dd919a029": {
+"en": "Schéma de câblage: Siemens MICROMASTER 420, ServMod Box RS-485",
+"tr": "Schéma de câblage: Siemens MICROMASTER 420, ServMod Box RS-485",
+"v": 3
+},
+"cef572bf0ca67110": {
+"en": "Schéma de câblage: Siemens SIMOVERT P 6SE21, adaptateur RS-485",
+"tr": "Schéma de câblage: Siemens SIMOVERT P 6SE21, adaptateur RS-485",
+"v": 3
+},
+"7680a37ecb5d3a08": {
+"en": "[1]Équipements pris en charge[/1] / Allen-Bradley PowerFlex 40",
+"tr": "[1]Équipements pris en charge[/1] / Allen-Bradley PowerFlex 40",
+"v": 3
+},
+"bd8e4e1d18ae6f89": {
+"en": "Schema di collegamento: Danfoss iC2-Micro, 1 adattatore RS-485",
+"tr": "Schéma de câblage: Danfoss iC2-Micro, 1 adaptateur RS-485",
+"v": 3
+},
+"eb2690f63f615fd4": {
+"en": "[1]Apparecchiature supportate[/1] / Allen-Bradley PowerFlex 40",
+"tr": "[1]Apparecchiature supportate[/1] / Allen-Bradley PowerFlex 40",
+"v": 3
+},
+"2b57f449ff6c8ed2": {
+"en": "Diagrama de ligação: Siemens MICROMASTER 420, adaptador RS-485",
+"tr": "Diagrama de ligação: Siemens MICROMASTER 420, adaptador RS-485",
+"v": 3
+},
+"8992b1edd5bb4eda": {
+"en": "Esquema de conexión: Siemens SIMOVERT P 6SE21, adaptador RS-485",
+"tr": "Schéma de connexion: Siemens SIMOVERT P 6SE21, adaptateur RS-485",
+"v": 3
+},
+"dc4fdf588bb7e810": {
+"en": "Schéma de câblage: Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"tr": "Schéma de câblage: Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"v": 3
+},
+"476a7368c1d06c05": {
+"en": "Schema di collegamento: Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"tr": "Schéma de câblage: Danfoss iC2-Micro, 2 ServMod Box RS-485",
+"v": 3
+},
+"3da8f1e06154a487": {
+"en": "Schemat podłączenia: Allen-Bradley PowerFlex 40, adapter RS-485",
+"tr": "Schéma de câblage : Allen-Bradley PowerFlex 40, adaptateur RS-485",
+"v": 3
+},
+"858771f46ccb7a00": {
+"en": "Diagrama de ligação: Siemens SIMOVERT P 6SE21, adaptador RS-485",
+"tr": "Diagrama de ligação : Siemens SIMOVERT P 6SE21, adaptateur RS-485",
+"v": 3
+},
+"f381ba0015bf95e2": {
+"en": "Author: Dariusz Grabowski. Maintenance engineer, United Kingdom.",
+"tr": "Auteur : Dariusz Grabowski. Ingénieur maintenance, Royaume-Uni.",
+"v": 3
+},
+"ee2cfda2a41bef1b": {
+"en": "Esquema de conexión: Siemens MICROMASTER 420, ServMod Box RS-485",
+"tr": "Schéma de connexion : Siemens MICROMASTER 420, ServMod Box RS-485",
+"v": 3
+},
+"39a8e73f034be8b4": {
+"en": "Schéma de câblage: Allen-Bradley PowerFlex 40, adaptateur RS-485",
+"tr": "Schéma de câblage : Allen-Bradley PowerFlex 40, adaptateur RS-485",
+"v": 3
+},
+"53212d810d8bc3c2": {
+"en": "Schemat podłączenia: Siemens MICROMASTER 420, ServMod Box RS-485",
+"tr": "Schéma de câblage : Siemens MICROMASTER 420, ServMod Box RS-485",
+"v": 3
+},
+"b75311c67c1877d1": {
+"en": "Diagrama de ligação: Siemens MICROMASTER 420, ServMod Box RS-485",
+"tr": "Diagrama de ligação : Siemens MICROMASTER 420, ServMod Box RS-485",
+"v": 3
+},
+"300ad5664cc4746d": {
+"en": "Replace drive and conversion to or from an iC2 are not supported.",
+"tr": "Le remplacement du variateur et la conversion vers ou depuis un iC2 ne sont pas pris en charge.",
+"v": 3
+},
+"09ab7cde62f882d6": {
+"en": "Esquema de conexión: Allen-Bradley PowerFlex 40, adaptador RS-485",
+"tr": "Schéma de câblage : Allen-Bradley PowerFlex 40, adaptateur RS-485",
+"v": 3
+},
+"41d40c9d1e9b73bb": {
+"en": "Esquema de conexión: Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"tr": "Schéma de câblage : Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"v": 3
+},
+"d5b8de4e3f52619b": {
+"en": "Schéma de câblage: Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"tr": "Schéma de câblage : Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"v": 3
+},
+"dbdc3bf5ac8b8708": {
+"en": "Schemat podłączenia: Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"tr": "Schéma de câblage : Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"v": 3
+},
+"6f028cdbb706dba5": {
+"en": "Bezpośredni telefon USB pokazuje również programy EzSQ falownika.",
+"tr": "Le téléphone USB direct affiche également les programmes EzSQ du variateur.",
+"v": 3
+},
+"a09a697258997545": {
+"en": "Diagrama de ligação: Allen-Bradley PowerFlex 40, adaptador RS-485",
+"tr": "Diagrama de ligação : Allen-Bradley PowerFlex 40, adaptateur RS-485",
+"v": 3
+},
+"057bfaae492d372a": {
+"en": "Diagrama de ligação: Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"tr": "Diagrama de ligação : Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"v": 3
+},
+"ce5826ec081e6f21": {
+"en": "Schema di collegamento: Siemens MICROMASTER 420, adattatore RS-485",
+"tr": "Schéma di collegamento : Siemens MICROMASTER 420, adattatore RS-485",
+"v": 3
+},
+"9a67bdfd316df157": {
+"en": "Anschlussplan: JUMO safetyM STB/STW 701150 temperature limiter, USB",
+"tr": "Schéma de câblage : JUMO safetyM STB/STW 701150 limiteur de température, USB",
+"v": 3
+},
+"a576164a2e714dcc": {
+"en": "Esquema de conexión: Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"tr": "Esquema de conexión : Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"v": 3
+},
+"c8820c1af50a1c5d": {
+"en": "Schema di collegamento: Siemens MICROMASTER 420, ServMod Box RS-485",
+"tr": "Schema di collegamento : Siemens MICROMASTER 420, ServMod Box RS-485",
+"v": 3
+},
+"c7487f39109a013e": {
+"en": "Schema di collegamento: Siemens SIMOVERT P 6SE21, adattatore RS-485",
+"tr": "Schema di collegamento : Siemens SIMOVERT P 6SE21, adaptateur RS-485",
+"v": 3
+},
+"11c17f442f06ba46": {
+"en": "Schemat podłączenia: Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"tr": "Schemat podłączenia : Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"v": 3
+},
+"dc0642b62a9545a9": {
+"en": "Diagrama de ligação: Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"tr": "Diagrama de ligação : Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"v": 3
+},
+"2df030d89420c7e0": {
+"en": "Schema di collegamento: Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"tr": "Schema di collegamento : Siemens SIMOVERT P 6SE21, ServMod Box RS-485",
+"v": 3
+},
+"a09574d46a0aeb7b": {
+"en": "Schema di collegamento: Allen-Bradley PowerFlex 40, adattatore RS-485",
+"tr": "Schema di collegamento : Allen-Bradley PowerFlex 40, adaptateur RS-485",
+"v": 3
+},
+"6971473435729794": {
+"en": "Kopia zapasowa i przywracanie parametrów falownika z telefonu Android",
+"tr": "Sauvegarde et restauration des paramètres du variateur depuis un téléphone Android",
+"v": 3
+},
+"de536f3e43f82949": {
+"en": "Hitachi WJ200 [1]Częściowo przetestowane[/1] [2]Strona urządzenia[/2]",
+"tr": "Hitachi WJ200 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"5cad771d6d4c4a8c": {
+"en": "JUMO safetyM STB/STW 701150 [1]In field testing[/1] [2]Device page[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]En test terrain[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"646bb9903fe0ce7f": {
+"en": "Schema di collegamento: Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"tr": "Schéma de câblage : Allen-Bradley PowerFlex 40, ServMod Box RS-485",
+"v": 3
+},
+"5b31ea87d769b0b1": {
+"en": "Siemens MICROMASTER 420 [1]Am Umrichter getestet[/1] [2]Geräteseite[/2]",
+"tr": "Siemens MICROMASTER 420 [1]Testé sur le variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"b850f0a58d74a5b8": {
+"en": "Schéma de câblage: JUMO safetyM STB/STW 701150 temperature limiter, USB",
+"tr": "Schéma de câblage : Limiteur de température JUMO safetyM STB/STW 701150, USB",
+"v": 3
+},
+"fdb1c1831afaf657": {
+"en": "Menu skanera OBD2 (Wersja robocza, nie testowane jeszcze w samochodzie)",
+"tr": "Menu du scanner OBD2 (Version Brouillon, non encore testé en conditions réelles)",
+"v": 3
+},
+"ad77808a6f392899": {
+"en": "Schneider ATV320 [1]Częściowo przetestowane[/1] [2]Strona urządzenia[/2]",
+"tr": "Schneider ATV320 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"9f1e0b668651532c": {
+"en": "Esquema de conexión: JUMO safetyM STB/STW 701150 temperature limiter, USB",
+"tr": "Schéma de câblage : limiteur de température JUMO safetyM STB/STW 701150, USB",
+"v": 3
+},
+"a213c64e2b978f43": {
+"en": "RS-485 przez adapter USB-RS485. Profil zbudowany na podstawie instrukcji.",
+"tr": "RS-485 via un adaptateur USB-RS485. Profil basé sur les instructions.",
+"v": 3
+},
+"27d0f1f21a97ffb8": {
+"en": "Schemat podłączenia: JUMO safetyM STB/STW 701150 temperature limiter, USB",
+"tr": "Schéma de connexion : limiteur de température JUMO safetyM STB/STW 701150, USB",
+"v": 3
+},
+"4ca5252651d6d368": {
+"en": "Diagrama de ligação: JUMO safetyM STB/STW 701150 temperature limiter, USB",
+"tr": "Diagrama de ligação : limiteur de température JUMO safetyM STB/STW 701150, USB",
+"v": 3
+},
+"936936022062ab37": {
+"en": "Allen-Bradley PowerFlex 40 [1]Am Umrichter getestet[/1] [2]Geräteseite[/2]",
+"tr": "Allen-Bradley PowerFlex 40 [1]Testé sur l'onduleur[/1] [2]Côté appareil[/2]",
+"v": 3
+},
+"ab3e3e5f6b15c50c": {
+"en": "Not covered: wire resistance, current-input scaling and the relay counter.",
+"tr": "Non couvert : résistance des fils, mise à l'échelle de l'entrée courant et le compteur relais.",
+"v": 3
+},
+"3fa6cf74a51549bd": {
+"en": "Ekran błędów z przyczynami i notatkami o resetowaniu z instrukcji obsługi.",
+"tr": "Écran des défauts avec les causes et notes de réinitialisation tirées du manuel d'utilisation.",
+"v": 3
+},
+"dba7db88e40a68ab": {
+"en": "USB-RS485 adapter on terminals 14 (P+) and 15 (N-), with 0 V on terminal 2.",
+"tr": "Adaptateur USB-RS485 sur les bornes 14 (P+) et 15 (N-), avec 0 V sur la borne 2.",
+"v": 3
+},
+"734bcec5d0d2d49d": {
+"en": "Kabel USB (mini-USB) z falownika, lub adapter USB-RS485 na zaciskach RS-485",
+"tr": "Câble USB (mini-USB) depuis le variateur, ou adaptateur USB-RS485 sur les bornes RS-485",
+"v": 3
+},
+"4eda95aed5757080": {
+"en": "Danfoss iC2-Micro [1]Noch nicht am Umrichter getestet[/1] [2]Geräteseite[/2]",
+"tr": "Danfoss iC2-Micro [1]Non testé sur le variateur[/1] [2]Côté appareil[/2]",
+"v": 3
+},
+"917c0f2f31a2581b": {
+"en": "[1]Unterstützte Geräte[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
+"tr": "[1]Appareils pris en charge[/1] / Limiteur de température JUMO safetyM STB/STW 701150",
+"v": 3
+},
+"ec631d6acb214740": {
+"en": "[1]Equipos compatibles[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
+"tr": "[1]Equipos compatibles[/1] / Limiteur de température JUMO safetyM STB/STW 701150",
+"v": 3
+},
+"ff0970a80c650fda": {
+"en": "Schema di collegamento: JUMO safetyM STB/STW 701150 temperature limiter, USB",
+"tr": "Schéma de câblage : limiteur de température JUMO safetyM STB/STW 701150, USB",
+"v": 3
+},
+"9549e284ed198d40": {
+"en": "Backup e ripristino dei parametri di Danfoss iC2-Micro da un telefono Android",
+"tr": "Sauvegarde et restauration des paramètres du Danfoss iC2-Micro depuis un téléphone Android",
+"v": 3
+},
+"1d3422e7df2b0966": {
+"en": "Język interfejsu: siedem, przetłumaczone maszynowo i jeszcze niezweryfikowane",
+"tr": "Langue de l'interface : sept, traduite automatiquement et non encore vérifiée",
+"v": 3
+},
+"7e9616d2d1a2db92": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by JUMO.",
+"tr": "ServMod est un outil indépendant. Il n’est pas fabriqué, approuvé ou supporté par JUMO.",
+"v": 3
+},
+"0dfcb573bd20a463": {
+"en": "Value scaling (for example P08 = 50.0 Hz) is still to be confirmed on a drive.",
+"tr": "La mise à l'échelle des valeurs (par exemple P08 = 50,0 Hz) doit encore être confirmée sur un variateur.",
+"v": 3
+},
+"e0affd6819e1e60c": {
+"en": "Read the 45 setup parameters and save them as a backup file on the phone. Free.",
+"tr": "Lisez les 45 paramètres de configuration et enregistrez-les comme une sauvegarde sur le téléphone. Free.",
+"v": 3
+},
+"45b21dd101f047a6": {
+"en": "Siemens MICROMASTER 420 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"tr": "Siemens MICROMASTER 420 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"4fbf6c833a034527": {
+"en": "Siemens MICROMASTER 420 [1]Sprawdzono na falowniku[/1] [2]Strona urządzenia[/2]",
+"tr": "Siemens MICROMASTER 420 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"cb9014ac7cdf1dfd": {
+"en": "[1]Obsługiwane urządzenia[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
+"tr": "[1]Appareils pris en charge[/1] / Limiteur de température JUMO safetyM STB/STW 701150",
+"v": 3
+},
+"ef07611e42228fad": {
+"en": "At most 32 registers are read at a time. The PowerFlex 4 (22A) is not supported.",
+"tr": "Au maximum 32 registres sont lus à la fois. Le PowerFlex 4 (22A) n'est pas pris en charge.",
+"v": 3
+},
+"1a7974122a3cd5f5": {
+"en": "Wybór tapety ServMod z suwakami do regulacji jasności i siatką wbudowanych tapet",
+"tr": "Sélection du fond d'écran ServMod avec des curseurs pour régler la luminosité et une grille de fonds d'écran intégrés",
+"v": 3
+},
+"8bf8ee327f5307c2": {
+"en": "Kopia zapasowa i przywracanie parametrów Danfoss iC2-Micro z telefonu z Androidem",
+"tr": "Sauvegarde et restauration des paramètres Danfoss iC2-Micro depuis un téléphone Android",
+"v": 3
+},
+"7a209436ef8a76f0": {
+"en": "[1]Equipamentos compatíveis[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
+"tr": "[1]Equipements compatibles[/1] / Limiteur de température JUMO safetyM STB/STW 701150",
+"v": 3
+},
+"e480e758dc81f6b2": {
+"en": "Allen-Bradley PowerFlex 40 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"tr": "Allen-Bradley PowerFlex 40 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"84ac18cca6bff1f3": {
+"en": "Allen-Bradley PowerFlex 40 [1]Sprawdzono na falowniku[/1] [2]Strona urządzenia[/2]",
+"tr": "Allen-Bradley PowerFlex 40 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"c538c8bb7d9e0ba3": {
+"en": "Siemens MICROMASTER 420 [1]Testado em um inversor[/1] [2]Página do dispositivo[/2]",
+"tr": "Siemens MICROMASTER 420 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"d7244bb8f3a629a7": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Noch nicht am Umrichter getestet[/1] [2]Geräteseite[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Non testé sur le variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"d32b83ad16e2c340": {
+"en": "Danfoss iC2-Micro: Parameter sichern und wiederherstellen mit einem Android-Telefon",
+"tr": "Danfoss iC2-Micro : Sauvegarder et restaurer les paramètres avec un téléphone Android",
+"v": 3
+},
+"d70b3e23ab6c9a37": {
+"en": "Siemens MICROMASTER 420 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"tr": "Siemens MICROMASTER 420 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"52975c9174de6a73": {
+"en": "[1]Équipements pris en charge[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
+"tr": "[1]Equipements pris en charge[/1] / Limiteur de température JUMO safetyM STB/STW 701150",
+"v": 3
+},
+"d4ad63938e645724": {
+"en": "Siemens MICROMASTER 420 [1]Provato su un inverter[/1] [2]Pagina del dispositivo[/2]",
+"tr": "Siemens MICROMASTER 420 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"2ca41fec2c7485e6": {
+"en": "[1]Apparecchiature supportate[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
+"tr": "[1]Équipements pris en charge[/1] / JUMO safetyM STB/STW 701150 régulateur de température",
+"v": 3
+},
+"273478d5b00e7301": {
+"en": "Backup e ripristino dei parametri di Siemens MICROMASTER 420 da un telefono Android",
+"tr": "Sauvegarde et restauration des paramètres de Siemens MICROMASTER 420 depuis un téléphone Android",
+"v": 3
+},
+"41de887cbe8a5fd3": {
+"en": "Danfoss iC2-Micro [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"tr": "Danfoss iC2-Micro [1]Pas encore testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"d3e645e553982fef": {
+"en": "Danfoss iC2-Micro [1]Pas encore testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"tr": "Danfoss iC2-Micro [1]Pas encore testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"29b937ab162d3679": {
+"en": "Backup e ripristino dei parametri di Siemens SIMOVERT P 6SE21 da un telefono Android",
+"tr": "Sauvegarde et restauration des paramètres de Siemens SIMOVERT P 6SE21 depuis un téléphone Android",
+"v": 3
+},
+"31973fd494bb425d": {
+"en": "[1]Not yet tried on a drive[/1] Not yet tried on a real drive. Built from the manual.",
+"tr": "[1]Pas encore essayé sur un variateur[/1] Pas encore essayé sur un variateur réel. Construit à partir du manuel.",
+"v": 3
+},
+"c11bb8bb21c3e962": {
+"en": "Danfoss iC2-Micro [1]Jeszcze nie sprawdzono na falowniku[/1] [2]Strona urządzenia[/2]",
+"tr": "Danfoss iC2-Micro [1]Pas encore testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"5b2163be346a52f5": {
+"en": "Allen-Bradley PowerFlex 40 [1]Testado em um inversor[/1] [2]Página do dispositivo[/2]",
+"tr": "Allen-Bradley PowerFlex 40 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"a7a184977bbb2fc2": {
+"en": "Allen-Bradley PowerFlex 40 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"tr": "Allen-Bradley PowerFlex 40 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"2a9606a3d6757b9d": {
+"en": "Allen-Bradley PowerFlex 40 [1]Provato su un inverter[/1] [2]Pagina del dispositivo[/2]",
+"tr": "Allen-Bradley PowerFlex 40 [1]Provato su un inverter[/1] [2]Pagina del dispositivo[/2]",
+"v": 3
+},
+"4e427b82b99930c4": {
+"en": "Backup e ripristino dei parametri di Allen-Bradley PowerFlex 40 da un telefono Android",
+"tr": "Sauvegarde et restauration des paramètres de l'Allen-Bradley PowerFlex 40 depuis un téléphone Android",
+"v": 3
+},
+"d37c41024b31b7ea": {
+"en": "Ustawienia wyglądu ServMod: dla każdego ekranu wybierz normalny układ lub widok kołowy",
+"tr": "Configuration de l'apparence ServMod : pour chaque écran, choisissez la disposition normale ou la vue circulaire",
+"v": 3
+},
+"d1cdff415eb05134": {
+"en": "Danfoss iC2-Micro [1]Ainda não testado em um inversor[/1] [2]Página do dispositivo[/2]",
+"tr": "Danfoss iC2-Micro [1]Pas encore testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"972418b8534f807c": {
+"en": "JUMO safetyM STB/STW 701150 temperature limiter: backup and write from an Android phone",
+"tr": "Limiteur de température JUMO safetyM STB/STW 701150 : sauvegarde et écriture depuis un téléphone Android",
+"v": 3
+},
+"1de0088d68eedf15": {
+"en": "Backup e ripristino dei parametri di Danfoss iC2-Micro da un telefono Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres du Danfoss iC2-Micro depuis un téléphone Android - ServMod",
+"v": 3
+},
+"49c51815afefcebc": {
+"en": "Kopia zapasowa i przywracanie parametrów Siemens MICROMASTER 420 z telefonu z Androidem",
+"tr": "Sauvegarde et restauration des paramètres Siemens MICROMASTER 420 depuis un téléphone Android",
+"v": 3
+},
+"b99f82c02b379dcd": {
+"en": "Backup e restauração de parâmetros do Danfoss iC2-Micro a partir de um telefone Android",
+"tr": "Sauvegarde et restauration des paramètres du Danfoss iC2-Micro à partir d'un téléphone Android",
+"v": 3
+},
+"e817be6e3729f00f": {
+"en": "Danfoss iC2-Micro [1]Non ancora provato su un inverter[/1] [2]Pagina del dispositivo[/2]",
+"tr": "Danfoss iC2-Micro [1]Non encore testé sur un variateur[/1] [2]Page de l’appareil[/2]",
+"v": 3
+},
+"22fdb1e83123f0bf": {
+"en": "Kabel USB bezpośrednio z telefonu (OTG) do portu micro-USB pod klapką panelu sterowania.",
+"tr": "Câble USB directement depuis le téléphone (OTG) vers le port micro-USB sous le capot du panneau de commande.",
+"v": 3
+},
+"b42914603eb4ee0a": {
+"en": "Kopia zapasowa i przywracanie parametrów Siemens SIMOVERT P 6SE21 z telefonu z Androidem",
+"tr": "Sauvegarde et restauration des paramètres Siemens SIMOVERT P 6SE21 depuis un téléphone Android",
+"v": 3
+},
+"2e04bc9148e17323": {
+"en": "Siemens MICROMASTER 420: Parameter sichern und wiederherstellen mit einem Android-Telefon",
+"tr": "Siemens MICROMASTER 420 : Sauvegarder et restaurer les paramètres avec un téléphone Android",
+"v": 3
+},
+"a3f38f4687db582a": {
+"en": "Telefon z Androidem 7.0 lub nowszym z obsługą USB host (OTG). Reszta zależy od falownika.",
+"tr": "Téléphone Android 7.0 ou supérieur avec prise en charge USB host (OTG). Le reste dépend du variateur.",
+"v": 3
+},
+"4115769668263edb": {
+"en": "USB-RS485 adapter on the RS-485 terminals of the drive. Switch S640 is the bus terminator.",
+"tr": "Adaptateur USB-RS485 sur les bornes RS-485 du variateur. L'interrupteur S640 est la terminaison de bus.",
+"v": 3
+},
+"e9bc17837f16f275": {
+"en": "Siemens SIMOVERT P 6SE21: Parameter sichern und wiederherstellen mit einem Android-Telefon",
+"tr": "Siemens SIMOVERT P 6SE21 : Sauvegarder et restaurer les paramètres avec un téléphone Android",
+"v": 3
+},
+"0a2abf8a22fae022": {
+"en": "USS must be switched on by hand on the drive keypad: P20 = 3. The app does not change P20.",
+"tr": "USS doit être activé manuellement sur le clavier (du variateur) : P20 = 3. L'application ne modifie pas P20.",
+"v": 3
+},
+"3164fff72df64841": {
+"en": "Misma marca: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque : [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"ef6306ae804be38c": {
+"en": "Même marque: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque : [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"0076bd5ee798eebe": {
+"en": "Sauvegarde et restauration des paramètres du Danfoss iC2-Micro depuis un téléphone Android",
+"tr": "Sauvegarde et restauration des paramètres du Danfoss iC2-Micro depuis un téléphone Android",
+"v": 3
+},
+"21dde64e6e4cb527": {
+"en": "Falowniki z portem USB, takie jak Hitachi WL200 i Danfoss FC 280: kabel USB i adapter OTG.",
+"tr": "Variateurs avec port USB, tels que Hitachi WL200 et Danfoss FC 280 : câble USB et adaptateur OTG.",
+"v": 3
+},
+"ee601cded1c4d831": {
+"en": "Kopia zapasowa i przywracanie parametrów Allen-Bradley PowerFlex 40 z telefonu z Androidem",
+"tr": "Sauvegarde et restauration des paramètres Allen-Bradley PowerFlex 40 depuis un téléphone Android",
+"v": 3
+},
+"afeb8467b42e415a": {
+"en": "Mesma marca: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque : [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"085cdd9dc7069fd5": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Aún no probado en un variador[/1] [2]Página del dispositivo[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Pas encore testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"45a3a2c535ad64e0": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Pas encore testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Pas encore testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"71464f23d7d8cdbc": {
+"en": "Stessa marca: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque : [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"196b90be322aa07c": {
+"en": "Falowniki z RS-485: adapter USB-RS485 (chip FTDI, CP210x, CH34x lub CH343) lub ServMod Box.",
+"tr": "Variateurs avec RS-485 : adaptateur USB-RS485 (puce FTDI, CP210x, CH34x ou CH343) ou ServMod Box.",
+"v": 3
+},
+"4658bf7430405fc5": {
+"en": "Kopia zapasowa i przywracanie parametrów Danfoss iC2-Micro z telefonu z Androidem - ServMod",
+"tr": "Sauvegarde et restauration des paramètres Danfoss iC2-Micro depuis un téléphone Android - ServMod",
+"v": 3
+},
+"9f1c6bbc48bd826c": {
+"en": "Allen-Bradley PowerFlex 40: Parameter sichern und wiederherstellen mit einem Android-Telefon",
+"tr": "Allen-Bradley PowerFlex 40 : Sauvegarder et restaurer les paramètres avec un téléphone Android",
+"v": 3
+},
+"c3e46223c9c0ef95": {
+"en": "Gleiche Marke: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque : [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"81c1c37b11843732": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Jeszcze nie sprawdzono na falowniku[/1] [2]Strona urządzenia[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Pas encore testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"d18f20d7483c7d9f": {
+"en": "Ta sama marka: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "La même marque : [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"7e2c3d964874fb53": {
+"en": "Danfoss iC2-Micro: Parameter sichern und wiederherstellen mit einem Android-Telefon - ServMod",
+"tr": "Danfoss iC2-Micro : Sauvegarde et restauration des paramètres avec un téléphone Android - ServMod",
+"v": 3
+},
+"ea7eab0087022122": {
+"en": "Backup e ripristino dei parametri di Siemens MICROMASTER 420 da un telefono Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres de Siemens MICROMASTER 420 depuis un téléphone Android - ServMod",
+"v": 3
+},
+"cdde21fe49942e54": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Ainda não testado em um inversor[/1] [2]Página do dispositivo[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Non encore testé sur un variateur[/1] [2]Page du dispositif[/2]",
+"v": 3
+},
+"e75436776ef4bf64": {
+"en": "Backup e restauração de parâmetros do Siemens MICROMASTER 420 a partir de um telefone Android",
+"tr": "Sauvegarde et restauration des paramètres de Siemens MICROMASTER 420 à partir d'un téléphone Android",
+"v": 3
+},
+"7d6862b72b23bad2": {
+"en": "Edit a single parameter, or write the whole file with a read-back check. Part of the Pro plan.",
+"tr": "Modifier un seul paramètre, ou écrire tout le fichier avec une vérification de relecture. Fait partie du plan Pro.",
+"v": 3
+},
+"261b5baaf5e8ff34": {
+"en": "Copia de seguridad y restauración de parámetros de Danfoss iC2-Micro desde un teléfono Android",
+"tr": "Copia de seguridad y restauración de parámetros de Danfoss iC2-Micro desde un teléfono Android",
+"v": 3
+},
+"b9329f12ff569c60": {
+"en": "Backup e ripristino dei parametri di Siemens SIMOVERT P 6SE21 da un telefono Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres de Siemens SIMOVERT P 6SE21 depuis un téléphone Android - ServMod",
+"v": 3
+},
+"b66ccc2ff73c7b1a": {
+"en": "Falownik Danfoss VLT Micro Drive FC 51 [1]Częściowo przetestowany[/1] [2]Strona urządzenia[/2]",
+"tr": "Variateur Danfoss VLT Micro Drive FC 51 [1]Partiellement testé[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"0d4a03a34a5f3b64": {
+"en": "Backup e restauração de parâmetros do Siemens SIMOVERT P 6SE21 a partir de um telefone Android",
+"tr": "Sauvegarde et restauration des paramètres du Siemens SIMOVERT P 6SE21 depuis un téléphone Android",
+"v": 3
+},
+"d611de47992f8302": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Non ancora provato su un inverter[/1] [2]Pagina del dispositivo[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Non encore essayé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"v": 3
+},
+"e37c80bc7c337aa4": {
+"en": "[1]Not yet tried on a drive[/1] Not yet tried on a real drive. Built from the Application Guide.",
+"tr": "[1]Pas encore testé sur un variateur[/1] Pas encore testé sur un variateur réel. Construit à partir du Guide d'application.",
+"v": 3
+},
+"e4d7acf966a4802d": {
+"en": "Sauvegarde et restauration des paramètres du Siemens MICROMASTER 420 depuis un téléphone Android",
+"tr": "Sauvegarde et restauration des paramètres du Siemens MICROMASTER 420 depuis un téléphone Android",
+"v": 3
+},
+"10714999ba53bd55": {
+"en": "Backup e ripristino dei parametri di Allen-Bradley PowerFlex 40 da un telefono Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres de Allen-Bradley PowerFlex 40 depuis un téléphone Android - ServMod",
+"v": 3
+},
+"5f03a73049180edf": {
+"en": "Masz pytania? Zobacz [1]Połączenia: kable i schemat podłączenia[/1] lub [2]pomoc techniczna[/2].",
+"tr": "Vous avez des questions ? Consultez [1]Connexions : câbles et schéma de câblage[/1] ou [2]assistance technique[/2].",
+"v": 3
+},
+"33737729d14ec37e": {
+"en": "Kabel USB bezpośrednio do telefonu (OTG), adapter USB-RS485 na zaciskach SP i SN lub ServMod Box",
+"tr": "Câble USB directement sur le téléphone (OTG), adaptateur USB-RS485 sur les bornes SP et SN, ou ServMod Box",
+"v": 3
+},
+"1f2586cd23c7dbf3": {
+"en": "Backup e restauração de parâmetros do Allen-Bradley PowerFlex 40 a partir de um telefone Android",
+"tr": "Sauvegarde et restauration des paramètres Allen-Bradley PowerFlex 40 à partir d'un téléphone Android",
+"v": 3
+},
+"0a907e919edc213c": {
+"en": "JUMO safetyM STB/STW 701150 temperature limiter: backup and write from an Android phone - ServMod",
+"tr": "Limiteur de température JUMO safetyM STB/STW 701150 : sauvegarde et écriture depuis un téléphone Android - ServMod",
+"v": 3
+},
+"c51a3fb3e3e3cca3": {
+"en": "Sauvegarde et restauration des paramètres du Siemens SIMOVERT P 6SE21 depuis un téléphone Android",
+"tr": "Sauvegarde et restauration des paramètres du Siemens SIMOVERT P 6SE21 depuis un téléphone Android",
+"v": 3
+},
+"201fa4516d6f24b1": {
+"en": "Kopia zapasowa i przywracanie parametrów Siemens MICROMASTER 420 z telefonu z Androidem - ServMod",
+"tr": "Sauvegarde et restauration des paramètres Siemens MICROMASTER 420 à partir d'un téléphone Android - ServMod",
+"v": 3
+},
+"487bad3b92101570": {
+"en": "Backup e restauração de parâmetros do Danfoss iC2-Micro a partir de um telefone Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres Danfoss iC2-Micro à partir d'un téléphone Android - ServMod",
+"v": 3
+},
+"e80f9ab0df21adc5": {
+"en": "Kopia zapasowa i przywracanie parametrów Siemens SIMOVERT P 6SE21 z telefonu z Androidem - ServMod",
+"tr": "Sauvegarde et restauration des paramètres Siemens SIMOVERT P 6SE21 à partir d'un téléphone Android - ServMod",
+"v": 3
+},
+"8bc42d70cccf6fba": {
+"en": "Siemens MICROMASTER 420: Parameter sichern und wiederherstellen mit einem Android-Telefon - ServMod",
+"tr": "Siemens MICROMASTER 420 : Sauvegarder et restaurer les paramètres avec un téléphone Android - ServMod",
+"v": 3
+},
+"2e250702e991fe72": {
+"en": "Sauvegarde et restauration des paramètres du Allen-Bradley PowerFlex 40 depuis un téléphone Android",
+"tr": "Sauvegarde et restauration des paramètres du Allen-Bradley PowerFlex 40 depuis un téléphone Android",
+"v": 3
+},
+"02703e92fd8f4d54": {
+"en": "[1]Kable i adaptery[/1] [2]Schemat podłączenia falownika[/2] [3]Zbuduj własny ServMod Box (Pro)[/3]",
+"tr": "[1]Câbles et adaptateurs[/1] [2]Schéma de câblage du variateur[/2] [3]Construisez votre propre ServMod Box (Pro)[/3]",
+"v": 3
+},
+"fe7b8ddd9a85bc98": {
+"en": "Siemens SIMOVERT P 6SE21: Parameter sichern und wiederherstellen mit einem Android-Telefon - ServMod",
+"tr": "Siemens SIMOVERT P 6SE21 : Sauvegarder et restaurer les paramètres avec un téléphone Android - ServMod",
+"v": 3
+},
+"277a92b914122f72": {
+"en": "Copia de seguridad y restauración de parámetros de Siemens MICROMASTER 420 desde un teléfono Android",
+"tr": "Sauvegarde et restauration des paramètres de Siemens MICROMASTER 420 depuis un téléphone Android",
+"v": 3
+},
+"f344f9e5a612b19a": {
+"en": "Sauvegarde et restauration des paramètres du Danfoss iC2-Micro depuis un téléphone Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres du Danfoss iC2-Micro depuis un téléphone Android - ServMod",
+"v": 3
+},
+"7b9356a786916c2b": {
+"en": "Kopia zapasowa i przywracanie parametrów Allen-Bradley PowerFlex 40 z telefonu z Androidem - ServMod",
+"tr": "Sauvegarde et restauration des paramètres Allen-Bradley PowerFlex 40 depuis un téléphone Android - ServMod",
+"v": 3
+},
+"3022f538d7080c7a": {
+"en": "Misma marca: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque : [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"065249a8820fa663": {
+"en": "Copia de seguridad y restauración de parámetros de Siemens SIMOVERT P 6SE21 desde un teléfono Android",
+"tr": "Sauvegarde et restauration des paramètres de Siemens SIMOVERT P 6SE21 depuis un téléphone Android",
+"v": 3
+},
+"a27a422acb4d6306": {
+"en": "Même marque: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque : [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"1be0ea0e2b82cebb": {
+"en": "Wirtualny pulpit OBD2 w trybie krajobrazowym, wyświetlany bez podłączonego samochodu (Wersja robocza)",
+"tr": "Pupitre virtuel OBD2 en mode paysage, affiché sans véhicule connecté (Version Brouillon)",
+"v": 3
+},
+"9d277f87c8c38b6f": {
+"en": "Mesma marca: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque : [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"c3f323ea8c686f37": {
+"en": "Allen-Bradley PowerFlex 40: Parameter sichern und wiederherstellen mit einem Android-Telefon - ServMod",
+"tr": "Allen-Bradley PowerFlex 40 : Sauvegarder et restaurer les paramètres avec un téléphone Android - ServMod",
+"v": 3
+},
+"56ef24672cd229d8": {
+"en": "Misma marca: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"tr": "Même marque : [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"v": 3
+},
+"2158ff26f1526606": {
+"en": "Même marque: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"tr": "Même marque: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"v": 3
+},
+"8302957967bc8ef5": {
+"en": "Stessa marca: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Stessa marca: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"deaebeafa3dfb8f5": {
+"en": "Schemat podłączenia dla każdego falownika oraz potrzebne kable znajdują się na stronie [1]Connect[/1].",
+"tr": "Le schéma de câblage pour chaque variateur ainsi que les câbles nécessaires se trouvent sur la page [1]Connect[/1].",
+"v": 3
+},
+"b27a094ae05c6b70": {
+"en": "Mesma marca: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"tr": "Mesma marca: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"v": 3
+},
+"6ba09c3eab7559ea": {
+"en": "Modbus RTU, 9600 8N1, node 100. Set A103 = 3, A104 = 100 and A107 = 0 in the drive and cycle the power.",
+"tr": "Modbus RTU, 9600 8N1, nœud 100. Définir A103 = 3, A104 = 100 et A107 = 0 dans le variateur et recycler l'alimentation.",
+"v": 3
+},
+"0b8249133f048999": {
+"en": "Gleiche Marke: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"e2a5065121f3bde6": {
+"en": "Never test on a module that protects a running machine. Check every written value on the module itself.",
+"tr": "Ne jamais tester sur un module qui protège une machine en fonctionnement. Vérifiez chaque valeur écrite sur le module lui-même.",
+"v": 3
+},
+"76c7a7801d2394b6": {
+"en": "Copia de seguridad y restauración de parámetros de Allen-Bradley PowerFlex 40 desde un teléfono Android",
+"tr": "Sauvegarde et restauration des paramètres Allen-Bradley PowerFlex 40 depuis un téléphone Android",
+"v": 3
+},
+"3401e503b0832a3f": {
+"en": "Misma marca: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"826fc378bfa71505": {
+"en": "Même marque: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"51d37eb67bfa73c2": {
+"en": "Stessa marca: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"tr": "Même marque: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"v": 3
+},
+"295ecef653341f93": {
+"en": "Ta sama marka: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque: [1]Danfoss VLT 2800[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"d177e61939b8783c": {
+"en": "Mesma marca: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque : [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"9c9a7da5631b1a32": {
+"en": "Backup e restauração de parâmetros do Siemens MICROMASTER 420 a partir de um telefone Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres du Siemens MICROMASTER 420 depuis un téléphone Android - ServMod",
+"v": 3
+},
+"4fd8151d0babfe75": {
+"en": "Gleiche Marke: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"tr": "Même marque : [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"v": 3
+},
+"6037b48011ad809b": {
+"en": "Copia de seguridad y restauración de parámetros de Danfoss iC2-Micro desde un teléfono Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres de Danfoss iC2-Micro depuis un téléphone Android - ServMod",
+"v": 3
+},
+"c8d8a44a9829800f": {
+"en": "Stessa marca: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque : [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"72d6dff775f950b8": {
+"en": "Ta sama marka: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"tr": "Ta sama marka: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT 2800[/2], [3]Danfoss VLT Micro Drive FC 51[/3].",
+"v": 3
+},
+"af21f36dbcd61906": {
+"en": "Backup e restauração de parâmetros do Siemens SIMOVERT P 6SE21 a partir de um telefone Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres du Siemens SIMOVERT P 6SE21 depuis un téléphone Android - ServMod",
+"v": 3
+},
+"9613def574dffd2a": {
+"en": "Gleiche Marke: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "Même marque : [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"8db45122076c84b7": {
+"en": "Adapter USB-RS485 na zaciskach SP i SN, port mini-USB lub ServMod Box. Ta sama lista parametrów co WJ-C1.",
+"tr": "Adaptateur USB-RS485 sur les bornes SP et SN, port mini-USB ou ServMod Box. La même liste de paramètres que WJ-C1.",
+"v": 3
+},
+"dbecf32e21024b65": {
+"en": "Ta sama marka: [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"tr": "La même marque : [1]Danfoss VLT FC 280[/1], [2]Danfoss VLT Micro Drive FC 51[/2], [3]Danfoss iC2-Micro[/3].",
+"v": 3
+},
+"d7bfa322ad2319b2": {
+"en": "Ekran języka ServMod wyświetlający Automatyczny, English, Polski, Francais, Portugues, Italiano i Espanol",
+"tr": "Écran de langue ServMod affichant Automatique, English, Polski, Français, Portugues, Italiano et Espanol.",
+"v": 3
+},
+"102d3320b606088c": {
+"en": "Uruchom silnik ręcznie z ekranu Sterowanie; oryginalne źródło sterowania zostanie przywrócone po wyjściu.",
+"tr": "Démarrez le moteur manuellement depuis l'écran Contrôle ; la source de contrôle d'origine sera restaurée à la sortie.",
+"v": 3
+},
+"a98b1c9b843a4608": {
+"en": "Misma marca: [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"9b0c3b8baa41bca7": {
+"en": "Sauvegarde et restauration des paramètres du Siemens MICROMASTER 420 depuis un téléphone Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres du Siemens MICROMASTER 420 depuis un téléphone Android - ServMod.",
+"v": 3
+},
+"1da8ec1c44638c94": {
+"en": "Même marque: [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"c3a398d241eabaa3": {
+"en": "Backup e restauração de parâmetros do Allen-Bradley PowerFlex 40 a partir de um telefone Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres du Allen-Bradley PowerFlex 40 depuis un téléphone Android - ServMod.",
+"v": 3
+},
+"1cb0f55a072abdb6": {
+"en": "Mesma marca: [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"aaec58ed55c0ff4e": {
+"en": "Sauvegarde et restauration des paramètres du Siemens SIMOVERT P 6SE21 depuis un téléphone Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres du Siemens SIMOVERT P 6SE21 depuis un téléphone Android - ServMod",
+"v": 3
+},
+"fe9f5d05ca7f4a93": {
+"en": "Stessa marca: [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"59515b674af82608": {
+"en": "Gleiche Marke: [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"aedfe5bcaa253571": {
+"en": "Ta sama marka: [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"0721a8b68bc7c4a2": {
+"en": "Misma marca: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens MICROMASTER 420[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens MICROMASTER 420[/3].",
+"v": 3
+},
+"8174e21f891a3250": {
+"en": "Sauvegarde et restauration des paramètres du Allen-Bradley PowerFlex 40 depuis un téléphone Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres du Allen-Bradley PowerFlex 40 depuis un téléphone Android - ServMod",
+"v": 3
+},
+"f5c903ea5c6535f3": {
+"en": "Même marque: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens MICROMASTER 420[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens MICROMASTER 420[/3].",
+"v": 3
+},
+"8cc3a543bcf4c23b": {
+"en": "Mesma marca: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens MICROMASTER 420[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 opérateur panneau[/2], [3]Siemens MICROMASTER 420[/3].",
+"v": 3
+},
+"ede7d38b1c7e9c58": {
+"en": "Using a different module? [1]Tell us which one you need[/1]. See also the [2]cables and adapters[/2] you need.",
+"tr": "Utilisez-vous un autre module ? [1]Indiquez celui dont vous avez besoin[/1]. Consultez également les [2]câbles et adaptateurs[/2] nécessaires.",
+"v": 3
+},
+"9ce4fd0d2db4c7ab": {
+"en": "Copia de seguridad y restauración de parámetros de Siemens MICROMASTER 420 desde un teléfono Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres de Siemens MICROMASTER 420 depuis un téléphone Android - ServMod",
+"v": 3
+},
+"e0c9fb43a2f159bb": {
+"en": "Misma marca: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 opérateur panneau[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"d7821b238b2ad240": {
+"en": "Même marque: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 opérateur panneau[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"9743d66fa51a0909": {
+"en": "Stessa marca: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens MICROMASTER 420[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 opérateur panneau[/2], [3]Siemens MICROMASTER 420[/3].",
+"v": 3
+},
+"84500e8fe051de84": {
+"en": "Mesma marca: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 opérateur panneau[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"0a2daaa4165d8ba4": {
+"en": "Gleiche Marke: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens MICROMASTER 420[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 opérateur panneau[/2], [3]Siemens MICROMASTER 420[/3].",
+"v": 3
+},
+"f3a22b6bd261ab32": {
+"en": "Copia de seguridad y restauración de parámetros de Siemens SIMOVERT P 6SE21 desde un teléfono Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres de Siemens SIMOVERT P 6SE21 depuis un téléphone Android - ServMod",
+"v": 3
+},
+"f89066fd42c9e2a8": {
+"en": "Stessa marca: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"a912609ac125d31f": {
+"en": "Ta sama marka: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens MICROMASTER 420[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens MICROMASTER 420[/3].",
+"v": 3
+},
+"9794a0d6d81248a5": {
+"en": "Gleiche Marke: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"1835f2e5d47d7911": {
+"en": "Ta sama marka: [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens SINAMICS V20[/1], [2]Siemens OP17 operator panel[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"31a416682a787582": {
+"en": "Copia de seguridad y restauración de parámetros de Allen-Bradley PowerFlex 40 desde un teléfono Android - ServMod",
+"tr": "Sauvegarde et restauration des paramètres de Allen-Bradley PowerFlex 40 depuis un téléphone Android - ServMod",
+"v": 3
+},
+"fac313bd0449d952": {
+"en": "Misma marca: [1]Siemens OP17 operator panel[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens OP17 operator panel[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"177d93d9f5f99cd9": {
+"en": "Même marque: [1]Siemens OP17 operator panel[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens OP17 operator panel[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"bb5087dc5e7f979d": {
+"en": "Lista ServMod falowników w układzie pokrętłowym: Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi i inne",
+"tr": "Liste des variateurs ServMod avec potentiomètre : Hitachi, Allen-Bradley, Omron, Danfoss, Lenze, Mitsubishi et autres",
+"v": 3
+},
+"03a4dfa96c41a30f": {
+"en": "Mesma marca: [1]Siemens OP17 operator panel[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens OP17 panneau opérateur[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"7e41cb7fbccc6771": {
+"en": "Modbus RTU. Set parameter 10.1.1 to Modbus RTU first: the factory default is the FC protocol. 9600 8E1, address 1.",
+"tr": "Modbus RTU. Définir le paramètre 10.1.1 sur Modbus RTU en premier : la valeur par défaut d'usine est le protocole FC. 9600 8E1, adresse 1.",
+"v": 3
+},
+"5da4ce132a04fd95": {
+"en": "Control through the FC profile needs 5.5.1.2 = 1 and 5.5.3.7 = 11. The app sets them and puts the old values back.",
+"tr": "La commande via le profil FC nécessite 5.5.1.2 = 1 et 5.5.3.7 = 11. L’application les définit et rétablit les anciennes valeurs.",
+"v": 3
+},
+"73323632c375a7bf": {
+"en": "49 parameters (P00-P52). The last fault code is P48; there is no fault history and no factory reset over the link.",
+"tr": "49 paramètres (P00-P52). Le dernier code de défaut est P48 ; il n'y a pas d'historique des défauts ni de réinitialisation d'usine via la liaison.",
+"v": 3
+},
+"294085f757fc5f9f": {
+"en": "Stessa marca: [1]Siemens OP17 operator panel[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens OP17 panneau opérateur[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"a8b0b92f2d34fce3": {
+"en": "Gleiche Marke: [1]Siemens OP17 operator panel[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens OP17 panneau opérateur[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"891072a0633f50bb": {
+"en": "Ta sama marka: [1]Siemens OP17 operator panel[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"tr": "Même marque : [1]Siemens OP17 panneau opérateur[/1], [2]Siemens MICROMASTER 420[/2], [3]Siemens SIMOVERT P 6SE21[/3].",
+"v": 3
+},
+"3a262f5e3feb717f": {
+"en": "Model można pozostawić w trybie Auto lub wybrać ręcznie; raport PDF oznacza wartości zależne od rozmiaru falownika.",
+"tr": "Vous pouvez laisser le modèle en mode Auto ou choisir manuellement ; un rapport PDF indique les valeurs dépendant de la taille du variateur.",
+"v": 3
+},
+"6cb6a479e0f8432a": {
+"en": "USB-RS485 adapter on connector X11, terminals 14 and 15, with 0 V on X11.22. Swap A and B if the drive stays silent.",
+"tr": "Adaptateur USB-RS485 sur connecteur X11, bornes 14 et 15, avec 0 V sur X11.22. Inversez A et B si le variateur reste silencieux.",
+"v": 3
+},
+"26d5e57d69c299a7": {
+"en": "Menu ServMod OBD2 Scanner z opcjami Połącz, Dane na żywo, Zapisz, Kody, Moduły, Pojazd, Deska rozdzielcza i Terminal",
+"tr": "Menu ServMod OBD2 Scanner avec les options Connecter, Données en direct, Enregistrer, Codes, Modules, Véhicule, Tableau de bord et Terminal",
+"v": 3
+},
+"fabc509b50f1483c": {
+"en": "Every module in ServMod exists because a job needed it. Each one is tested on real equipment before it is called ready.",
+"tr": "Chaque module dans ServMod existe parce qu'un travail l’a nécessité. Chacun est testé sur du matériel réel avant d’être déclaré Prêt.",
+"v": 3
+},
+"727479fc4cbb3ff7": {
+"en": "466 parameters: read, backup, compare, restore, control (enable, forward, reverse, stop, fault reset) and factory reset.",
+"tr": "466 paramètres : lecture, sauvegarde, comparaison, restaurer, contrôle (activation, marche avant, marche arrière, arrêt, réinitialisation défaut) et remise à zéro usine.",
+"v": 3
+},
+"245d0f0985eb8688": {
+"en": "Wykorzystuje tę samą listę 546 parametrów co WJ C1, która została przetestowana i traktowana przez aplikację jako WJ200.",
+"tr": "Utilise la même liste de 546 paramètres que le WJ C1, qui a été testé et traité par l'application comme un WJ200.",
+"v": 3
+},
+"4b9676ed3a366bc5": {
+"en": "Control from the link needs P0700 = 5 and P1000 = 5. The app sets them and puts the old values back when you leave Control.",
+"tr": "Le contrôle depuis le lien nécessite P0700 = 5 et P1000 = 5. L’application les définit et rétablit les anciennes valeurs lorsque vous quittez Contrôle.",
+"v": 3
+},
+"76d382ab42e4b7b2": {
+"en": "Kup Pro w aplikacji (Ustawienia, Subskrypcja, Kup) lub na tej stronie. Opcjonalna Subskrypcja jest oferowana po zakupie Pro.",
+"tr": "Achetez Pro dans l'application (Paramètres, Abonnement, Acheter) ou sur cette page. Un abonnement optionnel est proposé après l'achat de Pro.",
+"v": 3
+},
+"e25205c32925987f": {
+"en": "45 setup parameters: read, backup, compare, edit a single value, and compare and write with a read-back check after the write.",
+"tr": "45 paramètres de configuration : lire, sauvegarder, comparer, modifier une seule valeur et comparer et écrire avec vérification après écriture.",
+"v": 3
+},
+"10b966053a9671c3": {
+"en": "USB-RS485 adapter on the DSI port (RJ45), pins 4 and 5 only. This is not an Ethernet port: never plug an Ethernet cable into it.",
+"tr": "Adaptateur USB-RS485 sur le port DSI (RJ45), broches 4 et 5 uniquement. Ce n'est pas un port Ethernet : ne jamais y brancher de câble Ethernet.",
+"v": 3
+},
+"030267d5397c79e7": {
+"en": "Kabel USB do portu mini-USB w panelu sterowania. Jeśli telefon nie może zasilić falownika, użyj hosta USB ServMod Box lub RS-485.",
+"tr": "Câble USB vers le port mini-USB du panneau de commande. Si votre téléphone ne peut pas alimenter le variateur, utilisez l'hôte USB ServMod Box ou RS-485.",
+"v": 3
+},
+"611e5554a3aca5f1": {
+"en": "The speed reference is scaled to P2000. Some parameters can only be written in quick commissioning (P0010 = 1); the app handles it.",
+"tr": "La référence de vitesse est mise à l'échelle par P2000. Certains paramètres ne peuvent être écrits qu'en configuration rapide (P0010 = 1) ; l'application gère cela.",
+"v": 3
+},
+"ac600f09a6ab1d4e": {
+"en": "Płać kartą lub przez PayPal. Każda licencja jest powiązana z Twoim adresem e-mail, więc zgubiony telefon nie kosztuje Cię licencji.",
+"tr": "Payez par carte ou via PayPal. Chaque licence est liée à votre adresse e-mail, donc un téléphone perdu ne vous coûte pas de licence.",
+"v": 3
+},
+"cf0661162832a038": {
+"en": "Z czego wykonane są połączenia poniżej. Większość telefonów potrzebuje najpierw adaptera OTG, a następnie kabla lub adaptera do falownika.",
+"tr": "Ce qui constitue les connexions ci-dessous. La plupart des téléphones nécessitent d'abord un adaptateur OTG, puis un câble ou un adaptateur vers le variateur.",
+"v": 3
+},
+"fbb2809046aae024": {
+"en": "JUMO safetyM STB/STW 701150 przez USB: odczyt, edycja, kopia zapasowa, porównywanie i zapis. Wszystkie funkcje działają na module testowym.",
+"tr": "JUMO safetyM STB/STW 701150 via USB : lecture, édition, sauvegarde, comparaison et écriture. Toutes les fonctions fonctionnent sur le module de test.",
+"v": 3
+},
+"e01d054cad312b01": {
+"en": "Modbus RTU, slave 1, 19200 baud, 8E1. Ustaw ADD, tbr i tFO w falowniku i cyklicznie wyłącz/włącz zasilanie. Działa na profilu urządzenia JSON.",
+"tr": "Modbus RTU, esclave 1, 19200 bauds, 8E1. Définissez ADD, tbr et tFO dans le variateur et cyclez l'alimentation. Fonctionne avec un profil d'appareil JSON.",
+"v": 3
+},
+"a6787682111dd0ab": {
+"en": "Control needs P036 = 5 and P038 = 5. The app sets them when you enable control and puts the old values back when you leave Control or disconnect.",
+"tr": "La commande nécessite P036 = 5 et P038 = 5. L'application les règle lorsque vous activez la commande et rétablit les anciennes valeurs lorsque vous quittez Commande ou vous déconnectez.",
+"v": 3
+},
+"fcbe36103d524616": {
+"en": "[1]Testowane na falowniku[/1] Testowane na rzeczywistym falowniku przez RS-485, przez host USB ServMod Box oraz bezpośrednio z telefonu przez USB.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un variateur réel via RS-485, via l'hôte USB ServMod Box et directement depuis le téléphone via USB.",
+"v": 3
+},
+"dfcc6e383e880923": {
+"en": "Adapter USB-RS485 do zacisków RS-485 lub portu mini-USB. Jeśli telefon nie może zasilić falownika przez USB, użyj hosta USB ServMod Box lub RS-485.",
+"tr": "Adaptateur USB-RS485 vers les bornes RS-485 ou le port mini-USB. Si le téléphone ne peut pas alimenter le variateur via USB, utilisez l'hôte USB ServMod Box ou RS-485.",
+"v": 3
+},
+"3048ae2ccc8a4dda": {
+"en": "Back up the setup of a JUMO safetyM STB/STW 701150 on your phone, compare it with a module and write it to a replacement over USB, without a laptop.",
+"tr": "Sauvegardez la configuration d'un JUMO safetyM STB/STW 701150 sur votre téléphone, comparez-la avec un module et écrivez-la sur un panneau de rechange via USB, sans ordinateur portable.",
+"v": 3
+},
+"d6b529f685cc1b59": {
+"en": "Wirtualny panel ServMod OBD2 w układzie poziomym z trzema wskaźnikami i dwoma paskami, wszystkie nieaktywne, ponieważ żaden samochód nie jest podłączony",
+"tr": "Panneau virtuel ServMod OBD2 en mode paysage avec trois indicateurs et deux barres, tous inactifs car aucun véhicule n'est connecté",
+"v": 3
+},
+"d3289a821d845146": {
+"en": "[1]Tested on a drive[/1] Tested on a PowerFlex 40 (22B-D4P0N104): read, restore of a backup and control, with a USB-RS485 adapter and with the ServMod Box.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un PowerFlex 40 (22B-D4P0N104) : lecture, restauration d'une sauvegarde et commande, avec un adaptateur USB-RS485 et avec la ServMod Box.",
+"v": 3
+},
+"200d3117cb7caf19": {
+"en": "To samo połączenie CAN co StateLine. Aplikacja wybiera fabulary table by model (Auto, lub wybierz ręcznie). BaseLine C pochodzi tylko z instrukcji obsługi.",
+"tr": "La même connexion CAN que StateLine. L'application sélectionne la table de correspondance par modèle (Auto, ou sélectionnez manuellement). BaseLine C provient uniquement du manuel d'utilisation.",
+"v": 3
+},
+"547d60d410c40d91": {
+"en": "Adapter USB-RS485 lub ServMod Box na porcie DSI (domyślnie węzeł 100). Wszystkie 150 parametrów odczytane, sterowanie i autodetekcja sprawdzone na falowniku.",
+"tr": "Adaptateur USB-RS485 ou ServMod Box sur le port DSI (nœud 100 par défaut). Les 150 paramètres ont été lus, la commande et l'autodétection ont été vérifiées sur le variateur.",
+"v": 3
+},
+"e0cf9c1f269712c5": {
+"en": "USB mini-B socket on the front of the module, with a USB cable and an OTG adapter to the phone. It does not work through an RS-485 adapter or the ServMod Box.",
+"tr": "Prise USB mini-B à l'avant du module, avec un câble USB et un adaptateur OTG vers le téléphone. Cela ne fonctionne pas via un adaptateur RS-485 ou la ServMod Box.",
+"v": 3
+},
+"f858dd2f4dd1f160": {
+"en": "Kanał CAN ServMod Box lub adapter USB-CAN w telefonie, do zacisków X1 CH, CL i CG (CAN-High, CAN-Low, uziemienie). Skręcona para, z terminacją na obu końcach.",
+"tr": "Canal CAN de la ServMod Box ou adaptateur USB-CAN dans le téléphone, vers les bornes X1 CH, CL et CG (CAN-High, CAN-Low, masse). Paire torsadée, avec terminaison aux deux extrémités.",
+"v": 3
+},
+"0bd2e76cc4179082": {
+"en": "Dla falowników: adapter USB-RS485 z układem FTDI, CP210x, CH34x lub CH343. Dla drukarek: adapter USB-C Ethernet. Zobacz Połączenia: kable i schemat podłączenia.",
+"tr": "Pour les variateurs : adaptateur USB-RS485 avec puce FTDI, CP210x, CH34x ou CH343. Pour les imprimantes : adaptateur USB-C Ethernet. Voir Connexions : câbles et schéma de câblage.",
+"v": 3
+},
+"067857fd5ded4a81": {
+"en": "Twój telefon to narzędzie. Adapter USB-RS485, kabel USB lub ServMod Box łączą go z falownikiem. Przeprowadź testy na stole, zanim dotkniesz maszyny produkcyjnej.",
+"tr": "Votre téléphone est l'outil. Un adaptateur USB-RS485, un câble USB ou la ServMod Box le connectent au variateur. Effectuez des tests sur l'établi avant de toucher à une machine en production.",
+"v": 3
+},
+"805b3b3de58ffc5b": {
+"en": "Ekran główny ServMod w opcjonalnym układzie z pokrętłem: Falowniki, Konfiguracja, Zamiana i Regulacja temperatury na zakrzywionym kole, z polem Wyszukiwanie narzędzi",
+"tr": "Écran principal ServMod dans une disposition optionnelle avec molette : Variateurs, Configuration, Échange et Régulation de température sur un cercle incurvé, avec le champ Recherche d'outils",
+"v": 3
+},
+"31f91521f7a71cdc": {
+"en": "Nadal utknąłeś? Wyślij model falownika i to, co wyświetla ekran przez [1]formularz pomocy technicznej[/1]. Brak twojego falownika? [2]Powiedz nam, czego potrzebujesz[/2].",
+"tr": "Vous êtes toujours bloqué ? Envoyez le modèle du variateur et ce qui s'affiche à l'écran via [1]le formulaire d'assistance[/1]. Votre variateur manque ? [2]Dites-nous ce dont vous avez besoin[/2].",
+"v": 3
+},
+"802c8e8c0ff2c8da": {
+"en": "Per gli inverter, un adattatore USB-RS485 con chip FTDI, CP210x, CH34x o CH343. Per le stampanti, un adattatore USB-C Ethernet. Vedi Connetti: cavi e schema di collegamento.",
+"tr": "Pour les variateurs, un adaptateur USB-RS485 avec puce FTDI, CP210x, CH34x ou CH343. Pour les imprimantes, un adaptateur USB-C Ethernet. Voir Connecter : câbles et schéma de connexion.",
+"v": 3
+},
+"69ce1e3d6775787c": {
+"en": "Adapter USB-RS485 lub ServMod Box, protokół USS. Sprawdzono 466 parametrów, kopię zapasową, porównanie, przywracanie, sterowanie i reset do ustawień fabrycznych na falowniku.",
+"tr": "Adaptateur USB-RS485 ou ServMod Box, protocole USS. 466 paramètres vérifiés, sauvegarde, comparaison, restaurer, contrôler et réinitialiser aux valeurs d'usine sur le variateur.",
+"v": 3
+},
+"3feefbc82fd5fda4": {
+"en": "Back up the settings of a Danfoss iC2-Micro on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Sauvegardez les paramètres d'un variateur Danfoss iC2-Micro sur votre téléphone, puis restaurez-les sur un variateur de remplacement en quelques minutes. Pas besoin d'ordinateur portable, de signal mobile ni de logiciel à installer sur un PC.",
+"v": 3
+},
+"6595060b390c5f9f": {
+"en": "Te falowniki zostały odczytane, wykonano kopie zapasowe i zapisano je na działającym sprzęcie. Każdy inny falownik znajduje się na stronie [1]Falowniki[/1] ze szczerym statusem.",
+"tr": "Ces variateurs ont été lus, sauvegardés et enregistrés sur du matériel fonctionnel. Chaque autre variateur se trouve sur la page [1]Variateurs[/1] avec un statut honnête.",
+"v": 3
+},
+"2c9518d8c0e6ab3d": {
+"en": "[1]Tested on a drive[/1] Tested on a 6SE6420-2AB13-7AA1 with a USB-RS485 adapter and through the ServMod Box. Control and reading through the ServMod Box RS-485 channel also work.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un 6SE6420-2AB13-7AA1 avec un adaptateur USB-RS485 et via la ServMod Box. La commande et la lecture via le canal RS-485 du ServMod Box fonctionnent également.",
+"v": 3
+},
+"bf7cce7779c62b5f": {
+"en": "Back up the settings of a Siemens MICROMASTER 420 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Sauvegardez les paramètres d'un Siemens MICROMASTER 420 sur votre téléphone, puis restaurez-les sur un variateur de remplacement en quelques minutes. Pas besoin d'ordinateur portable, de signal mobile ni de logiciel à installer sur un PC.",
+"v": 3
+},
+"0172ea168898e0f1": {
+"en": "Jak połączyć ServMod z falownikami Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens i innymi, PLC oraz panelami: kable, adaptery USB-RS485, ServMod Box i schematy podłączenia.",
+"tr": "Comment connecter ServMod aux variateurs Hitachi, Danfoss, Allen-Bradley, Lenze, Omron, Siemens et autres, aux automates programmables (PLC) et aux panneaux : câbles, adaptateurs USB-RS485, ServMod Box et schémas de câblage.",
+"v": 3
+},
+"60aa632d7f2e167c": {
+"en": "Back up the settings of a Siemens SIMOVERT P 6SE21 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Sauvegardez les paramètres d'un Siemens SIMOVERT P 6SE21 sur votre téléphone, puis restaurez-les sur un variateur de remplacement en quelques minutes. Pas besoin d'ordinateur portable, de signal mobile ni de logiciel à installer sur un PC.",
+"v": 3
+},
+"99bda4631c85d0e7": {
+"en": "Experience: about 30 years in maintenance. Industries: injection moulding, petrochemicals and refineries, robotics, car systems, food production with fast packing lines, solar panels.",
+"tr": "Expérience : environ 30 ans dans la maintenance. Industries : moulage par injection, pétrochimie et raffineries, robotique, systèmes automobiles, production alimentaire avec lignes d'emballage rapides, panneaux solaires.",
+"v": 3
+},
+"861d979ad387f983": {
+"en": "Adapter RS-485, Modbus RTU. Odczyt i testowanie uruchomienia, zatrzymania, prędkości i resetowania błędów na falowniku laboratoryjnym; pełna kopia zapasowa i przywracanie jeszcze nie.",
+"tr": "Adaptateur RS-485, Modbus RTU. Lecture et test du démarrage, de l'arrêt, de la vitesse et de la réinitialisation des défauts sur un variateur de laboratoire ; sauvegarde et restauration complètes pas encore.",
+"v": 3
+},
+"10e9f562c2a03425": {
+"en": "Back up the settings of a Allen-Bradley PowerFlex 40 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Sauvegardez les paramètres d'un Allen-Bradley PowerFlex 40 sur votre téléphone, puis restaurez-les sur un variateur de remplacement en quelques minutes. Pas besoin d'ordinateur portable, de signal mobile ni de logiciel à installer sur un PC.",
+"v": 3
+},
+"56a94b889bb33aac": {
+"en": "[1]In field testing[/1] All functions of the app were checked on a test module (29 November 2026), not on a machine in production. Use on a module that protects a machine is at your own risk.",
+"tr": "[1]En test terrain[/1] Toutes les fonctions de l'application ont été vérifiées sur un module de test (29 novembre 2026), et non sur une machine en production. L'utilisation sur un module qui protège une machine est à vos propres risques.",
+"v": 3
+},
+"b90ebb1c42d90d5a": {
+"en": "Przycisk A - Zaciski na zapisanej kopii zapasowej rysuje schemat podłączenia starego falownika (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); jeszcze nie sprawdzono na każdym falowniku",
+"tr": "Bouton A - Les bornes de la sauvegarde dessinée montrent le schéma de câblage de l'ancien variateur (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525) ; n'a pas encore été testé sur chaque variateur.",
+"v": 3
+},
+"db3847037583563b": {
+"en": "Siemens SIMOVERT P 6SE21: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive. Built from the manual.",
+"tr": "Siemens SIMOVERT P 6SE21 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore essayé sur un variateur réel. Construit à partir du manuel.",
+"v": 3
+},
+"b87e822d8d1adb91": {
+"en": "[1]Testowany na falowniku[/1] Testowany na rzeczywistym falowniku przez ServMod Box i adapter USB-CAN: kopia zapasowa, zapis do pamięci, porównanie, sterowanie ręczne, reset błędu i przywrócenie ustawień fabrycznych.",
+"tr": "[1]Testé sur un variateur[/1] Testé sur un variateur réel via la ServMod Box et l'adaptateur USB-CAN : sauvegarde, écriture en mémoire, comparaison, contrôle manuel, réinitialisation des défauts et restauration des paramètres d'usine.",
+"v": 3
+},
+"da0558ff880ef8fb": {
+"en": "Opisz co robiłeś, który falownik lub drukarkę używałeś i co było wyświetlone na ekranie. Krótka odpowiedź od Ciebie zaoszczędzi długą wymianę wiadomości. Chcesz dodać falownik lub funkcję? Użyj [1]strony z prośbami[/1].",
+"tr": "Décrivez ce que vous avez fait, quel variateur ou quelle imprimante vous avez utilisé et ce qui était affiché à l'écran. Une réponse concise de votre part permettra d'éviter un long échange de messages. Vous souhaitez ajouter un variateur ou une fonctionnalité ? Utilisez [1]la page des demandes[/1].",
+"v": 3
+},
+"6184d001f833db30": {
+"en": "Danfoss iC2-Micro: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive. Built from the Application Guide.",
+"tr": "Danfoss iC2-Micro : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore essayé sur un variateur réel. Construit à partir du Guide d'Application.",
+"v": 3
+},
+"077c3634eece21df": {
+"en": "Android muestra algunas advertencias porque ServMod aún no está en Google Play. Aparecen para cada aplicación instalada desde fuera de la tienda. En cada captura de pantalla a continuación, el marco naranja marca lo que toca.",
+"tr": "Android affiche certains avertissements car ServMod n'est pas encore disponible sur Google Play. Ils apparaissent pour chaque application installée en dehors du magasin. Sur chaque capture d'écran ci-dessous, le cadre orange indique ce qu'il faut appuyez sur.",
+"v": 3
+},
+"6f4ae08a84bb10a3": {
+"en": "Wykonaj kopię zapasową ustawień Mitsubishi FR-D700 / FR-E700 na swoim telefonie, a następnie przywróć je do zapasowego falownika w kilka minut. Bez laptopa, bez sygnału mobilnego i bez oprogramowania do instalacji na komputerze.",
+"tr": "Effectuez une sauvegarde des paramètres de votre Mitsubishi FR-D700 / FR-E700 sur votre téléphone, puis restaurez-les sur un variateur de secours en quelques minutes. Pas d'ordinateur portable, pas de signal mobile et aucun logiciel à installer sur l'ordinateur.",
+"v": 3
+},
+"0ce1d65bc457cc19": {
+"en": "Nazwy zacisków mogą się różnić w zależności od partii produkcyjnej, dlatego sprawdź nazwy wydrukowane na Twoim urządzeniu przed podłączeniem czegokolwiek. Nie pracuj na maszynie produkcyjnej, dopóki nie przetestujesz jej na stole.",
+"tr": "Les noms des bornes peuvent varier selon le lot de fabrication, vérifiez donc les noms imprimés sur votre appareil avant de connecter quoi que ce soit. Ne travaillez pas sur une machine en production tant que vous n'avez pas testé sur un banc d'essai.",
+"v": 3
+},
+"dc65b85e844e3f2e": {
+"en": "Mitsubishi FR-D700 / FR-E700: jak podłączyć go do telefonu z Androidem (okablowanie, adapter, zaciski sterownicze) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Jeszcze nie testowano na rzeczywistym falowniku.",
+"tr": "Mitsubishi FR-D700 / FR-E700 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et effectuer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Non encore testé sur un variateur réel.",
+"v": 3
+},
+"d0eb9c3d62c7c789": {
+"en": "[1]Częściowo testowane[/1] Częściowo testowane na rzeczywistym falowniku (2026-11-20): odczyt, kopia zapasowa, porównanie i zapis działają przez adapter USB-RS485. Start/stop, Konfiguracja (8 układów) i użycie za pomocą ServMod Box nie zostały jeszcze sprawdzone.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé sur un variateur réel (2026-11-20) : la lecture, la sauvegarde, la comparaison et l'écriture fonctionnent via l'adaptateur USB-RS485. Le démarrage/arrêt, la configuration (8 schémas) et l'utilisation avec la ServMod Box n'ont pas encore été vérifiés.",
+"v": 3
+},
+"846a2287ea732a1b": {
+"en": "[1]Subskrypcja, 20 funtów rocznie (opcjonalna).[/1] Dodatek dla posiadaczy Pro: moduły i marki falowników wydane po zakupie oraz zaktualizowane listy parametrów i profile. Nie można jej kupić bez Pro. Pro pozostaje w wersji, którą posiadasz, a Free nie wymaga kodu.",
+"tr": "[1]Abonnement, £20 par an (facultatif).[/1] Pour les détenteurs de Pro : modules et marques de variateurs sortis après votre achat ainsi que des listes de paramètres et profils mis à jour. Ne peut être acheté sans Pro. Pro reste dans la version que vous possédez, et Free ne nécessite pas de code.",
+"v": 3
+},
+"cc4404d30ec3757e": {
+"en": "Dotknij [1]Pobierz darmową wersję[/1] i poczekaj na plik. Chrome ostrzega, że plik może być szkodliwy, tak jak w przypadku każdego APK. Dotknij [2]Pobierz mimo wszystko[/2]. Jeśli pobrałeś go wcześniej, Chrome zapyta „Pobierz ponownie?\": dotknij [3]Pobierz ponownie[/3].",
+"tr": "Appuyez sur [1]Télécharger la version gratuite[/1] et attendez le fichier. Chrome avertit que le fichier peut être dangereux, comme pour tout APK. Appuyez sur [2]Télécharger quand même[/2]. Si vous l'avez déjà téléchargé, Chrome demandera « Retélécharger ? » : appuyez sur [3]Retélécharger[/3].",
+"v": 3
+},
+"a0d958b8ffc090aa": {
+"en": "[1]Częściowo przetestowane[/1] Częściowo przetestowane: WJ C1 (ta sama lista parametrów) zostało przetestowane przez RS-485 oraz ServMod Box, a przywracanie przez USB sprawdzono na WJ200 w listopadzie 2026 roku. Używanie na falownikach produkcyjnych jest na własne ryzyko.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé : WJ C1 (même liste de paramètres) a été testé via RS-485 et ServMod Box, et la restauration via USB a été vérifiée sur un WJ200 en novembre 2026. L'utilisation sur des variateurs en production est à vos propres risques.",
+"v": 3
+},
+"26af2d742bf9e94a": {
+"en": "Odczytaj każdy parametr falownika, przechowaj kopię zapasową w telefonie, porównaj ją z napędem i zapisz do zamiennika w kilka minut. USB lub RS-485, bez laptopa, bez sygnału mobilnego, bez oprogramowania na komputerze. Schematy podłączenia i kody awarii są również w aplikacji.",
+"tr": "Lisez chaque paramètre du variateur, stockez une sauvegarde sur votre téléphone, comparez-la avec l'entraînement et écrivez-la dans un panneau de rechange en quelques minutes. USB ou RS-485, pas d'ordinateur portable, pas de signal mobile, aucun logiciel sur l'ordinateur. Les schémas de câblage et les codes défaut sont également inclus dans l'application.",
+"v": 3
+},
+"9b0147457718961c": {
+"en": "Własne czujniki i kamera telefonu działają również bez żadnego połączenia: poziomica, magnetometr, tachometr, zwolniony ruch, lupa, stroboskop, detektor wycieków i wiele innych. Schematy podłączenia dla każdego falownika oraz potrzebne kable znajdują się poniżej na tej stronie.",
+"tr": "Vos propres capteurs et la caméra de votre téléphone fonctionnent également sans aucune connexion : niveau à bulle, magnétomètre, tachymètre, ralenti, loupe, stroboscope, détecteur de fuites et bien d'autres. Les schémas de câblage pour chaque variateur ainsi que les câbles nécessaires se trouvent ci-dessous sur cette page.",
+"v": 3
+},
+"093e35266dd85f73": {
+"en": "[1]Częściowo przetestowane[/1] Częściowo przetestowane na falowniku testowym bez silnika (2026-11-01): połączenie, odczyt parametrów i uruchomienie, zatrzymanie, reset prędkości i błędu przez CiA402. Pełne tworzenie kopii zapasowej i przywracanie jeszcze nie zostały sprawdzone.",
+"tr": "[1]Partiellement testé[/1] Partiellement testé sur un variateur de test sans moteur (2026-11-01) : connexion, lecture des paramètres et démarrage, arrêt, réinitialisation de la vitesse et du défaut via CiA402. La création complète de sauvegarde et la restauration n'ont pas encore été vérifiées.",
+"v": 3
+},
+"a40d6b107b4a8c0c": {
+"en": "[1]Przetestowane na falowniku:[/1] odczytane, zapisane i przywrócone na działającym sprzęcie. [2]Częściowo przetestowane:[/2] niektóre funkcje sprawdzone na falowniku, reszta nie jeszcze. [3]Jeszcze nie testowane na falowniku:[/3] zbudowane tylko na podstawie instrukcji producenta.",
+"tr": "[1]Testé sur un variateur:[/1] lu, écrit et restauré sur du matériel fonctionnel. [2]Partiellement testé:[/2] certaines fonctions vérifiées sur le variateur, le reste non encore. [3]Non encore testé sur un variateur:[/3] construit uniquement à partir des instructions du fabricant.",
+"v": 3
+},
+"04be144339aead2a": {
+"en": "Kopie zapasowe, notatki i hasła pozostają w telefonie. Tylko dwie opcjonalne funkcje wymagają połączenia z Internetem, gdy je wybierzesz: zaszyfrowana kopia zapasowa do własnego folderu w chmurze oraz Nameplate, które wysyła zdjęcie tabliczki silnika do Google Gemini z Twoim kluczem.",
+"tr": "Les sauvegardes, les notes et les mots de passe restent dans votre téléphone. Seules deux fonctionnalités optionnelles nécessitent une connexion Internet lorsque vous les sélectionnez : sauvegarde chiffrée vers votre propre dossier dans le cloud et Nameplate, qui envoie une photo de la plaque signalétique du moteur à Google Gemini avec votre clé.",
+"v": 3
+},
+"5b39f428b876acbb": {
+"en": "Gli stessi schemi presenti nell'app. Ogni inverter ha uno schema per ogni modalità di connessione: un adattatore USB-RS485 sul telefono, la ServMod Box (wireless al telefono), o un cavo USB diretto dove l'inverter dispone di una porta USB. Tocca uno schema per aprirlo a schermo intero.",
+"tr": "Les mêmes schémas que dans l'application. Chaque variateur a un schéma pour chaque mode de connexion : un adaptateur USB-RS485 sur le téléphone, la ServMod Box (sans fil vers le téléphone) ou un câble USB direct là où le variateur dispose d'un port USB. Appuyez sur un schéma pour l'ouvrir en plein écran.",
+"v": 3
+},
+"24884c4cafeca1e2": {
+"en": "Te same schematy, które znajdują się w aplikacji. Każdy falownik ma jeden schemat dla każdego sposobu połączenia: adapter USB-RS485 do telefonu, ServMod Box (bezprzewodowo do telefonu) lub kabel USB bezpośrednio do portu USB falownika. Dotknij schematu, aby otworzyć go w pełnym rozmiarze.",
+"tr": "Les mêmes schémas que dans l'application. Chaque variateur a un schéma pour chaque méthode de connexion : adaptateur USB-RS485 vers le téléphone, ServMod Box (sans fil vers le téléphone) ou câble USB directement vers le port USB du variateur. Appuyez sur un schéma pour l'ouvrir en pleine taille.",
+"v": 3
+},
+"6bc6df452f76da91": {
+"en": "Hitachi WJ C1: wie man ihn mit einem Android-Telefon verbindet (Verkabelung, Adapter, Klemmen) und seine Parameter mit der ServMod App sichert, vergleicht und wiederherstellt. An einem echten Umrichter über RS-485, über den USB-Host der ServMod Box und direkt vom Telefon über USB getestet.",
+"tr": "Hitachi WJ C1 : comment le connecter avec un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur réel via RS-485, via le port USB hôte de la ServMod Box et directement depuis le téléphone via USB.",
+"v": 3
+},
+"9459d41840dd8619": {
+"en": "Hitachi WJ C1: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane na rzeczywistym falowniku przez RS-485, poprzez host USB ServMod Box i bezpośrednio z telefonu przez USB.",
+"tr": "Hitachi WJ C1 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et effectuer une sauvegarde, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur réel via RS-485, via le port USB host de la ServMod Box et directement depuis le téléphone via USB.",
+"v": 3
+},
+"ae41893e0f9737bd": {
+"en": "Allen-Bradley PowerFlex 40: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a PowerFlex 40 (22B-D4P0N104): read, restore of a backup and control, with a USB-RS485 adapter and with the ServMod Box.",
+"tr": "Allen-Bradley PowerFlex 40 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un PowerFlex 40 (22B-D4P0N104) : lecture, restauration d’une sauvegarde et contrôle, avec un adaptateur USB-RS485 et avec la ServMod Box.",
+"v": 3
+},
+"d37c9c939451afad": {
+"en": "JUMO safetyM STB/STW 701150 temperature limiter: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. All functions of the app were checked on a test module (29 November 2026), not on a machine in production. Use on",
+"tr": "Limiteur de température JUMO safetyM STB/STW 701150 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Toutes les fonctions de l’application ont été vérifiées sur un module de test (29 novembre 2026), pas sur une machine en production. Utilisation sur",
+"v": 3
+},
+"b4b0a28e95d05b0f": {
+"en": "Siemens MICROMASTER 420: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a 6SE6420-2AB13-7AA1 with a USB-RS485 adapter and through the ServMod Box. Control and reading through the ServMod Box RS-485 ch",
+"tr": "Siemens MICROMASTER 420 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un 6SE6420-2AB13-7AA1 avec un adaptateur USB-RS485 et via la ServMod Box. Contrôle et lecture via le canal RS-485 de la ServMod Box.",
+"v": 3
+},
+"1f763b8c36c15ea5": {
+"en": "Kabel USB, adapter USB-RS485 lub ServMod Box (port USB host). Odczyt, edycja, kopia zapasowa, przywracanie, porównywanie, reset do ustawień fabrycznych, uruchamianie/zatrzymywanie i konfiguracja sprawdzona na falowniku przez USB, RS-485 i ServMod Box. Bezpieczne zatrzymanie wymaga 24 V na zacisku 37.",
+"tr": "Câble USB, adaptateur USB-RS485 ou ServMod Box (port USB host). Lecture, édition, sauvegarde, restauration, comparaison, réinitialisation aux paramètres d'usine, démarrage/arrêt et configuration vérifiés sur un variateur via USB, RS-485 et ServMod Box. L’arrêt sécurisé nécessite 24 V sur la borne 37.",
+"v": 3
+},
+"dd65df30a946798c": {
+"en": "Jeśli dokonałeś płatności w aplikacji, wróć do niej: aktywacja nastąpi automatycznie za kilka sekund. Jeśli zapłaciłeś na tej stronie, wprowadź swój Identyfikator Urządzenia (aplikacja: Ustawienia, Subskrypcja), a kod aktywacyjny zostanie wysłany e-mailem natychmiast i wyświetlony na stronie Twojego konta.",
+"tr": "Si vous avez effectué un paiement dans l’application, retournez à celle-ci : l’activation se fera automatiquement en quelques secondes. Si vous avez payé sur cette page, entrez votre Identifiant d'Appareil (application : Paramètres, Abonnement), et le code d’activation sera envoyé par e-mail immédiatement et affiché sur la page de votre compte.",
+"v": 3
+},
+"6a15d4189ec0e251": {
+"en": "Die gleichen Diagramme wie in der App. Jeder Umrichter hat ein Diagramm pro Verbindungsmöglichkeit: Ein USB-RS485-Adapter am Telefon, die ServMod Box (drahtlos zum Telefon) oder ein direktes USB-Kabel, falls der Umrichter einen USB-Anschluss besitzt. Tippen Sie auf ein Diagramm, um es in voller Größe zu öffnen.",
+"tr": "Les mêmes schémas que dans l’application. Chaque variateur a un schéma par option de connexion : un adaptateur USB-RS485 sur le téléphone, la ServMod Box (sans fil vers le téléphone) ou un câble USB direct si le variateur possède un port USB. Appuyez sur un schéma pour l'ouvrir en grand.",
+"v": 3
+},
+"20ecce3f7f928806": {
+"en": "Ta sama aplikacja zawiera 28 narzędzi do torby serwisowej: drukarki i etykiety, sprawdzanie Wi-Fi i Ethernet, wibracje i dźwięk, narzędzia czujnikowe telefonu, kalkulatory, notatki, zaszyfrowane hasła, program ładujący ESP32 i skaner OBD2. Każde narzędzie ma uczciwy status. [1]Wszystkie narzędzia ze statusem[/1]",
+"tr": "La même application contient 28 outils pour votre sac d'outils : imprimantes et étiquettes, vérification Wi-Fi et Ethernet, vibrations et son, outils de capteurs de téléphone, calculatrices, notes, mots de passe chiffrés, programmeur ESP32 et scanner OBD2. Chaque outil a un statut honnête. [1]Tous les outils avec le statut[/1]",
+"v": 3
+},
+"8ab422411cd6d77c": {
+"en": "Wersja darmowa nie wymaga konta ani kodu: połącz, odczytaj, utwórz kopię zapasową, porównaj, kody awarii, schemat podłączenia i narzędzia terenowe. Pro, 40 funtów jednorazowo, odblokowuje zapisywanie, przywracanie, sterowanie ręczne i resetowanie. Opcjonalna subskrypcja za 20 funtów rocznie dodaje moduły i marki falowników wydane po zakupie.",
+"tr": "La version Free ne nécessite pas de compte ni de code : connectez, lisez, créez une sauvegarde, comparez, codes défauts, schéma de câblage et outils de terrain. Pro, 40 livres sterling à vie, débloque la sauvegarde, la restauration, le contrôle manuel et la réinitialisation. Un abonnement optionnel de 20 livres sterling par an ajoute les modules et marques de variateurs publiés après l'achat.",
+"v": 3
+},
+"bbef1a7b33c48508": {
+"en": "Lenze 8400 StateLine C: jak podłączyć go do telefonu z systemem Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane na rzeczywistym falowniku przez ServMod Box i adapter USB-CAN: kopia zapasowa, zapis do pamięci, porównywanie, sterowanie ręczne, reset błędu i fakty.",
+"tr": "Lenze 8400 StateLine C : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un véritable variateur par la ServMod Box et l'adaptateur USB-CAN : sauvegarde, écriture en mémoire, comparaison, contrôle manuel, réinitialisation du défaut et faits.",
+"v": 3
+},
+"18fd6fa3bcd8876d": {
+"en": "Hitachi WJ200: jak podłączyć go do telefonu z systemem Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Częściowo testowane: WJ C1 (ta sama lista parametrów) zostało przetestowane przez RS-485 i ServMod Box, a przywracanie przez USB sprawdzono na WJ200 w listopadzie 2026 r.",
+"tr": "Hitachi WJ200 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Partiellement testé : WJ C1 (la même liste de paramètres) a été testé via RS-485 et la ServMod Box, et la restauration via USB a été vérifiée sur le WJ200 en novembre 2026.",
+"v": 3
+},
+"d25529d7e757b697": {
+"en": "Schneider ATV320: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Częściowo przetestowane na falowniku bez silnika (2026-11-01): połączenie, odczyt parametrów, uruchomienie, zatrzymanie, prędkość i reset błędu przez CiA402. Pełna kopia zapasowa",
+"tr": "Schneider ATV320 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Partiellement testé sur un variateur sans moteur (2026-11-01) : connexion, lecture des paramètres, démarrage, arrêt, vitesse et réinitialisation du défaut via CiA402. Sauvegarde complète.",
+"v": 3
+},
+"4085d397ef0d0a8d": {
+"en": "Odczyt i ustawianie regulatorów temperatury Omron E5CN przez RS-485: wartość obecna, zadana, alarmy i parametry. JUMO safetyM STB/STW 701150 przez port USB mini-B: odczyt, edycja pojedynczych parametrów, kopia zapasowa, porównanie i zapis całego pliku. JUMO: wszystkie funkcje aplikacji działają na module testowym. Omron E5CN: tylko na ławce, jeszcze nie testowane na kontrolerze.",
+"tr": "Lecture et réglage des régulateurs de température Omron E5CN via RS-485 : valeur actuelle, consigne, alarmes et paramètres. JUMO safetyM STB/STW 701150 via port USB mini-B : lecture, édition de paramètres individuels, sauvegarde, comparaison et écriture du fichier entier. JUMO : toutes les fonctions de l'application fonctionnent sur le module de test. Omron E5CN : uniquement au banc d'essai, pas encore testé sur un contrôleur.",
+"v": 3
+},
+"ff5c9b652f8a89c1": {
+"en": "Leggi e imposta i regolatori di temperatura Omron E5CN tramite RS-485: valore presente, setpoint, allarmi e parametri. JUMO safetyM STB/STW 701150 tramite la sua porta USB mini-B: leggi, modifica singoli parametri, backup, confronta e scrivi l'intero file. JUMO: tutte le funzioni dell'app funzionano su un modulo di test. Omron E5CN: solo banco prova, non ancora provato su un regolatore.",
+"tr": "Lisez et configurez les régulateurs de température Omron E5CN via RS-485 : valeur présente, consigne, alarmes et paramètres. JUMO safetyM STB/STW 701150 via son port USB mini-B : lisez, modifiez les paramètres individuels, faites une sauvegarde, comparez et écrivez le fichier entier. JUMO : toutes les fonctions de l'application fonctionnent sur un module de test. Omron E5CN : uniquement banc d'essai, pas encore testé sur un régulateur.",
+"v": 3
+},
+"3ae6b6e32f5a2e49": {
+"en": "Opcjonalny układ ekranu głównego, Narzędzi, Części i list falowników sterowany kółkiem dla jednej ręki oraz wybór języka interfejsu (angielski, polski, niemiecki, hiszpański, portugalski, francuski i włoski; tłumaczenia są wykonane maszynowo). Dodatkowo 73 wbudowane tapety na ekran główny lub wszystkie ekrany oraz wyszukiwanie na stronie głównej, które znajduje marki, modele i narzędzia wewnątrz kafelków. Działa na telefonie; tłumaczenia nie zostały zweryfikowane.",
+"tr": "Disposition optionnelle de l'écran principal, Outils, Pièces et listes des variateurs contrôlée par une molette pour une seule main ainsi que le choix de la langue de l'interface (anglais, polonais, allemand, espagnol, portugais, français et italien ; les traductions sont réalisées automatiquement). De plus, 73 fonds d'écran intégrés pour l'écran principal ou tous les écrans, et une recherche sur la page principale qui trouve des marques, des modèles et des outils à l'intérieur des tuiles. Fonctionne sur un téléphone ; les traductions n'ont pas été vérifiées.",
+"v": 3
+},
+"6a35bd1e4f042880": {
+"en": "Layout opzionale con rotella a pollice per lo schermo principale, Strumenti, Parti e le liste degli inverter, e una scelta della lingua dell'interfaccia (inglese, polacco, tedesco, spagnolo, portoghese, francese e italiano; le traduzioni sono generate automaticamente). Inoltre 73 sfondi integrati per lo schermo principale o tutti gli schermi, e una ricerca nella schermata iniziale che trova marchi, modelli e strumenti all'interno delle piastrelle. Funziona su un telefono; le traduzioni non sono state verificate.",
+"tr": "Disposition optionnelle avec molette de pouce pour l'écran principal, Outils, Pièces et les listes des variateurs, et un choix de la langue de l'interface (anglais, polonais, allemand, espagnol, portugais, français et italien ; les traductions sont générées automatiquement). De plus, 73 fonds d'écran intégrés pour l'écran principal ou tous les écrans, et une recherche dans l'écran d'accueil qui trouve des marques, des modèles et des outils à l'intérieur des tuiles. Fonctionne sur un téléphone ; les traductions n'ont pas été vérifiées.",
+"v": 3
+},
+"c4ef1fc3ef910bd9": {
+"en": "Testato su inverter reali: Hitachi WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525 (anche tramite ServMod Box), Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 e Siemens MM420. Parzialmente testato: Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Creato dai manuali e non ancora provato su un inverter: Omron MX2 e JX, Mitsubishi FR-D700 e FR-E700, Siemens V20 e SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine e TopLine.",
+"tr": "Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525 (également via ServMod Box), Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Créé à partir des manuels et pas encore testé sur un variateur : Omron MX2 et JX, Mitsubishi FR-D700 et FR-E700, Siemens V20 et SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine et TopLine.",
+"v": 3
+},
+"bb524eca2d8dc994": {
+"en": "Ogni inverter e ogni strumento ha un'etichetta che indica quanto è stato verificato. [1]Testato su un inverter[/1] significa letto, scritto e ripristinato su apparecchiature reali. [2]Parzialmente testato[/2] significa che alcune funzioni sono state verificate su un inverter e le altre no. [3]Non ancora provato su un inverter[/3] e [4]Bozza[/4] significano che è stato costruito dal manuale del produttore o testato solo su banco prova. [5]In prova sul campo[/5] e [6]Pronto[/6] descrivono gli strumenti dell'app. Se un'etichetta qui sembra errata, segnalacelo.",
+"tr": "Chaque variateur et chaque outil possède une étiquette indiquant son niveau de vérification. [1]Testé sur un variateur[/1] signifie lu, écrit et restauré sur du matériel réel. [2]Partiellement testé[/2] signifie que certaines fonctions ont été vérifiées sur un variateur et pas les autres. [3]Non encore testé sur un variateur[/3] et [4]Brouillon[/4] signifient qu'il a été construit à partir du manuel du fabricant ou testé uniquement sur banc d’essai. [5]En test terrain[/5] et [6]Prêt[/6] décrivent les outils de l'application. Si une étiquette ici vous semble incorrecte, veuillez nous le signaler.",
+"v": 3
+},
+"409a7175ef373015": {
+"en": "Testowane na falownikach: Hitachi WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525 (również przez ServMod Box), Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 i Siemens MM420. Częściowo testowane: Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Utworzone na podstawie instrukcji obsługi i nieprzetestowane jeszcze na falowniku: Omron MX2 i JX, Mitsubishi FR-D700 i FR-E700, Siemens V20 i SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine i TopLine.",
+"tr": "Testé sur variateurs : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525 (également via ServMod Box), Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Créé à partir des instructions d'utilisation et non encore testé sur variateur : Omron MX2 et JX, Mitsubishi FR-D700 et FR-E700, Siemens V20 et SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine et TopLine.",
+"v": 3
+},
+"f099359c45039a4c": {
+"en": "ServMod è uno strumento indipendente. Non è prodotto, approvato o supportato da Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell o altri produttori. I nomi dei prodotti e delle aziende appartengono ai rispettivi proprietari. Utilizzalo a tuo rischio e collaudalo su una bench prima di lavorare su apparecchiature di produzione; non è una funzione di sicurezza né un arresto di emergenza. Rilascio app 0.99.296, in test. Autore: Dariusz Grabowski, Regno Unito.",
+"tr": "ServMod est un outil indépendant. Il n'est pas produit, approuvé ou supporté par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ou tout autre fabricant. Les noms des produits et des entreprises appartiennent à leurs propriétaires respectifs. Utilisez-le à vos propres risques et testez-le sur un banc d’essai avant de travailler sur du matériel de production ; ce n'est pas une fonction de sécurité ni un arrêt d'urgence. Version de l'application 0.99.296, en test. Auteur : Dariusz Grabowski, Royaume-Uni.",
+"v": 3
+},
+"42fa56153b9353b8": {
+"en": "ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, w testach. Autor: Dariusz Grabowski, Wielka Brytania.",
+"tr": "ServMod est un outil indépendant. Il n'a pas été créé, approuvé ou supporté par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni aucun autre fabricant. Les noms des produits et des entreprises appartiennent à leurs propriétaires respectifs. Utilisez-le à vos propres risques et testez-le sur un banc d’essai avant de travailler sur du matériel de production ; ce n'est pas une fonction de sécurité ni un interrupteur d'urgence. Version de l'application 0.99.296, en test. Auteur : Dariusz Grabowski, Royaume-Uni.",
+"v": 3
+},
+"07f02af4bfe08ee1": {
+"en": "Esegui il backup, confronta, modifica, ripristina ed esegui manualmente il motore su inverter di Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance e Yaskawa, e cerca le cause dei guasti. Testato su inverter reali: Hitachi WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525, Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 tramite CAN, Mitsubishi FR-E800 e Siemens MM420. Parzialmente testato: Hitachi WJ200, Danfoss FC 51 e Schneider ATV320. Il resto è costruito dai manuali e non ancora provato su un inverter; ogni inverter ha il suo stato nella pagina Inverter.",
+"tr": "Effectuez une sauvegarde, comparez, modifiez, restaurez et faites fonctionner manuellement le moteur sur des variateurs de fréquence Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance et Yaskawa, et recherchez les causes des défauts. Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525, Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51 et Schneider ATV320. Le reste est construit à partir des manuels et n'a pas encore été essayé sur un variateur ; chaque variateur a son statut dans la page Variateurs.",
+"v": 3
+},
+"be1e332d5e684bbb": {
+"en": "ServMod é uma ferramenta independente. Não é fabricado, aprovado ou suportado por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ou qualquer outro fabricante. Nomes de produtos e empresas pertencem a seus respectivos proprietários. Use por sua conta e risco e teste em bancada antes de trabalhar em equipamentos de produção; não é uma função de segurança nem um desligamento de emergência. Versão do aplicativo 0.99.296, em teste. Autor: Dariusz Grabowski, Reino Unido.",
+"tr": "ServMod est un outil indépendant. Il n’est ni fabriqué, approuvé ni supporté par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ou tout autre fabricant. Les noms de produits et d’entreprises appartiennent à leurs propriétaires respectifs. Utilisez-le à vos propres risques et testez sur un banc d'essai avant de travailler sur des équipements de production ; ce n’est pas une fonction de sécurité ni un arrêt d’urgence. Version de l’application 0.99.296, en test. Auteur : Dariusz Grabowski, Royaume-Uni.",
+"v": 3
+},
+"fb957489dd63ac84": {
+"en": "Każdy falownik i każde narzędzie ma etykietę wskazującą, jak daleko posunięto w jego sprawdzeniu. [1]Przetestowano na falowniku[/1] oznacza odczyt, zapis i przywrócenie danych na rzeczywistym urządzeniu. [2]Częściowo przetestowano[/2] oznacza, że niektóre funkcje zostały sprawdzone na falowniku, a reszta nie. [3]Jeszcze nie testowano na falowniku[/3] oraz [4]Wersja robocza[/4] oznaczają, że zbudowano to tylko na podstawie instrukcji producenta lub przetestowano na stole laboratoryjnym. [5]W testach w terenie[/5] i [6]Gotowe[/6] opisują narzędzia aplikacji. Jeśli etykieta tutaj wygląda nieprawidłowo, daj nam znać.",
+"tr": "Chaque variateur et chaque outil a une étiquette indiquant l'état d'avancement de sa vérification. [1]Testé sur un variateur[/1] signifie que les données ont été lues, écrites et restaurées sur un appareil réel. [2]Partiellement testé[/2] signifie que certaines fonctions ont été vérifiées sur le variateur, mais pas toutes. [3]Pas encore testé sur un variateur[/3] et [4]Brouillon[/4] signifient que cela a été construit uniquement à partir des instructions du fabricant ou testé sur un banc de laboratoire. [5]En test terrain[/5] et [6]Prêt[/6] décrivent les outils de l’application. Si l'étiquette ici semble incorrecte, veuillez nous en informer.",
+"v": 3
+},
+"63563fa4b96e5c36": {
+"en": "ServMod es una herramienta independiente. No está fabricada, aprobada o soportada por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni ningún otro fabricante. Los nombres de productos y empresas pertenecen a sus respectivos propietarios. Úselo bajo su propio riesgo y pruébelo en un banco de pruebas antes de trabajar con equipos de producción; no es una función de seguridad ni un paro de emergencia. Versión de la aplicación 0.99.296, en pruebas. Autor: Dariusz Grabowski, Reino Unido.",
+"tr": "ServMod est un outil indépendant. Il n'est pas fabriqué, approuvé ou supporté par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni aucun autre fabricant. Les noms de produits et d'entreprises appartiennent à leurs propriétaires respectifs. Utilisez-le à vos propres risques et testez-le sur un banc d'essai avant de travailler sur des équipements de production ; ce n'est pas une fonction de sécurité ni un arrêt d'urgence. Version de l'application 0.99.296, en test. Auteur : Dariusz Grabowski, Royaume-Uni.",
+"v": 3
+},
+"010f0e1c44afd4e3": {
+"en": "ServMod ist ein unabhängiges Werkzeug. Es wird nicht von Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell oder einem anderen Hersteller hergestellt, unterstützt oder genehmigt. Produkt- und Firmennamen gehören ihren jeweiligen Eigentümern. Verwenden Sie es auf eigenes Risiko und testen Sie es an einer Prüfbank, bevor Sie an Produktionsanlagen arbeiten; es ist keine Sicherheitsfunktion und kein Not-Aus. App-Version 0.99.296, in der Testphase. Autor: Dariusz Grabowski, Vereinigtes Königreich.",
+"tr": "ServMod est un outil indépendant. Il n'est pas fabriqué, approuvé ou supporté par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ou tout autre fabricant. Les noms de produits et d'entreprises appartiennent à leurs propriétaires respectifs. Utilisez-le à vos propres risques et testez-le sur un banc d'essai avant de travailler sur des équipements de production ; ce n'est pas une fonction de sécurité ni un arrêt d'urgence. Version de l'application 0.99.296, en phase de test. Auteur : Dariusz Grabowski, Royaume-Uni.",
+"v": 3
+},
+"d1d14231a03a8dfe": {
+"en": "Wykonaj kopie zapasowe, porównaj, edytuj, przywróć i uruchom silnik ręcznie na falownikach od Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance i Yaskawa oraz sprawdź przyczyny awarii. Testowane na rzeczywistych falownikach: Hitachi WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525, Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 przez CAN, Mitsubishi FR-E800 i Siemens MM420. Częściowo testowane: Hitachi WJ200, Danfoss FC 51 i Schneider ATV320. Pozostałe zbudowane na podstawie instrukcji obsługi i nie testowane jeszcze na falowniku; status każdego falownika znajduje się na stronie Falowniki.",
+"tr": "Effectuez des sauvegardes, comparez, modifiez, restaurez et démarrez manuellement le moteur sur les variateurs Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance et Yaskawa, et vérifiez les causes de défaut. Testé sur des variateurs réels : Hitachi WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525, Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 et Siemens MM420. Partiellement testé : Hitachi WJ200, Danfoss FC 51 et Schneider ATV320. Le reste est construit sur la base des manuels d'utilisation et n'a pas encore été testé sur un variateur ; le statut de chaque variateur se trouve sur la page Variateurs.",
 "v": 3
 }
 }

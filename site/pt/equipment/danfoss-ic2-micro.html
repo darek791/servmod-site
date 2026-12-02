@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Backup e restauração de parâmetros do Danfoss iC2-Micro a partir de um telefone Android - ServMod</title>
-<meta name="description" content="Danfoss iC2-Micro: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive. Built from the Application Guide.">
+<meta name="description" content="Danfoss iC2-Micro: como conectá-lo a um telefone Android (ligação, adaptador, terminais) e fazer backup, comparar e restaurar seus parâmetros com o app ServMod. Ainda não testado em um inversor real. Construído a partir do Guia de Aplicação.">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://servmod.com/pt/equipment/danfoss-ic2-micro.html">
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
-<meta property="og:title" content="Backup e restauração de parâmetros do Danfoss iC2-Micro a partir de um telefone Android - ServMod"><meta property="og:description" content="Danfoss iC2-Micro: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive. Built from the Application Guide.">
+<meta property="og:title" content="Backup e restauração de parâmetros do Danfoss iC2-Micro a partir de um telefone Android - ServMod"><meta property="og:description" content="Danfoss iC2-Micro: como conectá-lo a um telefone Android (ligação, adaptador, terminais) e fazer backup, comparar e restaurar seus parâmetros com o app ServMod. Ainda não testado em um inversor real. Construído a partir do Guia de Aplicação.">
 <meta property="og:url" content="https://servmod.com/equipment/danfoss-ic2-micro.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -27,17 +27,17 @@
 <div class="wrap page"><div class="prose" style="max-width:none">
 <p class="hint"><a href="/pt/equipment.html">Equipamentos compatíveis</a> / Danfoss iC2-Micro</p>
 <h1>Backup e restauração de parâmetros do Danfoss iC2-Micro a partir de um telefone Android</h1>
-<p class="intro">Back up the settings of a Danfoss iC2-Micro on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.</p>
-<p><span class="st draft">Not yet tried on a drive</span> Not yet tried on a real drive. Built from the Application Guide.</p>
+<p class="intro">Faça um backup das configurações de um Danfoss iC2-Micro em seu telefone e restaure-as para um inversor de frequência reserva em minutos. Sem laptop, sem sinal de celular e sem software para instalar em um PC.</p>
+<p><span class="st draft">Ainda não testado em um inversor de frequência</span> Ainda não testado em um inversor real. Construído a partir do Guia de Aplicação.</p>
 <p class="actions"><a class="btn" data-dl href="/pt/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Baixar grátis para Android</a><a class="btn ghost" href="/pt/connect.html#ic2">Todos os diagramas de ligação</a></p>
 <h2>Como conectá-lo</h2>
-<ul><li>USB-RS485 adapter on the RS-485 terminals of the drive. Switch S640 is the bus terminator.</li><li>Canal RS-485 do ServMod Box para os mesmos bornes.</li></ul>
+<ul><li>Adaptador USB-RS485 nos terminais RS-485 do inversor. A chave S640 é o terminador de barramento.</li><li>Canal RS-485 do ServMod Box para os mesmos bornes.</li></ul>
 <p class="hint">Os nomes dos bornes variam entre os lotes de produção. Verifique os nomes impressos em sua unidade antes de fazer qualquer ligação e teste em bancada antes de tocar em uma máquina em produção.</p>
 <div class="wgrid"><a class="wd" href="/assets/wiring/danfoss_ic2_1_adapter_rs485.webp" target="_blank" rel="noopener"><img src="/assets/wiring/danfoss_ic2_1_adapter_rs485.webp" width="1100" height="420" loading="lazy" alt="Diagrama de ligação: Danfoss iC2-Micro, 1 adaptador RS-485"></a><a class="wd" href="/assets/wiring/danfoss_ic2_2_box_rs485.webp" target="_blank" rel="noopener"><img src="/assets/wiring/danfoss_ic2_2_box_rs485.webp" width="1100" height="420" loading="lazy" alt="Diagrama de ligação: Danfoss iC2-Micro, 2 ServMod Box RS-485"></a></div>
 <h2>O que você pode fazer com ele no ServMod</h2>
 <ul><li>Leia todos os parâmetros e salve-os como um arquivo de backup no telefone. Free.</li><li>Compare um backup com um inversor e veja cada diferença. Free.</li><li>Monitore valores ao vivo e histórico de falhas, e procure as causas das falhas. Free.</li><li>Edite parâmetros, restaure um backup para um novo inversor, execute o motor manualmente e resete falhas. Parte do plano Pro.</li></ul>
 <h2>Bom saber</h2>
-<ul><li>Modbus RTU. Set parameter 10.1.1 to Modbus RTU first: the factory default is the FC protocol. 9600 8E1, address 1.</li><li>377 parameters, addressed by menu index (for example 5.5.3.7).</li><li>Control through the FC profile needs 5.5.1.2 = 1 and 5.5.3.7 = 11. The app sets them and puts the old values back.</li><li>Replace drive and conversion to or from an iC2 are not supported.</li><li>ServMod é uma ferramenta independente. Não é fabricado, aprovado ou suportado pela Danfoss.</li></ul>
+<ul><li>Modbus RTU. Defina o parâmetro 10.1.1 para Modbus RTU primeiro: a configuração padrão de fábrica é o protocolo FC. 9600 8E1, endereço 1.</li><li>377 parâmetros, endereçados pelo índice do menu (por exemplo 5.5.3.7).</li><li>O controle através do perfil FC requer 5.5.1.2 = 1 e 5.5.3.7 = 11. O aplicativo define esses parâmetros e restaura os valores antigos.</li><li>Substituir o inversor e a conversão para ou de um iC2 não são suportados.</li><li>ServMod é uma ferramenta independente. Não é fabricado, aprovado ou suportado pela Danfoss.</li></ul>
 <p>Mesma marca: <a href="/pt/equipment/danfoss-fc-280.html">Danfoss VLT FC 280</a>, <a href="/pt/equipment/danfoss-vlt-2800.html">Danfoss VLT 2800</a>, <a href="/pt/equipment/danfoss-fc-51.html">Danfoss VLT Micro Drive FC 51</a>.</p>
 <p>Usando um inversor de frequência diferente? <a href="/pt/requests.html">Nos diga qual você precisa</a>. Veja também os <a href="/pt/connect.html#cables">cabos e adaptadores</a> que você precisa.</p>
 </div></div>

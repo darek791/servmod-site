@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Sauvegarde et restauration des paramètres du Siemens SIMOVERT P 6SE21 depuis un téléphone Android - ServMod</title>
-<meta name="description" content="Siemens SIMOVERT P 6SE21: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive. Built from the manual.">
+<meta name="description" content="Siemens SIMOVERT P 6SE21 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l&#x27;application ServMod. Pas encore essayé sur un variateur réel. Construit à partir du manuel.">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://servmod.com/fr/equipment/siemens-simovert-p-6se21.html">
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
-<meta property="og:title" content="Sauvegarde et restauration des paramètres du Siemens SIMOVERT P 6SE21 depuis un téléphone Android - ServMod"><meta property="og:description" content="Siemens SIMOVERT P 6SE21: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Not yet tried on a real drive. Built from the manual.">
+<meta property="og:title" content="Sauvegarde et restauration des paramètres du Siemens SIMOVERT P 6SE21 depuis un téléphone Android - ServMod"><meta property="og:description" content="Siemens SIMOVERT P 6SE21 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l&#x27;application ServMod. Pas encore essayé sur un variateur réel. Construit à partir du manuel.">
 <meta property="og:url" content="https://servmod.com/equipment/siemens-simovert-p-6se21.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -27,17 +27,17 @@
 <div class="wrap page"><div class="prose" style="max-width:none">
 <p class="hint"><a href="/fr/equipment.html">Équipements pris en charge</a> / Siemens SIMOVERT P 6SE21</p>
 <h1>Sauvegarde et restauration des paramètres du Siemens SIMOVERT P 6SE21 depuis un téléphone Android</h1>
-<p class="intro">Back up the settings of a Siemens SIMOVERT P 6SE21 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.</p>
-<p><span class="st draft">Not yet tried on a drive</span> Not yet tried on a real drive. Built from the manual.</p>
+<p class="intro">Sauvegardez les paramètres d'un Siemens SIMOVERT P 6SE21 sur votre téléphone, puis restaurez-les sur un variateur de remplacement en quelques minutes. Pas besoin d'ordinateur portable, de signal mobile ni de logiciel à installer sur un PC.</p>
+<p><span class="st draft">Pas encore essayé sur un variateur</span> Pas encore essayé sur un variateur réel. Construit à partir du manuel.</p>
 <p class="actions"><a class="btn" data-dl href="/fr/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Télécharger gratuitement pour Android</a><a class="btn ghost" href="/fr/connect.html#p6se21">Tous les schémas de câblage</a></p>
 <h2>Comment le connecter</h2>
-<ul><li>USB-RS485 adapter on connector X11, terminals 14 and 15, with 0 V on X11.22. Swap A and B if the drive stays silent.</li><li>Canal RS-485 de la ServMod Box aux mêmes bornes.</li></ul>
+<ul><li>Adaptateur USB-RS485 sur connecteur X11, bornes 14 et 15, avec 0 V sur X11.22. Inversez A et B si le variateur reste silencieux.</li><li>Canal RS-485 de la ServMod Box aux mêmes bornes.</li></ul>
 <p class="hint">Les noms des bornes varient selon les lots de production. Vérifiez les noms imprimés sur votre unité avant tout câblage, et testez sur banc avant de toucher une machine en production.</p>
 <div class="wgrid"><a class="wd" href="/assets/wiring/p6se21_1_adapter_rs485.webp" target="_blank" rel="noopener"><img src="/assets/wiring/p6se21_1_adapter_rs485.webp" width="1100" height="541" loading="lazy" alt="Schéma de câblage: Siemens SIMOVERT P 6SE21, adaptateur RS-485"></a><a class="wd" href="/assets/wiring/p6se21_2_box_rs485.webp" target="_blank" rel="noopener"><img src="/assets/wiring/p6se21_2_box_rs485.webp" width="1100" height="581" loading="lazy" alt="Schéma de câblage: Siemens SIMOVERT P 6SE21, ServMod Box RS-485"></a></div>
 <h2>Ce que vous pouvez faire avec ServMod</h2>
 <ul><li>Lisez tous les paramètres et enregistrez-les sous forme de fichier de sauvegarde sur le téléphone. Free.</li><li>Comparez une sauvegarde avec un variateur et voyez chaque différence. Free.</li><li>Surveillez les valeurs en direct et l'historique des défauts, et recherchez les causes des défauts. Free.</li><li>Modifier les paramètres, restaurer une sauvegarde sur un nouveau variateur, faire tourner le moteur manuellement et réinitialiser les défauts. Fait partie du plan Pro.</li></ul>
 <h2>À savoir</h2>
-<ul><li>USS protocol, 9600 8E1 (P22 = 2), address in P21 (0-30).</li><li>USS must be switched on by hand on the drive keypad: P20 = 3. The app does not change P20.</li><li>49 parameters (P00-P52). The last fault code is P48; there is no fault history and no factory reset over the link.</li><li>Value scaling (for example P08 = 50.0 Hz) is still to be confirmed on a drive.</li><li>ServMod est un outil indépendant. Il n'est pas fabriqué, approuvé ou supporté par Siemens.</li></ul>
+<ul><li>Protocole USS, 9600 8E1 (P22 = 2), adresse dans P21 (0-30).</li><li>USS doit être activé manuellement sur le clavier (du variateur) : P20 = 3. L'application ne modifie pas P20.</li><li>49 paramètres (P00-P52). Le dernier code de défaut est P48 ; il n'y a pas d'historique des défauts ni de réinitialisation d'usine via la liaison.</li><li>La mise à l'échelle des valeurs (par exemple P08 = 50,0 Hz) doit encore être confirmée sur un variateur.</li><li>ServMod est un outil indépendant. Il n'est pas fabriqué, approuvé ou supporté par Siemens.</li></ul>
 <p>Même marque: <a href="/fr/equipment/siemens-sinamics-v20.html">Siemens SINAMICS V20</a>, <a href="/fr/equipment/siemens-op17.html">Siemens OP17 operator panel</a>, <a href="/fr/equipment/siemens-micromaster-420.html">Siemens MICROMASTER 420</a>.</p>
 <p>Utilisez-vous un autre variateur ? <a href="/fr/requests.html">Indiquez-nous lequel</a>. Consultez également les <a href="/fr/connect.html#cables">câbles et adaptateurs</a> dont vous avez besoin.</p>
 </div></div>
