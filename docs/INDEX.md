@@ -245,3 +245,7 @@ All POST/DELETE need header `X-Requested-With: servmod` and same-origin. SQLite 
 - i18n: pl, de, es, pt, fr, it imported (second pass after last text changes); 1 segment per language still English. Parameter names/descriptions stay English by owner decision.
 - nginx redirects /guides.html and /wiring.html -> /connect.html (and language variants) are in nginx/servmod.conf but return 404 live; diagnose with tools/nginx_check.cmd (read-only).
 - Open: APP-055 (device pages JUMO, PF40, MM420, SIMOVERT 6SE21, iC2-Micro), phone screenshots (hero, Download steps, About, Connect photos, module shots).
+
+## 2026-12-02 – Device pages (APP-055)
+- New /equipment/ pages: allen-bradley-powerflex-40 (Tested), siemens-micromaster-420 (Tested), siemens-simovert-p-6se21 (Not yet tried), danfoss-ic2-micro (Not yet tried), jumo-safetym-701150 (In field testing, test module). Defined in src/devices.py (kind "limiter" uses its own intro/do text); diagrams in site/assets/wiring and listed in WIRING in build.py, so they also appear on /connect.html (#pf40, #mm420, #p6se21, #ic2, #jumo). Status badge key "F" = In field testing.
+- Language versions of these pages wait for the next PC translation run (69 segments).
