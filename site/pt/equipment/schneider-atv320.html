@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Backup e restauração de parâmetros do Schneider ATV320 a partir de um telefone Android - ServMod</title>
-<meta name="description" content="Schneider ATV320: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Partly tested on a bench drive without a motor (2026-11-01): connect, read parameters and run, stop, speed and fault reset over CiA402. Full back">
+<meta name="description" content="Schneider ATV320: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Parcialmente testado em um inversor de bancada sem motor (2026-11-01): conectar, ler parâmetros e executar, parar, velocidade e reset de falha via CiA402. Backup completo.">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://servmod.com/pt/equipment/schneider-atv320.html">
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
-<meta property="og:title" content="Backup e restauração de parâmetros do Schneider ATV320 a partir de um telefone Android - ServMod"><meta property="og:description" content="Schneider ATV320: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Partly tested on a bench drive without a motor (2026-11-01): connect, read parameters and run, stop, speed and fault reset over CiA402. Full back">
+<meta property="og:title" content="Backup e restauração de parâmetros do Schneider ATV320 a partir de um telefone Android - ServMod"><meta property="og:description" content="Schneider ATV320: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Parcialmente testado em um inversor de bancada sem motor (2026-11-01): conectar, ler parâmetros e executar, parar, velocidade e reset de falha via CiA402. Backup completo.">
 <meta property="og:url" content="https://servmod.com/equipment/schneider-atv320.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -28,7 +28,7 @@
 <p class="hint"><a href="/pt/equipment.html">Equipamentos compatíveis</a> / Schneider ATV320</p>
 <h1>Backup e restauração de parâmetros do Schneider ATV320 a partir de um telefone Android</h1>
 <p class="intro">Faça o backup das configurações de um Schneider ATV320 em seu telefone e restaure-as para um inversor de frequência reserva em minutos. Sem laptop, sem sinal de celular e sem software para instalar em um PC.</p>
-<p><span class="st test">Partly tested</span> Partly tested on a bench drive without a motor (2026-11-01): connect, read parameters and run, stop, speed and fault reset over CiA402. Full backup and restore are not yet checked.</p>
+<p><span class="st test">Parcialmente testado</span> Parcialmente testado em um inversor de frequência sem motor (2026-11-01): conectar, ler parâmetros e executar, parar, reset de velocidade e falha via CiA402. Backup e restauração completos ainda não foram verificados.</p>
 <p class="actions"><a class="btn" data-dl href="/pt/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Baixar grátis para Android</a><a class="btn ghost" href="/pt/connect.html#atv320">Todos os diagramas de ligação</a></p>
 <h2>Como conectá-lo</h2>
 <ul><li>Adaptador USB-RS485 na porta Modbus RJ45: D1 no pino 4 e D0 no pino 5. Não conecte o pino 7 (alimentação de 10 V).</li><li>Canal RS-485 da ServMod Box para os mesmos pinos.</li></ul>
@@ -37,7 +37,7 @@
 <h2>O que você pode fazer com ele no ServMod</h2>
 <ul><li>Leia todos os parâmetros e salve-os como um arquivo de backup no telefone. Free.</li><li>Compare um backup com um inversor e veja cada diferença. Free.</li><li>Monitore valores ao vivo e histórico de falhas, e procure as causas das falhas. Free.</li><li>Edite parâmetros, restaure um backup para um novo inversor, execute o motor manualmente e resete falhas. Parte do plano Pro.</li></ul>
 <h2>Bom saber</h2>
-<ul><li>Modbus RTU, slave 1, 19200 baud, 8E1. Set ADD, tbr and tFO in the drive and cycle the power. Runs on a JSON device profile.</li><li>ServMod é uma ferramenta independente. Não é feito, aprovado ou suportado pela Schneider.</li></ul>
+<ul><li>Modbus RTU, escravo 1, 19200 baud, 8E1. Defina ADD, tbr e tFO no inversor e ligue/desligue a alimentação. Executa em um perfil de dispositivo JSON.</li><li>ServMod é uma ferramenta independente. Não é feito, aprovado ou suportado pela Schneider.</li></ul>
 
 <p>Usando um inversor de frequência diferente? <a href="/pt/requests.html">Nos diga qual você precisa</a>. Veja também os <a href="/pt/connect.html#cables">cabos e adaptadores</a> que você precisa.</p>
 </div></div>
@@ -45,7 +45,7 @@
 <footer><div class="wrap">
   <div class="block">
     <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Caixa de ferramentas de serviço para Android, feita para engenheiros de manutenção.</p></div>
-    <div><h4>Produto</h4><ul><li><a href="/pt/equipment.html">Inversores</a></li><li><a href="/pt/features.html">Tools and modules</a></li><li><a href="/pt/connect.html">Connect: cables and wiring</a></li><li><a href="/modbox.html">Construa sua própria ServMod Box (Pro)</a></li><li><a href="/pt/pricing.html">Preços</a></li><li><a href="/pt/download.html">Baixar</a></li><li><a href="/whats-new.html">O que há de novo</a></li></ul></div>
+    <div><h4>Produto</h4><ul><li><a href="/pt/equipment.html">Inversores</a></li><li><a href="/pt/features.html">Ferramentas e módulos</a></li><li><a href="/pt/connect.html">Conectar: cabos e ligação</a></li><li><a href="/modbox.html">Construa sua própria ServMod Box (Pro)</a></li><li><a href="/pt/pricing.html">Preços</a></li><li><a href="/pt/download.html">Baixar</a></li><li><a href="/whats-new.html">O que há de novo</a></li></ul></div>
     <div><h4>Ajuda</h4><ul><li><a href="/pt/support.html">Suporte</a></li><li><a href="/pt/support.html#faq">FAQ</a></li><li><a href="/pt/requests.html">Solicitações</a></li><li><a href="/pt/about.html">Sobre</a></li></ul></div>
     <div><h4>Legal</h4><ul><li><a href="/terms.html">Termos de uso</a></li><li><a href="/privacy.html">Privacidade</a></li><li><a href="/app-privacy.html">Privacidade do aplicativo</a></li><li><a href="/delete-data.html">Excluir dados</a></li><li><a href="/refunds.html">Reembolsos</a></li><li><a href="/licence.html">Licença</a></li></ul></div>
   </div>
