@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Copia de seguridad y restauración de parámetros de Hitachi WJ200 desde un teléfono Android - ServMod</title>
-<meta name="description" content="Hitachi WJ200: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Partly tested: the WJ C1 (same parameter list) is tested over RS-485 and the Box, and a restore over USB was checked on a WJ200 in November 2026. Us">
+<meta name="description" content="Hitachi WJ200: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Parcialmente probado: el WJ C1 (la misma lista de parámetros) se probó a través de RS-485 y el ServMod Box, y se comprobó una restauración a través de USB en un WJ200 en noviembre de 2026. Nosotros">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://servmod.com/es/equipment/hitachi-wj200.html">
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
-<meta property="og:title" content="Copia de seguridad y restauración de parámetros de Hitachi WJ200 desde un teléfono Android - ServMod"><meta property="og:description" content="Hitachi WJ200: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Partly tested: the WJ C1 (same parameter list) is tested over RS-485 and the Box, and a restore over USB was checked on a WJ200 in November 2026. Us">
+<meta property="og:title" content="Copia de seguridad y restauración de parámetros de Hitachi WJ200 desde un teléfono Android - ServMod"><meta property="og:description" content="Hitachi WJ200: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Parcialmente probado: el WJ C1 (la misma lista de parámetros) se probó a través de RS-485 y el ServMod Box, y se comprobó una restauración a través de USB en un WJ200 en noviembre de 2026. Nosotros">
 <meta property="og:url" content="https://servmod.com/equipment/hitachi-wj200.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -28,16 +28,16 @@
 <p class="hint"><a href="/es/equipment.html">Equipos compatibles</a> / Hitachi WJ200</p>
 <h1>Copia de seguridad y restauración de parámetros de Hitachi WJ200 desde un teléfono Android</h1>
 <p class="intro">Haz una copia de seguridad de la configuración de un Hitachi WJ200 en tu teléfono y luego restáurala en un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.</p>
-<p><span class="st test">Partly tested</span> Partly tested: the WJ C1 (same parameter list) is tested over RS-485 and the Box, and a restore over USB was checked on a WJ200 in November 2026. Use on production drives is at your own risk.</p>
+<p><span class="st test">Parcialmente probado</span> Parcialmente probado: el WJ C1 (misma lista de parámetros) se ha probado a través de RS-485 y con el ServMod Box, y se comprobó una restauración por USB en un WJ200 en noviembre de 2026. El uso en variadores de producción es bajo su propio riesgo.</p>
 <p class="actions"><a class="btn" data-dl href="/es/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Descargar gratis para Android</a><a class="btn ghost" href="/es/connect.html#hitachi-wj200">Todos los esquemas de conexión</a></p>
 <h2>Cómo conectarlo</h2>
-<ul><li>USB cable to the mini-USB port on the keypad. If the phone cannot power the drive, use the Box USB host or RS-485.</li><li>Adaptador USB-RS485 en los bornes de control SP y SN.</li><li>ServMod Box host USB o canal RS-485.</li></ul>
+<ul><li>Cable USB al puerto mini-USB del teclado (del variador). Si el teléfono no puede alimentar el variador, use el host USB de la Box o RS-485.</li><li>Adaptador USB-RS485 en los bornes de control SP y SN.</li><li>ServMod Box host USB o canal RS-485.</li></ul>
 <p class="hint">Los nombres de los bornes varían entre lotes de producción. Comprueba los nombres impresos en tu unidad antes de conectar nada y pruébalo en un banco de pruebas antes de tocar una máquina de producción.</p>
 <div class="wgrid"><a class="wd" href="/assets/wiring/hitachi_wj200_1_usb_direct.webp" target="_blank" rel="noopener"><img src="/assets/wiring/hitachi_wj200_1_usb_direct.webp" width="1100" height="898" loading="lazy" alt="Esquema de conexión: Hitachi WJ200, 1 USB directo"></a><a class="wd" href="/assets/wiring/hitachi_wj200_2_box_usb.webp" target="_blank" rel="noopener"><img src="/assets/wiring/hitachi_wj200_2_box_usb.webp" width="1100" height="898" loading="lazy" alt="Esquema de conexión: Hitachi WJ200, 2 ServMod Box USB"></a><a class="wd" href="/assets/wiring/hitachi_wj200_3_adapter_rs485.webp" target="_blank" rel="noopener"><img src="/assets/wiring/hitachi_wj200_3_adapter_rs485.webp" width="1100" height="863" loading="lazy" alt="Esquema de conexión: Hitachi WJ200, 3 adaptador RS-485"></a><a class="wd" href="/assets/wiring/hitachi_wj200_4_box_rs485.webp" target="_blank" rel="noopener"><img src="/assets/wiring/hitachi_wj200_4_box_rs485.webp" width="1100" height="863" loading="lazy" alt="Esquema de conexión: Hitachi WJ200, 4 ServMod Box RS-485"></a></div>
 <h2>Lo que puedes hacer con ServMod</h2>
 <ul><li>Lee todos los parámetros y guárdalos como un archivo de copia de seguridad en el teléfono. Free.</li><li>Compara una copia de seguridad con un variador y ve cada diferencia. Free.</li><li>Visualiza valores en vivo e historial de fallos, y busca las causas de los fallos. Free.</li><li>Edita parámetros, restaura una copia de seguridad en un nuevo variador, ejecuta el motor manualmente y resetea fallos. Parte del plan Pro.</li></ul>
 <h2>Es útil saber</h2>
-<ul><li>Uses the same 546-parameter list as the WJ C1, which has been tested and which the app treats as a WJ200.</li><li>ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por Hitachi.</li></ul>
+<ul><li>Utiliza la misma lista de 546 parámetros que el WJ C1, que ha sido probado y tratado como un WJ200 por la aplicación.</li><li>ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por Hitachi.</li></ul>
 <p>Misma marca: <a href="/es/equipment/hitachi-wl200.html">Hitachi WL200</a>, <a href="/es/equipment/hitachi-wj-c1.html">Hitachi WJ C1</a>.</p><p>Códigos de fallo: <a href="/fault-codes/wj200/">todos los códigos de fallo Hitachi WJ200 con significado y comprobaciones</a>.</p>
 <p>¿Utiliza un variador diferente? <a href="/es/requests.html">Indíquenos cuál necesita</a>. Consulte también los <a href="/es/connect.html#cables">cables y adaptadores</a> que necesita.</p>
 </div></div>
@@ -45,7 +45,7 @@
 <footer><div class="wrap">
   <div class="block">
     <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Caja de herramientas de servicio para Android, diseñada para ingenieros de mantenimiento.</p></div>
-    <div><h4>Producto</h4><ul><li><a href="/es/equipment.html">Variadores</a></li><li><a href="/es/features.html">Tools and modules</a></li><li><a href="/es/connect.html">Connect: cables and wiring</a></li><li><a href="/modbox.html">Construye tu propia ServMod Box (Pro)</a></li><li><a href="/es/pricing.html">Precios</a></li><li><a href="/es/download.html">Descargar</a></li><li><a href="/whats-new.html">Novedades</a></li></ul></div>
+    <div><h4>Producto</h4><ul><li><a href="/es/equipment.html">Variadores</a></li><li><a href="/es/features.html">Herramientas y módulos</a></li><li><a href="/es/connect.html">Conectar: cables y conexiones</a></li><li><a href="/modbox.html">Construye tu propia ServMod Box (Pro)</a></li><li><a href="/es/pricing.html">Precios</a></li><li><a href="/es/download.html">Descargar</a></li><li><a href="/whats-new.html">Novedades</a></li></ul></div>
     <div><h4>Ayuda</h4><ul><li><a href="/es/support.html">Soporte</a></li><li><a href="/es/support.html#faq">Preguntas frecuentes</a></li><li><a href="/es/requests.html">Solicitudes</a></li><li><a href="/es/about.html">Acerca de</a></li></ul></div>
     <div><h4>Legal</h4><ul><li><a href="/terms.html">Términos de uso</a></li><li><a href="/privacy.html">Privacidad</a></li><li><a href="/app-privacy.html">Privacidad de la aplicación</a></li><li><a href="/delete-data.html">Eliminar datos</a></li><li><a href="/refunds.html">Reembolsos</a></li><li><a href="/licence.html">Licencia</a></li></ul></div>
   </div>
