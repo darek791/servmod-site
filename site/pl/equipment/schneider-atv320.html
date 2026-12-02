@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kopia zapasowa i przywracanie parametrów Schneider ATV320 z telefonu z Androidem - ServMod</title>
-<meta name="description" content="Schneider ATV320: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Partly tested on a bench drive without a motor (2026-11-01): connect, read parameters and run, stop, speed and fault reset over CiA402. Full back">
+<meta name="description" content="Schneider ATV320: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Częściowo przetestowane na falowniku bez silnika (2026-11-01): połączenie, odczyt parametrów, uruchomienie, zatrzymanie, prędkość i reset błędu przez CiA402. Pełna kopia zapasowa">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://servmod.com/pl/equipment/schneider-atv320.html">
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
-<meta property="og:title" content="Kopia zapasowa i przywracanie parametrów Schneider ATV320 z telefonu z Androidem - ServMod"><meta property="og:description" content="Schneider ATV320: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Partly tested on a bench drive without a motor (2026-11-01): connect, read parameters and run, stop, speed and fault reset over CiA402. Full back">
+<meta property="og:title" content="Kopia zapasowa i przywracanie parametrów Schneider ATV320 z telefonu z Androidem - ServMod"><meta property="og:description" content="Schneider ATV320: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Częściowo przetestowane na falowniku bez silnika (2026-11-01): połączenie, odczyt parametrów, uruchomienie, zatrzymanie, prędkość i reset błędu przez CiA402. Pełna kopia zapasowa">
 <meta property="og:url" content="https://servmod.com/equipment/schneider-atv320.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -28,7 +28,7 @@
 <p class="hint"><a href="/pl/equipment.html">Obsługiwane urządzenia</a> / Schneider ATV320</p>
 <h1>Kopia zapasowa i przywracanie parametrów Schneider ATV320 z telefonu z Androidem</h1>
 <p class="intro">Wykonaj kopię zapasową ustawień falownika Schneider ATV320 na swoim telefonie, a następnie przywróć je do zastępczego falownika w kilka minut. Bez laptopa, sygnału komórkowego i oprogramowania do instalacji na komputerze.</p>
-<p><span class="st test">Partly tested</span> Partly tested on a bench drive without a motor (2026-11-01): connect, read parameters and run, stop, speed and fault reset over CiA402. Full backup and restore are not yet checked.</p>
+<p><span class="st test">Częściowo przetestowane</span> Częściowo przetestowane na falowniku testowym bez silnika (2026-11-01): połączenie, odczyt parametrów i uruchomienie, zatrzymanie, reset prędkości i błędu przez CiA402. Pełne tworzenie kopii zapasowej i przywracanie jeszcze nie zostały sprawdzone.</p>
 <p class="actions"><a class="btn" data-dl href="/pl/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Pobierz za darmo na Androida</a><a class="btn ghost" href="/pl/connect.html#atv320">Wszystkie schematy podłączeń</a></p>
 <h2>Jak to podłączyć</h2>
 <ul><li>Adapter USB-RS485 do portu Modbus RJ45: D1 na pinie 4 i D0 na pinie 5. Nie podłączaj pinu 7 (zasilanie 10 V).</li><li>ServMod Box kanał RS-485 do tych samych pinów.</li></ul>
@@ -37,7 +37,7 @@
 <h2>Co można z nim zrobić w ServMod</h2>
 <ul><li>Odczytaj wszystkie parametry i zapisz je jako kopię zapasową w telefonie. Za darmo.</li><li>Porównaj kopię zapasową z falownikiem i zobacz każdą różnicę. Free.</li><li>Oglądaj wartości na żywo i historię awarii oraz wyszukuj przyczyny awarii. Za darmo.</li><li>Edytuj parametry, przywróć kopię zapasową do nowego falownika, uruchom silnik ręcznie i resetuj błędy. Część planu Pro.</li></ul>
 <h2>Warto wiedzieć</h2>
-<ul><li>Modbus RTU, slave 1, 19200 baud, 8E1. Set ADD, tbr and tFO in the drive and cycle the power. Runs on a JSON device profile.</li><li>ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Schneider.</li></ul>
+<ul><li>Modbus RTU, slave 1, 19200 baud, 8E1. Ustaw ADD, tbr i tFO w falowniku i cyklicznie wyłącz/włącz zasilanie. Działa na profilu urządzenia JSON.</li><li>ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Schneider.</li></ul>
 
 <p>Używasz innego falownika? <a href="/pl/requests.html">Powiedz nam, którego potrzebujesz</a>. Zobacz także <a href="/pl/connect.html#cables">kable i adaptery</a>, których potrzebujesz.</p>
 </div></div>
@@ -45,7 +45,7 @@
 <footer><div class="wrap">
   <div class="block">
     <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Zestaw narzędzi serwisowych dla Androida, przeznaczony dla inżynierów utrzymania ruchu.</p></div>
-    <div><h4>Produkt</h4><ul><li><a href="/pl/equipment.html">Falowniki</a></li><li><a href="/pl/features.html">Narzędzia i moduły</a></li><li><a href="/pl/connect.html">Connect: cables and wiring</a></li><li><a href="/modbox.html">Zbuduj własny Box (Pro)</a></li><li><a href="/pl/pricing.html">Cennik</a></li><li><a href="/pl/download.html">Pobierz</a></li><li><a href="/whats-new.html">Co nowego</a></li></ul></div>
+    <div><h4>Produkt</h4><ul><li><a href="/pl/equipment.html">Falowniki</a></li><li><a href="/pl/features.html">Narzędzia i moduły</a></li><li><a href="/pl/connect.html">Podłączanie: kable i połączenia</a></li><li><a href="/modbox.html">Zbuduj własny Box (Pro)</a></li><li><a href="/pl/pricing.html">Cennik</a></li><li><a href="/pl/download.html">Pobierz</a></li><li><a href="/whats-new.html">Co nowego</a></li></ul></div>
     <div><h4>Pomoc</h4><ul><li><a href="/pl/support.html">Pomoc techniczna</a></li><li><a href="/pl/support.html#faq">FAQ</a></li><li><a href="/pl/requests.html">Zapytania</a></li><li><a href="/pl/about.html">O nas</a></li></ul></div>
     <div><h4>Prawne</h4><ul><li><a href="/terms.html">Warunki użytkowania</a></li><li><a href="/privacy.html">Polityka prywatności</a></li><li><a href="/app-privacy.html">Polityka prywatności aplikacji</a></li><li><a href="/delete-data.html">Usuń dane</a></li><li><a href="/refunds.html">Zwroty</a></li><li><a href="/licence.html">Licencja</a></li></ul></div>
   </div>
