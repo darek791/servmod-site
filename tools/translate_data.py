@@ -206,6 +206,12 @@ FIXES = {
     "fr": [(r"\ble ServMod Box", "la ServMod Box"), (r"\bLe ServMod Box", "La ServMod Box"), (r"\bToutes les (\d+) paramètres", r"Les \1 paramètres")],
     "pt": [(r"\ba ServMod Box", "o ServMod Box"), (r"\bA ServMod Box", "O ServMod Box")],
 }
+for _l, _a, _b in [("de", "Erstellt von Dariusz Grabowski, Vereinigtes Königreich.", "Autor: Dariusz Grabowski, Vereinigtes Königreich."),
+                   ("es", "Creado por Dariusz Grabowski, Reino Unido.", "Autor: Dariusz Grabowski, Reino Unido."),
+                   ("pt", "Criado por Dariusz Grabowski, Reino Unido.", "Autor: Dariusz Grabowski, Reino Unido."),
+                   ("fr", "Créé par Dariusz Grabowski, Royaume-Uni.", "Auteur : Dariusz Grabowski, Royaume-Uni."),
+                   ("it", "Creato da Dariusz Grabowski, Regno Unito.", "Autore: Dariusz Grabowski, Regno Unito.")]:
+    FIXES.setdefault(_l, []).append((_a.replace(".", r"\."), _b))
 OVERRIDES["The download is not available right now. Please try again later or write to [1]support@servmod.com[/1]."] = {
     "pl": "Pobieranie jest teraz niedostępne. Spróbuj ponownie później lub napisz na [1]support@servmod.com[/1].",
     "de": "Der Download ist derzeit nicht verfügbar. Bitte versuchen Sie es später erneut oder schreiben Sie an [1]support@servmod.com[/1].",
