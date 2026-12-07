@@ -249,3 +249,8 @@ All POST/DELETE need header `X-Requested-With: servmod` and same-origin. SQLite 
 ## 2026-12-02 – Device pages (APP-055)
 - New /equipment/ pages: allen-bradley-powerflex-40 (Tested), siemens-micromaster-420 (Tested), siemens-simovert-p-6se21 (Not yet tried), danfoss-ic2-micro (Not yet tried), jumo-safetym-701150 (In field testing, test module). Defined in src/devices.py (kind "limiter" uses its own intro/do text); diagrams in site/assets/wiring and listed in WIRING in build.py, so they also appear on /connect.html (#pf40, #mm420, #p6se21, #ic2, #jumo). Status badge key "F" = In field testing.
 - Language versions of these pages wait for the next PC translation run (69 segments).
+
+## 2026-12-07 update for app 0.99.351
+- APP_VERSION 0.99.351. JUMO safetyM and SIMOVERT P 6SE21 are Tested; new device page /equipment/hitachi-l200.html (Tested, RS-485 via ServMod Box); Hitachi SJ200 Partly tested. No SJ200 "read flaw" note on the site.
+- /guides.html and /wiring.html redirect (301) to /connect.html, also in pl/de/es/pt/fr/it (this replaces any older note about 404).
+- Translations: de/es/pt/fr/it imported 2026-12-07; pl and the new L200 / changed segments (about 65 per language) still English until the next run of translate_all_langs_v2.cmd.
