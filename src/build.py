@@ -5,7 +5,7 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get("OUT", os.path.join(HERE, "..", "site"))
 DOMAIN = "https://servmod.com"
-APP_VERSION = "0.99.296"
+APP_VERSION = "0.99.351"
 TODAY = datetime.date.today().isoformat()
 ICON_SVG = '<svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
@@ -205,10 +205,10 @@ JOB = """<section id="job"><div class="wrap split">
 </div></section>"""
 
 MODULES = [
- ("Inverters", "Back up, compare, edit, restore and run the motor manually on drives from Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance and Yaskawa, and look up fault causes. Tested on real drives: Hitachi WL200 and WJ-C1, Allen-Bradley PowerFlex 40 and 525, Danfoss FC 280, FC 302 and VLT 2800, Lenze 8400 over CAN, Mitsubishi FR-E800 and Siemens MM420. Partly tested: Hitachi WJ200, Danfoss FC 51 and Schneider ATV320. The rest are built from the manuals and not yet tried on a drive; every drive has its own status on the Drives page.", "test", "In field testing"),
- ("Thermocontrollers", "Read and set Omron E5CN temperature controllers over RS-485: present value, setpoint, alarms and parameters. JUMO safetyM STB/STW 701150 over its USB mini-B port: read, edit single parameters, backup, compare and write the whole file. JUMO: all functions of the app work on a test module. Omron E5CN: bench only, not yet tried on a controller.", "test", "In field testing (JUMO); Omron E5CN draft"),
+ ("Inverters", "Back up, compare, edit, restore and run the motor manually on drives from Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance and Yaskawa, and look up fault causes. Tested on real drives: Hitachi L200, WL200 and WJ-C1, Allen-Bradley PowerFlex 40 and 525, Danfoss FC 280, FC 302 and VLT 2800, Lenze 8400 over CAN, Mitsubishi FR-E800 and Siemens MM420 and SIMOVERT P 6SE21. Partly tested: Hitachi WJ200 and SJ200, Danfoss FC 51 and Schneider ATV320. The rest are built from the manuals and not yet tried on a drive; every drive has its own status on the Drives page.", "test", "In field testing"),
+ ("Thermocontrollers", "Read and set Omron E5CN temperature controllers over RS-485: present value, setpoint, alarms and parameters. JUMO safetyM STB/STW 701150 over its USB mini-B port: read, edit single parameters, backup, compare and write the whole file. JUMO: tested, all functions of the app work on a test module. Omron E5CN: bench only, not yet tried on a controller.", "test", "Tested (JUMO); Omron E5CN draft"),
  ("OBD2 Scanner", "Car diagnostics with an ELM327 adapter (Wi-Fi or Bluetooth): trouble codes with descriptions, freeze frame, live data with CSV recording, VIN and readiness monitors, raw terminal. A virtual dashboard in landscape with gauges in several styles, your own wallpaper and saved layouts; not yet tried in a car.", "draft", "Draft, bench only"),
- ("Printers", "Check the Ethernet port and test printing on Honeywell PM45 label printers. Cable check finds a corroded plug or damaged cable by counting link drops, lost replies and slow links. Fault guide for the PM45 included.", "test", "In field testing"),
+ ("Printers", "Check the Ethernet port and test printing on Honeywell PM45 label printers, and read the service USB port. Cable check finds a corroded plug or damaged cable by counting link drops, lost replies and slow links. Fault guide for the PM45 included.", "test", "In field testing"),
  ("Setup", "Build a drive setup from the motor nameplate: choose motor, brand and drive, pick a layout (start/stop, 4-20 mA, 3 or 7 preset speeds, PID, Modbus and more) and get a backup file with the right parameters and warnings from the manual, ready to write through Restore. Includes a drive converter that turns a backup of an old drive into a setup for another brand. Layouts for Danfoss VLT 2800 and FC 302 too, built from the manuals and not yet tried on a drive.", "draft", "Draft"),
  ("EzSQ programs", "Write, check, emulate and load the small programs inside Hitachi WL200 and WJ-C1 drives: step editor, ready-made programs, an on-phone emulator with inputs and outputs, read and clone from a drive.", "test", "In field testing"),
  ("Bilwinco boards", "Backup and restore of Bilwinco Q20 control boards (main program, PLC and product data) over a USB-RS232 adapter or the ServMod Box, with one folder per machine.", "test", "In field testing"),
@@ -294,7 +294,7 @@ def home():
 
 def features():
     cards = [
-     ("Inverters", "Tested on real drives: Hitachi WL200 and WJ-C1, Allen-Bradley PowerFlex 40 and 525 (also through the ServMod Box), Danfoss FC 280, FC 302 and VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800 and Siemens MM420. Partly tested: Hitachi WJ200, Danfoss FC 51, Schneider ATV320. Built from the manuals and not yet tried on a drive: Omron MX2 and JX, Mitsubishi FR-D700 and FR-E700, Siemens V20 and SIMOVERT P, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Hitachi SJ200, Lenze 8400 BaseLine C, HighLine and TopLine.", [
+     ("Inverters", "Tested on real drives: Hitachi L200, WL200 and WJ-C1, Allen-Bradley PowerFlex 40 and 525 (also through the ServMod Box), Danfoss FC 280, FC 302 and VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 and SIMOVERT P 6SE21. Partly tested: Hitachi WJ200 and SJ200, Danfoss FC 51, Schneider ATV320. Built from the manuals and not yet tried on a drive: Omron MX2 and JX, Mitsubishi FR-D700 and FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine and TopLine.", [
         "Read all parameters and keep the backup on the phone", "Restore a backup to the drive", "Compare a backup with the drive, or the drive with factory settings",
         "Edit a single parameter", "Run the motor manually from the Control screen; the original control source is put back when you leave it", "Faults screen with causes and reset notes from the manual", "The model can be left on Auto or chosen by hand; the PDF report marks values that depend on the drive size", "A Terminals button on a saved backup draws a wiring sketch of the old drive (Hitachi, Omron MX2, Mitsubishi, Danfoss, PowerFlex 525); not yet checked on every drive"]),
      ("Setup and drive converter", "A guided way to set up a drive from the motor nameplate. Draft: not yet used on a production drive.", [
@@ -335,10 +335,11 @@ def features():
 
 def equipment():
     T, N = "Tested on a drive", "Not yet tried on a drive"
-    drives = [("Hitachi WL200", "USB cable (mini-USB) or USB-RS485 adapter", T),
+    drives = [("Hitachi L200", "RS-485 through the ServMod Box, RJ45 port under the rubber cover (pin 5 A+, pin 6 B-), 4800 8N1", T),
+              ("Hitachi WL200", "USB cable (mini-USB) or USB-RS485 adapter", T),
               ("Hitachi WJ-C1", "USB cable straight to the phone (OTG), USB-RS485 adapter on terminals SP and SN, or the ServMod Box", T),
               ("Hitachi WJ200", "USB-RS485 adapter on terminals SP and SN, the mini-USB port, or the ServMod Box. Same parameter list as the WJ-C1.", "Partly tested"),
-              ("Hitachi SJ200", "RS-485: USB-RS485 adapter or the ServMod Box. Register map from the manual.", N),
+              ("Hitachi SJ200", "RS-485: USB-RS485 adapter or the ServMod Box. Same protocol as the L200, which is tested; no separate test on an SJ200.", "Partly tested"),
               ("Allen-Bradley PowerFlex 520 / 525", "USB-RS485 adapter on the DSI port, or the ServMod Box", T + " (525)"),
               ("Allen-Bradley PowerFlex 40", "USB-RS485 adapter or the ServMod Box on the DSI port (node 100 by default). All 150 parameters read, control and auto-detection checked on a drive.", T),
               ("Danfoss VLT FC 280", "USB cable, or USB-RS485 adapter on terminals 68 and 69", T),
@@ -354,7 +355,7 @@ def equipment():
               ("Schneider ATV320", "RS-485 adapter, Modbus RTU. Read and run, stop, speed and fault reset checked on a bench drive; full backup and restore not yet.", "Partly tested"),
               ("Siemens SINAMICS V20", "RS-485 adapter on terminals P+ and N- (6 and 7)", N),
               ("Siemens MICROMASTER 420 (MM420)", "USB-RS485 adapter or the ServMod Box, USS protocol. 466 parameters, backup, compare, restore, control and factory reset checked on a drive.", T),
-              ("Siemens SIMOVERT P 6SE21", "RS-485 adapter, USS protocol. Parameters, faults and control from the manual.", N),
+              ("Siemens SIMOVERT P 6SE21", "RS-485 adapter, USS protocol (simple protocol, P20 = 000 or 001). Read, write, control and factory reset checked on a drive.", T),
               ("Danfoss iC2-Micro", "RS-485 adapter, Modbus RTU. 377 parameters from the Application Guide.", N),
               ("Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500", "RS-485 adapter, Modbus RTU", N)]
     rows = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in drives)
@@ -377,7 +378,7 @@ def equipment():
 <h2 style="margin-top:56px;font-size:1.6rem">Control boards and panels</h2>
 <div class="scroll" style="margin-top:16px"><table class="tbl"><thead><tr><th>Device</th><th>Connection</th><th>Status</th></tr></thead><tbody>
 <tr><td>Bilwinco Q20 control board</td><td>USB-RS232 adapter or the ServMod Box (Wi-Fi or Bluetooth)</td><td>Backup and restore checked on a board</td></tr>
-<tr><td>JUMO safetyM STB/STW 701150 temperature limiter</td><td>USB mini-B cable to the phone (OTG)</td><td>All functions of the app checked on a test module</td></tr>
+<tr><td>JUMO safetyM STB/STW 701150 temperature limiter</td><td>USB mini-B cable to the phone (OTG)</td><td>Tested: all functions of the app work on a test module. Do not test on a module that protects a machine.</td></tr>
 <tr><td>Siemens OP17 operator panel</td><td>USB-RS232 adapter on the phone or in the ServMod Box</td><td>Write checked on spare panels</td></tr>
 </tbody></table></div>
 <h2 style="margin-top:56px;font-size:1.6rem">Printers</h2>
@@ -690,9 +691,9 @@ WIRING = [
  ("invt", "INVT GD200A", "N", ["invt_gd200a_1_adapter_rs485", "invt_gd200a_2_box_rs485"]),
  ("pf40", "Allen-Bradley PowerFlex 40", "T", ["pf40_1_adapter_rs485", "pf40_2_box_rs485"]),
  ("mm420", "Siemens MICROMASTER 420", "T", ["mm420_1_adapter_rs485", "mm420_2_box_rs485"]),
- ("p6se21", "Siemens SIMOVERT P 6SE21", "N", ["p6se21_1_adapter_rs485", "p6se21_2_box_rs485"]),
+ ("p6se21", "Siemens SIMOVERT P 6SE21", "T", ["p6se21_1_adapter_rs485", "p6se21_2_box_rs485"]),
  ("ic2", "Danfoss iC2-Micro", "N", ["danfoss_ic2_1_adapter_rs485", "danfoss_ic2_2_box_rs485"]),
- ("jumo", "JUMO safetyM STB/STW 701150", "F", ["jumo_usb"]),
+ ("jumo", "JUMO safetyM STB/STW 701150", "T", ["jumo_usb"]),
  ("abb", "ABB ACS355", "N", ["abb355_1_adapter_rs485", "abb355_2_box_rs485"]),
  ("inovance", "Inovance MD500", "N", ["inovance_md500_1_adapter_rs485", "inovance_md500_2_box_rs485"]),
  ("yaskawa", "Yaskawa GA500", "N", ["yaskawa_ga500_1_adapter_rs485", "yaskawa_ga500_2_box_rs485"]),

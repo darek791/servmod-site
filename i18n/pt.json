@@ -31424,7 +31424,1582 @@
 },
 "973bf1f1b5a93dc0": {
 "en": "[1]One app.[/1] 25 tools.",
+"tr": "[1]Um app.[/1] 25 ferramentas.",
+"v": 3
+},
+"4fc5906b8b4ec66a": {
+"en": "[1]Un'app.[/1] 25 strumenti.",
+"tr": "[1]Un'app.[/1] 25 strumenti.",
+"v": 3
+},
+"8f83d5ff2d06754e": {
+"en": "[1]Eine App.[/1] 25 Werkzeuge.",
+"tr": "[1]Eine App.[/1] 25 Werkzeuge.",
+"v": 3
+},
+"002f25683fd0b91a": {
+"en": "[1]Una app.[/1] 25 herramientas.",
+"tr": "[1]Una app.[/1] 25 herramientas.",
+"v": 3
+},
+"52df946bd0761444": {
+"en": "[1]Une application.[/1] 25 outils.",
+"tr": "[1]Une application.[/1] 25 outils.",
+"v": 3
+},
+"460cf0e6ddc04865": {
+"en": "[1]Jedna aplikacja.[/1] 25 narzędzi.",
+"tr": "[1]Jedna aplikacja.[/1] 25 narzędzi.",
+"v": 3
+},
+"a510c6f5f92228af": {
+"en": "[1]Um aplicativo.[/1] 25 ferramentas.",
 "tr": "[1]Um aplicativo.[/1] 25 ferramentas.",
+"v": 3
+},
+"e5d26263aa676e5c": {
+"en": "Parameterbeschreibungen bleiben auf Englisch.",
+"tr": "As descrições dos parâmetros permanecem em inglês.",
+"v": 3
+},
+"eb94e620e4a94867": {
+"en": "Opisy parametrów pozostają w języku angielskim.",
+"tr": "As descrições dos parâmetros permanecem em inglês.",
+"v": 3
+},
+"b8eae8adee807ffb": {
+"en": "150 Parameter (d001-d029, P031-P043, A051-A167).",
+"tr": "150 Parâmetros (d001-d029, P031-P043, A051-A167).",
+"v": 3
+},
+"326120e1454f876c": {
+"en": "150 parametri (d001-d029, P031-P043, A051-A167).",
+"tr": "150 parâmetros (d001-d029, P031-P043, A051-A167).",
+"v": 3
+},
+"57f15124ff058272": {
+"en": "Le descrizioni dei parametri restano in inglese.",
+"tr": "As descrições dos parâmetros permanecem em inglês.",
+"v": 3
+},
+"6cdc9e03f87920de": {
+"en": "150 parámetros (d001-d029, P031-P043, A051-A167).",
+"tr": "150 parámetros (d001-d029, P031-P043, A051-A167).",
+"v": 3
+},
+"cf646e949be64d07": {
+"en": "150 paramètres (d001-d029, P031-P043, A051-A167).",
+"tr": "150 parâmetros (d001-d029, P031-P043, A051-A167).",
+"v": 3
+},
+"a0fc8ff40fbff537": {
+"en": "150 parametrów (d001-d029, P031-P043, A051-A167).",
+"tr": "150 parâmetros (d001-d029, P031-P043, A051-A167).",
+"v": 3
+},
+"6b8ab8017fb8934d": {
+"en": "150 parâmetros (d001-d029, P031-P043, A051-A167).",
+"tr": "150 parâmetros (d001-d029, P031-P043, A051-A167).",
+"v": 3
+},
+"29d69b7923374d01": {
+"en": "As descrições dos parâmetros permanecem em inglês.",
+"tr": "As descrições dos parâmetros permanecem em inglês.",
+"v": 3
+},
+"8faad488ae43d463": {
+"en": "Les descriptions des paramètres restent en anglais.",
+"tr": "As descrições dos parâmetros permanecem em inglês.",
+"v": 3
+},
+"0501e01917c5a184": {
+"en": "Protokół USS, 9600 8E1 (P22 = 2), adres w P21 (0-30).",
+"tr": "Protocolo USS, 9600 8E1 (P22 = 2), endereço em P21 (0-30).",
+"v": 3
+},
+"b50a593204449919": {
+"en": "[1]JUMO safetyM STB/STW 701150 Temperaturüberwacher[/1]",
+"tr": "[1]JUMO safetyM STB/STW 701150 Controlador de temperatura[/1]",
+"v": 3
+},
+"f6da71801e598823": {
+"en": "377 Parameter, adressiert über Menüindex (z.B. 5.5.3.7).",
+"tr": "377 Parâmetros, endereçados através do índice do menu (por exemplo, 5.5.3.7).",
+"v": 3
+},
+"2b88200ac323f2ef": {
+"en": "USS-Protokoll, 9600 8E1 (P22 = 2), Adresse in P21 (0-30).",
+"tr": "Protocolo USS, 9600 8E1 (P22 = 2), endereço em P21 (0-30).",
+"v": 3
+},
+"def436176982176f": {
+"en": "Las descripciones de los parámetros permanecen en inglés.",
+"tr": "As descrições dos parâmetros permanecem em inglês.",
+"v": 3
+},
+"23a7896f46f3f609": {
+"en": "Aplikacja samodzielnie rozróżnia PowerFlex 40 od 520/525.",
+"tr": "O aplicativo diferencia automaticamente PowerFlex 40 de 520/525.",
+"v": 3
+},
+"6733c1e8e42f5b62": {
+"en": "[1]Limiteur de température JUMO safetyM STB/STW 701150[/1]",
+"tr": "[1]Limitador de temperatura JUMO safetyM STB/STW 701150[/1]",
+"v": 3
+},
+"c617103c4de3961f": {
+"en": "[1]Ogranicznik temperatury JUMO safetyM STB/STW 701150[/1]",
+"tr": "[1]Limitador de temperatura JUMO safetyM STB/STW 701150[/1]",
+"v": 3
+},
+"22e1215aade1765d": {
+"en": "Wymiana falownika i konwersja do/z iC2 nie są obsługiwane.",
+"tr": "A substituição do inversor de frequência e a conversão para/de iC2 não são suportadas.",
+"v": 3
+},
+"13e586c645600e96": {
+"en": "Protocolo USS, 9600 8E1 (P22 = 2), endereço em P21 (0-30).",
+"tr": "Protocolo USS, 9600 8E1 (P22 = 2), endereço em P21 (0-30).",
+"v": 3
+},
+"48f6283d0e6f65a2": {
+"en": "[1]Limitador de temperatura JUMO safetyM STB/STW 701150[/1]",
+"tr": "[1]Limitador de temperatura JUMO safetyM STB/STW 701150[/1]",
+"v": 3
+},
+"ff12ca67e9736eb1": {
+"en": "Protocolo USS, 9600 8E1 (P22 = 2), dirección en P21 (0-30).",
+"tr": "Protocolo USS, 9600 8E1 (P22 = 2), endereço em P21 (0-30).",
+"v": 3
+},
+"ddd0fdce7408f942": {
+"en": "Protocole USS, 9600 8E1 (P22 = 2), adresse dans P21 (0-30).",
+"tr": "Protocolo USS, 9600 8E1 (P22 = 2), endereço em P21 (0-30).",
+"v": 3
+},
+"5d863a52756ca55c": {
+"en": "Protokół USS, nie Modbus. 9600 8E1, adres 0 (P2010, P2011).",
+"tr": "Protocolo USS, não Modbus. 9600 8E1, endereço 0 (P2010, P2011).",
+"v": 3
+},
+"9b2f987a6f6331e5": {
+"en": "Die App erkennt einen PowerFlex 40 von einem 520/525 selbst.",
+"tr": "O aplicativo reconhece um PowerFlex 40 de um 520/525 automaticamente.",
+"v": 3
+},
+"e7c63d8d5afaa2a9": {
+"en": "[1]Limitatore di temperatura JUMO safetyM STB/STW 701150[/1]",
+"tr": "[1]Limitador de temperatura JUMO safetyM STB/STW 701150[/1]",
+"v": 3
+},
+"15cedd11bcf6ef9d": {
+"en": "Protocollo USS, 9600 8E1 (P22 = 2), indirizzo in P21 (0-30).",
+"tr": "Protocolo USS, 9600 8E1 (P22 = 2), endereço em P21 (0-30).",
+"v": 3
+},
+"2dc856fa820eaad1": {
+"en": "Compare um backup com um módulo e veja cada diferença. Free.",
+"tr": "Compare um backup com um módulo e veja cada diferença. Free.",
+"v": 3
+},
+"25c216153253689c": {
+"en": "L'app identifica un PowerFlex 40 da un 520/525 autonomamente.",
+"tr": "O aplicativo identifica um PowerFlex 40 de um 520/525 automaticamente.",
+"v": 3
+},
+"820e320db03ae76e": {
+"en": "Protocole USS, pas Modbus. 9600 8E1, adresse 0 (P2010, P2011).",
+"tr": "Protocolo USS, sem Modbus. 9600 8E1, endereço 0 (P2010, P2011).",
+"v": 3
+},
+"c6f135d9ccb77694": {
+"en": "O aplicativo identifica um PowerFlex 40 de um 520/525 sozinho.",
+"tr": "O aplicativo identifica um PowerFlex 40 de um 520/525 sozinho.",
+"v": 3
+},
+"56481947d0205610": {
+"en": "USS-Protokoll, kein Modbus. 9600 8E1, Adresse 0 (P2010, P2011).",
+"tr": "Protocolo USS, sem Modbus. 9600 8E1, endereço 0 (P2010, P2011).",
+"v": 3
+},
+"cf19528140220fd1": {
+"en": "Protocolo USS, no Modbus. 9600 8E1, dirección 0 (P2010, P2011).",
+"tr": "Protocolo USS, não Modbus. 9600 8E1, endereço 0 (P2010, P2011).",
+"v": 3
+},
+"5b3d5a83b6304641": {
+"en": "Auteur : Dariusz Grabowski. Ingénieur maintenance, Royaume-Uni.",
+"tr": "Autor: Dariusz Grabowski. Engenheiro de manutenção, Reino Unido.",
+"v": 3
+},
+"30187992c61b1c97": {
+"en": "Protocolo USS, não Modbus. 9600 8E1, endereço 0 (P2010, P2011).",
+"tr": "Protocolo USS, não Modbus. 9600 8E1, endereço 0 (P2010, P2011).",
+"v": 3
+},
+"aded5c8912306f34": {
+"en": "Autor: Dariusz Grabowski. Engenheiro de manutenção, Reino Unido.",
+"tr": "Autor: Dariusz Grabowski. Engenheiro de manutenção, Reino Unido.",
+"v": 3
+},
+"d0993e212284eea2": {
+"en": "JUMO safetyM STB/STW 701150 [1]Im Feldtest[/1] [2]Geräteseite[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Em teste de campo[/1] [2]Página do dispositivo[/2]",
+"v": 3
+},
+"b85589e69ff4294b": {
+"en": "Protocollo USS, non Modbus. 9600 8E1, indirizzo 0 (P2010, P2011).",
+"tr": "Protocolo USS, não Modbus. 9600 8E1, endereço 0 (P2010, P2011).",
+"v": 3
+},
+"5cf01454c0807773": {
+"en": "Autor: Dariusz Grabowski. Ingeniero de mantenimiento, Reino Unido.",
+"tr": "Autor: Dariusz Grabowski. Engenheiro de manutenção, Reino Unido.",
+"v": 3
+},
+"529860796ae76e90": {
+"en": "La aplicación identifica un PowerFlex 40 de un 520/525 por sí sola.",
+"tr": "A aplicação identifica um PowerFlex 40 de um 520/525 por conta própria.",
+"v": 3
+},
+"3f0d4ccfef2d0d73": {
+"en": "377 paramètres, adressés par l'index de menu (par exemple 5.5.3.7).",
+"tr": "377 parâmetros, endereçados pelo índice de menu (por exemplo 5.5.3.7).",
+"v": 3
+},
+"50d551a895b63c3e": {
+"en": "Porównaj kopię zapasową z modułem i zobacz każdą różnicę. Za darmo.",
+"tr": "Compare o backup com o módulo e veja cada diferença. Grátis.",
+"v": 3
+},
+"a275961d499ecbfb": {
+"en": "Autor: Dariusz Grabowski. Wartungsingenieur, Vereinigtes Königreich.",
+"tr": "Autor: Dariusz Grabowski. Engenheiro de manutenção, Reino Unido.",
+"v": 3
+},
+"7be3faf532fb818a": {
+"en": "Autore: Dariusz Grabowski. Ingegnere della manutenzione, Regno Unito.",
+"tr": "Autore: Dariusz Grabowski. Ingegnere della manutenzione, Regno Unito.",
+"v": 3
+},
+"976c1977af2878c3": {
+"en": "Confronta un backup con un modulo e visualizza ogni differenza. Free.",
+"tr": "Confronta um backup com um módulo e visualize cada diferença. Free.",
+"v": 3
+},
+"d85efeb6f55b7821": {
+"en": "Autor: Dariusz Grabowski. Inżynier utrzymania ruchu, Wielka Brytania.",
+"tr": "Autor: Dariusz Grabowski. Inżynier utrzymania ruchu, Wielka Brytania.",
+"v": 3
+},
+"8d8ed9171f35bdeb": {
+"en": "377 parametrów, adresowanych przez indeks menu (na przykład 5.5.3.7).",
+"tr": "377 parâmetros, endereçados pelo índice de menu (por exemplo 5.5.3.7).",
+"v": 3
+},
+"e4e6ca9a66792746": {
+"en": "Adapter USB-RS485 na zaciskach 14 (P+) i 15 (N-), z 0 V na zacisku 2.",
+"tr": "Adaptador USB-RS485 nos terminais 14 (P+) e 15 (N-), com 0 V no terminal 2.",
+"v": 3
+},
+"2a71e048ae1935a1": {
+"en": "Adaptador USB-RS485 nos bornes 14 (P+) e 15 (N-), com 0 V no borne 2.",
+"tr": "Adaptador USB-RS485 nos bornes 14 (P+) e 15 (N-), com 0 V no borne 2.",
+"v": 3
+},
+"65abb17034a210d8": {
+"en": "A escrita do P0700 reseta as funções dos inputs digitais P0701-P0703.",
+"tr": "A escrita do P0700 reseta as funções dos inputs digitais P0701-P0703.",
+"v": 3
+},
+"d632944822f0fc3b": {
+"en": "Zapisanie wartości P0700 resetuje funkcje wejść cyfrowych P0701-P0703.",
+"tr": "A escrita do valor de P0700 reseta as funções das entradas digitais P0701-P0703.",
+"v": 3
+},
+"687e08793831d7f3": {
+"en": "377 parâmetros, endereçados pelo índice do menu (por exemplo 5.5.3.7).",
+"tr": "377 parâmetros, endereçados pelo índice do menu (por exemplo 5.5.3.7).",
+"v": 3
+},
+"e272f481d79bc24f": {
+"en": "377 parámetros, direccionados por índice de menú (por ejemplo 5.5.3.7).",
+"tr": "377 parâmetros, endereçados pelo índice do menu (por exemplo 5.5.3.7).",
+"v": 3
+},
+"f560054c25086391": {
+"en": "Escribir P0700 restablece las funciones de entrada digital P0701-P0703.",
+"tr": "Escrever P0700 reseta as funções de entrada digital P0701-P0703.",
+"v": 3
+},
+"7e323337463a0c62": {
+"en": "Comparez une sauvegarde avec un module et voyez chaque différence. Free.",
+"tr": "Compare um backup com um módulo e veja cada diferença. Free.",
+"v": 3
+},
+"6375d046e1500fd8": {
+"en": "377 parametri, indirizzati tramite indice del menu (ad esempio 5.5.3.7).",
+"tr": "377 parâmetros, endereçados pelo índice do menu (por exemplo 5.5.3.7).",
+"v": 3
+},
+"17536ee5549607e2": {
+"en": "USB-RS485-Adapter an den Klemmen 14 (P+) und 15 (N-) mit 0 V an Klemme 2.",
+"tr": "Adaptador USB-RS485 nos bornes 14 (P+) e 15 (N-) com 0 V no borne 2.",
+"v": 3
+},
+"544d0d36aa87379a": {
+"en": "Substituir o inversor e a conversão para ou de um iC2 não são suportados.",
+"tr": "Substituir o inversor de frequência e a conversão para ou de um iC2 não são suportados.",
+"v": 3
+},
+"898a156d443c4251": {
+"en": "Scrivere P0700 ripristina le funzioni degli ingressi digitali P0701-P0703.",
+"tr": "Escrever P0700 restaura as funções das entradas digitais P0701-P0703.",
+"v": 3
+},
+"133f08eb18083e53": {
+"en": "Adaptador USB-RS485 en los bornes 14 (P+) y 15 (N-), con 0 V en el borne 2.",
+"tr": "Adaptador USB-RS485 nos bornes 14 (P+) e 15 (N-), com 0 V no borne 2.",
+"v": 3
+},
+"d3be837070c43df4": {
+"en": "Reemplazar el variador y la conversión a o desde un iC2 no están soportados.",
+"tr": "Substituir o inversor de frequência e a conversão para ou de um iC2 não são suportados.",
+"v": 3
+},
+"b7b76c2f25784f97": {
+"en": "JUMO safetyM STB/STW 701150 [1]En test terrain[/1] [2]Page de l'appareil[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Em teste de campo[/1] [2]Página do aparelho[/2]",
+"v": 3
+},
+"80ad2f9b58ac4d10": {
+"en": "Adattatore USB-RS485 sui morsetti 14 (P+) e 15 (N-), con 0 V sul morsetto 2.",
+"tr": "Adaptador USB-RS485 nos terminais 14 (P+) e 15 (N-), com 0 V no terminal 2.",
+"v": 3
+},
+"78beaca952820c1e": {
+"en": "L'écriture de P0700 réinitialise les fonctions d'entrée numérique P0701-P0703.",
+"tr": "Escrever P0700 redefine as funções de entrada digital P0701-P0703.",
+"v": 3
+},
+"25a21c8a014e2e2c": {
+"en": "No máximo 32 registros são lidos por vez. O PowerFlex 4 (22A) não é suportado.",
+"tr": "No máximo 32 registros são lidos por vez. O PowerFlex 4 (22A) não é suportado.",
+"v": 3
+},
+"9916a1b453187ff1": {
+"en": "Nicht abgedeckt: Drahtwiderstand, Stromeingangsskalierung und der Relaiszähler.",
+"tr": "Não coberto: resistência do fio, dimensionamento da entrada de corrente e o contador de relés.",
+"v": 3
+},
+"3de83b021f82bb27": {
+"en": "Compara una copia de seguridad con un módulo y visualiza cada diferencia. Free.",
+"tr": "Compara um backup com um módulo e visualiza cada diferença. Free.",
+"v": 3
+},
+"6d3a7129e8f11a84": {
+"en": "JUMO safetyM STB/STW 701150 [1]W testach w terenie[/1] [2]Strona urządzenia[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Em teste de campo[/1] [2]Página do dispositivo[/2]",
+"v": 3
+},
+"2ffc055a22aad267": {
+"en": "Adaptateur USB-RS485 sur les bornes 14 (P+) et 15 (N-), avec 0 V sur la borne 2.",
+"tr": "O adaptador USB-RS485 é conectado nos bornes 14 (P+) e 15 (N-), com 0 V no borne 2.",
+"v": 3
+},
+"176caeeb33ac8fed": {
+"en": "L'application identifie un PowerFlex 40 par rapport à un 520/525 automatiquement.",
+"tr": "O aplicativo identifica um PowerFlex 40 em relação a um 520/525 automaticamente.",
+"v": 3
+},
+"f9f7c95bbd888a7a": {
+"en": "JUMO safetyM STB/STW 701150 [1]Em teste de campo[/1] [2]Página do dispositivo[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Em teste de campo[/1] [2]Página do dispositivo[/2]",
+"v": 3
+},
+"f3e97dcfc09d1c50": {
+"en": "Das Schreiben von P0700 setzt die digitalen Eingangsfunktionen P0701-P0703 zurück.",
+"tr": "A gravação de P0700 redefine as funções das entradas digitais P0701-P0703.",
+"v": 3
+},
+"c3b5896abf1ee990": {
+"en": "Como máximo, se leen 32 registros a la vez. El PowerFlex 4 (22A) no es compatible.",
+"tr": "No máximo, 32 registros são lidos por vez. O PowerFlex 4 (22A) não é compatível.",
+"v": 3
+},
+"99c61655c5ec9ef9": {
+"en": "JUMO safetyM STB/STW 701150 [1]In prova sul campo[/1] [2]Pagina del dispositivo[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Em teste de campo[/1] [2]Página do dispositivo[/2]",
+"v": 3
+},
+"3d301f2e3321ebd1": {
+"en": "JUMO safetyM STB/STW 701150 [1]En pruebas de campo[/1] [2]Página del dispositivo[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Em teste de campo[/1] [2]Página do dispositivo[/2]",
+"v": 3
+},
+"94f76914a330fa88": {
+"en": "Al massimo 32 registri vengono letti alla volta. PowerFlex 4 (22A) non è supportato.",
+"tr": "No máximo, 32 registros são lidos por vez. O PowerFlex 4 (22A) não é suportado.",
+"v": 3
+},
+"e7fa43cfd81c41ba": {
+"en": "Vergleichen Sie eine Sicherung mit einem Modul und sehen Sie jeden Unterschied. Free.",
+"tr": "Compare uma falha com um módulo e veja cada diferença. Free.",
+"v": 3
+},
+"885138a4ac889374": {
+"en": "La sostituzione dell'inverter e la conversione da o verso un iC2 non sono supportate.",
+"tr": "A substituição do inversor de frequência e a conversão para ou de um iC2 não são suportadas.",
+"v": 3
+},
+"3d978e35655c7603": {
+"en": "ServMod è uno strumento indipendente. Non è prodotto, approvato o supportato da JUMO.",
+"tr": "ServMod é uma ferramenta independente. Não é produzido, aprovado ou suportado pela JUMO.",
+"v": 3
+},
+"af7422d9185796e4": {
+"en": "Die Wertskalierung (z.B. P08 = 50,0 Hz) muss noch an einem Umrichter bestätigt werden.",
+"tr": "A escala dos valores (por exemplo, P08 = 50,0 Hz) deve ser confirmada em um inversor de frequência.",
+"v": 3
+},
+"3191d23e92bb3f7e": {
+"en": "La escala de valores (por ejemplo, P08 = 50.0 Hz) aún debe confirmarse en un variador.",
+"tr": "A escala de valores (por exemplo, P08 = 50.0 Hz) ainda deve ser confirmada em um inversor de frequência.",
+"v": 3
+},
+"427c4e64ebe7b1a9": {
+"en": "Skalowanie wartości (na przykład P08 = 50.0 Hz) musi zostać potwierdzone na falowniku.",
+"tr": "O escalonamento de valores (por exemplo, P08 = 50.0 Hz) deve ser confirmado no inversor de frequência.",
+"v": 3
+},
+"b1f5c7f2d4be1466": {
+"en": "ServMod est un outil indépendant. Il n’est pas fabriqué, approuvé ou supporté par JUMO.",
+"tr": "ServMod é uma ferramenta independente. Não é fabricado, aprovado ou suportado pela JUMO.",
+"v": 3
+},
+"70badce1807c7c05": {
+"en": "Edytuj pojedynczy parametr lub zapisz cały plik z weryfikacją odczytu. Część planu Pro.",
+"tr": "Edite um único parâmetro ou salve o arquivo inteiro com verificação de leitura. Parte do plano Pro.",
+"v": 3
+},
+"18aac046d7b0cc23": {
+"en": "Niezbadane: rezystancja przewodów, skalowanie wejścia prądowego i licznik przekaźników.",
+"tr": "Não investigado: resistência dos cabos, escalonamento da entrada de corrente e contador de relés.",
+"v": 3
+},
+"a91bd9c5644c060d": {
+"en": "Leggi i 45 parametri di configurazione e salvali come file di backup sul telefono. Free.",
+"tr": "Leia os 45 parâmetros de configuração e salve-os como um arquivo de backup no telefone. Free.",
+"v": 3
+},
+"2ed1504602b56a6b": {
+"en": "ServMod é uma ferramenta independente. Não é fabricado, aprovado ou suportado pela JUMO.",
+"tr": "ServMod é uma ferramenta independente. Não é fabricado, aprovado ou suportado pela JUMO.",
+"v": 3
+},
+"b47c4eb901cb1878": {
+"en": "Au maximum 32 registres sont lus à la fois. Le PowerFlex 4 (22A) n'est pas pris en charge.",
+"tr": "No máximo 32 registros são lidos por vez. O PowerFlex 4 (22A) não é suportado.",
+"v": 3
+},
+"0c1bd3e190378a62": {
+"en": "Odczytaj 45 parametrów konfiguracji i zapisz je jako kopię zapasową w telefonie. Za darmo.",
+"tr": "Leia 45 parâmetros de configuração e salve-os como um backup no telefone. Grátis.",
+"v": 3
+},
+"b5755810831cc320": {
+"en": "USB-RS485-Adapter an den RS-485-Klemmen des Umrichters. Schalter S640 ist der Busabschluss.",
+"tr": "Adaptador USB-RS485 nos bornes RS-485 do inversor de frequência. A chave S640 é a terminação do barramento.",
+"v": 3
+},
+"0d280d35c152ad96": {
+"en": "Lesen Sie die 45 Setup-Parameter und speichern Sie sie als Sicherung auf dem Telefon. Free.",
+"tr": "Leia os 45 parâmetros de configuração e salve-os como um backup no telefone. Free.",
+"v": 3
+},
+"6370adea950416c4": {
+"en": "ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por JUMO.",
+"tr": "ServMod é uma ferramenta independente. Não é fabricado, aprovado ou suportado pela JUMO.",
+"v": 3
+},
+"9d6cd8648a7b97e5": {
+"en": "Non coperto: resistenza dei cavi, scalatura dell'ingresso di corrente e il contatore a relè.",
+"tr": "Não coberto: resistência dos cabos, dimensionamento da entrada de corrente e o contador de relés.",
+"v": 3
+},
+"652a805fd3ce947e": {
+"en": "Maksymalnie 32 rejestrów są odczytywane jednorazowo. PowerFlex 4 (22A) nie jest obsługiwany.",
+"tr": "Máximo de 32 registros são lidos de uma vez. PowerFlex 4 (22A) não é suportado.",
+"v": 3
+},
+"b8b568b11f4f67b0": {
+"en": "Leia os 45 parâmetros de configuração e salve-os como um arquivo de backup no telefone. Free.",
+"tr": "Leia os 45 parâmetros de configuração e salve-os como um arquivo de backup no telefone. Free.",
+"v": 3
+},
+"fd2436e2d2d9b649": {
+"en": "Non couvert : résistance des fils, mise à l'échelle de l'entrée courant et le compteur relais.",
+"tr": "Não coberto: resistência dos fios, dimensionamento da entrada de corrente e o contador de relés.",
+"v": 3
+},
+"a0d4b8ced1eba039": {
+"en": "Ogranicznik temperatury JUMO safetyM STB/STW 701150: kopia zapasowa i zapis z telefonu Android",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: backup e gravação a partir de um telefone Android",
+"v": 3
+},
+"763b6801214aa016": {
+"en": "No cubierto: resistencia del cable, escalado de la entrada de corriente y el contador de relés.",
+"tr": "Não coberto: resistência do cabo, dimensionamento da entrada de corrente e o contador de relés.",
+"v": 3
+},
+"85091ff8fe583d3e": {
+"en": "Le remplacement du variateur et la conversion vers ou depuis un iC2 ne sont pas pris en charge.",
+"tr": "A substituição do inversor de frequência e a conversão para ou a partir de um iC2 não são suportadas.",
+"v": 3
+},
+"5cf024614ac26084": {
+"en": "USS deve ser ligado manualmente pelo teclado do inversor: P20 = 3. O aplicativo não altera P20.",
+"tr": "USS deve ser ligado manualmente pelo teclado do inversor: P20 = 3. O aplicativo não altera P20.",
+"v": 3
+},
+"2b72073b8cd86232": {
+"en": "JUMO safetyM STB/STW 701150 limitatore di temperatura: backup e scrittura da un telefono Android",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: backup e gravação a partir de um telefone Android",
+"v": 3
+},
+"f201c16c520cd014": {
+"en": "La scalatura del valore (ad esempio P08 = 50.0 Hz) deve ancora essere confermata su un inverter.",
+"tr": "O dimensionamento do valor (por exemplo, P08 = 50.0 Hz) ainda deve ser confirmado em um inversor.",
+"v": 3
+},
+"6d587338d61d7b28": {
+"en": "Adaptador USB-RS485 nos terminais RS-485 do inversor. A chave S640 é o terminador de barramento.",
+"tr": "Adaptador USB-RS485 nos terminais RS-485 do inversor. A chave S640 é o terminador de barramento.",
+"v": 3
+},
+"e5347af8b60c8d9c": {
+"en": "Edite um único parâmetro ou grave todo o arquivo com verificação de leitura. Parte do plano Pro.",
+"tr": "Edite um único parâmetro ou grave todo o arquivo com verificação de leitura. Parte do plano Pro.",
+"v": 3
+},
+"59be7c517bb295a5": {
+"en": "Não coberto: resistência dos fios, dimensionamento da entrada de corrente e o contador de relés.",
+"tr": "Não coberto: resistência dos fios, dimensionamento da entrada de corrente e o contador de relés.",
+"v": 3
+},
+"8846750d0fa5bca8": {
+"en": "ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez JUMO.",
+"tr": "ServMod é uma ferramenta independente. Não foi criada, aprovada ou suportada pela JUMO.",
+"v": 3
+},
+"ef55223cc6bab5f8": {
+"en": "Es werden maximal 32 Register gleichzeitig ausgelesen. Der PowerFlex 4 (22A) wird nicht unterstützt.",
+"tr": "Um máximo de 32 registros são lidos simultaneamente. O PowerFlex 4 (22A) não é suportado.",
+"v": 3
+},
+"1732c7736b51e8b4": {
+"en": "Der Austausch des Frequenzumrichters und die Konvertierung von oder zu iC2 werden nicht unterstützt.",
+"tr": "A substituição do inversor de frequência e a conversão de ou para iC2 não são suportadas.",
+"v": 3
+},
+"40fb17e8de8793b2": {
+"en": "JUMO safetyM STB/STW 701150 Temperaturüberwacher: Sicherung und Schreiben von einem Android-Telefon",
+"tr": "JUMO safetyM STB/STW 701150 Controlador de Temperatura: Backup e restauração a partir de um telefone Android.",
+"v": 3
+},
+"e826f1ae195624d8": {
+"en": "Adaptador USB-RS485 en los bornes RS-485 del variador. El interruptor S640 es la terminación de bus.",
+"tr": "Adaptador USB-RS485 nos bornes RS-485 do inversor de frequência. O interruptor S640 é a terminação de bus.",
+"v": 3
+},
+"fd7f38b610a280d6": {
+"en": "Lea los 45 parámetros de configuración y guárdelos como una copia de seguridad en el teléfono. Free.",
+"tr": "Leia os 45 parâmetros de configuração e salve-os como um backup no telefone. Free.",
+"v": 3
+},
+"04ec2408f41a6801": {
+"en": "Adapter USB-RS485 podłączony do zacisków RS-485 falownika. Przełącznik S640 to terminacja magistrali.",
+"tr": "Adaptador USB-RS485 conectado aos bornes RS-485 do inversor de frequência. O interruptor S640 é a terminação da linha.",
+"v": 3
+},
+"c4ab1188a6982d9b": {
+"en": "ServMod ist ein unabhängiges Werkzeug. Es wird nicht von JUMO hergestellt, unterstützt oder genehmigt.",
+"tr": "ServMod é uma ferramenta independente. Não é fabricado, suportado ou aprovado pela JUMO.",
+"v": 3
+},
+"414c123bdb9b08c1": {
+"en": "USS muss am Bedienfeld des Umrichters manuell eingeschaltet werden: P20 = 3. Die App ändert P20 nicht.",
+"tr": "USS deve ser ativado manualmente no teclado do inversor: P20 = 3. O aplicativo não altera P20.",
+"v": 3
+},
+"ba4efb9781ba74c0": {
+"en": "Edite un solo parámetro o escriba todo el archivo con una verificación de lectura. Parte del plan Pro.",
+"tr": "Edite um único parâmetro ou grave todo o arquivo com uma verificação de leitura. Parte do plano Pro.",
+"v": 3
+},
+"7953c899bfcec491": {
+"en": "Adattatore USB-RS485 sui morsetti RS-485 dell'inverter. L'interruttore S640 è la terminazione del bus.",
+"tr": "Adaptador USB-RS485 nos bornes RS-485 do inversor de frequência. O interruptor S640 é a terminação do barramento.",
+"v": 3
+},
+"3900cd97ee982a4b": {
+"en": "JUMO safetyM STB/STW 701150 regulator temperatury: kopia zapasowa i zapis z telefonu Android - ServMod",
+"tr": "Controlador de temperatura JUMO safetyM STB/STW 701150: backup e gravação a partir do telefone Android - ServMod",
+"v": 3
+},
+"7054baa6ae96577f": {
+"en": "Adaptateur USB-RS485 sur les bornes RS-485 du variateur. L'interrupteur S640 est la terminaison de bus.",
+"tr": "Adaptateur USB-RS485 sur les bornes RS-485 du variateur. L'interrupteur S640 est la terminaison de bus.",
+"v": 3
+},
+"d6fb540dc5c24714": {
+"en": "Limitador de temperatura JUMO safetyM STB/STW 701150: backup e gravação a partir de um telefone Android",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: backup e gravação a partir de um telefone Android",
+"v": 3
+},
+"b56091ab7a883ac7": {
+"en": "[1]Aún no probado en un variador[/1] Aún no probado en un variador real. Construido a partir del manual.",
+"tr": "[1]Ainda não testado em um inversor[/1] Ainda não testado em um inversor real. Construído a partir do manual.",
+"v": 3
+},
+"b5c4025a97784f29": {
+"en": "Limiteur de température JUMO safetyM STB/STW 701150 : sauvegarde et écriture depuis un téléphone Android",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: backup e gravação a partir de um telefone Android",
+"v": 3
+},
+"b412ba9196cf0986": {
+"en": "Lisez les 45 paramètres de configuration et enregistrez-les comme une sauvegarde sur le téléphone. Free.",
+"tr": "Leia os 45 parâmetros de configuração e salve-os como um backup no telefone. Free.",
+"v": 3
+},
+"4a94cc4d3cfa110b": {
+"en": "La mise à l'échelle des valeurs (par exemple P08 = 50,0 Hz) doit encore être confirmée sur un variateur.",
+"tr": "A escala de valores (por exemplo, P08 = 50,0 Hz) ainda precisa ser confirmada em um inversor de frequência.",
+"v": 3
+},
+"5f818d7ecb83ba14": {
+"en": "Modificare un singolo parametro o scrivere l'intero file con verifica della lettura. Parte del piano Pro.",
+"tr": "Modifique um único parâmetro ou escreva o arquivo inteiro com verificação da leitura. Parte do plano Pro.",
+"v": 3
+},
+"ce07cfc0304a1ae0": {
+"en": "A escala de valor (por exemplo, P08 = 50.0 Hz) ainda precisa ser confirmada em um inversor de frequência.",
+"tr": "A escala de valor (por exemplo, P08 = 50.0 Hz) ainda precisa ser confirmada em um inversor de frequência.",
+"v": 3
+},
+"a0d350d24ba8d449": {
+"en": "Limitatore di temperatura JUMO safetyM STB/STW 701150: backup e scrittura da un telefono Android - ServMod",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: backup e gravação a partir de um telefone Android - ServMod",
+"v": 3
+},
+"2546fb2c1c1ca1a8": {
+"en": "[1]Ancora non provato su un inverter[/1] Ancora non provato su un inverter reale. Ricostruito dal manuale.",
+"tr": "[1]Ainda não testado em um inversor[/1] Ainda não testado em um inversor real. Reconstruído a partir do manual.",
+"v": 3
+},
+"eebe64c5fef9631e": {
+"en": "USS deve essere attivato manualmente tramite il tastierino dell'inverter: P20 = 3. L'app non modifica P20.",
+"tr": "USS deve ser ativado manualmente através do teclado do inversor: P20 = 3. O aplicativo não modifica P20.",
+"v": 3
+},
+"c733d55e51c29789": {
+"en": "USS doit être activé manuellement sur le clavier (du variateur) : P20 = 3. L'application ne modifie pas P20.",
+"tr": "USS deve ser ativado manualmente no teclado (do inversor): P20 = 3. O aplicativo não modifica P20.",
+"v": 3
+},
+"0769677394dd67e7": {
+"en": "Modbus RTU. Najpierw ustaw parametr 10.1.1 na Modbus RTU: fabrycznie jest to protokół FC. 9600 8E1, adres 1.",
+"tr": "Modbus RTU. Primeiro, defina o parâmetro 10.1.1 para Modbus RTU: a configuração de fábrica é o protocolo FC. 9600 8E1, endereço 1.",
+"v": 3
+},
+"d637a47206427757": {
+"en": "JUMO safetyM STB/STW 701150 Temperaturüberwacher: Sicherung und Schreiben von einem Android-Telefon - ServMod",
+"tr": "JUMO safetyM STB/STW 701150 Controlador de temperatura: backup e gravação de um telefone Android - ServMod",
+"v": 3
+},
+"539ad58da0fa7ebc": {
+"en": "[1]Ainda não testado em um inversor[/1] Ainda não testado em um inversor real. Construído a partir do manual.",
+"tr": "[1]Ainda não testado em um inversor[/1] Ainda não testado em um inversor real. Construído a partir do manual.",
+"v": 3
+},
+"4097f5d475168b18": {
+"en": "Limitador de temperatura JUMO safetyM STB/STW 701150: copia de seguridad y escritura desde un teléfono Android",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: backup e gravação a partir de um telefone Android",
+"v": 3
+},
+"0a0734834fc3acfe": {
+"en": "Używasz innego modułu? [1]Powiedz nam, którego potrzebujesz[/1]. Zobacz także wymagane [2]kable i adaptery[/2].",
+"tr": "Você está usando outro módulo? [1]Nos diga qual você precisa[/1]. Veja também os [2]cabos e adaptadores[/2] necessários.",
+"v": 3
+},
+"580b21fe97296b64": {
+"en": "[1]Pas encore essayé sur un variateur[/1] Pas encore essayé sur un variateur réel. Construit à partir du manuel.",
+"tr": "[1]Ainda não testado em um inversor[/1] Ainda não testado em um inversor real. Construído a partir do manual.",
+"v": 3
+},
+"6c9748581b283aaf": {
+"en": "Utilizzi un modulo diverso? [1]Indicaci quale ti serve[/1]. Vedi anche i [2]cavi e gli adattatori[/2] necessari.",
+"tr": "Você usa um módulo diferente? [1]Indique qual você precisa[/1]. Veja também os [2]cabos e adaptadores[/2] necessários.",
+"v": 3
+},
+"21373fb464f2e6bc": {
+"en": "Nigdy nie testuj na module, który zabezpiecza pracującą maszynę. Sprawdź każdą zapisaną wartość na samym module.",
+"tr": "Nunca teste em um módulo que protege uma máquina em funcionamento. Verifique cada valor salvo no próprio módulo.",
+"v": 3
+},
+"0da382bc29c21fcf": {
+"en": "JUMO safetyM STB/STW 701150 limitador de temperatura: backup e gravação a partir de um telefone Android - ServMod",
+"tr": "JUMO safetyM STB/STW 701150 limitador de temperatura: backup e gravação a partir de um telefone Android - ServMod",
+"v": 3
+},
+"1bb48e0dfdec0bfe": {
+"en": "Modbus RTU, 9600 8N1, nodo 100. Establezca A103 = 3, A104 = 100 y A107 = 0 en el variador y cicle la alimentación.",
+"tr": "Modbus RTU, 9600 8N1, nó 100. Defina A103 = 3, A104 = 100 e A107 = 0 no inversor e reinicie a alimentação.",
+"v": 3
+},
+"c707b459ea1b221f": {
+"en": "[1]Aún no probado en un variador[/1] Aún no probado en un variador real. Creado a partir de la Guía de Aplicación.",
+"tr": "[1]Ainda não testado em um inversor[/1] Ainda não testado em um inversor real. Criado a partir do Guia de Aplicação.",
+"v": 3
+},
+"b297595cf6533d82": {
+"en": "Limiteur de température JUMO safetyM STB/STW 701150 : sauvegarde et écriture depuis un téléphone Android - ServMod",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: backup e gravação a partir de um telefone Android - ServMod",
+"v": 3
+},
+"0e2851a6043cc2bb": {
+"en": "Modifier un seul paramètre, ou écrire tout le fichier avec une vérification de relecture. Fait partie du plan Pro.",
+"tr": "Modificar um único parâmetro, ou gravar todo o arquivo com uma verificação de releitura. Faz parte do plano Pro.",
+"v": 3
+},
+"20e09ee9e1a01248": {
+"en": "Modbus RTU, 9600 8N1, nodo 100. Impostare A103 = 3, A104 = 100 e A107 = 0 nell'inverter e ciclare l'alimentazione.",
+"tr": "Modbus RTU, 9600 8N1, nó 100. Definir A103 = 3, A104 = 100 e A107 = 0 no inversor de frequência e ciclar a alimentação.",
+"v": 3
+},
+"2d36ddb8caef1f91": {
+"en": "[1]Jeszcze nie sprawdzono na falowniku[/1] Jeszcze nie sprawdzono na rzeczywistym falowniku. Oparte na instrukcji.",
+"tr": "[1]Ainda não testado no inversor[/1] Ainda não testado em um inversor real. Baseado na instrução.",
+"v": 3
+},
+"3938c52328b88ea7": {
+"en": "Nunca teste em um módulo que protege uma máquina em funcionamento. Verifique cada valor gravado no próprio módulo.",
+"tr": "Nunca teste em um módulo que proteja uma máquina em funcionamento. Verifique cada valor gravado no próprio módulo.",
+"v": 3
+},
+"5e5b5b0f44f5c604": {
+"en": "[1]Non ancora testato su un inverter[/1] Non ancora testato su un inverter reale. Ricavato dalla Guida Applicativa.",
+"tr": "[1]Ainda não testado no inversor[/1] Ainda não testado em um inversor real. Obtido do Guia de Aplicação.",
+"v": 3
+},
+"81511aeb53ae7b7d": {
+"en": "49 parametrów (P00-P52). Ostatni kod błędu to P48; brak historii błędów i możliwości resetu fabrycznego przez link.",
+"tr": "49 parâmetros (P00-P52). O último código de falha é P48; sem histórico de falhas e sem possibilidade de reset de fábrica via link.",
+"v": 3
+},
+"1ab34e38211d8ac2": {
+"en": "Non testare mai su un modulo che protegge una macchina in funzione. Verificare ogni valore scritto sul modulo stesso.",
+"tr": "Nunca teste em um módulo que proteja uma máquina em funcionamento. Verifique cada valor escrito no próprio módulo.",
+"v": 3
+},
+"f626a77b5b64b167": {
+"en": "Nunca pruebe en un módulo que proteja una máquina en funcionamiento. Verifique cada valor escrito en el propio módulo.",
+"tr": "Nunca pruebe en un módulo que proteja una máquina en funcionamiento. Verifique cada valor escrito en el propio módulo.",
+"v": 3
+},
+"ac765c2eb6d7aba6": {
+"en": "Modbus RTU, 9600 8N1, nœud 100. Définir A103 = 3, A104 = 100 et A107 = 0 dans le variateur et recycler l'alimentation.",
+"tr": "Modbus RTU, 9600 8N1, nó 100. Definir A103 = 3, A104 = 100 e A107 = 0 no inversor de frequência e reciclar a alimentação.",
+"v": 3
+},
+"75a11e6f3ae0437b": {
+"en": "Adapter USB-RS485 na złączu X11, zaciski 14 i 15, przy 0 V na X11.22. Zamień A i B jeśli falownik pozostaje wyciszony.",
+"tr": "Adaptador USB-RS485 no conector X11, terminais 14 e 15, com 0 V em X11.22. Inverta A e B se o inversor de frequência permanecer silenciado.",
+"v": 3
+},
+"81c48fb3902d09e2": {
+"en": "Modbus RTU, 9600 8N1, węzeł 100. Ustaw A103 = 3, A104 = 100 i A107 = 0 w falowniku i cyklicznie wyłącz/włącz zasilanie.",
+"tr": "Modbus RTU, 9600 8N1, nó 100. Defina A103 = 3, A104 = 100 e A107 = 0 no inversor de frequência e desligue/ligue a alimentação.",
+"v": 3
+},
+"e89879b7adf28ae4": {
+"en": "[1]Nie testowano na falowniku[/1] Nie testowano na rzeczywistym falowniku. Utworzone na podstawie Instrukcji Aplikacji.",
+"tr": "[1]Não testado em um inversor[/1] Não testado em um inversor de frequência real. Criado com base nas Instruções de Aplicação.",
+"v": 3
+},
+"2e621a22c02dbf82": {
+"en": "Limitador de temperatura JUMO safetyM STB/STW 701150: copia de seguridad y escritura desde un teléfono Android - ServMod",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: backup e gravação a partir de um telefone Android - ServMod",
+"v": 3
+},
+"c5118dc241e0df15": {
+"en": "Sterowanie przez profil FC wymaga 5.5.1.2 = 1 i 5.5.3.7 = 11. Aplikacja ustawia te parametry i przywraca stare wartości.",
+"tr": "O controle por perfil FC requer 5.5.1.2 = 1 e 5.5.3.7 = 11. O aplicativo define esses parâmetros e restaura os valores antigos.",
+"v": 3
+},
+"a80e3d109a1cbec0": {
+"en": "Modbus RTU, 9600 8N1, nó 100. Defina A103 = 3, A104 = 100 e A107 = 0 no inversor de frequência e reinicie a alimentação.",
+"tr": "Modbus RTU, 9600 8N1, nó 100. Defina A103 = 3, A104 = 100 e A107 = 0 no inversor de frequência e reinicie a alimentação.",
+"v": 3
+},
+"5d3ecffd5a5d5904": {
+"en": "Sterowanie z linku wymaga P0700 = 5 i P1000 = 5. Aplikacja ustawia je i przywraca stare wartości po wyjściu ze Sterowania.",
+"tr": "O controle por link requer P0700 = 5 e P1000 = 5. O aplicativo os define e restaura os valores antigos ao sair do Controle.",
+"v": 3
+},
+"394865af74f7bab5": {
+"en": "Usando um módulo diferente? [1]Nos diga qual você precisa[/1]. Veja também os [2]cabos e adaptadores[/2] que você precisa.",
+"tr": "Usando um módulo diferente? [1]Nos diga qual você precisa[/1]. Veja também os [2]cabos e adaptadores[/2] que você precisa.",
+"v": 3
+},
+"7491d8258e5ed583": {
+"en": "[1]Pas encore testé sur un variateur[/1] Pas encore testé sur un variateur réel. Construit à partir du Guide d'application.",
+"tr": "[1]Ainda não testado em um inversor[/1] Ainda não testado em um inversor real. Construído a partir do Guia de Aplicação.",
+"v": 3
+},
+"024d2312a5fe21e8": {
+"en": "El control a través del perfil FC necesita 5.5.1.2 = 1 y 5.5.3.7 = 11. La app los configura y restaura los valores antiguos.",
+"tr": "O controle através do perfil FC requer 5.5.1.2 = 1 e 5.5.3.7 = 11. O aplicativo os configura e restaura os valores antigos.",
+"v": 3
+},
+"3136a13c952e4c76": {
+"en": "¿Usando un módulo diferente? [1]Indícanos cuál necesitas[/1]. Consulta también los [2]cables y adaptadores[/2] que necesitas.",
+"tr": "Usando um módulo diferente? [1]Informe qual você precisa[/1]. Consulte também os [2]cabos e adaptadores[/2] que você precisa.",
+"v": 3
+},
+"63f271d67613a9d8": {
+"en": "Modbus RTU. Setzen Sie Parameter 10.1.1 zuerst auf Modbus RTU: die Werkseinstellung ist das FC-Protokoll. 9600 8E1, Adresse 1.",
+"tr": "Modbus RTU. Defina o parâmetro 10.1.1 primeiro para Modbus RTU: a configuração de fábrica é o protocolo FC. 9600 8E1, Endereço 1.",
+"v": 3
+},
+"37162351fbabec10": {
+"en": "Steuerung über das FC-Profil benötigt 5.5.1.2 = 1 und 5.5.3.7 = 11. Die App setzt diese und stellt die alten Werte wieder her.",
+"tr": "O controle através do perfil FC requer 5.5.1.2 = 1 e 5.5.3.7 = 11. O aplicativo os define e restaura os valores antigos.",
+"v": 3
+},
+"bc54d1013b465ed7": {
+"en": "Bearbeiten Sie einen einzelnen Parameter oder schreiben Sie die gesamte Datei mit einer Rücklesekontrolle. Teil des Pro Plans.",
+"tr": "Edite um único parâmetro ou grave todo o arquivo com uma verificação de releitura. Parte do plano Pro.",
+"v": 3
+},
+"cf85a2133f90d1b1": {
+"en": "Adattatore USB-RS485 sul connettore X11, morsetti 14 e 15, con 0 V su X11.22. Invertire A e B se l'inverter rimane silenzioso.",
+"tr": "Adaptador USB-RS485 no conector X11, terminais 14 e 15, com 0 V em X11.22. Inverta A e B se o inversor permanecer silencioso.",
+"v": 3
+},
+"2f087233a75f3770": {
+"en": "Gniazdo USB mini-B z przodu modułu, z kablem USB i adapterem OTG do telefonu. Nie działa przez adapter RS-485 ani ServMod Box.",
+"tr": "Soquete USB mini-B na frente do módulo, com cabo USB e adaptador OTG para o telefone. Não funciona através do adaptador RS-485 ou ServMod Box.",
+"v": 3
+},
+"7bddffacb6140c27": {
+"en": "Testen Sie niemals an einem Modul, das eine laufende Maschine schützt. Überprüfen Sie jeden geschriebenen Wert direkt am Modul.",
+"tr": "Nunca teste em um módulo que protege uma máquina em funcionamento. Verifique cada valor escrito diretamente no módulo.",
+"v": 3
+},
+"7c26cd7e0c7f4bc5": {
+"en": "Ne jamais tester sur un module qui protège une machine en fonctionnement. Vérifiez chaque valeur écrite sur le module lui-même.",
+"tr": "Jamais teste em um módulo que protege uma máquina em funcionamento. Verifique cada valor escrito no próprio módulo.",
+"v": 3
+},
+"8c3b5d647c57d99f": {
+"en": "[1]Noch nicht an einem Umrichter getestet[/1] Noch nicht an einem realen Umrichter getestet. Erstellt aus dem Application Guide.",
+"tr": "[1]Ainda não testado em um inversor[/1] Ainda não testado em um inversor de frequência real. Criado a partir do Guia de Aplicação.",
+"v": 3
+},
+"89831b8da1c3f63c": {
+"en": "USB-RS485 Adapter an Anschluss X11, Klemmen 14 und 15, mit 0 V an X11.22. Tauschen Sie A und B, wenn der Umrichter stumm bleibt.",
+"tr": "Adaptador USB-RS485 na conexão X11, terminais 14 e 15, com 0 V em X11.22. Inverta A e B se o inversor de frequência permanecer silencioso.",
+"v": 3
+},
+"7eca01a962ca617e": {
+"en": "49 Parameter (P00-P52). Der letzte Störungscode ist P48; es gibt keine Fehlerhistorie und keinen Werksreset über die Verbindung.",
+"tr": "49 parâmetros (P00-P52). O último código de falha é P48; não há histórico de erros nem reset de fábrica pela conexão.",
+"v": 3
+},
+"978e2f877fca6fea": {
+"en": "La commande via le profil FC nécessite 5.5.1.2 = 1 et 5.5.3.7 = 11. L’application les définit et rétablit les anciennes valeurs.",
+"tr": "O comando via perfil FC requer 5.5.1.2 = 1 e 5.5.3.7 = 11. A aplicação os define e restaura os valores antigos.",
+"v": 3
+},
+"1d9a6cf7f04bbb53": {
+"en": "Adaptateur USB-RS485 sur connecteur X11, bornes 14 et 15, avec 0 V sur X11.22. Inversez A et B si le variateur reste silencieux.",
+"tr": "Adaptador USB-RS485 no conector X11, bornes 14 e 15, com 0 V em X11.22. Inverta A e B se o inversor de frequência permanecer silencioso.",
+"v": 3
+},
+"d3ea8d9fa925b33d": {
+"en": "Adaptador USB-RS485 na porta DSI (RJ45), pinos 4 e 5 apenas. Esta não é uma porta Ethernet: nunca conecte um cabo Ethernet nela.",
+"tr": "Adaptador USB-RS485 na porta DSI (RJ45), pinos 4 e 5 apenas. Esta não é uma porta Ethernet: nunca conecte um cabo Ethernet nela.",
+"v": 3
+},
+"8fe99ccab05eaf77": {
+"en": "Adaptador USB-RS485 en el conector X11, bornes 14 y 15, con 0 V en X11.22. Intercambie A y B si el variador permanece silencioso.",
+"tr": "Adaptador USB-RS485 no conector X11, bornes 14 e 15, com 0 V em X11.22. Inverta A e B se o inversor de frequência permanecer silencioso.",
+"v": 3
+},
+"3f90708a94e35310": {
+"en": "49 parametri (P00-P52). L'ultimo codice di guasto è P48; non c'è storico dei guasti né reset di fabbrica tramite il collegamento.",
+"tr": "49 parâmetros (P00-P52). O último código de falha é P48; não há histórico de falhas nem reset de fábrica via comunicação.",
+"v": 3
+},
+"7d700751641590c2": {
+"en": "Adapter USB-RS485 na porcie DSI (RJ45), tylko piny 4 i 5. To nie jest port Ethernet: nigdy do niego nie podłączaj kabla Ethernet.",
+"tr": "Adaptador USB-RS485 na porta DSI (RJ45), apenas pinos 4 e 5. Não é uma porta Ethernet: nunca conecte um cabo Ethernet a ela.",
+"v": 3
+},
+"c598605f65c1b53f": {
+"en": "Anderes Modul verwenden? [1]Teilen Sie uns mit, welches Sie benötigen[/1]. Sehen Sie auch die benötigten [2]Kabel und Adapter[/2].",
+"tr": "Usar outro módulo? [1]Informe qual você precisa[/1]. Veja também os [2]cabos e adaptadores[/2] necessários.",
+"v": 3
+},
+"674fe55c0f7cd5ca": {
+"en": "Cada módulo en ServMod existe porque un trabajo lo necesitó. Cada uno se prueba en equipos reales antes de ser marcado como Listo.",
+"tr": "Cada módulo em ServMod existe porque um trabalho o exigiu. Cada um é testado em equipamentos reais antes de ser marcado como Pronto.",
+"v": 3
+},
+"7b95744ce01c2b14": {
+"en": "49 parâmetros (P00-P52). O último código de falha é P48; não há histórico de falhas e nem reset de fábrica através da comunicação.",
+"tr": "49 parâmetros (P00-P52). O último código de falha é P48; não há histórico de falhas e nem reset de fábrica através da comunicação.",
+"v": 3
+},
+"ac5525efa6818507": {
+"en": "Adaptador USB-RS485 en el puerto DSI (RJ45), pines 4 y 5 solamente. No es un puerto Ethernet: nunca conecte un cable Ethernet a él.",
+"tr": "Adaptador USB-RS485 na porta DSI (RJ45), pinos 4 e 5 somente. Não é uma porta Ethernet: nunca conecte um cabo Ethernet a ela.",
+"v": 3
+},
+"a57ce25d987e8cdf": {
+"en": "Cada módulo em ServMod existe porque um trabalho o exigiu. Cada um é testado em equipamentos reais antes de ser considerado Pronto.",
+"tr": "Cada módulo em ServMod existe porque um trabalho o exigiu. Cada um é testado em equipamentos reais antes de ser considerado Pronto.",
+"v": 3
+},
+"995e5c5ac8206203": {
+"en": "466 parâmetros: ler, backup, comparar, restaurar, controlar (habilitar, frente, reverso, parar, reset de falha) e reset de fábrica.",
+"tr": "466 parâmetros: ler, backup, comparar, restaurar, controlar (habilitar, frente, reverso, parar, reset de falha) e reset de fábrica.",
+"v": 3
+},
+"ff88d1aece772f0f": {
+"en": "Il controllo dal link richiede P0700 = 5 e P1000 = 5. L'app li imposta e ripristina i valori precedenti quando si esce da Controllo.",
+"tr": "O controle através do link requer P0700 = 5 e P1000 = 5. O aplicativo define esses parâmetros e restaura os valores anteriores ao sair do Controle.",
+"v": 3
+},
+"d1629d5116b45ac3": {
+"en": "USB-RS485-Adapter am DSI-Port (RJ45), nur Pins 4 und 5. Dies ist kein Ethernet-Port: stecken Sie niemals ein Ethernet-Kabel hier ein.",
+"tr": "Adaptador USB-RS485 na porta DSI (RJ45), apenas pinos 4 e 5. Esta não é uma porta Ethernet: nunca conecte um cabo Ethernet aqui.",
+"v": 3
+},
+"b29c752bfe31ffaa": {
+"en": "[1]Noch nicht an einem Umrichter getestet[/1] Noch nicht an einem realen Umrichter getestet. Erstellt anhand der Bedienungsanleitung.",
+"tr": "[1]Ainda não testado em um inversor de frequência[/1] Ainda não testado em um inversor real. Construído a partir do Guia de Aplicação.",
+"v": 3
+},
+"c5d09f2c1872468f": {
+"en": "Chaque module dans ServMod existe parce qu'un travail l’a nécessité. Chacun est testé sur du matériel réel avant d’être déclaré Prêt.",
+"tr": "Cada módulo no ServMod existe porque um trabalho o exigiu. Cada um é testado em hardware real antes de ser declarado Pronto.",
+"v": 3
+},
+"7074dee9b9142ee2": {
+"en": "[1]Ainda não testado em um inversor de frequência[/1] Ainda não testado em um inversor real. Construído a partir do Guia de Aplicação.",
+"tr": "[1]Ainda não testado em um inversor de frequência[/1] Ainda não testado em um inversor real. Construído a partir do Guia de Aplicação.",
+"v": 3
+},
+"cf7d2cdf36a00149": {
+"en": "O controle através do perfil FC requer 5.5.1.2 = 1 e 5.5.3.7 = 11. O aplicativo define esses parâmetros e restaura os valores antigos.",
+"tr": "O controle através do perfil FC requer 5.5.1.2 = 1 e 5.5.3.7 = 11. O aplicativo define esses parâmetros e restaura os valores antigos.",
+"v": 3
+},
+"b46ccb6a40eb0e4f": {
+"en": "45 Setup-Parameter: lesen, sichern, vergleichen, einen einzelnen Wert bearbeiten sowie mit Rücklesekontrolle vergleichen und schreiben.",
+"tr": "45 Parâmetros de configuração: ler, backup, comparar, editar um único valor, bem como comparar com a leitura e escrever.",
+"v": 3
+},
+"646bfe5ed42d6ab8": {
+"en": "El control desde el enlace necesita P0700 = 5 y P1000 = 5. La app los establece y devuelve los valores antiguos cuando sale de Control.",
+"tr": "O controle através do link requer P0700 = 5 e P1000 = 5. O aplicativo os define e restaura os valores antigos quando sai de Controle.",
+"v": 3
+},
+"af914d2c17d902be": {
+"en": "Adattatore USB-RS485 sulla porta DSI (RJ45), pin 4 e 5 solamente. Non è una porta Ethernet: non collegare mai un cavo Ethernet ad essa.",
+"tr": "Adaptador USB-RS485 na porta DSI (RJ45), pinos 4 e 5 somente. Não é uma porta Ethernet: nunca conecte um cabo Ethernet a ela.",
+"v": 3
+},
+"25bb598701d6fb0a": {
+"en": "Il controllo tramite il profilo FC richiede 5.5.1.2 = 1 e 5.5.3.7 = 11. L'app imposta questi parametri e ripristina i valori precedenti.",
+"tr": "O controle através do perfil FC requer 5.5.1.2 = 1 e 5.5.3.7 = 11. O aplicativo define esses parâmetros e restaura os valores anteriores.",
+"v": 3
+},
+"88229a9d844aeffd": {
+"en": "Modbus RTU. Defina o parâmetro 10.1.1 para Modbus RTU primeiro: a configuração padrão de fábrica é o protocolo FC. 9600 8E1, endereço 1.",
+"tr": "Modbus RTU. Defina o parâmetro 10.1.1 para Modbus RTU primeiro: a configuração padrão de fábrica é o protocolo FC. 9600 8E1, endereço 1.",
+"v": 3
+},
+"a59c6c0a1ab560c0": {
+"en": "49 parámetros (P00-P52). El último código de fallo es P48; no hay historial de fallos ni restablecimiento de fábrica a través del enlace.",
+"tr": "49 parâmetros (P00-P52). O último código de falha é P48; não há histórico de falhas nem restauração de fábrica através do link.",
+"v": 3
+},
+"8995ab934a0d081b": {
+"en": "Modbus RTU. Définir le paramètre 10.1.1 sur Modbus RTU en premier : la valeur par défaut d'usine est le protocole FC. 9600 8E1, adresse 1.",
+"tr": "Modbus RTU. Defina o parâmetro 10.1.1 para Modbus RTU primeiro: a configuração padrão de fábrica é o protocolo FC. 9600 8E1, endereço 1.",
+"v": 3
+},
+"173859e318fb89d1": {
+"en": "O controle através do link requer P0700 = 5 e P1000 = 5. O aplicativo os define e restaura os valores antigos quando você sai do Controle.",
+"tr": "O controle através do link requer P0700 = 5 e P1000 = 5. O aplicativo os define e restaura os valores antigos quando você sai do Controle.",
+"v": 3
+},
+"0b87465ef2d26765": {
+"en": "Adaptador USB-RS485 no conector X11, terminais 14 e 15, com 0 V em X11.22. Inverta A e B se o inversor de frequência permanecer silencioso.",
+"tr": "Adaptador USB-RS485 no conector X11, terminais 14 e 15, com 0 V em X11.22. Inverta A e B se o inversor de frequência permanecer silencioso.",
+"v": 3
+},
+"5e8c518580826b63": {
+"en": "Modbus RTU. Configure el parámetro 10.1.1 a Modbus RTU primero: el valor predeterminado de fábrica es el protocolo FC. 9600 8E1, dirección 1.",
+"tr": "Modbus RTU. Configure o parâmetro 10.1.1 para Modbus RTU primeiro: o valor padrão de fábrica é o protocolo FC. 9600 8E1, endereço 1.",
+"v": 3
+},
+"7197a625ea589639": {
+"en": "Utilisez-vous un autre module ? [1]Indiquez celui dont vous avez besoin[/1]. Consultez également les [2]câbles et adaptateurs[/2] nécessaires.",
+"tr": "Você está usando outro módulo? [1]Indique qual você precisa[/1]. Consulte também os [2]cabos e adaptadores[/2] necessários.",
+"v": 3
+},
+"5382805ccc9fb467": {
+"en": "Three Android phones showing ServMod: the list of supported inverters, the home screen with all 25 tools and the wheel style of the home screen",
+"tr": "Três telefones Android mostrando ServMod: a lista de inversores suportados, a tela inicial com todas as 25 ferramentas e o estilo de roda da tela inicial.",
+"v": 3
+},
+"ce2083e106efaaac": {
+"en": "Adaptateur USB-RS485 sur le port DSI (RJ45), broches 4 et 5 uniquement. Ce n'est pas un port Ethernet : ne jamais y brancher de câble Ethernet.",
+"tr": "Adaptador USB-RS485 na porta DSI (RJ45), pinos 4 e 5 apenas. Não é uma porta Ethernet: nunca conecte um cabo Ethernet nela.",
+"v": 3
+},
+"95b57437ac893e6c": {
+"en": "45 paramètres de configuration : lire, sauvegarder, comparer, modifier une seule valeur et comparer et écrire avec vérification après écriture.",
+"tr": "45 parâmetros de configuração: ler, backup, comparar, modificar um único valor e comparar e escrever com verificação após a escrita.",
+"v": 3
+},
+"5aceab7d01de7154": {
+"en": "466 parametri: lettura, backup, confronto, ripristino, controllo (abilita, avanti, indietro, stop, reset guasto) e reset ai valori di fabbrica.",
+"tr": "466 parametri: leitura, backup, confronto, restaurar, controle (habilitar, avançar, retroceder, parar, reset falha) e reset para os valores de fábrica.",
+"v": 3
+},
+"4eec59f694cf9338": {
+"en": "Jedes Modul in ServMod existiert, weil ein Auftrag es erforderte. Jedes wird auf realer Ausrüstung getestet, bevor es als Fertig bezeichnet wird.",
+"tr": "Cada módulo em ServMod existe porque uma solicitação o exigiu. Cada um é testado em equipamento real antes de ser marcado como Pronto.",
+"v": 3
+},
+"c23258fe292e1ca4": {
+"en": "49 paramètres (P00-P52). Le dernier code de défaut est P48 ; il n'y a pas d'historique des défauts ni de réinitialisation d'usine via la liaison.",
+"tr": "49 parâmetros (P00-P52). O último código de falha é P48; não há histórico de falhas nem reset de fábrica via link.",
+"v": 3
+},
+"a87a49ba0693d099": {
+"en": "45 parâmetros de configuração: ler, fazer backup, comparar, editar um único valor e comparar e gravar com verificação de leitura após a gravação.",
+"tr": "45 parâmetros de configuração: ler, fazer backup, comparar, editar um único valor e comparar e gravar com verificação de leitura após a gravação.",
+"v": 3
+},
+"0ad98db796e46c15": {
+"en": "Każdy moduł w ServMod powstał, ponieważ była taka potrzeba. Każdy z nich jest testowany na rzeczywistym sprzęcie zanim zostanie oznaczony jako Gotowe.",
+"tr": "Cada módulo em ServMod surgiu porque havia uma necessidade. Cada um deles é testado em hardware real antes de ser marcado como Pronto.",
+"v": 3
+},
+"6aab88083f79cf46": {
+"en": "Le contrôle depuis le lien nécessite P0700 = 5 et P1000 = 5. L’application les définit et rétablit les anciennes valeurs lorsque vous quittez Contrôle.",
+"tr": "O controle através do link requer P0700 = 5 e P1000 = 5. O aplicativo os define e restaura os valores antigos quando você sai do Controle.",
+"v": 3
+},
+"7de41753fe573e22": {
+"en": "Ogni modulo in ServMod esiste perché necessario per un lavoro. Ognuno di essi viene testato su apparecchiature reali prima di essere dichiarato Pronto.",
+"tr": "Cada módulo em ServMod existe porque é necessário para um trabalho. Cada um deles é testado em equipamentos reais antes de ser declarado Pronto.",
+"v": 3
+},
+"3d242c9574de2a6d": {
+"en": "Sterowanie wymaga P036 = 5 i P038 = 5. Aplikacja ustawia je po włączeniu sterowania i przywraca stare wartości po wyjściu ze Sterowania lub odłączeniu.",
+"tr": "O controle requer P036 = 5 e P038 = 5. O aplicativo os define ao ativar o controle e restaura os valores antigos ao sair do Controle ou desconectar.",
+"v": 3
+},
+"a25fdbc4db76ff2f": {
+"en": "45 parametrów konfiguracji: odczyt, kopia zapasowa, porównanie, edycja pojedynczej wartości oraz porównywanie i zapis z weryfikacją odczytu po zapisie.",
+"tr": "45 parâmetros de configuração: leitura, backup, comparação, edição de valor único e comparação e gravação com verificação de leitura após a gravação.",
+"v": 3
+},
+"57b239ef53621879": {
+"en": "Modbus RTU, 9600 8N1, Knoten 100. Stellen Sie A103 = 3, A104 = 100 und A107 = 0 im Umrichter ein und schalten Sie die Stromversorgung aus und wieder ein.",
+"tr": "Modbus RTU, 9600 8N1, Nó 100. Configure A103 = 3, A104 = 100 e A107 = 0 no inversor de frequência e desligue e ligue a alimentação.",
+"v": 3
+},
+"f007adeb39ecd379": {
+"en": "Der Sollwert wird auf P2000 skaliert. Einige Parameter können nur in der schnellen Inbetriebnahme (P0010 = 1) geschrieben werden; die App übernimmt dies.",
+"tr": "O valor definido é escalado em P2000. Alguns parâmetros só podem ser gravados na rápida configuração (P0010 = 1); o aplicativo cuida disso.",
+"v": 3
+},
+"82efd8d72803f040": {
+"en": "Modbus RTU. Impostare il parametro 10.1.1 su Modbus RTU per prima cosa: l'impostazione predefinita di fabbrica è il protocollo FC. 9600 8E1, indirizzo 1.",
+"tr": "Modbus RTU. Defina o parâmetro 10.1.1 para Modbus RTU primeiro: a configuração padrão de fábrica é o protocolo FC. 9600 8E1, endereço 1.",
+"v": 3
+},
+"187a4615cd80cbf9": {
+"en": "A referência de velocidade é escalada para P2000. Alguns parâmetros só podem ser gravados na configuração rápida (P0010 = 1); o aplicativo gerencia isso.",
+"tr": "A referência de velocidade é escalada para P2000. Alguns parâmetros só podem ser gravados na configuração rápida (P0010 = 1); o aplicativo gerencia isso.",
+"v": 3
+},
+"65e47ae213803170": {
+"en": "466 parametrów: odczyt, kopia zapasowa, porównanie, przywracanie, sterowanie (włączenie, do przodu, do tyłu, stop, reset błędu) oraz ustawienia fabryczne.",
+"tr": "466 parâmetros: leitura, backup, comparação, restaurar, controle (habilitar, frente, trás, parar, reset de falha) e configurações de fábrica.",
+"v": 3
+},
+"0fdb9668d55e2b1a": {
+"en": "466 parámetros: leer, copia de seguridad, comparar, restaurar, controlar (habilitar, adelante, atrás, detener, reinicio de fallo) y restablecer de fábrica.",
+"tr": "466 parámetros: leer, copia de seguridad, comparar, restaurar, controlar (habilitar, adelante, atrás, detener, reinicio de fallo) y restablecer de fábrica.",
+"v": 3
+},
+"106d1160f0b01e0e": {
+"en": "Presa USB mini-B sul lato anteriore del modulo, con un cavo USB e un adattatore OTG al telefono. Non funziona tramite un adattatore RS-485 o la ServMod Box.",
+"tr": "Conector USB mini-B na parte frontal do módulo, com um cabo USB e adaptador OTG ao telefone. Não funciona através de um adaptador RS-485 ou da ServMod Box.",
+"v": 3
+},
+"bd9ebf0b012a4e60": {
+"en": "Zadana wartość prędkości jest skalowana do P2000. Niektóre parametry można zapisywać tylko podczas szybkiej konfiguracji (P0010 = 1); aplikacja to obsługuje.",
+"tr": "Zadana wartość prędkości jest skalowana do P2000. Niektóre parametry można zapisywać tylko podczas szybkiej konfiguracji (P0010 = 1); aplikacja to obsługuje.",
+"v": 3
+},
+"3fc2db47525af9a9": {
+"en": "La referencia de velocidad se escala a P2000. Algunos parámetros solo se pueden escribir en la puesta en marcha rápida (P0010 = 1); la aplicación lo gestiona.",
+"tr": "La referencia de velocidad se escala a P2000. Algunos parámetros solo se pueden escribir en la puesta en marcha rápida (P0010 = 1); la aplicación lo gestiona.",
+"v": 3
+},
+"aad294c62c1f3eac": {
+"en": "45 parametri di configurazione: lettura, backup, confronto, modifica di un singolo valore e confronto con scrittura e verifica di rilettura dopo la scrittura.",
+"tr": "45 parâmetros de configuração: leitura, backup, comparação, modificação de um único valor e comparação com escrita e verificação de releitura após a escrita.",
+"v": 3
+},
+"2c2cf3a9cc6ec91b": {
+"en": "Die Steuerung über den Link benötigt P0700 = 5 und P1000 = 5. Die App setzt diese Werte und stellt die alten Werte wieder her, wenn Sie die Steuerung verlassen.",
+"tr": "O controle via link requer P0700 = 5 e P1000 = 5. O aplicativo define esses valores e restaura os valores antigos quando você sai do controle.",
+"v": 3
+},
+"73ba86bc6c1cd414": {
+"en": "Soquete USB mini-B na parte frontal do módulo, com um cabo USB e um adaptador OTG para o telefone. Não funciona através de um adaptador RS-485 ou da ServMod Box.",
+"tr": "Soquete USB mini-B na parte frontal do módulo, com um cabo USB e um adaptador OTG para o telefone. Não funciona através de um adaptador RS-485 ou da ServMod Box.",
+"v": 3
+},
+"e3a17caff4eeac0e": {
+"en": "Conector USB mini-B en la parte frontal del módulo, con un cable USB y un adaptador OTG al teléfono. No funciona a través de un adaptador RS-485 o el ServMod Box.",
+"tr": "Conector USB mini-B en la parte frontal del módulo, con un cable USB y un adaptador OTG al teléfono. No funciona a través de un adaptador RS-485 o el ServMod Box.",
+"v": 3
+},
+"47a6fed6a8c33aef": {
+"en": "Prise USB mini-B à l'avant du module, avec un câble USB et un adaptateur OTG vers le téléphone. Cela ne fonctionne pas via un adaptateur RS-485 ou la ServMod Box.",
+"tr": "Prise USB mini-B à l'avant du module, avec un câble USB et un adaptateur OTG vers le téléphone. Cela ne fonctionne pas via un adaptateur RS-485 ou la ServMod Box.",
+"v": 3
+},
+"cd7d535a8c01e54f": {
+"en": "El control necesita P036 = 5 y P038 = 5. La aplicación los establece al habilitar el control y restaura los valores antiguos cuando sale de Control o se desconecta.",
+"tr": "O controle requer P036 = 5 e P038 = 5. O aplicativo os define ao habilitar o controle e restaura os valores antigos quando sai de Controle ou se desconecta.",
+"v": 3
+},
+"05dc651a67c939c4": {
+"en": "La référence de vitesse est mise à l'échelle par P2000. Certains paramètres ne peuvent être écrits qu'en configuration rapide (P0010 = 1) ; l'application gère cela.",
+"tr": "A referência de velocidade é dimensionada por P2000. Alguns parâmetros só podem ser escritos em configuração rápida (P0010 = 1); o aplicativo gerencia isso.",
+"v": 3
+},
+"dd85a8855f4617aa": {
+"en": "[1]Testowane na falowniku[/1] Testowane na PowerFlex 40 (22B-D4P0N104): odczyt, przywracanie kopii zapasowej i sterowanie, z adapterem USB-RS485 oraz z ServMod Box.",
+"tr": "[1]Testado no inversor[/1] Testado no PowerFlex 40 (22B-D4P0N104): leitura, restauração de backup e controle, com adaptador USB-RS485 e com ServMod Box.",
+"v": 3
+},
+"dad793b63bbb278b": {
+"en": "Il riferimento di velocità è scalato a P2000. Alcuni parametri possono essere scritti solo in rapida messa in servizio (P0010 = 1); l'app gestisce questa operazione.",
+"tr": "Il riferimento di velocità è scalato a P2000. Alcuni parametri possono essere scritti solo in rapida messa in servizio (P0010 = 1); l'app gestisce questa operazione.",
+"v": 3
+},
+"f216f69ef53bbfe1": {
+"en": "45 parámetros de configuración: leer, copia de seguridad, comparar, editar un solo valor y comparar y escribir con una verificación de lectura posterior a la escritura.",
+"tr": "45 parâmetros de configuração: ler, backup, comparar, editar um único valor e comparar e escrever com uma verificação de leitura pós-escrita.",
+"v": 3
+},
+"4b4497500c54d2da": {
+"en": "[1]Testato su un inverter[/1] Testato su un PowerFlex 40 (22B-D4P0N104): lettura, ripristino di un backup e controllo, con un adattatore USB-RS485 e con il ServMod Box.",
+"tr": "[1]Testado em um inversor[/1] Testado em um PowerFlex 40 (22B-D4P0N104): leitura, restauração de um backup e controle, com um adaptador USB-RS485 e com o ServMod Box.",
+"v": 3
+},
+"beaa3faa2b5db1fe": {
+"en": "466 paramètres : lecture, sauvegarde, comparaison, restaurer, contrôle (activation, marche avant, marche arrière, arrêt, réinitialisation défaut) et remise à zéro usine.",
+"tr": "466 parâmetros: leitura, backup, comparação, restaurar, controle (ativação, sentido horário, sentido anti-horário, parada, reset de falha) e retorno às configurações de fábrica.",
+"v": 3
+},
+"e0d4cdae5e4bdf88": {
+"en": "USB Mini-B Buchse an der Vorderseite des Moduls, mit einem USB-Kabel und einem OTG-Adapter zum Telefon. Funktioniert nicht über einen RS-485 Adapter oder die ServMod Box.",
+"tr": "Conector USB Mini-B na parte frontal do módulo, com um cabo USB e um adaptador OTG para o telefone. Não funciona através de um adaptador RS-485 ou do ServMod Box.",
+"v": 3
+},
+"b3b79c947a34e932": {
+"en": "Il controllo richiede P036 = 5 e P038 = 5. L'app li imposta quando si abilita il controllo e ripristina i valori precedenti quando si esce dal Controllo o ci si disconnette.",
+"tr": "O controle requer P036 = 5 e P038 = 5. O aplicativo define esses valores ao habilitar o controle e restaura os valores anteriores quando você sai do Controle ou desconecta.",
+"v": 3
+},
+"486a35313c792478": {
+"en": "O controle precisa de P036 = 5 e P038 = 5. O aplicativo define esses valores ao habilitar o controle e restaura os valores antigos quando você sai do Controle ou desconecta.",
+"tr": "O controle precisa de P036 = 5 e P038 = 5. O aplicativo define esses valores ao habilitar o controle e restaura os valores antigos quando você sai do Controle ou desconecta.",
+"v": 3
+},
+"dd81d4b1fd8bae16": {
+"en": "Esegui il backup della configurazione di un JUMO safetyM STB/STW 701150 sul tuo telefono, confrontala con un modulo e scrivila su una sostituzione tramite USB, senza un laptop.",
+"tr": "Faça backup da configuração de um JUMO safetyM STB/STW 701150 no seu telefone, compare-a com um módulo e escreva em uma substituição via USB, sem um laptop.",
+"v": 3
+},
+"6e0b37ea8c99ceac": {
+"en": "[1]Testé sur un variateur[/1] Testé sur un PowerFlex 40 (22B-D4P0N104) : lecture, restauration d'une sauvegarde et commande, avec un adaptateur USB-RS485 et avec la ServMod Box.",
+"tr": "[1]Testado em um inversor[/1] Testado em um PowerFlex 40 (22B-D4P0N104): leitura, restauração de um backup e comando, com um adaptador USB-RS485 e com o ServMod Box.",
+"v": 3
+},
+"9fa61fc6fc1784b9": {
+"en": "[1]Probado en un variador[/1] Probado en un PowerFlex 40 (22B-D4P0N104): lectura, restauración de una copia de seguridad y control, con un adaptador USB-RS485 y con el ServMod Box.",
+"tr": "[1]Testado em um inversor de frequência[/1] Testado em um PowerFlex 40 (22B-D4P0N104): leitura, restauração de um backup e controle, com um adaptador USB-RS485 e com o ServMod Box.",
+"v": 3
+},
+"67fb7047c1947c70": {
+"en": "[1]Testado em um inversor de frequência[/1] Testado em um PowerFlex 40 (22B-D4P0N104): leitura, restauração de um backup e controle, com um adaptador USB-RS485 e com o ServMod Box.",
+"tr": "[1]Testado em um inversor de frequência[/1] Testado em um PowerFlex 40 (22B-D4P0N104): leitura, restauração de um backup e controle, com um adaptador USB-RS485 e com o ServMod Box.",
+"v": 3
+},
+"7158d8de496e6201": {
+"en": "[1]Przetestowano na falowniku[/1] Przetestowano na 6SE6420-2AB13-7AA1 z adapterem USB-RS485 i przez ServMod Box. Sterowanie i odczyt przez kanał RS-485 ServMod Box również działają.",
+"tr": "[1]Testado em um inversor de frequência[/1] Testado em um 6SE6420-2AB13-7AA1 com um adaptador USB-RS485 e através do ServMod Box. Controle e leitura pelo canal RS-485 do ServMod Box também funcionam.",
+"v": 3
+},
+"5c1cacd880137b10": {
+"en": "466 Parameter: lesen, Sicherung erstellen, vergleichen, wiederherstellen, steuern (aktivieren, vorwärts, rückwärts, stoppen, Störung zurücksetzen) und Werkseinstellungen zurücksetzen.",
+"tr": "Parâmetro 466: ler, criar backup, comparar, restaurar, controlar (ativar, frente, ré, parar, reset de falha) e redefinir as configurações de fábrica.",
+"v": 3
+},
+"b4a7d093f2e58fd1": {
+"en": "Erfahrung: ca. 30 Jahre in der Wartung. Branchen: Spritzguss, Petrochemie und Raffinerien, Robotik, Fahrzeugsysteme, Lebensmittelproduktion mit schnellen Verpackungslinien, Solarmodule.",
+"tr": "Experiência: aproximadamente 30 anos em manutenção. Setores: injeção plástica, petroquímica e refinarias, robótica, sistemas automotivos, produção de alimentos com linhas rápidas de embalagem, módulos solares.",
+"v": 3
+},
+"14dbfb49cd08c93b": {
+"en": "La commande nécessite P036 = 5 et P038 = 5. L'application les règle lorsque vous activez la commande et rétablit les anciennes valeurs lorsque vous quittez Commande ou vous déconnectez.",
+"tr": "O comando requer P036 = 5 e P038 = 5. A aplicação os define ao ativar o comando e restaura os valores antigos ao sair do Comando ou desconectar.",
+"v": 3
+},
+"f1b08fce5db6c1a2": {
+"en": "Sauvegardez la configuration d'un JUMO safetyM STB/STW 701150 sur votre téléphone, comparez-la avec un module et écrivez-la sur un panneau de rechange via USB, sans ordinateur portable.",
+"tr": "Faça backup da configuração de um controlador de segurança JUMO safetyM STB/STW 701150 em seu telefone, compare-a com um módulo e grave-a em um painel reserva via USB, sem laptop.",
+"v": 3
+},
+"b0a5e4980305803b": {
+"en": "Wykonaj kopię zapasową konfiguracji regulatora bezpieczeństwa JUMO safetyM STB/STW 701150 na swoim telefonie, porównaj ją z modułem i zapisz do zamiennika przez USB, bez użycia laptopa.",
+"tr": "Faça backup da configuração do controlador de segurança JUMO safetyM STB/STW 701150 em seu telefone, compare-a com o módulo e salve no painel reserva através de USB, sem usar um laptop.",
+"v": 3
+},
+"02a98e02543ade6c": {
+"en": "Faça um backup da configuração de um controlador de segurança JUMO safetyM STB/STW 701150 no seu telefone, compare com um módulo e escreva em uma unidade reserva via USB, sem um laptop.",
+"tr": "Faça um backup da configuração de um controlador de segurança JUMO safetyM STB/STW 701150 no seu telefone, compare com um módulo e escreva em uma unidade reserva via USB, sem um laptop.",
+"v": 3
+},
+"4c8950fb57938d5e": {
+"en": "Sichern Sie die Einrichtung eines JUMO safetyM STB/STW 701150 auf Ihrem Telefon, vergleichen Sie sie mit einem Modul und schreiben Sie sie über USB in ein Ersatzgerät, ohne einen Laptop.",
+"tr": "Faça um backup da configuração de um controlador de segurança JUMO safetyM STB/STW 701150 no seu telefone, compare com um módulo e escreva em uma unidade reserva via USB, sem um laptop.",
+"v": 3
+},
+"7191e4101dc425b7": {
+"en": "[1]Testado em um inversor[/1] Testado em um 6SE6420-2AB13-7AA1 com um adaptador USB-RS485 e através do ServMod Box. Controle e leitura através do canal RS-485 do ServMod Box também funcionam.",
+"tr": "[1]Testado em um inversor de frequência[/1] Testado em um 6SE6420-2AB13-7AA1 com um adaptador USB-RS485 e através do ServMod Box. Controle e leitura através do canal RS-485 do ServMod Box também funcionam.",
+"v": 3
+},
+"4ca4bff53f6d86b9": {
+"en": "Die Steuerung benötigt P036 = 5 und P038 = 5. Die App setzt diese Werte, wenn Sie die Steuerung aktivieren, und stellt die alten Werte wieder her, wenn Sie die Steuerung verlassen oder trennen.",
+"tr": "O inversor de frequência precisa de P036 = 5 e P038 = 5. O aplicativo define esses valores quando você ativa o inversor, e restaura os valores antigos quando você sai ou desconecta.",
+"v": 3
+},
+"6752ddc5a0a26646": {
+"en": "[1]An einem Frequenzumrichter getestet[/1] Auf einem PowerFlex 40 (22B-D4P0N104) getestet: Lesen, Wiederherstellen einer Sicherung und Steuerung mit einem USB-RS485-Adapter und mit der ServMod Box.",
+"tr": "[1]Testado em um inversor de frequência[/1] Testado em um PowerFlex 40 (22B-D4P0N104): leitura, restauração de um backup e controle com um adaptador USB-RS485 e com o ServMod Box.",
+"v": 3
+},
+"2ea9b3a55dba997f": {
+"en": "[1]Testé sur un variateur[/1] Testé sur un 6SE6420-2AB13-7AA1 avec un adaptateur USB-RS485 et via la ServMod Box. La commande et la lecture via le canal RS-485 du ServMod Box fonctionnent également.",
+"tr": "[1]Testado em um inversor de frequência[/1] Testado em um 6SE6420-2AB13-7AA1 com um adaptador USB-RS485 e via o ServMod Box. O controle e a leitura via o canal RS-485 do ServMod Box também funcionam.",
+"v": 3
+},
+"905b2c61dbbaa220": {
+"en": "Faça o backup das configurações de um Siemens MICROMASTER 420 no seu telefone, então restaure-as para um inversor reserva em minutos. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"tr": "Faça o backup das configurações de um Siemens MICROMASTER 420 no seu telefone, então restaure-as para um inversor reserva em minutos. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"v": 3
+},
+"acee0b6fa2ec8c57": {
+"en": "[1]Testato su un inverter[/1] Testato su un 6SE6420-2AB13-7AA1 con adattatore USB-RS485 e tramite il ServMod Box. Il controllo e la lettura attraverso il canale RS-485 del ServMod Box funzionano anche.",
+"tr": "[1]Testado em um inversor de frequência[/1] Testato su un 6SE6420-2AB13-7AA1 con adattatore USB-RS485 e tramite il ServMod Box. Il controllo e la lettura attraverso il canale RS-485 del ServMod Box funzionano anche.",
+"v": 3
+},
+"4400782a430d70e9": {
+"en": "Faça o backup das configurações de um Siemens SIMOVERT P 6SE21 no seu telefone, então restaure-as para um inversor reserva em minutos. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"tr": "Faça o backup das configurações de um Siemens SIMOVERT P 6SE21 no seu telefone, então restaure-as para um inversor reserva em minutos. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"v": 3
+},
+"c2d46e8a3b2ae4b0": {
+"en": "[1]Probado en un variador[/1] Probado en un 6SE6420-2AB13-7AA1 con un adaptador USB-RS485 y a través del ServMod Box. El control y la lectura a través del canal RS-485 del ServMod Box también funcionan.",
+"tr": "[1]Testado em um inversor[/1] Testado em um 6SE6420-2AB13-7AA1 com um adaptador USB-RS485 e através do ServMod Box. O controle e a leitura através do canal RS-485 do ServMod Box também funcionam.",
+"v": 3
+},
+"62bd25d060e4469d": {
+"en": "Faça o backup das configurações de um Allen-Bradley PowerFlex 40 no seu telefone, então restaure-as para um inversor reserva em minutos. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"tr": "Faça o backup das configurações de um Allen-Bradley PowerFlex 40 no seu telefone, então restaure-as para um inversor reserva em minutos. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"v": 3
+},
+"55f45b13f18c42b6": {
+"en": "[1]An einem Umrichter getestet[/1] Getestet an einem 6SE6420-2AB13-7AA1 mit einem USB-RS485 Adapter und über die ServMod Box. Steuerung und Auslesen über den ServMod Box RS-485 Kanal funktionieren ebenfalls.",
+"tr": "[1]Testado em um inversor[/1] Testado em um 6SE6420-2AB13-7AA1 com um adaptador USB-RS485 e através do ServMod Box. Controle e leitura através do canal RS-485 do ServMod Box também funcionam.",
+"v": 3
+},
+"86e398f75cb1929b": {
+"en": "Realice una copia de seguridad de la configuración de un JUMO safetyM STB/STW 701150 en su teléfono, compárela con un módulo y escríbala en un panel de repuesto a través de USB, sin necesidad de un portátil.",
+"tr": "Realize uma cópia de segurança da configuração de um JUMO safetyM STB/STW 701150 em seu telefone, compare-a com um módulo e escreva-a em um painel reserva através de USB, sem a necessidade de um laptop.",
+"v": 3
+},
+"0b64598b757f65e9": {
+"en": "Haz una copia de seguridad de la configuración de un Danfoss iC2-Micro en tu teléfono, luego restáurala a un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"tr": "Faça uma cópia de segurança da configuração de um Danfoss iC2-Micro em seu telefone, então restaure-a para um inversor de frequência reserva em minutos. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"v": 3
+},
+"c58fa9c43ca3aa28": {
+"en": "Experiência: cerca de 30 anos em manutenção. Indústrias: moldagem por injeção, petroquímica e refinarias, robótica, sistemas automotivos, produção de alimentos com linhas rápidas de embalagem, painéis solares.",
+"tr": "Experiência: cerca de 30 anos em manutenção. Indústrias: moldagem por injeção, petroquímica e refinarias, robótica, sistemas automotivos, produção de alimentos com linhas rápidas de embalagem, painéis solares.",
+"v": 3
+},
+"c99577458d5f3057": {
+"en": "Faça um backup das configurações de um Danfoss iC2-Micro em seu telefone e restaure-as para um inversor de frequência reserva em minutos. Sem laptop, sem sinal de celular e sem software para instalar em um PC.",
+"tr": "Faça um backup das configurações de um Danfoss iC2-Micro em seu telefone e restaure-as para um inversor de frequência reserva em minutos. Sem laptop, sem sinal de celular e sem software para instalar em um PC.",
+"v": 3
+},
+"8081a898c6ab21c0": {
+"en": "[1]W testach w terenie[/1] Wszystkie funkcje aplikacji zostały sprawdzone na module testowym (29 listopada 2026 r.), a nie na maszynie produkcyjnej. Użycie na module, który chroni maszynę jest na własne ryzyko.",
+"tr": "[1]Em teste de campo[/1] Todas as funções do app foram verificadas em um módulo de teste (29 de novembro de 2026), e não em uma máquina em produção. O uso em um módulo que protege uma máquina é por sua conta e risco.",
+"v": 3
+},
+"e55788f7db2a41d9": {
+"en": "[1]In prova sul campo[/1] Tutte le funzioni dell'app sono state verificate su un modulo di test (29 novembre 2026), non su una macchina in produzione. L'uso su un modulo che protegge una macchina è a tuo rischio.",
+"tr": "[1]In prova sul campo[/1] Tutte le funzioni dell'app sono state verificate su un modulo di test (29 novembre 2026), non su una macchina in produzione. L'uso su un modulo che protegge una macchina è a tuo rischio.",
+"v": 3
+},
+"6150bd2f28ea1db7": {
+"en": "Doświadczenie: około 30 lat w utrzymaniu ruchu. Branże: przetwórstwo tworzyw sztucznych, petrochemia i rafinerie, robotyka, systemy samochodowe, produkcja żywności z szybkimi liniami pakującymi, panele słoneczne.",
+"tr": "Experiência: aproximadamente 30 anos em manutenção industrial. Setores: processamento de plásticos, petroquímica e refinarias, robótica, sistemas automotivos, produção de alimentos com linhas de embalagem rápidas, painéis solares.",
+"v": 3
+},
+"56521dba72ed67e9": {
+"en": "Wykonaj kopię zapasową ustawień Danfoss iC2-Micro w telefonie, a następnie przywróć je do zapasowego falownika w kilka minut. Bez laptopa, bez sygnału mobilnego i bez oprogramowania do instalacji na komputerze PC.",
+"tr": "Faça um backup das configurações do Danfoss iC2-Micro no seu telefone e restaure-as para um inversor de frequência reserva em minutos. Sem laptop, sem sinal móvel e sem software para instalar no PC.",
+"v": 3
+},
+"ef0539720e297386": {
+"en": "[1]Em teste de campo[/1] Todas as funções do app foram verificadas em um módulo de teste (29 de novembro de 2026), não em uma máquina em produção. O uso em um módulo que protege uma máquina é por sua conta e risco.",
+"tr": "[1]Em teste de campo[/1] Todas as funções do app foram verificadas em um módulo de teste (29 de novembro de 2026), não em uma máquina em produção. O uso em um módulo que protege uma máquina é por sua conta e risco.",
+"v": 3
+},
+"72567a0dad57028f": {
+"en": "Esperienza: circa 30 anni nella manutenzione. Settori: stampaggio a iniezione, petrolchimico e raffinerie, robotica, sistemi automobilistici, produzione alimentare con linee di confezionamento veloci, pannelli solari.",
+"tr": "Esperienza: circa 30 anni nella manutenzione. Settori: stampaggio a iniezione, petrolchimico e raffinerie, robotica, sistemi automobilistici, produzione alimentare con linee di confezionamento veloci, pannelli solari.",
+"v": 3
+},
+"872e5298d760db06": {
+"en": "Experiencia: alrededor de 30 años en mantenimiento. Industrias: moldeo por inyección, petroquímica y refinerías, robótica, sistemas automotrices, producción de alimentos con líneas de embalaje rápidas, paneles solares.",
+"tr": "Experiencia: alrededor de 30 años en mantenimiento. Industrias: moldeo por inyección, petroquímica y refinerías, robótica, sistemas automotrices, producción de alimentos con líneas de embalaje rápidas, paneles solares.",
+"v": 3
+},
+"6d94374634581149": {
+"en": "Realice una copia de seguridad de la configuración de un Siemens MICROMASTER 420 en su teléfono, luego restáurela a un variador de repuesto en minutos. Sin laptop, sin señal móvil y sin software que instalar en una PC.",
+"tr": "Realize um backup da configuração do Siemens MICROMASTER 420 no seu telefone e restaure-a para um inversor de frequência reserva em minutos. Sem laptop, sem sinal móvel e sem software para instalar no PC.",
+"v": 3
+},
+"a2adc8329a98d146": {
+"en": "[1]Im Feldtest[/1] Alle Funktionen der App wurden an einem Testmodul (29. November 2026) geprüft, nicht an einer Produktionsmaschine. Die Verwendung an einem Modul, das eine Maschine schützt, erfolgt auf eigenes Risiko.",
+"tr": "[1]Em teste de campo[/1] Todas as funções do aplicativo foram testadas em um módulo de teste (29 de novembro de 2026), não em uma máquina em produção. O uso em um módulo que protege uma máquina é por sua conta e risco.",
+"v": 3
+},
+"4321511e75a2d398": {
+"en": "Realice una copia de seguridad de la configuración de un Siemens SIMOVERT P 6SE21 en su teléfono, luego restáurela a un variador de repuesto en minutos. Sin laptop, sin señal móvil y sin software que instalar en una PC.",
+"tr": "Faça o backup da configuração de um Siemens SIMOVERT P 6SE21 no seu telefone, então restaure-a para um inversor de frequência reserva em minutos. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"v": 3
+},
+"ff81bc24e1cc124d": {
+"en": "Expérience : environ 30 ans dans la maintenance. Industries : moulage par injection, pétrochimie et raffineries, robotique, systèmes automobiles, production alimentaire avec lignes d'emballage rapides, panneaux solaires.",
+"tr": "Experiência: aproximadamente 30 anos em manutenção. Indústrias: moldagem por injeção, petroquímica e refinarias, robótica, sistemas automotivos, produção de alimentos com linhas de embalagem rápidas, painéis solares.",
+"v": 3
+},
+"51dd224d4820f403": {
+"en": "Esegui il backup delle impostazioni di un Danfoss iC2-Micro sul tuo telefono, quindi ripristinale su un inverter sostitutivo in pochi minuti. Nessun laptop, nessun segnale mobile e nessun software da installare su un PC.",
+"tr": "Faça o backup das configurações de um Danfoss iC2-Micro no seu telefone, então restaure-as para um inversor substitutivo em poucos minutos. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"v": 3
+},
+"ff39041e97a072f9": {
+"en": "Realice una copia de seguridad de la configuración de un Allen-Bradley PowerFlex 40 en su teléfono, luego restáurela a un variador de repuesto en minutos. Sin laptop, sin señal móvil y sin software que instalar en una PC.",
+"tr": "Faça o backup da configuração de um Allen-Bradley PowerFlex 40 no seu telefone, então restaure-a para um inversor de frequência reserva em minutos. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"v": 3
+},
+"96e408a18c9345ab": {
+"en": "[1]En pruebas de campo[/1] Se comprobaron todas las funciones de la app en un módulo de prueba (29 de noviembre de 2026), no en una máquina en producción. El uso en un módulo que protege una máquina es bajo su propio riesgo.",
+"tr": "[1]Em teste de campo[/1] Todas as funções do aplicativo foram verificadas em um módulo de teste (29 de novembro de 2026), não em uma máquina em produção. O uso em um módulo que protege uma máquina é sob seu próprio risco.",
+"v": 3
+},
+"e730fdfb687c6f62": {
+"en": "Esegui il backup delle impostazioni di un Siemens MICROMASTER 420 sul tuo telefono, quindi ripristinale su un inverter sostitutivo in pochi minuti. Nessun laptop, nessun segnale mobile e nessun software da installare su un PC.",
+"tr": "Faça o backup das configurações de um Siemens MICROMASTER 420 no seu telefone, então restaure-as para um inversor substitutivo em poucos minutos. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"v": 3
+},
+"acb72552b8ef9f71": {
+"en": "Esegui il backup delle impostazioni di un Siemens SIMOVERT P 6SE21 sul tuo telefono, quindi ripristinale su un inverter sostitutivo in pochi minuti. Nessun laptop, nessun segnale mobile e nessun software da installare su un PC.",
+"tr": "Faça o backup das configurações de um Siemens SIMOVERT P 6SE21 no seu telefone, então restaure-as para um inversor substitutivo em poucos minutos. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"v": 3
+},
+"7cb178c0bd8f43ec": {
+"en": "Esegui il backup delle impostazioni di un Allen-Bradley PowerFlex 40 sul tuo telefono, quindi ripristinale su un inverter sostitutivo in pochi minuti. Nessun laptop, nessun segnale mobile e nessun software da installare su un PC.",
+"tr": "Faça o backup das configurações de um Allen-Bradley PowerFlex 40 no seu telefone e restaure-as em um inversor de frequência substituto em poucos minutos. Sem laptop, sem sinal de celular e sem software para instalar em um PC.",
+"v": 3
+},
+"3c09ecb9a04b6336": {
+"en": "Wykonaj kopię zapasową ustawień Siemens MICROMASTER 420 na swoim telefonie, a następnie przywróć je do zapasowego falownika w kilka minut. Nie potrzebujesz laptopa, sygnału komórkowego ani oprogramowania do instalacji na komputerze.",
+"tr": "Faça o backup das configurações de um Siemens MICROMASTER 420 no seu telefone e restaure-as em um inversor de frequência reserva em poucos minutos. Você não precisa de um laptop, sinal de celular ou software para instalar em um computador.",
+"v": 3
+},
+"adbf397d33fdfa55": {
+"en": "Wykonaj kopię zapasową ustawień Siemens SIMOVERT P 6SE21 na swoim telefonie, a następnie przywróć je do zapasowego falownika w kilka minut. Nie potrzebujesz laptopa, sygnału komórkowego ani oprogramowania do instalacji na komputerze.",
+"tr": "Faça o backup das configurações de um Siemens SIMOVERT P 6SE21 no seu telefone e restaure-as em um inversor de frequência reserva em poucos minutos. Você não precisa de um laptop, sinal de celular ou software para instalar em um computador.",
+"v": 3
+},
+"9c4f52c3e7982b83": {
+"en": "Wykonaj kopię zapasową ustawień Allen-Bradley PowerFlex 40 na swoim telefonie, a następnie przywróć je do zapasowego falownika w kilka minut. Nie potrzebujesz laptopa, sygnału komórkowego ani oprogramowania do instalacji na komputerze.",
+"tr": "Faça o backup das configurações de um Allen-Bradley PowerFlex 40 no seu telefone e restaure-as em um inversor de frequência reserva em poucos minutos. Você não precisa de um laptop, sinal de celular ou software para instalar em um computador.",
+"v": 3
+},
+"2392ac8a6db1fdd7": {
+"en": "[1]En test terrain[/1] Toutes les fonctions de l'application ont été vérifiées sur un module de test (29 novembre 2026), et non sur une machine en production. L'utilisation sur un module qui protège une machine est à vos propres risques.",
+"tr": "[1]Em teste de campo[/1] Todas as funções do aplicativo foram verificadas em um módulo de teste (29 de novembro de 2026), e não em uma máquina em produção. O uso em um módulo que protege uma máquina é por sua conta e risco.",
+"v": 3
+},
+"e61dc5dcdfbeeadd": {
+"en": "Siemens SIMOVERT P 6SE21: como conectá-lo a um telefone Android (ligação, adaptador, terminais) e fazer backup, comparar e restaurar seus parâmetros com o app ServMod. Ainda não testado em um inversor real. Construído a partir do manual.",
+"tr": "Siemens SIMOVERT P 6SE21: como conectá-lo a um telefone Android (ligação, adaptador, terminais) e fazer backup, comparar e restaurar seus parâmetros com o app ServMod. Ainda não testado em um inversor de frequência real. Construído a partir do manual.",
+"v": 3
+},
+"2b6dece1806f3306": {
+"en": "Sauvegardez les paramètres d'un Siemens MICROMASTER 420 sur votre téléphone, puis restaurez-les sur un variateur de remplacement en quelques minutes. Pas besoin d'ordinateur portable, de signal mobile ni de logiciel à installer sur un PC.",
+"tr": "Faça o backup das configurações de um Siemens MICROMASTER 420 no seu telefone e restaure-as em um variador de substituição em poucos minutos. Sem necessidade de laptop, sinal de celular ou software para instalar em um PC.",
+"v": 3
+},
+"574d28ac594e5fc9": {
+"en": "Sauvegardez les paramètres d'un Siemens SIMOVERT P 6SE21 sur votre téléphone, puis restaurez-les sur un variateur de remplacement en quelques minutes. Pas besoin d'ordinateur portable, de signal mobile ni de logiciel à installer sur un PC.",
+"tr": "Faça o backup das configurações de um Siemens SIMOVERT P 6SE21 no seu telefone e restaure-as em um variador de substituição em poucos minutos. Sem necessidade de laptop, sinal de celular ou software para instalar em um PC.",
+"v": 3
+},
+"0f6a8428a19d43ba": {
+"en": "Sauvegardez les paramètres d'un Allen-Bradley PowerFlex 40 sur votre téléphone, puis restaurez-les sur un variateur de remplacement en quelques minutes. Pas besoin d'ordinateur portable, de signal mobile ni de logiciel à installer sur un PC.",
+"tr": "Salve os parâmetros de um Allen-Bradley PowerFlex 40 no seu telefone e restaure-os em um inversor de frequência de substituição em poucos minutos. Sem necessidade de laptop, sinal de celular ou software para instalar em um PC.",
+"v": 3
+},
+"740e1e22d0a5d6c0": {
+"en": "Danfoss iC2-Micro: como conectá-lo a um telefone Android (ligação, adaptador, terminais) e fazer backup, comparar e restaurar seus parâmetros com o app ServMod. Ainda não testado em um inversor real. Construído a partir do Guia de Aplicação.",
+"tr": "Danfoss iC2-Micro: como conectá-lo a um telefone Android (ligação, adaptador, bornes) e fazer backup, comparar e restaurar seus parâmetros com o app ServMod. Ainda não testado em um inversor real. Construído a partir do Guia de Aplicação.",
+"v": 3
+},
+"8b4fa7c486b5bce7": {
+"en": "Sauvegardez les paramètres d'un variateur Danfoss iC2-Micro sur votre téléphone, puis restaurez-les sur un variateur de remplacement en quelques minutes. Pas besoin d'ordinateur portable, de signal mobile ni de logiciel à installer sur un PC.",
+"tr": "Salve os parâmetros de um variador Danfoss iC2-Micro no seu telefone e restaure-os em um inversor de frequência de substituição em poucos minutos. Sem necessidade de laptop, sinal de celular ou software para instalar em um PC.",
+"v": 3
+},
+"89075c34a4ca30dd": {
+"en": "Siemens SIMOVERT P 6SE21: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Non ancora provato su un inverter reale. Ricavato dal manuale.",
+"tr": "Siemens SIMOVERT P 6SE21: como conectá-lo a um telefone Android (ligação, adaptador, bornes) e fazer backup, comparar e restaurar seus parâmetros com o app ServMod. Não testado ainda em um inversor real. Derivado do manual.",
+"v": 3
+},
+"7e60ec5a44900e60": {
+"en": "Sichern Sie die Einstellungen eines Allen-Bradley PowerFlex 40 auf Ihrem Telefon und stellen Sie sie in wenigen Minuten auf einem Ersatz-Umrichter wieder her. Kein Laptop, kein mobiles Signal und keine Software, die auf einem PC installiert werden muss.",
+"tr": "Salve as configurações de um Allen-Bradley PowerFlex 40 no seu telefone e restaure-as em um inversor de frequência de substituição em poucos minutos. Sem necessidade de laptop, sinal de celular ou software para instalar em um PC.",
+"v": 3
+},
+"788b94ca13b9e6c6": {
+"en": "Danfoss iC2-Micro: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Non ancora provato su un inverter reale. Ricavato dalla Guida all'applicazione.",
+"tr": "Danfoss iC2-Micro: como conectá-lo a um telefone Android (ligação, adaptador, bornes) e fazer backup, comparar e restaurar seus parâmetros com o app ServMod. Não testado ainda em um inversor real. Derivado do Guia de Aplicação.",
+"v": 3
+},
+"80c9bf38759d39c1": {
+"en": "Siemens SIMOVERT P 6SE21: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no se ha probado en un variador real. Construido a partir del manual.",
+"tr": "Siemens SIMOVERT P 6SE21: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no se ha probado en un variador real. Construido a partir del manual.",
+"v": 3
+},
+"2f52e4c3b9472187": {
+"en": "Erstellen Sie eine Sicherung der Einstellungen eines Danfoss iC2-Micro auf Ihrem Telefon und stellen Sie diese in wenigen Minuten auf einem Ersatz-Umrichter wieder her. Kein Laptop, kein mobiles Signal und keine Software, die auf einem PC installiert werden muss.",
+"tr": "Crie um backup das configurações de um Danfoss iC2-Micro no seu telefone e restaure-as em um inversor de frequência de substituição em poucos minutos. Sem necessidade de laptop, sinal de celular ou software para instalar em um PC.",
+"v": 3
+},
+"e385d1376025ffb7": {
+"en": "Siemens SIMOVERT P 6SE21: wie man ihn mit einem Android-Telefon verbindet (Verkabelung, Adapter, Klemmen) und seine Parameter mit der ServMod App sichert, vergleicht und wiederherstellt. Noch nicht an einem echten Umrichter ausprobiert. Aus dem Handbuch erstellt.",
+"tr": "Siemens SIMOVERT P 6SE21: como conectá-lo a um telefone Android (cabeamento, adaptadores, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Ainda não testado em um inversor de frequência real. Criado a partir do manual.",
+"v": 3
+},
+"d35a3c9d31a39c4b": {
+"en": "Siemens SIMOVERT P 6SE21 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore essayé sur un variateur réel. Construit à partir du manuel.",
+"tr": "Siemens SIMOVERT P 6SE21: como conectá-lo a um telefone Android (cablagem, adaptador, bornes de controle) e fazer backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Ainda não testado em um inversor de frequência real. Construído a partir do manual.",
+"v": 3
+},
+"f3098c2667f86d31": {
+"en": "Erstellen Sie eine Sicherung der Einstellungen eines Siemens MICROMASTER 420 auf Ihrem Telefon und stellen Sie diese in wenigen Minuten auf einem Ersatz-Umrichter wieder her. Kein Laptop, kein mobiles Signal und keine Software, die auf einem PC installiert werden muss.",
+"tr": "Crie um backup das configurações de um Siemens MICROMASTER 420 no seu telefone e restaure-as em poucos minutos em um inversor de frequência reserva. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"v": 3
+},
+"b83396c6ea275189": {
+"en": "Erstellen Sie eine Sicherung der Einstellungen eines Siemens SIMOVERT P 6SE21 auf Ihrem Telefon und stellen Sie diese in wenigen Minuten auf einem Ersatz-Umrichter wieder her. Kein Laptop, kein mobiles Signal und keine Software, die auf einem PC installiert werden muss.",
+"tr": "Crie um backup das configurações de um Siemens SIMOVERT P 6SE21 no seu telefone e restaure-as em poucos minutos em um inversor de frequência reserva. Sem laptop, sem sinal móvel e sem software para instalar em um PC.",
+"v": 3
+},
+"f4eebd9946ce4753": {
+"en": "Limitador de temperatura JUMO safetyM STB/STW 701150: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Todas as funções do aplicativo foram verificadas em um módulo de teste (29 de novembro de 2026), não em uma máquina em produção. Use em",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Todas as funções do aplicativo foram verificadas em um módulo de teste (29 de novembro de 2026), não em uma máquina em produção. Use em",
+"v": 3
+},
+"bb75cf28fb4abd5c": {
+"en": "Siemens MICROMASTER 420: jak podłączyć go do telefonu z systemem Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane na urządzeniu 6SE6420-2AB13-7AA1 z adapterem USB-RS485 i przez ServMod Box. Sterowanie i odczyt przez kanał RS-485 ServMod Box.",
+"tr": "Siemens MICROMASTER 420: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado em um dispositivo 6SE6420-2AB13-7AA1 com adaptador USB-RS485 e através do ServMod Box. Controle e leitura pelo canal RS-485 ServMod Box.",
+"v": 3
+},
+"0b34972d20662df6": {
+"en": "JUMO safetyM STB/STW 701150 Temperaturüberwacher: wie man ihn mit einem Android-Telefon verbindet (Verkabelung, Adapter, Klemmen) und seine Parameter mit der ServMod App sichert, vergleicht und wiederherstellt. Alle Funktionen der App wurden an einem Testmodul (29. November 2026) geprüft, nicht an einer Produktionsmaschine. Verwendung auf",
+"tr": "JUMO safetyM STB/STW 701150 monitor de temperatura: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Todas as funções do aplicativo foram verificadas em um módulo de teste (29 de novembro de 2026), não em uma máquina em produção. Uso em",
+"v": 3
+},
+"d99eabdd7f8bd180": {
+"en": "Allen-Bradley PowerFlex 40: wie man ihn mit einem Android-Telefon verbindet (Verkabelung, Adapter, Klemmen) und seine Parameter mit der ServMod App sichert, vergleicht und wiederherstellt. Getestet an einem PowerFlex 40 (22B-D4P0N104): Auslesen, Wiederherstellen einer Sicherung und Steuerung, mit einem USB-RS485-Adapter und mit der ServMod Box.",
+"tr": "Allen-Bradley PowerFlex 40: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado em um PowerFlex 40 (22B-D4P0N104): leitura, restauração de um backup e controle, com um adaptador USB-RS485 e com o ServMod Box.",
+"v": 3
+},
+"e4936cfc536cc07b": {
+"en": "JUMO safetyM STB/STW 701150 limitatore di temperatura: come connetterlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Tutte le funzioni dell'app sono state verificate su un modulo di test (29 novembre 2026), non su una macchina in produzione. Utilizzo su",
+"tr": "JUMO safetyM STB/STW 701150 limitador de temperatura: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Todas as funções do aplicativo foram verificadas em um módulo de teste (29 de novembro de 2026), não em uma máquina em produção. Utilize em",
+"v": 3
+},
+"7cf78efd13435241": {
+"en": "JUMO safetyM STB/STW 701150 regulator temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski sterownicze) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Wszystkie funkcje aplikacji zostały sprawdzone na module testowym (29 listopada 2026), nie na maszynie w produkcji. Używaj na",
+"tr": "JUMO safetyM STB/STW 701150 controlador de temperatura: como conectá-lo a um telefone Android (fiação, adaptador, bornes de controle) e fazer o backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Todas as funções do aplicativo foram verificadas em um módulo de teste (29 de novembro de 2026), não em uma máquina em produção. Use em",
+"v": 3
+},
+"c711bf54db76fcf3": {
+"en": "Limitador de temperatura JUMO safetyM STB/STW 701150: cómo conectarlo a un teléfono Android (cableado, adaptador, terminales) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la app ServMod. Todas las funciones de la app se comprobaron en un módulo de prueba (29 de noviembre de 2026), no en una máquina en producción. Utilizar en",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer backup, comparar e restaurar seus parâmetros com o app ServMod. Todas as funções do app foram verificadas em um módulo de teste (29 de novembro de 2026), não em uma máquina em produção. Utilizar em",
+"v": 3
+},
+"0114acba9bf088a4": {
+"en": "Limiteur de température JUMO safetyM STB/STW 701150 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Toutes les fonctions de l’application ont été vérifiées sur un module de test (29 novembre 2026), pas sur une machine en production. Utilisation sur",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: como conectá-lo a um telefone Android (fiação, adaptador, bornes) e fazer backup, comparar e restaurar seus parâmetros com o app ServMod. Todas as funções do app foram verificadas em um módulo de teste (29 de novembro de 2026), não em uma máquina em produção. Utilização em",
+"v": 3
+},
+"0850aff6b14a2c5f": {
+"en": "ServMod est un outil indépendant. Il n'est pas fabriqué, approuvé ou supporté par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni aucun autre fabricant. Les noms de produits et d'entreprises appartiennent à leurs propriétaires respectifs. Utilisez-le à vos propres risques et testez-le sur un banc avant de travailler sur des équipements en production ; ce n'est pas une fonction de sécurité et pas un arrêt d'urgence. Version de la publication 0.99.296, en test. Auteur : Dariusz Grabowski, Royaume-Uni.",
+"tr": "ServMod é uma ferramenta independente. Não é fabricado, aprovado ou suportado por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ou qualquer outro fabricante. Os nomes de produtos e empresas pertencem a seus respectivos proprietários. Utilize por sua conta e risco e teste em um bancada antes de trabalhar em equipamentos em produção; não é uma função de segurança e não é um desligamento de emergência. Versão da publicação 0.99.296, em teste. Autor: Dariusz Grabowski, Reino Unido.",
+"v": 3
+},
+"539d2723632a6634": {
+"en": "Sichern, vergleichen, bearbeiten, wiederherstellen und den Motor manuell auf Umrichtern von Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance und Yaskawa betreiben sowie Störungsursachen nachschlagen. Getestet an realen Umrichtern: Hitachi WL200 und WJ-C1, Allen-Bradley PowerFlex 40 und 525, Danfoss FC 280, FC 302 und VLT 2800, Lenze 8400 über CAN, Mitsubishi FR-E800 und Siemens MM420. Teilweise getestet: Hitachi WJ200, Danfoss FC 51 und Schneider ATV320. Der Rest wurde anhand der Handbücher erstellt und noch nicht an einem Umrichter ausprobiert; jeder Umrichter hat seinen eigenen Status auf der Seite Umrichter.",
+"tr": "Fazer backup, comparar, editar, restaurar e operar o motor manualmente em inversores de frequência de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance e Yaskawa, bem como verificar as causas de falhas. Testado em inversores reais: Hitachi WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525, Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 e Siemens MM420. Parcialmente testado: Hitachi WJ200, Danfoss FC 51 e Schneider ATV320. O restante foi criado com base nos manuais e ainda não foi testado em um inversor de frequência; cada inversor tem seu próprio status na página Inversores.",
 "v": 3
 }
 }
