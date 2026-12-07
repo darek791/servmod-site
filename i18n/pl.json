@@ -29206,7 +29206,7 @@
 },
 "7f2482c81a9fd4ee": {
 "en": "Omron E5CN Temperaturregler über RS-485 auslesen und einstellen: Istwert, Sollwert, Alarme und Parameter. JUMO safetyM STB/STW 701150 über den USB mini-B Anschluss: einzelne Parameter lesen, bearbeiten, Sicherung erstellen, vergleichen und die gesamte Datei schreiben. JUMO: Alle Funktionen der App funktionieren an einem Testmodul. Omron E5CN: nur am Prüfstand, noch nicht an einem Regler getestet.",
-"tr": "Odczyt i konfiguracja regulatora temperatury Omron E5CN przez RS-485: wartość rzeczywista, zadana, alarmy i parametry. JUMO safetyM STB/STW 701150 przez złącze USB mini-B: odczyt pojedynczych parametrów, edycja, tworzenie kopii zapasowej, porównanie i zapis całej pliku. JUMO: Wszystkie funkcje aplikacji działają na module testowym. Omron E5CN: tylko na stanowisku testowym, jeszcze nie testowane na regulatorze.",
+"tr": "Odczyt i konfiguracja ogranicznika temperatury Omron E5CN przez RS-485: wartość rzeczywista, zadana, alarmy i parametry. JUMO safetyM STB/STW 701150 przez złącze USB mini-B: odczyt pojedynczych parametrów, edycja, tworzenie kopii zapasowej, porównanie i zapis całej pliku. JUMO: Wszystkie funkcje aplikacji działają na module testowym. Omron E5CN: tylko na stanowisku testowym, jeszcze nie testowane na regulatorze.",
 "v": 3
 },
 "0f731313ab199c32": {
@@ -30288,7 +30288,7 @@
 },
 "9a67bdfd316df157": {
 "en": "Anschlussplan: JUMO safetyM STB/STW 701150 temperature limiter, USB",
-"tr": "Plan połączeń: JUMO safetyM STB/STW 701150 regulator temperatury, USB",
+"tr": "Plan połączeń: JUMO safetyM STB/STW 701150 ogranicznik temperatury, USB",
 "v": 3
 },
 "a576164a2e714dcc": {
@@ -30353,7 +30353,7 @@
 },
 "b850f0a58d74a5b8": {
 "en": "Schéma de câblage: JUMO safetyM STB/STW 701150 temperature limiter, USB",
-"tr": "Schemat podłączenia: JUMO safetyM STB/STW 701150 regulator temperatury, USB",
+"tr": "Schemat podłączenia: JUMO safetyM STB/STW 701150 ogranicznik temperatury, USB",
 "v": 3
 },
 "fdb1c1831afaf657": {
@@ -30368,7 +30368,7 @@
 },
 "9f1e0b668651532c": {
 "en": "Esquema de conexión: JUMO safetyM STB/STW 701150 temperature limiter, USB",
-"tr": "Schemat podłączenia: JUMO safetyM STB/STW 701150 regulator temperatury, USB",
+"tr": "Schemat podłączenia: JUMO safetyM STB/STW 701150 ogranicznik temperatury, USB",
 "v": 3
 },
 "a213c64e2b978f43": {
@@ -30378,12 +30378,12 @@
 },
 "27d0f1f21a97ffb8": {
 "en": "Schemat podłączenia: JUMO safetyM STB/STW 701150 temperature limiter, USB",
-"tr": "Schemat podłączenia: JUMO safetyM STB/STW 701150 regulator temperatury, USB",
+"tr": "Schemat podłączenia: JUMO safetyM STB/STW 701150 ogranicznik temperatury, USB",
 "v": 3
 },
 "4ca5252651d6d368": {
 "en": "Diagrama de ligação: JUMO safetyM STB/STW 701150 temperature limiter, USB",
-"tr": "Schemat podłączenia: JUMO safetyM STB/STW 701150 regulator temperatury, USB",
+"tr": "Schemat podłączenia: JUMO safetyM STB/STW 701150 ogranicznik temperatury, USB",
 "v": 3
 },
 "936936022062ab37": {
@@ -30418,17 +30418,17 @@
 },
 "917c0f2f31a2581b": {
 "en": "[1]Unterstützte Geräte[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
-"tr": "[1]Obsługiwane urządzenia[/1] / JUMO safetyM STB/STW 701150 regulator temperatury",
+"tr": "[1]Obsługiwane urządzenia[/1] / JUMO safetyM STB/STW 701150 ogranicznik temperatury",
 "v": 3
 },
 "ec631d6acb214740": {
 "en": "[1]Equipos compatibles[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
-"tr": "[1]Obsługiwane urządzenia[/1] / JUMO safetyM STB/STW 701150 regulator temperatury",
+"tr": "[1]Obsługiwane urządzenia[/1] / JUMO safetyM STB/STW 701150 ogranicznik temperatury",
 "v": 3
 },
 "ff0970a80c650fda": {
 "en": "Schema di collegamento: JUMO safetyM STB/STW 701150 temperature limiter, USB",
-"tr": "Schemat podłączenia: JUMO safetyM STB/STW 701150 regulator temperatury, USB",
+"tr": "Schemat podłączenia: JUMO safetyM STB/STW 701150 ogranicznik temperatury, USB",
 "v": 3
 },
 "9549e284ed198d40": {
@@ -30468,7 +30468,7 @@
 },
 "cb9014ac7cdf1dfd": {
 "en": "[1]Obsługiwane urządzenia[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
-"tr": "[1]Obsługiwane urządzenia[/1] / JUMO safetyM STB/STW 701150 regulator temperatury",
+"tr": "[1]Obsługiwane urządzenia[/1] / JUMO safetyM STB/STW 701150 ogranicznik temperatury",
 "v": 3
 },
 "ef07611e42228fad": {
@@ -30488,7 +30488,7 @@
 },
 "7a209436ef8a76f0": {
 "en": "[1]Equipamentos compatíveis[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
-"tr": "[1]Equipamentos compatíveis[/1] / JUMO safetyM STB/STW 701150 regulator temperatury",
+"tr": "[1]Equipamentos compatíveis[/1] / JUMO safetyM STB/STW 701150 ogranicznik temperatury",
 "v": 3
 },
 "e480e758dc81f6b2": {
@@ -30523,7 +30523,7 @@
 },
 "52975c9174de6a73": {
 "en": "[1]Équipements pris en charge[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
-"tr": "[1]Obsługiwane urządzenia[/1] / JUMO safetyM STB/STW 701150 regulator temperatury",
+"tr": "[1]Obsługiwane urządzenia[/1] / JUMO safetyM STB/STW 701150 ogranicznik temperatury",
 "v": 3
 },
 "d4ad63938e645724": {
@@ -30813,7 +30813,7 @@
 },
 "0a907e919edc213c": {
 "en": "JUMO safetyM STB/STW 701150 temperature limiter: backup and write from an Android phone - ServMod",
-"tr": "JUMO safetyM STB/STW 701150 regulator temperatury: kopia zapasowa i zapis z telefonu Android - ServMod",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: kopia zapasowa i zapis z telefonu Android - ServMod",
 "v": 3
 },
 "c51a3fb3e3e3cca3": {
@@ -31508,7 +31508,7 @@
 },
 "d37c9c939451afad": {
 "en": "JUMO safetyM STB/STW 701150 temperature limiter: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. All functions of the app were checked on a test module (29 November 2026), not on a machine in production. Use on",
-"tr": "JUMO safetyM STB/STW 701150 regulator temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski sterownicze) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Wszystkie funkcje aplikacji zostały sprawdzone na module testowym (29 listopada 2026), nie na maszynie w produkcji. Używaj na",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski sterownicze) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Wszystkie funkcje aplikacji zostały sprawdzone na module testowym (29 listopada 2026), nie na maszynie w produkcji. Używaj na",
 "v": 3
 },
 "b4b0a28e95d05b0f": {
@@ -32472,7 +32472,7 @@
 },
 "2b72073b8cd86232": {
 "en": "JUMO safetyM STB/STW 701150 limitatore di temperatura: backup e scrittura da un telefono Android",
-"tr": "JUMO safetyM STB/STW 701150 regulator temperatury: kopia zapasowa i zapis z telefonu Android",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: kopia zapasowa i zapis z telefonu Android",
 "v": 3
 },
 "6d587338d61d7b28": {
@@ -32502,7 +32502,7 @@
 },
 "40fb17e8de8793b2": {
 "en": "JUMO safetyM STB/STW 701150 Temperaturüberwacher: Sicherung und Schreiben von einem Android-Telefon",
-"tr": "JUMO safetyM STB/STW 701150 regulator temperatury: kopia zapasowa i zapis z telefonu Android",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: kopia zapasowa i zapis z telefonu Android",
 "v": 3
 },
 "026619f81f87e409": {
@@ -32597,7 +32597,7 @@
 },
 "d637a47206427757": {
 "en": "JUMO safetyM STB/STW 701150 Temperaturüberwacher: Sicherung und Schreiben von einem Android-Telefon - ServMod",
-"tr": "JUMO safetyM STB/STW 701150 regulator temperatury: zabezpieczenie i zapis z telefonu Android - ServMod",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: zabezpieczenie i zapis z telefonu Android - ServMod",
 "v": 3
 },
 "4097f5d475168b18": {
@@ -32622,7 +32622,7 @@
 },
 "0da382bc29c21fcf": {
 "en": "JUMO safetyM STB/STW 701150 limitador de temperatura: backup e gravação a partir de um telefone Android - ServMod",
-"tr": "JUMO safetyM STB/STW 701150 regulator temperatury: kopia zapasowa i zapis z telefonu Android - ServMod",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: kopia zapasowa i zapis z telefonu Android - ServMod",
 "v": 3
 },
 "1bb48e0dfdec0bfe": {
@@ -33442,7 +33442,7 @@
 },
 "5a728ed821032efc": {
 "en": "JUMO safetyM STB/STW 701150 temperature limiter: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested: all functions of the app work on a test module (29 November 2026). Do not test on a module that protects a",
-"tr": "JUMO safetyM STB/STW 701150 regulator temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testować na module chroniącym",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testować na module chroniącym",
 "v": 3
 },
 "7e5f6ca7af5b1de3": {
@@ -33522,6 +33522,731 @@
 },
 "5c0254f58efeb9cd": {
 "en": "Back up, compare, edit, restore and run the motor manually on drives from Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance and Yaskawa, and look up fault causes. Tested on real drives: Hitachi L200, WL200 and WJ-C1, Allen-Bradley PowerFlex 40 and 525, Danfoss FC 280, FC 302 and VLT 2800, Lenze 8400 over CAN, Mitsubishi FR-E800 and Siemens MM420 and SIMOVERT P 6SE21. Partly tested: Hitachi WJ200 and SJ200, Danfoss FC 51 and Schneider ATV320. The rest are built from the manuals and not yet tried on a drive; every drive has its own status on the Drives page.",
+"tr": "Wykonaj kopię zapasową, porównaj, edytuj, przywróć i steruj silnikiem ręcznie na falownikach od Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance i Yaskawa oraz sprawdź przyczyny awarii. Przetestowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525, Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 przez CAN, Mitsubishi FR-E800 oraz Siemens MM420 i SIMOVERT P 6SE21. Częściowo przetestowane: Hitachi WJ200 i SJ200, Danfoss FC 51 i Schneider ATV320. Reszta zbudowana na podstawie instrukcji obsługi i nieprzetestowana na falowniku; status każdego falownika znajduje się na stronie Falowniki.",
+"v": 3
+},
+"c8d9b8f82d3cf368": {
+"en": "[1]Testato (JUMO); Omron E5CN Bozza[/1]",
+"tr": "[1]Testato (JUMO); Omron E5CN Bozza[/1]",
+"v": 3
+},
+"400dcd2b26a2697d": {
+"en": "[1]Testé (JUMO); Omron E5CN Brouillon[/1]",
+"tr": "[1]Testé (JUMO); Omron E5CN Brouillon[/1]",
+"v": 3
+},
+"42e75f4060b67eb0": {
+"en": "[1]Getestet (JUMO); Omron E5CN Entwurf[/1]",
+"tr": "[1]Getestet (JUMO); Omron E5CN Entwurf[/1]",
+"v": 3
+},
+"87cdb44c679e8982": {
+"en": "[1]Probado (JUMO); Omron E5CN Borrador[/1]",
+"tr": "[1]Probado (JUMO); Omron E5CN Borrador[/1]",
+"v": 3
+},
+"9b48707d6dfb2b1d": {
+"en": "[1]Testado (JUMO); Omron E5CN Rascunho[/1]",
+"tr": "[1]Testado (JUMO); Omron E5CN Rascunho[/1]",
+"v": 3
+},
+"1333412d31b9f9b1": {
+"en": "[1]Przetestowano (JUMO); Omron E5CN Wersja robocza[/1]",
+"tr": "[1]Przetestowano (JUMO); Omron E5CN Wersja robocza[/1]",
+"v": 3
+},
+"1c874f8f14eee712": {
+"en": "Leitura, escrita, execução, parada e direção funcionam.",
+"tr": "Odczyt, zapis, wykonanie, zatrzymanie i kierunek działają.",
+"v": 3
+},
+"e858ae644aeec0bc": {
+"en": "Leer, escribir, ejecutar, detener y dirección funcionan.",
+"tr": "Odczyt, zapis, wykonanie, zatrzymanie i kierunek działają.",
+"v": 3
+},
+"3a977e45f733e653": {
+"en": "Lecture, écriture, marche, arrêt et direction fonctionnent.",
+"tr": "Odczyt, zapis, uruchomienie, zatrzymanie i kierunek działają.",
+"v": 3
+},
+"00a1b30026614b12": {
+"en": "Odczyt, zapis, uruchomienie, zatrzymanie i kierunek działają.",
+"tr": "Odczyt, zapis, uruchomienie, zatrzymanie i kierunek działają.",
+"v": 3
+},
+"126b309470936658": {
+"en": "Lesen, schreiben, starten, stoppen und Richtung funktionieren.",
+"tr": "Odczyt, zapis, uruchomienie, zatrzymanie i kierunek działają.",
+"v": 3
+},
+"315d7cab0667bb9c": {
+"en": "Lettura, scrittura, esecuzione, arresto e direzione funzionano.",
+"tr": "Odczyt, zapis, uruchomienie, zatrzymanie i kierunek działają.",
+"v": 3
+},
+"fd9361da693774c4": {
+"en": "49 parametrów (P00-P52). Ostatni kod błędu to P48; brak historii błędów.",
+"tr": "49 parametrów (P00-P52). Ostatni kod błędu to P48; brak historii błędów.",
+"v": 3
+},
+"f9b2f9f649be5a98": {
+"en": "Defina a chave 485/OPE para 485 e a chave TM/PRG para PRG. 4800 baud, 8N1.",
+"tr": "Ustaw klucz 485/OPE na 485, a klucz TM/PRG na PRG. 4800 baud, 8N1.",
+"v": 3
+},
+"f78be1b39b503390": {
+"en": "Ustaw przełącznik 485/OPE na 485, a przełącznik TM/PRG na PRG. 4800 baud, 8N1.",
+"tr": "Ustaw przełącznik 485/OPE na 485, a przełącznik TM/PRG na PRG. 4800 baud, 8N1.",
+"v": 3
+},
+"ce01c6603f6248d3": {
+"en": "[1]Testé sur un variateur[/1] Testé sur un variateur via la ServMod Box en RS-485.",
+"tr": "[1]Testowane na falowniku[/1] Testowane na falowniku przez ServMod Box w RS-485.",
+"v": 3
+},
+"b9322ed2cf79a309": {
+"en": "[1]Testato su un inverter[/1] Testato su un inverter tramite ServMod Box su RS-485.",
+"tr": "[1]Przetestowano na falowniku[/1] Przetestowano na falowniku przez ServMod Box poprzez RS-485.",
+"v": 3
+},
+"739da42c835b38d5": {
+"en": "49 Parameter (P00-P52). Der letzte Störungscode ist P48; es gibt keine Störhistorie.",
+"tr": "49 parametrów (P00-P52). Ostatni kod błędu to P48; brak historii błędów.",
+"v": 3
+},
+"afa3b77d9c62c2ac": {
+"en": "49 parametri (P00-P52). L'ultimo codice di guasto è P48; non c'è storico dei guasti.",
+"tr": "49 parametrów (P00-P52). Ostatni kod awarii to P48; brak historii awarii.",
+"v": 3
+},
+"253f0151d20d843d": {
+"en": "RS-485 przez ServMod Box, port RJ45 pod gumową klapką (pin 5 A+, pin 6 B-), 4800 8N1",
+"tr": "RS-485 przez ServMod Box, port RJ45 pod gumową klapką (pin 5 A+, pin 6 B-), 4800 8N1",
+"v": 3
+},
+"a8828649e29c8b74": {
+"en": "49 parâmetros (P00-P52). O último código de falha é P48; não há histórico de falhas.",
+"tr": "49 parametrów (P00-P52). Ostatni kod awarii to P48; brak historii awarii.",
+"v": 3
+},
+"d731c7e45468b58e": {
+"en": "49 parámetros (P00-P52). El último código de fallo es P48; no hay historial de fallos.",
+"tr": "49 parametrów (P00-P52). El último código de fallo es P48; no hay historial de fallos.",
+"v": 3
+},
+"e6f5d5ef211b6166": {
+"en": "Impostare l'interruttore 485/OPE su 485 e l'interruttore TM/PRG su PRG. 4800 baud, 8N1.",
+"tr": "Ustaw przełącznik 485/OPE na 485, a przełącznik TM/PRG na PRG. 4800 baud, 8N1.",
+"v": 3
+},
+"fe56bbaec0a5455e": {
+"en": "[1]Testado em um inversor[/1] Testado em um inversor através do ServMod Box via RS-485.",
+"tr": "[1]Przetestowano na falowniku[/1] Przetestowano na falowniku przez ServMod Box poprzez RS-485.",
+"v": 3
+},
+"90b559b5e5328607": {
+"en": "Setzen Sie den 485/OPE Schalter auf 485 und den TM/PRG Schalter auf PRG. 4800 Baud, 8N1.",
+"tr": "Ustaw przełącznik 485/OPE na pozycję 485, a przełącznik TM/PRG na PRG. 4800 Baud, 8N1.",
+"v": 3
+},
+"2fa79c3511ebba6c": {
+"en": "Réglez le commutateur 485/OPE sur 485 et le commutateur TM/PRG sur PRG. 4800 bauds, 8N1.",
+"tr": "Ustaw przełącznik 485/OPE na pozycję 485 i przełącznik TM/PRG na PRG. 4800 bodów, 8N1.",
+"v": 3
+},
+"b4f80f2645f3e547": {
+"en": "49 paramètres (P00-P52). Le dernier code de défaut est P48 ; aucun historique de défaut.",
+"tr": "49 parametrów (P00-P52). Ostatni kod błędu to P48; brak historii błędów.",
+"v": 3
+},
+"0122e49c96422d58": {
+"en": "[1]Probado en un variador[/1] Probado en un variador a través del ServMod Box por RS-485.",
+"tr": "[1]Przetestowano na falowniku[/1] Przetestowano na falowniku przez ServMod Box za pomocą RS-485.",
+"v": 3
+},
+"60f2aafa29e449c7": {
+"en": "Establezca el interruptor 485/OPE en 485 y el interruptor TM/PRG en PRG. 4800 baudios, 8N1.",
+"tr": "Ustaw przełącznik 485/OPE na pozycję 485 i przełącznik TM/PRG na PRG. 4800 bodów, 8N1.",
+"v": 3
+},
+"b3ec52684669c08d": {
+"en": "[1]Przetestowano na falowniku[/1] Przetestowano na falowniku przez ServMod Box za pomocą RS-485.",
+"tr": "[1]Przetestowano na falowniku[/1] Przetestowano na falowniku przez ServMod Box za pomocą RS-485.",
+"v": 3
+},
+"ec7ab8626f77806a": {
+"en": "RS-485 através da ServMod Box, porta RJ45 sob a capa de borracha (pino 5 A+, pino 6 B-), 4800 8N1",
+"tr": "RS-485 przez ServMod Box, port RJ45 pod gumową osłoną (pin 5 A+, pin 6 B-), 4800 8N1",
+"v": 3
+},
+"1cac865171e6155a": {
+"en": "RS-485 über die ServMod Box, RJ45-Anschluss unter der Gummiabdeckung (Pin 5 A+, Pin 6 B-), 4800 8N1",
+"tr": "RS-485 przez ServMod Box, złącze RJ45 pod gumową obudową (pin 5 A+, pin 6 B-), 4800 8N1",
+"v": 3
+},
+"5f61e1fdd922cb04": {
+"en": "[1]An einem Umrichter getestet[/1] An einem Umrichter über die ServMod Box mittels RS-485 getestet.",
+"tr": "[1]Przetestowane na falowniku[/1] Przetestowane na falowniku przez ServMod Box za pomocą RS-485.",
+"v": 3
+},
+"6de825d8d7a9de16": {
+"en": "RS-485 a través del ServMod Box, puerto RJ45 bajo la cubierta de goma (pin 5 A+, pin 6 B-), 4800 8N1",
+"tr": "RS-485 poprzez ServMod Box, port RJ45 pod gumową klapką (pin 5 A+, pin 6 B-), 4800 8N1",
+"v": 3
+},
+"90593f599ea2091b": {
+"en": "RS-485 tramite la ServMod Box, porta RJ45 sotto la copertura in gomma (pin 5 A+, pin 6 B-), 4800 8N1",
+"tr": "RS-485 poprzez ServMod Box, port RJ45 pod gumową klapką (pin 5 A+, pin 6 B-), 4800 8N1",
+"v": 3
+},
+"b31b85a3210b4861": {
+"en": "RS-485 via la ServMod Box, port RJ45 sous le cache en caoutchouc (broche 5 A+, broche 6 B-), 4800 8N1",
+"tr": "RS-485 poprzez ServMod Box, port RJ45 pod gumową klapką (broche 5 A+, broche 6 B-), 4800 8N1",
+"v": 3
+},
+"78507cf205954b5b": {
+"en": "[1]Testé sur un variateur[/1] Testé sur un variateur : lecture, écriture, contrôle et remise à l'usine.",
+"tr": "[1]Przetestowane na falowniku[/1] Przetestowane na falowniku: odczyt, zapis, sterowanie i przywrócenie ustawień fabrycznych.",
+"v": 3
+},
+"9726069d65d63a5a": {
+"en": "Limite: a referência de frequência Modbus é ignorada quando as entradas multivela CF1 a CF4 estão em uso.",
+"tr": "Ograniczenie: referencja częstotliwości Modbus jest ignorowana, gdy używane są wejścia wielowartościowe CF1 do CF4.",
+"v": 3
+},
+"9b2b6a6d9f99f1c8": {
+"en": "[1]Probado en un variador[/1] Probado en un variador: lectura, escritura, control y restablecimiento de fábrica.",
+"tr": "[1]Przetestowane na falowniku[/1] Przetestowane na falowniku: odczyt, zapis, sterowanie i reset do ustawień fabrycznych.",
+"v": 3
+},
+"54f2c0d2307f9885": {
+"en": "Przetestowano: wszystkie funkcje aplikacji działają na module testowym. Nie testuj na module sterującym maszyną.",
+"tr": "Przetestowano: wszystkie funkcje aplikacji działają na module testowym. Nie testuj na module sterującym maszyną.",
+"v": 3
+},
+"b05828d06f1e0e4a": {
+"en": "Limite : la référence de fréquence Modbus est ignorée lorsque les entrées multi-vitesses CF1 à CF4 sont utilisées.",
+"tr": "Ograniczenie: Referencja częstotliwości Modbus jest ignorowana, gdy używane są wejścia wieloprzędkościowe CF1 do CF4.",
+"v": 3
+},
+"ed275bf346fb0e45": {
+"en": "[1]Testato su un inverter[/1] Testato su un inverter: lettura, scrittura, controllo e reset ai valori di fabbrica.",
+"tr": "[1]Testowane na falowniku[/1] Testowane na falowniku: odczyt, zapis, sterowanie i reset do ustawień fabrycznych.",
+"v": 3
+},
+"13d25291b985c0c7": {
+"en": "[1]Sprawdzone na falowniku[/1] Sprawdzone na falowniku: odczyt, zapis, sterowanie i reset do ustawień fabrycznych.",
+"tr": "[1]Sprawdzone na falowniku[/1] Sprawdzone na falowniku: odczyt, zapis, sterowanie i reset do ustawień fabrycznych.",
+"v": 3
+},
+"144f54653889eeef": {
+"en": "Limite: il riferimento di frequenza Modbus viene ignorato quando gli ingressi multi-velocità CF1 a CF4 sono in uso.",
+"tr": "Ograniczenie: Referencja częstotliwości Modbus jest ignorowana, gdy wejścia wieloprzędkościowe CF1 do CF4 są w użyciu.",
+"v": 3
+},
+"21937f771bb71157": {
+"en": "Ograniczenie: Referencja częstotliwości Modbus jest ignorowana, gdy używane są wejścia wieloprzędkościowe CF1 do CF4.",
+"tr": "Ograniczenie: Referencja częstotliwości Modbus jest ignorowana, gdy używane są wejścia wieloprzędkościowe CF1 do CF4.",
+"v": 3
+},
+"b9c14703c6bb694d": {
+"en": "RS-485: Adaptador USB-RS485 ou o ServMod Box. Mesmo protocolo do L200, que foi testado; sem teste separado em um SJ200.",
+"tr": "RS-485: Adapter USB-RS485 lub ServMod Box. Ten sam protokół co w L200, który został przetestowany; brak oddzielnych testów na SJ200.",
+"v": 3
+},
+"8f99e160f5d51feb": {
+"en": "Testato: tutte le funzioni dell'app funzionano su un modulo di test. Non testare su un modulo che protegge una macchina.",
+"tr": "Testowane: wszystkie funkcje aplikacji działają na module testowym. Nie testować na module zabezpieczającym maszynę.",
+"v": 3
+},
+"502627260075ffff": {
+"en": "Límite: la referencia de frecuencia Modbus se ignora cuando las entradas de múltiples velocidades CF1 a CF4 están en uso.",
+"tr": "Ograniczenie: Referencja częstotliwości Modbus jest ignorowana, gdy wejścia wieloprzędkościowe CF1 do CF4 są w użyciu.",
+"v": 3
+},
+"3afb4a8906d00b79": {
+"en": "RS-485 przez ServMod Box. Podłącz do portu RJ45 pod gumową osłoną obok panelu sterowania: pin 5 to A (+), pin 6 to B (-).",
+"tr": "RS-485 przez ServMod Box. Podłącz do portu RJ45 pod gumową osłoną obok panelu sterowania: pin 5 to A (+), pin 6 to B (-).",
+"v": 3
+},
+"27b6e9ab8aa59725": {
+"en": "Testado: todas as funções do aplicativo funcionam em um módulo de teste. Não testar em um módulo que protege uma máquina.",
+"tr": "Testowane: wszystkie funkcje aplikacji działają na module testowym. Nie testować na module zabezpieczającym maszynę.",
+"v": 3
+},
+"4668dfc133d19d64": {
+"en": "Grenzwert: Die Modbus-Frequenzreferenz wird ignoriert, wenn die Mehrgeschwindigkeits-Eingänge CF1 bis CF4 verwendet werden.",
+"tr": "Ograniczenie: Referencja częstotliwości Modbus jest ignorowana, gdy używane są wejścia wieloprzędnościowe CF1 do CF4.",
+"v": 3
+},
+"cd215c1dad6ad630": {
+"en": "Getestet: Alle Funktionen der App funktionieren auf einem Testmodul. Nicht an einem Modul testen, das eine Maschine schützt.",
+"tr": "Testowane: wszystkie funkcje aplikacji działają na module testowym. Nie testować na module zabezpieczającym maszynę.",
+"v": 3
+},
+"057fc3c03f783ffa": {
+"en": "RS-485 : adaptateur USB-RS485 ou la ServMod Box. Même protocole que le L200, qui est testé ; aucun test séparé sur un SJ200.",
+"tr": "RS-485: adapter USB-RS485 lub ServMod Box. Ten sam protokół co L200, który został przetestowany; brak oddzielnych testów na SJ200.",
+"v": 3
+},
+"89fc1f0e2918a9b2": {
+"en": "Probado: todas las funciones de la aplicación funcionan en un módulo de prueba. No probar en un módulo que proteja una máquina.",
+"tr": "Testowane: wszystkie funkcje aplikacji działają na module testowym. Nie testować na module zabezpieczającym maszynę.",
+"v": 3
+},
+"1d092c2b5c04e515": {
+"en": "[1]Testado em um inversor de frequência[/1] Testado em um inversor de frequência: leitura, escrita, controle e reset de fábrica.",
+"tr": "[1]Testowane na falowniku[/1] Testowane na falowniku: odczyt, zapis, sterowanie i reset do ustawień fabrycznych.",
+"v": 3
+},
+"57f85c4cabeb1025": {
+"en": "RS-485: adattatore USB-RS485 o la ServMod Box. Stesso protocollo del L200, che è stato testato; nessun test separato su un SJ200.",
+"tr": "RS-485: adapter USB-RS485 lub ServMod Box. Ten sam protokół co L200, który został przetestowany; brak oddzielnych testów na SJ200.",
+"v": 3
+},
+"61569c6ca415e6a2": {
+"en": "RS-485: Adapter USB-RS485 lub ServMod Box. Ten sam protokół co w L200, który został przetestowany; brak oddzielnego testu na SJ200.",
+"tr": "RS-485: Adapter USB-RS485 lub ServMod Box. Ten sam protokół co w L200, który został przetestowany; brak oddzielnego testu na SJ200.",
+"v": 3
+},
+"03f630a333cacf89": {
+"en": "RS-485 através do ServMod Box. Conecte na porta RJ45 sob a tampa de borracha ao lado do teclado: o pino 5 é A (+), o pino 6 é B (-).",
+"tr": "RS-485 przez ServMod Box. Podłącz do portu RJ45 pod gumową klapką obok panelu sterowania: pin 5 to A (+), pin 6 to B (-).",
+"v": 3
+},
+"546c35b342456ebf": {
+"en": "[1]An einem Frequenzumrichter getestet[/1] An einem Umrichter getestet: Lesen, Schreiben, Steuern und Werkseinstellungen zurücksetzen.",
+"tr": "[1]Przetestowano na falowniku[/1] Przetestowano na falowniku: odczyt, zapis, sterowanie i przywrócenie ustawień fabrycznych.",
+"v": 3
+},
+"a292176ad7bf1bfb": {
+"en": "Testé : toutes les fonctions de l'application fonctionnent sur un module de test. Ne pas tester sur un module qui protège une machine.",
+"tr": "Testowane: wszystkie funkcje aplikacji działają na module testowym. Nie testować na module zabezpieczającym maszynę.",
+"v": 3
+},
+"6a36138ba70c6ef4": {
+"en": "Reset fabryczny działa przez link. Po jego wykonaniu P41 = 1 i link jest wyciszony: ustaw ponownie P20, P21 i P22 z panelu sterowania.",
+"tr": "Reset fabryczny działa przez link. Po jego wykonaniu P41 = 1 i link jest wyciszony: ustaw ponownie P20, P21 i P22 z panelu sterowania.",
+"v": 3
+},
+"cd4fb4a3fc289aeb": {
+"en": "RS-485 über die ServMod Box. In den RJ45-Anschluss unter der Gummikappe neben dem Bedienfeld stecken: Pin 5 ist A (+), Pin 6 ist B (-).",
+"tr": "RS-485 przez ServMod Box. Podłącz do portu RJ45 pod gumową klapką obok panelu sterowania: pin 5 to A (+), pin 6 to B (-).",
+"v": 3
+},
+"06edde0d2ef0b382": {
+"en": "Adapter RS-485, protokół USS (prosty protokół, P20 = 000 lub 001). Odczyt, zapis, sterowanie i reset fabryczny sprawdzone na falowniku.",
+"tr": "Adapter RS-485, protokół USS (prosty protokół, P20 = 000 lub 001). Odczyt, zapis, sterowanie i reset fabryczny sprawdzone na falowniku.",
+"v": 3
+},
+"772782c7d9fd2d7d": {
+"en": "RS-485 a través del ServMod Box. Conecte al puerto RJ45 debajo de la cubierta de goma junto al teclado: el pin 5 es A (+), el pin 6 es B (-).",
+"tr": "RS-485 przez ServMod Box. Podłącz do portu RJ45 pod gumową klapką obok panelu sterowania: pin 5 to A (+), pin 6 to B (-).",
+"v": 3
+},
+"a822b361365ef6c3": {
+"en": "RS-485-Adapter, USS-Protokoll (einfaches Protokoll, P20 = 000 oder 001). Lesen, Schreiben, Steuern und Fabrikreset an einem Umrichter geprüft.",
+"tr": "Adapter RS-485, protokół USS (prosty protokół, P20 = 000 lub 001). Odczyt, zapis, sterowanie i reset fabryczny sprawdzony na falowniku.",
+"v": 3
+},
+"43ba0acf86d16b3a": {
+"en": "RS-485: adaptador USB-RS485 o el ServMod Box. Mismo protocolo que el L200, que se ha probado; no es necesaria una prueba separada en un SJ200.",
+"tr": "RS-485: adapter USB-RS485 lub ServMod Box. Ten sam protokół co w L200, który został przetestowany; nie jest wymagane oddzielne testowanie na SJ200.",
+"v": 3
+},
+"b891e9c2e88a96cb": {
+"en": "RS-485 tramite la ServMod Box. Collegare alla porta RJ45 sotto la copertura in gomma accanto al tastierino: il pin 5 è A (+), il pin 6 è B (-).",
+"tr": "RS-485 przez ServMod Box. Podłącz do portu RJ45 pod gumową osłoną obok panelu sterowania: pin 5 to A (+), pin 6 to B (-).",
+"v": 3
+},
+"a5b62fd3f48d0050": {
+"en": "RS-485: USB-RS485-Adapter oder die ServMod Box. Gleiches Protokoll wie beim L200, welcher getestet wurde; keine separate Prüfung an einem SJ200.",
+"tr": "RS-485: adapter USB-RS485 lub ServMod Box. Ten sam protokół co w L200, który został przetestowany; nie jest wymagane oddzielne testowanie na SJ200.",
+"v": 3
+},
+"0e2467698ff361a0": {
+"en": "Reset de fábrica funciona através da conexão. Após a execução, P41 = 1 e a conexão fica silenciosa: defina P20, P21 e P22 novamente pelo teclado.",
+"tr": "Reset fabryczny działa przez połączenie. Po wykonaniu P41 = 1 i połączenie staje się ciche: ustaw ponownie P20, P21 i P22 za pomocą panelu sterowania.",
+"v": 3
+},
+"bb893f0031b8455d": {
+"en": "RS-485 via la ServMod Box. Branchez sur le port RJ45 sous le cache en caoutchouc à côté du clavier : la broche 5 est A (+), la broche 6 est B (-).",
+"tr": "RS-485 przez ServMod Box. Podłącz do portu RJ45 pod gumową osłoną obok klawiatury: pin 5 to A (+), pin 6 to B (-).",
+"v": 3
+},
+"babd81816b2dd0cb": {
+"en": "Trzy telefony Android pokazujące ServMod: lista obsługiwanych falowników, ekran główny ze wszystkimi 25 narzędziami oraz styl kołowy ekranu głównego.",
+"tr": "Trzy telefony Android pokazujące ServMod: lista obsługiwanych falowników, ekran główny ze wszystkimi 25 narzędziami oraz styl kołowy ekranu głównego.",
+"v": 3
+},
+"e50f4992763e2c24": {
+"en": "Fabrikreset funktioniert über die Verbindung. Danach ist P41 = 1 und die Verbindung wird stumm: Setzen Sie P20, P21 und P22 erneut vom Bedienfeld aus.",
+"tr": "Reset fabryczny działa przez połączenie. Następnie P41 = 1 i połączenie staje się ciche: ustaw ponownie P20, P21 i P22 z panelu sterowania.",
+"v": 3
+},
+"0373326e72fabd16": {
+"en": "Adattatore RS-485, protocollo USS (protocollo semplice, P20 = 000 o 001). Lettura, scrittura, controllo e reset di fabbrica verificati su un inverter.",
+"tr": "Adapter RS-485, protokół USS (protokół prosty, P20 = 000 lub 001). Odczyt, zapis, sterowanie i reset do ustawień fabrycznych zweryfikowane na falowniku.",
+"v": 3
+},
+"103e32005f01dd79": {
+"en": "Adaptateur RS-485, protocole USS (protocole simple, P20 = 000 ou 001). Lecture, écriture, contrôle et réinitialisation d'usine vérifiés sur un variateur.",
+"tr": "Adapter RS-485, protokół USS (protokół prosty, P20 = 000 lub 001). Odczyt, zapis, sterowanie i przywracanie ustawień fabrycznych zweryfikowane na falowniku.",
+"v": 3
+},
+"60734f19fa94d7c3": {
+"en": "El restablecimiento de fábrica funciona a través del enlace. Después, P41 = 1 y el enlace se silencia: configure P20, P21 y P22 nuevamente desde el teclado.",
+"tr": "Reset do ustawień fabrycznych działa przez link. Następnie P41 = 1 i link jest wyciszany: skonfiguruj ponownie P20, P21 i P22 z panelu sterowania.",
+"v": 3
+},
+"d003e592668fda43": {
+"en": "Adaptador RS-485, protocolo USS (protocolo simple, P20 = 000 o 001). Se comprobó la lectura, escritura, control y restablecimiento de fábrica en un variador.",
+"tr": "Adapter RS-485, protokół USS (protokół prosty, P20 = 000 lub 001). Sprawdzono odczyt, zapis, sterowanie i reset do ustawień fabrycznych na falowniku.",
+"v": 3
+},
+"711a9002ccd23a58": {
+"en": "Adaptador RS-485, protocolo USS (protocolo simples, P20 = 000 ou 001). Leitura, escrita, controle e reset de fábrica verificados em um inversor de frequência.",
+"tr": "Adapter RS-485, protokół USS (protokół simples, P20 = 000 ou 001). Leitura, escrita, controle e reset de fábrica verificados em um inversor de frequência.",
+"v": 3
+},
+"a21f35409c6666b8": {
+"en": "USS musi być włączony ręcznie za pomocą panelu sterowania falownika. Aplikacja nie zmienia P20. Użyj prostego protokołu: P20 = 000 lub 001. Ustaw P22 przed P20.",
+"tr": "USS musi być włączony ręcznie za pomocą panelu sterowania falownika. Aplikacja nie zmienia P20. Użyj prostego protokołu: P20 = 000 lub 001. Ustaw P22 przed P20.",
+"v": 3
+},
+"1f55d3d3f34ba51c": {
+"en": "USS debe activarse manualmente en el teclado del variador. La aplicación no cambia P20. Utilice el protocolo simple: P20 = 000 o 001. Configure P22 antes de P20.",
+"tr": "USS musi być aktywowany ręcznie na klawiaturze falownika. Aplikacja nie zmienia P20. Użyj prostego protokołu: P20 = 000 lub 001. Skonfiguruj P22 przed P20.",
+"v": 3
+},
+"8082066bb7588c04": {
+"en": "La réinitialisation d'usine fonctionne via la liaison. Après cela P41 = 1 et la liaison devient silencieuse : définissez à nouveau P20, P21 et P22 depuis le clavier.",
+"tr": "Reset do ustawień fabrycznych działa przez link. Następnie P41 = 1 i link staje się cichy: zdefiniuj ponownie P20, P21 i P22 z klawiatury.",
+"v": 3
+},
+"623fa61f0895dacd": {
+"en": "Il reset di fabbrica funziona tramite il collegamento. Dopo l'operazione P41 = 1 e il collegamento diventa silente: impostare nuovamente P20, P21 e P22 dal tastierino.",
+"tr": "Reset fabryczny działa przez połączenie. Po operacji P41 = 1 i połączenie staje się bezczynne: ustaw ponownie P20, P21 i P22 z panelu sterowania.",
+"v": 3
+},
+"70a72ed70992f88d": {
+"en": "USS deve ser ligado manualmente pelo teclado do inversor de frequência. O aplicativo não altera P20. Use o protocolo simples: P20 = 000 ou 001. Defina P22 antes de P20.",
+"tr": "USS musi być włączony ręcznie za pomocą klawiatury falownika. Aplikacja nie zmienia P20. Użyj prostego protokołu: P20 = 000 lub 001. Ustaw P22 przed P20.",
+"v": 3
+},
+"20ca029d532ae617": {
+"en": "USS deve essere attivato manualmente dal tastierino dell'inverter. L'app non modifica P20. Utilizzare il protocollo semplice: P20 = 000 o 001. Impostare P22 prima di P20.",
+"tr": "USS musi być aktywowany ręcznie z panelu sterowania falownika. Aplikacja nie modyfikuje P20. Użyj prostego protokołu: P20 = 000 lub 001. Ustaw P22 przed P20.",
+"v": 3
+},
+"863a14cb47e08322": {
+"en": "USS doit être activé manuellement sur le clavier du variateur. L'application ne modifie pas P20. Utilisez le protocole simple : P20 = 000 ou 001. Définissez P22 avant P20.",
+"tr": "USS musi être activé manuellement sur le clavier du variateur. L'application ne modifie pas P20. Utilisez le protocole simple : P20 = 000 ou 001. Définissez P22 avant P20.",
+"v": 3
+},
+"a8d5b991c9ee9223": {
+"en": "USS muss manuell auf dem Umrichterbedienfeld eingeschaltet werden. Die App ändert P20 nicht. Verwenden Sie das einfache Protokoll: P20 = 000 oder 001. Setzen Sie P22 vor P20.",
+"tr": "USS muss manuell auf dem Umrichterbedienfeld eingeschaltet werden. Die App ändert P20 nicht. Verwenden Sie das einfache Protokoll: P20 = 000 oder 001. Setzen Sie P22 vor P20.",
+"v": 3
+},
+"a3c345d9b134c687": {
+"en": "O que cada parte do ServMod faz hoje (28 ferramentas). Os status são honestos: a versão 0.99.351 está em teste, e os módulos marcados como Rascunho ainda não foram testados em equipamentos reais.",
+"tr": "Co robi ServMod dzisiaj (28 narzędzi). Etykiety statusu są szczere: wersja 0.99.351 jest w testach, a moduły oznaczone jako Wersja robocza nie zostały jeszcze przetestowane na rzeczywistym sprzęcie.",
+"v": 3
+},
+"a20a4bf17f3c2c3f": {
+"en": "Co robi ServMod dzisiaj (28 narzędzi). Etykiety statusu są szczere: wersja 0.99.351 jest w testach, a moduły oznaczone jako Wersja robocza nie zostały jeszcze przetestowane na rzeczywistym sprzęcie.",
+"tr": "Co robi ServMod dzisiaj (28 narzędzi). Etykiety statusu są szczere: wersja 0.99.351 jest w testach, a moduły oznaczone jako Wersja robocza nie zostały jeszcze przetestowane na rzeczywistym sprzęcie.",
+"v": 3
+},
+"79899491f21c7875": {
+"en": "Faça um backup das configurações de um inversor Hitachi L200 no seu telefone e restaure-as para um inversor reserva em minutos. Sem laptop, sem sinal de celular e sem software para instalar em um PC.",
+"tr": "Wykonaj kopię zapasową konfiguracji falownika Hitachi L200 do telefonu i przywróć ją do zapasowego falownika w kilka minut. Bez laptopa, bez sygnału komórkowego i bez oprogramowania do instalacji na komputerze.",
+"v": 3
+},
+"5788e8f7c5e0b7dc": {
+"en": "Realiza una copia de seguridad de la configuración de un Hitachi L200 en tu teléfono, luego restáurala a un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"tr": "Wykonaj kopię zapasową konfiguracji falownika Hitachi L200 w telefonie, a następnie przywróć ją do zapasowego falownika w kilka minut. Bez laptopa, bez sygnału komórkowego i bez konieczności instalowania oprogramowania na komputerze.",
+"v": 3
+},
+"490c665160617e90": {
+"en": "Para qué sirve cada parte de ServMod hoy (28 herramientas). Las etiquetas de estado son honestas: la versión 0.99.351 está en pruebas, y los módulos marcados como Borrador no se han probado aún con equipos reales.",
+"tr": "Do czego służy każda część ServMod dzisiaj (28 narzędzi). Etykiety statusu są szczere: wersja 0.99.351 jest w testach, a moduły oznaczone jako Wersja robocza nie zostały jeszcze przetestowane na rzeczywistym sprzęcie.",
+"v": 3
+},
+"7ba391f2bf69e99b": {
+"en": "Esegui il backup delle impostazioni di un Hitachi L200 sul tuo telefono, quindi ripristinale su un inverter sostitutivo in pochi minuti. Nessun laptop, nessun segnale mobile e nessun software da installare su un PC.",
+"tr": "Wykonaj kopię zapasową ustawień falownika Hitachi L200 na telefonie, a następnie przywróć je do zapasowego falownika w kilka minut. Bez laptopa, bez sygnału komórkowego i bez konieczności instalowania oprogramowania na komputerze.",
+"v": 3
+},
+"70feabec364c9358": {
+"en": "Ce que fait chaque partie de ServMod aujourd'hui (28 outils). Les étiquettes d'état sont honnêtes : la version 0.99.351 est en test, et les modules marqués Brouillon n'ont pas encore été essayés sur du matériel réel.",
+"tr": "Do czego służy każda część ServMod dzisiaj (28 narzędzi). Etykiety statusu są szczere: wersja 0.99.351 jest w testach, a moduły oznaczone jako Wersja robocza nie zostały jeszcze przetestowane na rzeczywistym sprzęcie.",
+"v": 3
+},
+"a17ecc99e65580d6": {
+"en": "Hitachi L200: como conectá-lo a um telefone Android (ligação, adaptador, bornes) e fazer backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado em um inversor através do ServMod Box via RS-485.",
+"tr": "Hitachi L200: jak podłączyć go do telefonu Android (połączenie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Przetestowano na falowniku przez ServMod Box poprzez RS-485.",
+"v": 3
+},
+"2d5f50ec5ad4d5c1": {
+"en": "[1]Testato su un inverter[/1] Testato: tutte le funzioni dell'app funzionano su un modulo di test (29 novembre 2026). Non testare su un modulo che protegge una macchina. L'uso su tale modulo è a tuo rischio e pericolo.",
+"tr": "[1]Przetestowano na falowniku[/1] Przetestowano: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testuj na module zabezpieczającym maszynę. Użycie takiego modułu jest na własne ryzyko.",
+"v": 3
+},
+"9f879cbbb62f7d7c": {
+"en": "Was jeder Teil von ServMod heute tut (28 Werkzeuge). Statusbezeichnungen sind ehrlich: Version 0.99.351 befindet sich im Test, und Module mit dem Status Entwurf wurden noch nicht an betriebsbereiter Ausrüstung getestet.",
+"tr": "Do czego służy każda część ServMod dzisiaj (28 narzędzi). Oznaczenia statusu są szczere: wersja 0.99.351 znajduje się w testach, a moduły ze statusem Wersja robocza nie zostały jeszcze przetestowane na działającym sprzęcie.",
+"v": 3
+},
+"e1277d62d65dd080": {
+"en": "[1]Przetestowano na falowniku[/1] Przetestowano: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testuj na module zabezpieczającym maszynę. Użycie takiego modułu jest na własne ryzyko.",
+"tr": "[1]Przetestowano na falowniku[/1] Przetestowano: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testuj na module zabezpieczającym maszynę. Użycie takiego modułu jest na własne ryzyko.",
+"v": 3
+},
+"8717da638eea56df": {
+"en": "[1]Testado em um inversor[/1] Testado: todas as funções do aplicativo funcionam em um módulo de teste (29 de novembro de 2026). Não teste em um módulo que protege uma máquina. O uso em tal módulo é por sua conta e risco.",
+"tr": "[1]Testado em um inversor[/1] Testado: todas as funções do aplicativo funcionam em um módulo de teste (29 de novembro de 2026). Não teste em um módulo que protege uma máquina. O uso em tal módulo é por sua conta e risco.",
+"v": 3
+},
+"7b84a065b0d3366a": {
+"en": "Wykonaj kopię zapasową ustawień falownika Hitachi L200 na swoim telefonie, a następnie przywróć je do zastępczego falownika w kilka minut. Nie wymaga laptopa, sygnału komórkowego ani oprogramowania instalowanego na komputerze.",
+"tr": "Wykonaj kopię zapasową ustawień falownika Hitachi L200 na swoim telefonie, a następnie przywróć je do zastępczego falownika w kilka minut. Nie wymaga laptopa, sygnału komórkowego ani oprogramowania instalowanego na komputerze.",
+"v": 3
+},
+"937e376dbe357cc2": {
+"en": "Sauvegardez les paramètres d'un Hitachi L200 sur votre téléphone, puis restaurez-les sur un variateur de remplacement en quelques minutes. Pas besoin d'ordinateur portable, de signal mobile ni de logiciel à installer sur un PC.",
+"tr": "Wykonaj kopię zapasową ustawień falownika Hitachi L200 na swoim telefonie, a następnie przywróć je do zastępczego falownika w kilka minut. Nie wymaga laptopa, sygnału komórkowego ani oprogramowania instalowanego na komputerze.",
+"v": 3
+},
+"a55859c6a5127354": {
+"en": "Hitachi L200: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Testato su un inverter tramite la ServMod Box su RS-485.",
+"tr": "Hitachi L200: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski sterownicze) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane na falowniku przez ServMod Box poprzez RS-485.",
+"v": 3
+},
+"1a62d5cf0008f538": {
+"en": "[1]Probado en un variador[/1] Probado: todas las funciones de la aplicación funcionan en un módulo de prueba (29 de noviembre de 2026). No probar en un módulo que proteja una máquina. El uso en dicho módulo es bajo su propio riesgo.",
+"tr": "[1]Probado en un variador[/1] Probado: todas las funciones de la aplicación funcionan en un módulo de prueba (29 de noviembre de 2026). No probar en un módulo que proteja una máquina. El uso en dicho módulo es bajo su propio riesgo.",
+"v": 3
+},
+"0d41b665bec6dfc1": {
+"en": "Hitachi L200 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur via la ServMod Box sur RS-485.",
+"tr": "Hitachi L200 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur via la ServMod Box sur RS-485.",
+"v": 3
+},
+"608ea1ede092299e": {
+"en": "Hitachi L200: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un variador a través del ServMod Box por RS-485.",
+"tr": "Hitachi L200: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un variador a través del ServMod Box por RS-485.",
+"v": 3
+},
+"b1d1ba279eec8dc7": {
+"en": "Hitachi L200: So verbinden Sie ihn mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und sichern, vergleichen und stellen Sie seine Parameter mit der ServMod App wiederher. An einem Umrichter über die ServMod Box via RS-485 getestet.",
+"tr": "Hitachi L200: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane na falowniku przez ServMod Box poprzez RS-485.",
+"v": 3
+},
+"3498b3e564e92665": {
+"en": "[1]An einem Umrichter getestet[/1] Getestet: Alle Funktionen der App funktionieren auf einem Testmodul (29. November 2026). Nicht an einem Modul testen, das eine Maschine schützt. Die Verwendung an solchen Modulen erfolgt auf eigenes Risiko.",
+"tr": "[1]Przetestowano na falowniku[/1] Przetestowano: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026). Nie testować na module zabezpieczającym maszynę. Użycie na takim module jest na własne ryzyko.",
+"v": 3
+},
+"a8f3dc07dcf13b9a": {
+"en": "[1]Testé sur un variateur[/1] Testé : toutes les fonctions de l'application fonctionnent sur un module de test (29 novembre 2026). Ne pas tester sur un module qui protège une machine. L'utilisation sur un tel module est à vos propres risques.",
+"tr": "[1]Przetestowano na falowniku[/1] Przetestowano: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026). Nie testować na module zabezpieczającym maszynę. Użycie na takim module jest na własne ryzyko.",
+"v": 3
+},
+"051915e9d19524b0": {
+"en": "Sichern Sie die Einstellungen eines Hitachi L200 auf Ihrem Telefon und stellen Sie sie dann in wenigen Minuten auf einem Ersatz-Umrichter wiederher. Kein Laptop, kein Mobilfunkempfang und keine Software, die auf einem PC installiert werden muss.",
+"tr": "Zabezpiecz ustawienia Hitachi L200 w telefonie, a następnie przywróć je w kilka minut na zapasowym falowniku. Bez laptopa, bez konieczności zasięgu mobilnego i oprogramowania instalowanego na PC.",
+"v": 3
+},
+"9ae8e2bb38a8b788": {
+"en": "Hitachi L200: jak podłączyć go do telefonu z Androidem (okablowanie, adapter, zaciski sterownicze) oraz wykonać kopię zapasową, porównać i przywrócić jego parametry za pomocą aplikacji ServMod. Testowane na falowniku przez ServMod Box przez RS-485.",
+"tr": "Hitachi L200: jak podłączyć go do telefonu z Androidem (okablowanie, adapter, zaciski sterownicze) oraz wykonać kopię zapasową, porównać i przywrócić jego parametry za pomocą aplikacji ServMod. Przetestowano na falowniku przez ServMod Box przez RS-485.",
+"v": 3
+},
+"a6caf504457985d3": {
+"en": "Siemens SIMOVERT P 6SE21: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Testato su un inverter: lettura, scrittura, controllo e reset di fabbrica.",
+"tr": "Siemens SIMOVERT P 6SE21: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski sterownicze) oraz wykonać kopię zapasową, porównać i przywrócić jego parametry za pomocą aplikacji ServMod. Przetestowano na falowniku: odczyt, zapis, sterowanie i reset fabryczny.",
+"v": 3
+},
+"6ff0f5302e6a2b54": {
+"en": "Siemens SIMOVERT P 6SE21: como conectá-lo a um telefone Android (fiação, adaptador, bornes de controle) e fazer backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado em um inversor de frequência: leitura, escrita, controle e reset de fábrica.",
+"tr": "Siemens SIMOVERT P 6SE21: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski sterownicze) oraz wykonać kopię zapasową, porównać i przywrócić jego parametry za pomocą aplikacji ServMod. Przetestowano na falowniku: odczyt, zapis, sterowanie i reset fabryczny.",
+"v": 3
+},
+"b8b3b885c3a9df64": {
+"en": "Siemens SIMOVERT P 6SE21: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski sterownicze) oraz wykonać kopię zapasową, porównać i przywrócić jego parametry za pomocą aplikacji ServMod. Przetestowano na falowniku: odczyt, zapis, sterowanie i reset fabryczny.",
+"tr": "Siemens SIMOVERT P 6SE21: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski sterownicze) oraz wykonać kopię zapasową, porównać i przywrócić jego parametry za pomocą aplikacji ServMod. Przetestowano na falowniku: odczyt, zapis, sterowanie i reset fabryczny.",
+"v": 3
+},
+"96d74759479388de": {
+"en": "Siemens SIMOVERT P 6SE21 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un variateur : lecture, écriture, contrôle et réinitialisation d'usine.",
+"tr": "Siemens SIMOVERT P 6SE21 : jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski sterownicze) oraz wykonać kopię zapasową, porównać i przywrócić jego parametry za pomocą aplikacji ServMod. Przetestowano na falowniku: odczyt, zapis, sterowanie i reset fabryczny.",
+"v": 3
+},
+"68d03d6f0410684f": {
+"en": "Siemens SIMOVERT P 6SE21: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes de control) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un variador: lectura, escritura, control y restablecimiento de fábrica.",
+"tr": "Hitachi SJ200/SJ300: jak podłączyć do telefonu Android (okablowanie, adapter, zaciski sterownicze) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Przetestowano na falowniku: odczyt, zapis, sterowanie i reset do ustawień fabrycznych.",
+"v": 3
+},
+"233a4d3e87df2354": {
+"en": "Verifique a porta Ethernet e teste a impressão em impressoras de etiquetas Honeywell PM45, e leia a porta USB de serviço. A verificação do cabo identifica um plugue corroído ou cabo danificado contando quedas de link, respostas perdidas e links lentos. Guia de falhas para o PM45 incluído.",
+"tr": "Sprawdź port Ethernet i przetestuj drukowanie na drukarkach etykiet Honeywell PM45 oraz odczytaj port USB serwisowy. Sprawdzanie kabla identyfikuje skorodowane wtyczki lub uszkodzone kable, licząc utraty połączenia, brakujące odpowiedzi i wolne łącza. Zawiera przewodnik po błędach dla PM45.",
+"v": 3
+},
+"9e64d6f44f926644": {
+"en": "Siemens SIMOVERT P 6SE21: wie verbinde ich es mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Getestet an einem Umrichter: Lesen, Schreiben, Steuern und Werkseinstellungen zurücksetzen.",
+"tr": "Siemens SIMOVERT P 6SE21: jak podłączyć do telefonu Android (okablowanie, adapter, zaciski) i utworzyć kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Przetestowano na falowniku: odczyt, zapis, sterowanie i reset do ustawień fabrycznych.",
+"v": 3
+},
+"f24f2b0f93ce4343": {
+"en": "Compruebe el puerto Ethernet y pruebe la impresión en impresoras de etiquetas Honeywell PM45, y lea el puerto USB de servicio. La comprobación del cable detecta un conector corroído o un cable dañado contando las pérdidas de enlace, las respuestas perdidas y los enlaces lentos. Se incluye una guía de fallos para la PM45.",
+"tr": "Sprawdź port Ethernet i przetestuj drukowanie na drukarkach etykiet Honeywell PM45 oraz odczytaj port USB serwisowy. Sprawdzanie kabla wykrywa skorodowane złącze lub uszkodzony kabel, licząc utraty połączenia, brakujące odpowiedzi i wolne łącza. Zawiera przewodnik po błędach dla PM45.",
+"v": 3
+},
+"53d50ce338925e8f": {
+"en": "Vérifiez le port Ethernet et testez l'impression sur les imprimantes d'étiquettes Honeywell PM45, et lisez le port USB de service. La vérification des câbles détecte une prise corrodée ou un câble endommagé en comptant les pertes de liaison, les réponses perdues et les liaisons lentes. Guide des défauts pour le PM45 inclus.",
+"tr": "Sprawdź port Ethernet i przetestuj drukowanie na drukarkach etykiet Honeywell PM45 oraz odczytaj port USB serwisowy. Sprawdzanie kabli wykrywa skorodowaną wtyczkę lub uszkodzony kabel, licząc utraty połączenia, brakujące odpowiedzi i wolne łącza. Zawiera przewodnik po błędach dla PM45.",
+"v": 3
+},
+"aa37dd29609beb2c": {
+"en": "Verificare la porta Ethernet e testare la stampa sulle stampanti di etichette Honeywell PM45, e leggere la porta USB di servizio. Il controllo del cavo individua una spina corrotta o un cavo danneggiato contando le interruzioni di collegamento, le risposte perse e i collegamenti lenti. Inclusa una guida ai guasti per la PM45.",
+"tr": "Sprawdź port Ethernet i przetestuj drukowanie na drukarkach etykiet Honeywell PM45 oraz odczytaj port USB serwisowy. Kontrola kabla identyfikuje skorodowaną wtyczkę lub uszkodzony kabel, licząc przerwy w połączeniu, utracone odpowiedzi i wolne łącza. Zawiera przewodnik po błędach dla PM45.",
+"v": 3
+},
+"9e15c98d1f67656f": {
+"en": "Sprawdź port Ethernet i przetestuj drukowanie na drukarkach etykiet Honeywell PM45 oraz odczytaj port serwisowy USB. Sprawdzanie kabla pozwala zidentyfikować skorodowaną wtyczkę lub uszkodzony kabel poprzez liczenie utrat łączności, brakujących odpowiedzi i wolnych połączeń. Zawiera przewodnik rozwiązywania problemów dla PM45.",
+"tr": "Sprawdź port Ethernet i przetestuj drukowanie na drukarkach etykiet Honeywell PM45 oraz odczytaj port serwisowy USB. Sprawdzanie kabla pozwala zidentyfikować skorodowaną wtyczkę lub uszkodzony kabel poprzez liczenie utrat łączności, brakujących odpowiedzi i wolnych połączeń. Zawiera przewodnik rozwiązywania problemów dla PM45.",
+"v": 3
+},
+"b6246fbb88afe571": {
+"en": "JUMO safetyM STB/STW 701150 regulator temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testować na module chroniącym",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testować na module chroniącym",
+"v": 3
+},
+"a79661f72cd2cca3": {
+"en": "Limitatore di temperatura JUMO safetyM STB/STW 701150: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Testato: tutte le funzioni dell'app funzionano su un modulo di test (29 novembre 2026). Non testare su un modulo che protegge un",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testować na module chroniącym",
+"v": 3
+},
+"00674a59fddb012d": {
+"en": "JUMO safetyM STB/STW 701150 limitador de temperatura: como conectá-lo a um telefone Android (fiação, adaptador, bornes de controle) e fazer backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado: todas as funções do aplicativo funcionam em um módulo de teste (29 de novembro de 2026). Não testar em um módulo que protege um",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testować na module chroniącym",
+"v": 3
+},
+"dfcce99904c0bd1b": {
+"en": "Überprüfen Sie den Ethernet-Anschluss und testen Sie das Drucken auf Honeywell PM45 Etikettendruckern sowie das Auslesen des Service-USB-Ports. Die Kabelprüfung findet einen korrodierten Stecker oder ein beschädigtes Kabel durch Zählen von Verbindungsabbrüchen, fehlenden Antworten und langsamen Verbindungen. Störungsbehebung für den PM45 enthalten.",
+"tr": "Sprawdź port Ethernet i przetestuj drukowanie na drukarkach etykiet Honeywell PM45 oraz odczytaj port serwisowy USB. Sprawdzanie kabla pozwala zidentyfikować skorodowaną wtyczkę lub uszkodzony kabel poprzez liczenie utrat łączności, brakujących odpowiedzi i wolnych połączeń. Zawiera przewodnik rozwiązywania problemów dla PM45.",
+"v": 3
+},
+"5016ebd41153ecf7": {
+"en": "JUMO safetyM STB/STW 701150 régulateur de température : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé : toutes les fonctions de l'application fonctionnent sur un module de test (29 novembre 2026). Ne pas tester sur un module qui protège un",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testować na module chroniącym",
+"v": 3
+},
+"f54dc0c9212ff4d5": {
+"en": "Leia e configure controladores de temperatura Omron E5CN via RS-485: valor presente, setpoint, alarmes e parâmetros. JUMO safetyM STB/STW 701150 através de sua porta USB mini-B: leia, edite parâmetros individuais, backup, compare e escreva o arquivo inteiro. JUMO: testado, todas as funções do app funcionam em um módulo de teste. Omron E5CN: apenas em bancada, ainda não testado em um controlador.",
+"tr": "Odczyt i konfiguracja regulatorów temperatury Omron E5CN przez RS-485: wartość obecna, zadana, alarmy i parametry. JUMO safetyM STB/STW 701150 przez port USB mini-B: odczyt, edycja pojedynczych parametrów, kopia zapasowa, porównanie i zapis całego pliku. JUMO: testowane, wszystkie funkcje aplikacji działają na module testowym. Omron E5CN: tylko na stole testowym, jeszcze nie testowane na kontrolerze.",
+"v": 3
+},
+"25ea31421c6effdb": {
+"en": "Odczyt i ustawianie regulatorów temperatury Omron E5CN przez RS-485: wartość obecna, zadana, alarmy i parametry. JUMO safetyM STB/STW 701150 przez port USB mini-B: odczyt, edycja pojedynczych parametrów, kopia zapasowa, porównanie i zapis całego pliku. JUMO: testowane, wszystkie funkcje aplikacji działają na module testowym. Omron E5CN: tylko na stole testowym, jeszcze nie testowane na kontrolerze.",
+"tr": "Odczyt i ustawianie regulatorów temperatury Omron E5CN przez RS-485: wartość obecna, zadana, alarmy i parametry. JUMO safetyM STB/STW 701150 przez port USB mini-B: odczyt, edycja pojedynczych parametrów, kopia zapasowa, porównanie i zapis całego pliku. JUMO: testowane, wszystkie funkcje aplikacji działają na module testowym. Omron E5CN: tylko na stole testowym, jeszcze nie testowane na kontrolerze.",
+"v": 3
+},
+"2454b0bf5d4b8436": {
+"en": "Lettura e impostazione dei regolatori di temperatura Omron E5CN su RS-485: valore presente, setpoint, allarmi e parametri. JUMO safetyM STB/STW 701150 tramite la sua porta USB mini-B: lettura, modifica di singoli parametri, backup, confronto e scrittura dell'intero file. JUMO: testato, tutte le funzioni dell'app funzionano su un modulo di test. Omron E5CN: solo banco di prova, non ancora provato su un regolatore.",
+"tr": "Odczyt i ustawianie regulatorów temperatury Omron E5CN przez RS-485: wartość obecna, zadana, alarmy i parametry. JUMO safetyM STB/STW 701150 przez port USB mini-B: odczyt, edycja pojedynczych parametrów, kopia zapasowa, porównanie i zapis całego pliku. JUMO: testowane, wszystkie funkcje aplikacji działają na module testowym. Omron E5CN: tylko na stole testowym, jeszcze nie testowane na kontrolerze.",
+"v": 3
+},
+"6ba9484bfc15bfb5": {
+"en": "Lesen und Einstellen von Omron E5CN Temperaturreglern über RS-485: Istwert, Sollwert, Alarme und Parameter. JUMO safetyM STB/STW 701150 über seinen USB mini-B Anschluss: Einzelne Parameter lesen, bearbeiten, Sicherung erstellen, vergleichen und die gesamte Datei schreiben. JUMO: getestet, alle Funktionen der App funktionieren auf einem Testmodul. Omron E5CN: nur am Prüfstand, noch nicht an einem Regler ausprobiert.",
+"tr": "Odczyt i ustawianie regulatorów temperatury Omron E5CN przez RS-485: wartość obecna, zadana, alarmy i parametry. JUMO safetyM STB/STW 701150 przez port USB mini-B: odczyt, edycja pojedynczych parametrów, kopia zapasowa, porównanie i zapis całego pliku. JUMO: testowane, wszystkie funkcje aplikacji działają na module testowym. Omron E5CN: tylko na stole testowym, jeszcze nie testowane na kontrolerze.",
+"v": 3
+},
+"64505c2a0685375d": {
+"en": "Leer y configurar controladores de temperatura Omron E5CN a través de RS-485: valor presente, consigna, alarmas y parámetros. JUMO safetyM STB/STW 701150 a través de su puerto USB mini-B: leer, editar parámetros individuales, copia de seguridad, comparar y escribir todo el archivo. JUMO: probado, todas las funciones de la aplicación funcionan en un módulo de prueba. Omron E5CN: solo en banco, aún no se ha probado en un controlador.",
+"tr": "Odczyt i konfiguracja regulatorów temperatury Omron E5CN przez RS-485: wartość obecna, zadana, alarmy i parametry. JUMO safetyM STB/STW 701150 przez port USB mini-B: odczyt, edycja pojedynczych parametrów, kopia zapasowa, porównanie i zapis całego pliku. JUMO: testowane, wszystkie funkcje aplikacji działają na module testowym. Omron E5CN: tylko na stole testowym, jeszcze nie testowane na kontrolerze.",
+"v": 3
+},
+"15336c0d357bb3a5": {
+"en": "Lire et configurer les régulateurs de température Omron E5CN via RS-485 : valeur présente, consigne, alarmes et paramètres. JUMO safetyM STB/STW 701150 via son port USB mini-B : lire, modifier des paramètres uniques, effectuer une sauvegarde, comparer et écrire le fichier entier. JUMO : testé, toutes les fonctions de l'application fonctionnent sur un module de test. Omron E5CN : uniquement en banc d'essai, pas encore essayé sur un contrôleur.",
+"tr": "Odczyt i konfiguracja regulatorów temperatury Omron E5CN przez RS-485: wartość obecna, zadana, alarmy i parametry. JUMO safetyM STB/STW 701150 poprzez port USB mini-B: odczyt, modyfikacja parametrów pojedynczych, wykonanie kopii zapasowej, porównanie i zapis całego pliku. JUMO: przetestowane, wszystkie funkcje aplikacji działają na module testowym. Omron E5CN: tylko w warunkach laboratoryjnych, jeszcze nie testowano na kontrolerze.",
+"v": 3
+},
+"0b71b8bd6dcc52b9": {
+"en": "Testato su inverter reali: Hitachi L200, WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525 (anche tramite ServMod Box), Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 e SIMOVERT P 6SE21. Parzialmente testato: Hitachi WJ200 e SJ200, Danfoss FC 51, Schneider ATV320. Costruito dai manuali e non ancora provato su un inverter: Omron MX2 e JX, Mitsubishi FR-D700 e FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine e TopLine.",
+"tr": "Testowane na falownikach rzeczywistych: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525 (również przez ServMod Box), Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 i SIMOVERT P 6SE21. Częściowo testowane: Hitachi WJ200 i SJ200, Danfoss FC 51, Schneider ATV320. Oparte na dokumentacji i nieprzetestowane na falowniku: Omron MX2 i JX, Mitsubishi FR-D700 i FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine i TopLine.",
+"v": 3
+},
+"e8f123d6bae335f9": {
+"en": "Testado em inversores reais: Hitachi L200, WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525 (também através do ServMod Box), Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 e SIMOVERT P 6SE21. Parcialmente testado: Hitachi WJ200 e SJ200, Danfoss FC 51, Schneider ATV320. Construído a partir dos manuais e ainda não testado em um inversor: Omron MX2 e JX, Mitsubishi FR-D700 e FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine e TopLine.",
+"tr": "Testowane na falownikach rzeczywistych: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525 (również przez ServMod Box), Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 i SIMOVERT P 6SE21. Częściowo testowane: Hitachi WJ200 i SJ200, Danfoss FC 51, Schneider ATV320. Oparte na dokumentacji i jeszcze nie testowane na falowniku: Omron MX2 i JX, Mitsubishi FR-D700 i FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine i TopLine.",
+"v": 3
+},
+"48cb084ed255ef06": {
+"en": "Probado en variadores reales: Hitachi L200, WL200 y WJ-C1, Allen-Bradley PowerFlex 40 y 525 (también a través del ServMod Box), Danfoss FC 280, FC 302 y VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 y SIMOVERT P 6SE21. Parcialmente probado: Hitachi WJ200 y SJ200, Danfoss FC 51, Schneider ATV320. Construido a partir de los manuales y aún no probado en un variador: Omron MX2 y JX, Mitsubishi FR-D700 y FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine y TopLine.",
+"tr": "Testowane na falownikach rzeczywistych: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525 (również przez ServMod Box), Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 i SIMOVERT P 6SE21. Częściowo testowane: Hitachi WJ200 i SJ200, Danfoss FC 51, Schneider ATV320. Oparte na dokumentacji i jeszcze nie testowane na falowniku: Omron MX2 i JX, Mitsubishi FR-D700 i FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine i TopLine.",
+"v": 3
+},
+"96e8877a42efb841": {
+"en": "Testé sur des variateurs réels : Hitachi L200, WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525 (également via la ServMod Box), Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 et SIMOVERT P 6SE21. Partiellement testé : Hitachi WJ200 et SJ200, Danfoss FC 51, Schneider ATV320. Construit à partir des manuels et pas encore essayé sur un variateur : Omron MX2 et JX, Mitsubishi FR-D700 et FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine et TopLine.",
+"tr": "Przetestowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525 (również przez ServMod Box), Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 i SIMOVERT P 6SE21. Częściowo przetestowane: Hitachi WJ200 i SJ200, Danfoss FC 51, Schneider ATV320. Zbudowane na podstawie instrukcji obsługi i nieprzetestowane na falowniku: Omron MX2 i JX, Mitsubishi FR-D700 i FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine i TopLine.",
+"v": 3
+},
+"27e817c109bbbc9c": {
+"en": "An echten Umrichtern getestet: Hitachi L200, WL200 und WJ-C1, Allen-Bradley PowerFlex 40 und 525 (auch über die ServMod Box), Danfoss FC 280, FC 302 und VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 und SIMOVERT P 6SE21. Teilweise getestet: Hitachi WJ200 und SJ200, Danfoss FC 51, Schneider ATV320. Aus den Handbüchern erstellt und noch nicht an einem Umrichter ausprobiert: Omron MX2 und JX, Mitsubishi FR-D700 und FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine und TopLine.",
+"tr": "Przetestowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525 (również przez ServMod Box), Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 i SIMOVERT P 6SE21. Częściowo przetestowane: Hitachi WJ200 i SJ200, Danfoss FC 51, Schneider ATV320. Zbudowane na podstawie instrukcji obsługi i nieprzetestowane na falowniku: Omron MX2 i JX, Mitsubishi FR-D700 i FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine i TopLine.",
+"v": 3
+},
+"824d0a19a34149aa": {
+"en": "Przetestowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525 (również przez ServMod Box), Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 i SIMOVERT P 6SE21. Częściowo przetestowane: Hitachi WJ200 i SJ200, Danfoss FC 51, Schneider ATV320. Zbudowane na podstawie instrukcji obsługi i nieprzetestowane na falowniku: Omron MX2 i JX, Mitsubishi FR-D700 i FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine i TopLine.",
+"tr": "Przetestowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525 (również przez ServMod Box), Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 i SIMOVERT P 6SE21. Częściowo przetestowane: Hitachi WJ200 i SJ200, Danfoss FC 51, Schneider ATV320. Zbudowane na podstawie instrukcji obsługi i nieprzetestowane na falowniku: Omron MX2 i JX, Mitsubishi FR-D700 i FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine i TopLine.",
+"v": 3
+},
+"5e90593435817f08": {
+"en": "ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i testuj na stole testowym przed pracą na urządzeniach produkcyjnych; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.351, w testach. Autor: Dariusz Grabowski, Wielka Brytania.",
+"tr": "ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i testuj na stole testowym przed pracą na urządzeniach produkcyjnych; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.351, W testach w terenie. Autor: Dariusz Grabowski, Wielka Brytania.",
+"v": 3
+},
+"f8a76119d539f5f0": {
+"en": "ServMod é uma ferramenta independente. Não é fabricado, aprovado ou suportado por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ou qualquer outro fabricante. Nomes de produtos e empresas pertencem a seus respectivos proprietários. Use por sua conta e risco e teste em bancada antes de trabalhar em equipamentos de produção; não é uma função de segurança nem um desligamento de emergência. Lançamento do aplicativo 0.99.351, em teste. Autor: Dariusz Grabowski, Reino Unido.",
+"tr": "ServMod jest narzędziem niezależnym. Nie jest produkowany, zatwierdzony ani wspierany przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell lub jakiegokolwiek innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stole warsztatowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłączenie awaryjne. Wersja aplikacji 0.99.351, W testach w terenie. Autor: Dariusz Grabowski, Wielka Brytania.",
+"v": 3
+},
+"953be5f07fbae3b7": {
+"en": "ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni ningún otro fabricante. Los nombres de productos y empresas pertenecen a sus respectivos propietarios. Úselo bajo su propio riesgo y pruébelo en un banco antes de trabajar en equipos de producción; no es una función de seguridad ni un paro de emergencia. Versión de la aplicación 0.99.351, en pruebas. Autor: Dariusz Grabowski, Reino Unido.",
+"tr": "ServMod jest narzędziem niezależnym. Nie jest produkowany, zatwierdzony ani wspierany przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stole warsztatowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłączenie awaryjne. Wersja aplikacji 0.99.351, W testach w terenie. Autor: Dariusz Grabowski, Wielka Brytania.",
+"v": 3
+},
+"0bf75bd47e03560c": {
+"en": "ServMod è uno strumento indipendente. Non è prodotto, approvato o supportato da Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell o qualsiasi altro produttore. I nomi di prodotti e aziende appartengono ai rispettivi proprietari. Utilizzalo a tuo rischio e pericolo e testalo su un banco di prova prima di lavorare su apparecchiature di produzione; non è una funzione di sicurezza né un arresto di emergenza. Rilascio app 0.99.351, in fase di test. Autore: Dariusz Grabowski, Regno Unito.",
+"tr": "ServMod jest narzędziem niezależnym. Nie jest produkowany, zatwierdzony ani wspierany przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell lub jakiegokolwiek innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stole warsztatowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłączenie awaryjne. Wydanie aplikacji 0.99.351, W testach w terenie. Autor: Dariusz Grabowski, Wielka Brytania.",
+"v": 3
+},
+"712fa3df575f1f70": {
+"en": "Esegui backup, confronta, modifica, ripristina ed esegui manualmente il motore su inverter di Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance e Yaskawa, e cerca le cause dei guasti. Testato su inverter reali: Hitachi L200, WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525, Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 e Siemens MM420 e SIMOVERT P 6SE21. Parzialmente testato: Hitachi WJ200 e SJ200, Danfoss FC 51 e Schneider ATV320. Il resto è costruito dai manuali e non ancora provato su un inverter; ogni inverter ha il suo stato nella pagina Inverter.",
+"tr": "Wykonaj kopię zapasową, porównaj, zmodyfikuj, przywróć i ręcznie uruchom silnik na falownikach Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance i Yaskawa oraz znajdź przyczyny awarii. Testowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525, Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 przez CAN, Mitsubishi FR-E800 oraz Siemens MM420 i SIMOVERT P 6SE21. Częściowo testowane: Hitachi WJ200 i SJ200, Danfoss FC 51 i Schneider ATV320. Reszta jest budowana na podstawie instrukcji obsługi i nie została jeszcze przetestowana na falowniku; każdy falownik ma swój status na stronie Falowniki.",
+"v": 3
+},
+"62211b483264f2f3": {
+"en": "Faça backup, compare, edite, restaure e execute o motor manualmente em inversores de frequência de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance e Yaskawa, e procure as causas de falhas. Testado em inversores reais: Hitachi L200, WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525, Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 e Siemens MM420 e SIMOVERT P 6SE21. Parcialmente testado: Hitachi WJ200 e SJ200, Danfoss FC 51 e Schneider ATV320. O restante é construído a partir dos manuais e ainda não foi testado em um inversor; cada inversor tem seu próprio status na página de Inversores.",
+"tr": "Wykonaj kopię zapasową, porównaj, edytuj, przywróć i ręcznie uruchom silnik na falownikach Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance i Yaskawa oraz znajdź przyczyny awarii. Testowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525, Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 przez CAN, Mitsubishi FR-E800 oraz Siemens MM420 i SIMOVERT P 6SE21. Częściowo testowane: Hitachi WJ200 i SJ200, Danfoss FC 51 i Schneider ATV320. Reszta jest budowana na podstawie instrukcji obsługi i nie została jeszcze przetestowana na falowniku; każdy falownik ma swój status na stronie Falowniki.",
+"v": 3
+},
+"eedd163e39e85ccc": {
+"en": "Wykonaj kopię zapasową, porównaj, edytuj, przywróć i steruj silnikiem ręcznie na falownikach od Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance i Yaskawa oraz sprawdź przyczyny awarii. Przetestowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525, Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 przez CAN, Mitsubishi FR-E800 oraz Siemens MM420 i SIMOVERT P 6SE21. Częściowo przetestowane: Hitachi WJ200 i SJ200, Danfoss FC 51 i Schneider ATV320. Reszta zbudowana na podstawie instrukcji obsługi i nieprzetestowana na falowniku; status każdego falownika znajduje się na stronie Falowniki.",
+"tr": "Wykonaj kopię zapasową, porównaj, edytuj, przywróć i steruj silnikiem ręcznie na falownikach od Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance i Yaskawa oraz sprawdź przyczyny awarii. Przetestowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525, Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 przez CAN, Mitsubishi FR-E800 oraz Siemens MM420 i SIMOVERT P 6SE21. Częściowo przetestowane: Hitachi WJ200 i SJ200, Danfoss FC 51 i Schneider ATV320. Reszta zbudowana na podstawie instrukcji obsługi i nieprzetestowana na falowniku; status każdego falownika znajduje się na stronie Falowniki.",
+"v": 3
+},
+"29dc240ceaec6ab9": {
+"en": "Realice copias de seguridad, compare, edite, restaure y ejecute el motor manualmente en variadores de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance y Yaskawa, y consulte las causas de los fallos. Probado en variadores reales: Hitachi L200, WL200 y WJ-C1, Allen-Bradley PowerFlex 40 y 525, Danfoss FC 280, FC 302 y VLT 2800, Lenze 8400 a través de CAN, Mitsubishi FR-E800 y Siemens MM420 y SIMOVERT P 6SE21. Parcialmente probado: Hitachi WJ200 y SJ200, Danfoss FC 51 y Schneider ATV320. El resto se ha construido a partir de los manuales y aún no se ha probado en un variador; cada variador tiene su propio estado en la página de Variadores.",
+"tr": "Wykonaj kopię zapasową, porównaj, edytuj, przywróć i steruj silnikiem ręcznie na falownikach od Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance i Yaskawa oraz sprawdź przyczyny awarii. Przetestowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525, Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 przez CAN, Mitsubishi FR-E800 oraz Siemens MM420 i SIMOVERT P 6SE21. Częściowo przetestowane: Hitachi WJ200 i SJ200, Danfoss FC 51 i Schneider ATV320. Reszta zbudowana na podstawie instrukcji obsługi i nieprzetestowana na falowniku; status każdego falownika znajduje się na stronie Falowniki.",
+"v": 3
+},
+"f23cd3e35f1a6b66": {
+"en": "Sauvegarder, comparer, modifier, restaurer et faire fonctionner le moteur manuellement sur des variateurs de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance et Yaskawa, et rechercher les causes des défauts. Testé sur des variateurs réels : Hitachi L200, WL200 et WJ-C1, Allen-Bradley PowerFlex 40 et 525, Danfoss FC 280, FC 302 et VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 et Siemens MM420 et SIMOVERT P 6SE21. Partiellement testé : Hitachi WJ200 et SJ200, Danfoss FC 51 et Schneider ATV320. Le reste est construit à partir des manuels et pas encore essayé sur un variateur ; chaque variateur a son propre statut sur la page Variateurs.",
 "tr": "Wykonaj kopię zapasową, porównaj, edytuj, przywróć i steruj silnikiem ręcznie na falownikach od Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance i Yaskawa oraz sprawdź przyczyny awarii. Przetestowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525, Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 przez CAN, Mitsubishi FR-E800 oraz Siemens MM420 i SIMOVERT P 6SE21. Częściowo przetestowane: Hitachi WJ200 i SJ200, Danfoss FC 51 i Schneider ATV320. Reszta zbudowana na podstawie instrukcji obsługi i nieprzetestowana na falowniku; status każdego falownika znajduje się na stronie Falowniki.",
 "v": 3
 }
