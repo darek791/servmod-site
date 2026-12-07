@@ -32966,5 +32966,559 @@
 "en": "Limiteur de température JUMO safetyM STB/STW 701150 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Toutes les fonctions de l’application ont été vérifiées sur un module de test (29 novembre 2026), pas sur une machine en production. Utilisation sur",
 "tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la app ServMod. Todas las funciones de la app se comprobaron en un módulo de prueba (29 de noviembre de 2026), no en una máquina en producción. Utilizar en",
 "v": 3
+},
+"939913ac634dc5cc": {
+"en": "[1]Supported equipment[/1] / Hitachi L200",
+"tr": "[1]Equipos compatibles[/1] / Hitachi L200",
+"v": 3,
+"rule": 1
+},
+"da15c4f01d093a61": {
+"en": "Hitachi L200 parameter backup and restore from an Android phone",
+"tr": "Copia de seguridad y restauración de parámetros de Hitachi L200 desde un teléfono Android",
+"v": 3,
+"rule": 1
+},
+"d11ac0d62d75012e": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Tested on a drive[/1] [2]Device page[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"fa2baa39ec6925fb": {
+"en": "JUMO safetyM STB/STW 701150 [1]Tested on a drive[/1] [2]Device page[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3,
+"rule": 1
+},
+"452a466b670c4ff0": {
+"en": "Hitachi L200 parameter backup and restore from an Android phone - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Hitachi L200 desde un teléfono Android - ServMod",
+"v": 3,
+"rule": 1
+},
+"9a7075f66fc70896": {
+"en": "Same brand: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"v": 3,
+"rule": 1
+},
+"40ec3d40aa71bad5": {
+"en": "Same brand: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"v": 3,
+"rule": 1
+},
+"71078cb9769c8df2": {
+"en": "Same brand: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3,
+"rule": 1
+},
+"0760d223e1192ad7": {
+"en": "Same brand: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3,
+"rule": 1
+},
+"b7d0813944b64739": {
+"en": "Hitachi L200",
+"tr": "Hitachi L200",
+"v": 3
+},
+"18415c37066d69a6": {
+"en": "[1]Hitachi L200[/1]",
+"tr": "[1]Hitachi L200[/1]",
+"v": 3
+},
+"8832e33f052fd739": {
+"en": "[1]Um app.[/1] 25 ferramentas.",
+"tr": "[1]Una app.[/1] 25 herramientas.",
+"v": 3
+},
+"f813156988c6f6a2": {
+"en": "[1]Tested (JUMO); Omron E5CN draft[/1]",
+"tr": "[1]Probado (JUMO); Omron E5CN Borrador[/1]",
+"v": 3
+},
+"c358bd70811d9373": {
+"en": "[1]Unterstützte Geräte[/1] / Hitachi L200",
+"tr": "[1]Dispositivos compatibles[/1] / Hitachi L200",
+"v": 3
+},
+"415466c327e3f241": {
+"en": "[1]Equipos compatibles[/1] / Hitachi L200",
+"tr": "[1]Equipos compatibles[/1] / Hitachi L200",
+"v": 3
+},
+"21e554fc7b43880f": {
+"en": "Read, write, run, stop and direction work.",
+"tr": "Leer, escribir, ejecutar, detener y dirección funcionan.",
+"v": 3
+},
+"b395fbbb92ba7111": {
+"en": "[1]Obsługiwane urządzenia[/1] / Hitachi L200",
+"tr": "[1]Obsługiwane urządzenia[/1] / Hitachi L200",
+"v": 3
+},
+"8f38b20a5e73a106": {
+"en": "[1]Equipamentos compatíveis[/1] / Hitachi L200",
+"tr": "[1]Equipos compatibles[/1] / Hitachi L200",
+"v": 3
+},
+"d12875b626763195": {
+"en": "[1]Équipements pris en charge[/1] / Hitachi L200",
+"tr": "[1]Équipements pris en charge[/1] / Hitachi L200",
+"v": 3
+},
+"862656d8d87f8f5e": {
+"en": "[1]Apparecchiature supportate[/1] / Hitachi L200",
+"tr": "[1]Apparecchiature supportate[/1] / Hitachi L200",
+"v": 3
+},
+"9345038b68332cab": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Am Umrichter getestet[/1] [2]Geräteseite[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Am Umrichter getestet[/1] [2]Geräteseite[/2]",
+"v": 3
+},
+"813e481ff27d9bea": {
+"en": "Backup e ripristino dei parametri di Hitachi L200 da un telefono Android",
+"tr": "Copia de seguridad y restaurar los parámetros de Hitachi L200 desde un teléfono Android",
+"v": 3
+},
+"677d8a0240c66606": {
+"en": "JUMO safetyM STB/STW 701150 [1]Am Umrichter getestet[/1] [2]Geräteseite[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Am Umrichter getestet[/1] [2]Geräteseite[/2]",
+"v": 3
+},
+"27136924f5c0ec62": {
+"en": "Set the 485/OPE switch to 485 and the TM/PRG switch to PRG. 4800 baud, 8N1.",
+"tr": "Establezca el interruptor 485/OPE en 485 y el interruptor TM/PRG en PRG. 4800 baudios, 8N1.",
+"v": 3
+},
+"6af6fec79bbc85e5": {
+"en": "Kopia zapasowa i przywracanie parametrów Hitachi L200 z telefonu z Androidem",
+"tr": "Copia de seguridad y restaurar los parámetros Hitachi L200 desde un teléfono Android",
+"v": 3
+},
+"15e3b6bb3edf8353": {
+"en": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"3945f8c606e8b6df": {
+"en": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"v": 3
+},
+"3dbf8cfb9174003e": {
+"en": "Misma marca: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"3875811ee14eea96": {
+"en": "Même marque: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"c4647ddfdb27bf04": {
+"en": "Même marque: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"v": 3
+},
+"fa7ca757d5b64f64": {
+"en": "Même marque: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"04b662a75af79152": {
+"en": "Mesma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"305a92382dab9005": {
+"en": "Mesma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"v": 3
+},
+"63a4138a65ee7b8d": {
+"en": "Mesma marca: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"675f3b626bc45077": {
+"en": "Hitachi L200: Parameter sichern und wiederherstellen mit einem Android-Telefon",
+"tr": "Hitachi L200: Guardar y restaurar parámetros con un teléfono Android",
+"v": 3
+},
+"329f6737ae38a137": {
+"en": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"756f5109dbe0e5a6": {
+"en": "Même marque: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"610dfb8161722963": {
+"en": "Stessa marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"tr": "Stessa marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"4c8b1b7fab60c427": {
+"en": "Stessa marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"tr": "Stessa marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"v": 3
+},
+"526b4a17ea29d9b7": {
+"en": "Stessa marca: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "Stessa marca: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"6b3ec49e12137a9e": {
+"en": "Mesma marca: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "Mesma marca: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"783d288dde787c51": {
+"en": "[1]Tested on a drive[/1] Tested on a drive through the ServMod Box over RS-485.",
+"tr": "[1]Probado en un variador[/1] Probado en un variador a través del ServMod Box por RS-485.",
+"v": 3
+},
+"86a674077c5399b0": {
+"en": "Gleiche Marke: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"93461e5ebea114f8": {
+"en": "Gleiche Marke: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"tr": "Misma marca: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"v": 3
+},
+"77bbb62a0f0c3054": {
+"en": "Gleiche Marke: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "Misma marca: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"ed833901701ec651": {
+"en": "49 parameters (P00-P52). The last fault code is P48; there is no fault history.",
+"tr": "49 parámetros (P00-P52). El último código de fallo es P48; no hay historial de fallos.",
+"v": 3
+},
+"880453c66d7e2aab": {
+"en": "Stessa marca: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "Stessa marca: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"4d3f9cb7818eb060": {
+"en": "Ta sama marka: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"tr": "Ta sama marka: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"ff201e136dd69599": {
+"en": "Ta sama marka: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"tr": "Ta sama marka: [1]Hitachi WL200[/1], [2]Hitachi L200[/2], [3]Hitachi WJ C1[/3].",
+"v": 3
+},
+"17cf009728dbd1b3": {
+"en": "Ta sama marka: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "La misma marca: [1]Hitachi L200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"9f0a8124691509ba": {
+"en": "Gleiche Marke: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "La misma marca: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"af8c3b07d31d05fd": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"961bddd6d2827854": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Sprawdzono na falowniku[/1] [2]Strona urządzenia[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Comprobado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"54b09e5441ea6fef": {
+"en": "Ta sama marka: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"tr": "La misma marca: [1]Hitachi WL200[/1], [2]Hitachi WJ C1[/2], [3]Hitachi WJ200[/3].",
+"v": 3
+},
+"9f59c62cfffc6689": {
+"en": "Backup e ripristino dei parametri di Hitachi L200 da un telefono Android - ServMod",
+"tr": "Copia de seguridad y restauración de los parámetros de Hitachi L200 desde un teléfono Android - ServMod",
+"v": 3
+},
+"5445e8eeb6e69e6d": {
+"en": "Backup e restauração de parâmetros do Hitachi L200 a partir de um telefone Android",
+"tr": "Copia de seguridad y restauración de parámetros del Hitachi L200 desde un teléfono Android",
+"v": 3
+},
+"ec720ac239836c3b": {
+"en": "[1]Tested on a drive[/1] Tested on a drive: read, write, control and factory reset.",
+"tr": "[1]Probado en un variador[/1] Probado en un variador: lectura, escritura, control y restablecimiento de fábrica.",
+"v": 3
+},
+"e9d9439de113e2b0": {
+"en": "JUMO safetyM STB/STW 701150 [1]Testé sur un variateur[/1] [2]Page de l'appareil[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Testado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"e4aaefd48b1cac3d": {
+"en": "JUMO safetyM STB/STW 701150 [1]Sprawdzono na falowniku[/1] [2]Strona urządzenia[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"d2dae6ea5997e6dd": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Testado em um inversor[/1] [2]Página do dispositivo[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Testado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"d15de70a0d133e26": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"ade07ad03a054a82": {
+"en": "Siemens SIMOVERT P 6SE21 [1]Provato su un inverter[/1] [2]Pagina del dispositivo[/2]",
+"tr": "Siemens SIMOVERT P 6SE21 [1]Provado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"168c99fb8f35c7c9": {
+"en": "Sauvegarde et restauration des paramètres du Hitachi L200 depuis un téléphone Android",
+"tr": "Copia de seguridad y restauración de los parámetros del Hitachi L200 desde un teléfono Android",
+"v": 3
+},
+"9e1bcb992b6f8800": {
+"en": "Kopia zapasowa i przywracanie parametrów Hitachi L200 z telefonu z Androidem - ServMod",
+"tr": "Copia de seguridad y restauración de los parámetros del Hitachi L200 desde un teléfono con Android - ServMod",
+"v": 3
+},
+"ea74fd78d0e605af": {
+"en": "JUMO safetyM STB/STW 701150 [1]Testado em um inversor[/1] [2]Página do dispositivo[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Testado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"127ff033b6bf4657": {
+"en": "JUMO safetyM STB/STW 701150 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Probado en un variador[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"beaf853fc0ea7cea": {
+"en": "JUMO safetyM STB/STW 701150 [1]Provato su un inverter[/1] [2]Pagina del dispositivo[/2]",
+"tr": "JUMO safetyM STB/STW 701150 [1]Probado en un inverter[/1] [2]Página del dispositivo[/2]",
+"v": 3
+},
+"ae634cdd07c71d2d": {
+"en": "Hitachi L200: Parameter sichern und wiederherstellen mit einem Android-Telefon - ServMod",
+"tr": "Hitachi L200: Asegurar y restaurar parámetros con un teléfono Android - ServMod",
+"v": 3
+},
+"9144aeb9e0af3f02": {
+"en": "Copia de seguridad y restauración de parámetros de Hitachi L200 desde un teléfono Android",
+"tr": "Copia de seguridad y restauración de parámetros de Hitachi L200 desde un teléfono Android",
+"v": 3
+},
+"6b7078547bae45c1": {
+"en": "Backup e restauração de parâmetros do Hitachi L200 a partir de um telefone Android - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros del Hitachi L200 a partir de un teléfono Android - ServMod",
+"v": 3
+},
+"d5ba8063432ba15d": {
+"en": "RS-485 through the ServMod Box, RJ45 port under the rubber cover (pin 5 A+, pin 6 B-), 4800 8N1",
+"tr": "RS-485 a través del ServMod Box, puerto RJ45 bajo la cubierta de goma (pin 5 A+, pin 6 B-), 4800 8N1",
+"v": 3
+},
+"ba66304bceba3715": {
+"en": "Sauvegarde et restauration des paramètres du Hitachi L200 depuis un téléphone Android - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros del Hitachi L200 desde un teléfono Android - ServMod",
+"v": 3
+},
+"e3444501d5ea3552": {
+"en": "Limit: the Modbus frequency reference is ignored when the multi-speed inputs CF1 to CF4 are in use.",
+"tr": "Límite: la referencia de frecuencia Modbus se ignora cuando las entradas de múltiples velocidades CF1 a CF4 están en uso.",
+"v": 3
+},
+"026619f81f87e409": {
+"en": "Copia de seguridad y restauración de parámetros de Hitachi L200 desde un teléfono Android - ServMod",
+"tr": "Copia de seguridad y restauración de parámetros de Hitachi L200 desde un teléfono Android - ServMod",
+"v": 3
+},
+"d20243b5d5d34497": {
+"en": "Tested: all functions of the app work on a test module. Do not test on a module that protects a machine.",
+"tr": "Probado: todas las funciones de la aplicación funcionan en un módulo de prueba. No probar en un módulo que proteja una máquina.",
+"v": 3
+},
+"5a35e19a8d6f9df7": {
+"en": "RS-485: USB-RS485 adapter or the ServMod Box. Same protocol as the L200, which is tested; no separate test on an SJ200.",
+"tr": "RS-485: adaptador USB-RS485 o el ServMod Box. Mismo protocolo que el L200, que se ha probado; no es necesaria una prueba separada en un SJ200.",
+"v": 3
+},
+"73a911fb0e70808b": {
+"en": "Factory reset works over the link. After it P41 = 1 and the link goes silent: set P20, P21 and P22 again from the keypad.",
+"tr": "El restablecimiento de fábrica funciona a través del enlace. Después, P41 = 1 y el enlace se silencia: configure P20, P21 y P22 nuevamente desde el teclado.",
+"v": 3
+},
+"60296b180015a426": {
+"en": "RS-485 adapter, USS protocol (simple protocol, P20 = 000 or 001). Read, write, control and factory reset checked on a drive.",
+"tr": "Adaptador RS-485, protocolo USS (protocolo simple, P20 = 000 o 001). Se comprobó la lectura, escritura, control y restablecimiento de fábrica en un variador.",
+"v": 3
+},
+"aa73afd3ef73bef9": {
+"en": "RS-485 through the ServMod Box. Plug into the RJ45 port under the rubber cover next to the keypad: pin 5 is A (+), pin 6 is B (-).",
+"tr": "RS-485 a través del ServMod Box. Conecte al puerto RJ45 debajo de la cubierta de goma junto al teclado: el pin 5 es A (+), el pin 6 es B (-).",
+"v": 3
+},
+"fea669c05c1f5ba3": {
+"en": "USS must be switched on by hand on the drive keypad. The app does not change P20. Use the simple protocol: P20 = 000 or 001. Set P22 before P20.",
+"tr": "USS debe activarse manualmente en el teclado del variador. La aplicación no cambia P20. Utilice el protocolo simple: P20 = 000 o 001. Configure P22 antes de P20.",
+"v": 3
+},
+"7410345b0666615c": {
+"en": "Drei Android-Telefone mit ServMod: Die Liste der unterstützten Umrichter, der Startbildschirm mit allen 25 Tools und das Rad-Design des Startbildschirms",
+"tr": "Tres teléfonos Android con ServMod: la lista de variadores compatibles, la pantalla de inicio con todas las 25 herramientas y el diseño radial de la pantalla de inicio",
+"v": 3
+},
+"c7a3eed10efea27a": {
+"en": "Três telefones Android mostrando ServMod: a lista de inversores suportados, a tela inicial com todas as 25 ferramentas e o estilo de roda da tela inicial.",
+"tr": "Tres teléfonos Android mostrando ServMod: la lista de variadores soportados, la pantalla inicial con todas las 25 herramientas y el estilo de rueda de la pantalla inicial.",
+"v": 3
+},
+"3ee4c6a811ec8a80": {
+"en": "Trois téléphones Android affichant ServMod : la liste des variateurs pris en charge, l'écran d'accueil avec tous les 25 outils et le style roue de l'écran d'accueil",
+"tr": "Tres teléfonos Android mostrando ServMod: la lista de variadores soportados, la pantalla inicial con todas las 25 herramientas y el estilo de rueda de la pantalla inicial.",
+"v": 3
+},
+"7a47428cb8739124": {
+"en": "Tre telefoni Android che mostrano ServMod: l'elenco degli inverter supportati, la schermata iniziale con tutti i 25 strumenti e lo stile a ruota della schermata iniziale",
+"tr": "Tres teléfonos Android mostrando ServMod: la lista de variadores soportados, la pantalla inicial con todas las 25 herramientas y el estilo de rueda de la pantalla inicial.",
+"v": 3
+},
+"d69102c0b78b12ad": {
+"en": "Back up the settings of a Hitachi L200 on your phone, then restore them to a replacement drive in minutes. No laptop, no mobile signal and no software to install on a PC.",
+"tr": "Realiza una copia de seguridad de la configuración de un Hitachi L200 en tu teléfono, luego restáurala a un variador de repuesto en minutos. Sin portátil, sin señal móvil y sin software que instalar en un PC.",
+"v": 3
+},
+"25e1074ec1fb7d76": {
+"en": "What each part of ServMod does today (28 tools). Status labels are honest: release 0.99.351 is in testing, and modules marked draft have not been tried on live equipment yet.",
+"tr": "Para qué sirve cada parte de ServMod hoy (28 herramientas). Las etiquetas de estado son honestas: la versión 0.99.351 está en pruebas, y los módulos marcados como Borrador no se han probado aún con equipos reales.",
+"v": 3
+},
+"00cf6e385b5f8e12": {
+"en": "Tres teléfonos Android mostrando ServMod: la lista de variadores soportados, la pantalla principal con todas las 25 herramientas y el estilo de rueda de la pantalla principal",
+"tr": "Tres teléfonos Android mostrando ServMod: la lista de variadores soportados, la pantalla principal con todas las 25 herramientas y el estilo de rueda de la pantalla principal.",
+"v": 3
+},
+"39871a14e48cc8d4": {
+"en": "[1]Tested on a drive[/1] Tested: all functions of the app work on a test module (29 November 2026). Do not test on a module that protects a machine. Use on such a module is at your own risk.",
+"tr": "[1]Probado en un variador[/1] Probado: todas las funciones de la aplicación funcionan en un módulo de prueba (29 de noviembre de 2026). No probar en un módulo que proteja una máquina. El uso en dicho módulo es bajo su propio riesgo.",
+"v": 3
+},
+"f06d11b98c3e316c": {
+"en": "Hitachi L200: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a drive through the ServMod Box over RS-485.",
+"tr": "Hitachi L200: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un variador a través del ServMod Box por RS-485.",
+"v": 3
+},
+"bd0333767a335069": {
+"en": "Siemens SIMOVERT P 6SE21: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a drive: read, write, control and factory reset.",
+"tr": "Siemens SIMOVERT P 6SE21: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes de control) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un variador: lectura, escritura, control y restablecimiento de fábrica.",
+"v": 3
+},
+"740e1e22d0a5d6c0": {
+"en": "Danfoss iC2-Micro: como conectá-lo a um telefone Android (ligação, adaptador, terminais) e fazer backup, comparar e restaurar seus parâmetros com o app ServMod. Ainda não testado em um inversor real. Construído a partir do Guia de Aplicação.",
+"tr": "Danfoss iC2-Micro: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes de control) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real. Creado a partir de la Guía de Aplicación.",
+"v": 3
+},
+"1146e8033a698a3b": {
+"en": "Check the Ethernet port and test printing on Honeywell PM45 label printers, and read the service USB port. Cable check finds a corroded plug or damaged cable by counting link drops, lost replies and slow links. Fault guide for the PM45 included.",
+"tr": "Compruebe el puerto Ethernet y pruebe la impresión en impresoras de etiquetas Honeywell PM45, y lea el puerto USB de servicio. La comprobación del cable detecta un conector corroído o un cable dañado contando las pérdidas de enlace, las respuestas perdidas y los enlaces lentos. Se incluye una guía de fallos para la PM45.",
+"v": 3
+},
+"7e60ec5a44900e60": {
+"en": "Sichern Sie die Einstellungen eines Allen-Bradley PowerFlex 40 auf Ihrem Telefon und stellen Sie sie in wenigen Minuten auf einem Ersatz-Umrichter wieder her. Kein Laptop, kein mobiles Signal und keine Software, die auf einem PC installiert werden muss.",
+"tr": "Guarde la configuración de un Allen-Bradley PowerFlex 40 en su teléfono y restáurela en un variador de repuesto en cuestión de minutos. No necesita portátil, señal móvil ni software que instalar en un PC.",
+"v": 3
+},
+"788b94ca13b9e6c6": {
+"en": "Danfoss iC2-Micro: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Non ancora provato su un inverter reale. Ricavato dalla Guida all'applicazione.",
+"tr": "Danfoss iC2-Micro: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes de control) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real. Creado a partir de la Guía de Aplicación.",
+"v": 3
+},
+"2f52e4c3b9472187": {
+"en": "Erstellen Sie eine Sicherung der Einstellungen eines Danfoss iC2-Micro auf Ihrem Telefon und stellen Sie diese in wenigen Minuten auf einem Ersatz-Umrichter wieder her. Kein Laptop, kein mobiles Signal und keine Software, die auf einem PC installiert werden muss.",
+"tr": "Guarde la configuración de un Danfoss iC2-Micro en su teléfono y restáurela en un variador de repuesto en cuestión de minutos. No necesita portátil, señal móvil ni software que instalar en un PC.",
+"v": 3
+},
+"d77c7e2442aa2567": {
+"en": "Danfoss iC2-Micro: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes de control) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real. Creado a partir de la Guía de Aplicación.",
+"tr": "Danfoss iC2-Micro: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes de control) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real. Creado a partir de la Guía de Aplicación.",
+"v": 3
+},
+"a73e00dba3a77ff0": {
+"en": "Danfoss iC2-Micro : comment le connecter à un téléphone Android (câblage, adaptateur, bornes de commande) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Pas encore essayé sur un variateur réel. Construit à partir du Guide d'Application.",
+"tr": "Danfoss iC2-Micro: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes de control) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Aún no probado en un variador real. Creado a partir de la Guía de Aplicación.",
+"v": 3
+},
+"574f61b548f12349": {
+"en": "Siemens MICROMASTER 420 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un 6SE6420-2AB13-7AA1 avec un adaptateur USB-RS485 et via la ServMod Box. Contrôle et lecture via le canal RS-485 de la ServMod Box.",
+"tr": "Siemens MICROMASTER 420: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un 6SE6420-2AB13-7AA1 con un adaptador USB-RS485 y a través del ServMod Box. Control y lectura a través del canal RS-485 del ServMod Box.",
+"v": 3
+},
+"a1af003300ff3666": {
+"en": "Allen-Bradley PowerFlex 40: come connetterlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Testato su un PowerFlex 40 (22B-D4P0N104): lettura, ripristino di un backup e controllo, con un adattatore USB-RS485 e con la ServMod Box.",
+"tr": "Allen-Bradley PowerFlex 40: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la app ServMod. Probado en un PowerFlex 40 (22B-D4P0N104): lectura, restauración de una copia de seguridad y control, con un adaptador USB-RS485 y con el ServMod Box.",
+"v": 3
+},
+"7e70477b71f39cb9": {
+"en": "Allen-Bradley PowerFlex 40 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé sur un PowerFlex 40 (22B-D4P0N104) : lecture, restauration d’une sauvegarde et contrôle, avec un adaptateur USB-RS485 et avec la ServMod Box.",
+"tr": "Allen-Bradley PowerFlex 40: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un PowerFlex 40 (22B-D4P0N104): lectura, restauración de una copia de seguridad y control, con un adaptador USB-RS485 y con el ServMod Box.",
+"v": 3
+},
+"7ac0053607ae12d6": {
+"en": "Allen-Bradley PowerFlex 40: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la app ServMod. Probado en un PowerFlex 40 (22B-D4P0N104): lectura, restauración de una copia de seguridad y control, con un adaptador USB-RS485 y con el ServMod Box.",
+"tr": "Allen-Bradley PowerFlex 40: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la app ServMod. Probado en un PowerFlex 40 (22B-D4P0N104): lectura, restauración de una copia de seguridad y control, con un adaptador USB-RS485 y con el ServMod Box.",
+"v": 3
+},
+"9c2c7776ad0ae37e": {
+"en": "Siemens MICROMASTER 420: come connetterlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Testato su un 6SE6420-2AB13-7AA1 con un adattatore USB-RS485 e tramite la ServMod Box. Controllo e lettura tramite il canale RS-485 della ServMod Box.",
+"tr": "Siemens MICROMASTER 420: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la app ServMod. Probado en un 6SE6420-2AB13-7AA1 con un adaptador USB-RS485 y a través del ServMod Box. Control y lectura a través del canal RS-485 del ServMod Box.",
+"v": 3
+},
+"d2a9eacedf829e61": {
+"en": "Allen-Bradley PowerFlex 40: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski sterownicze) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane na PowerFlex 40 (22B-D4P0N104): odczyt, przywracanie kopii zapasowej i sterowanie, z adapterem USB-RS485 i z ServMod Box.",
+"tr": "Allen-Bradley PowerFlex 40: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la app ServMod. Probado en un PowerFlex 40 (22B-D4P0N104): lectura, restauración de una copia de seguridad y control, con un adaptador USB-RS485 y con el ServMod Box.",
+"v": 3
+},
+"60d12a1e1446f1a9": {
+"en": "Siemens MICROMASTER 420: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un 6SE6420-2AB13-7AA1 con un adaptador USB-RS485 y a través del ServMod Box. Control y lectura a través del canal RS-485 del ServMod Box.",
+"tr": "Siemens MICROMASTER 420: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un 6SE6420-2AB13-7AA1 con un adaptador USB-RS485 y a través del ServMod Box. Control y lectura a través del canal RS-485 del ServMod Box.",
+"v": 3
+},
+"26d5178e8c75a83a": {
+"en": "Siemens MICROMASTER 420: wie verbinde ich es mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Getestet an einem 6SE6420-2AB13-7AA1 mit einem USB-RS485-Adapter und über die ServMod Box. Steuerung und Auslesen über den ServMod Box RS-485 Kanal.",
+"tr": "Siemens MICROMASTER 420: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado en un 6SE6420-2AB13-7AA1 con un adaptador USB-RS485 y a través del ServMod Box. Control y lectura a través del canal RS-485 del ServMod Box.",
+"v": 3
+},
+"0a59924c28cfa0f7": {
+"en": "Read and set Omron E5CN temperature controllers over RS-485: present value, setpoint, alarms and parameters. JUMO safetyM STB/STW 701150 over its USB mini-B port: read, edit single parameters, backup, compare and write the whole file. JUMO: tested, all functions of the app work on a test module. Omron E5CN: bench only, not yet tried on a controller.",
+"tr": "Leer y configurar controladores de temperatura Omron E5CN a través de RS-485: valor presente, consigna, alarmas y parámetros. JUMO safetyM STB/STW 701150 a través de su puerto USB mini-B: leer, editar parámetros individuales, copia de seguridad, comparar y escribir todo el archivo. JUMO: probado, todas las funciones de la aplicación funcionan en un módulo de prueba. Omron E5CN: solo en banco, aún no se ha probado en un controlador.",
+"v": 3
+},
+"9b5fb73bed4adb04": {
+"en": "ServMod is an independent tool. It is not made, approved or supported by Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell or any other manufacturer. Product and company names belong to their owners. Use it at your own risk and bench-test before working on production equipment; it is not a safety function and not an emergency stop. App release 0.99.351, in testing. Created by Dariusz Grabowski, United Kingdom.",
+"tr": "ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni ningún otro fabricante. Los nombres de productos y empresas pertenecen a sus respectivos propietarios. Úselo bajo su propio riesgo y pruébelo en un banco antes de trabajar en equipos de producción; no es una función de seguridad ni un paro de emergencia. Versión de la aplicación 0.99.351, en pruebas. Autor: Dariusz Grabowski, Reino Unido.",
+"v": 3
+},
+"24baa5901732928f": {
+"en": "Tested on real drives: Hitachi L200, WL200 and WJ-C1, Allen-Bradley PowerFlex 40 and 525 (also through the ServMod Box), Danfoss FC 280, FC 302 and VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 and SIMOVERT P 6SE21. Partly tested: Hitachi WJ200 and SJ200, Danfoss FC 51, Schneider ATV320. Built from the manuals and not yet tried on a drive: Omron MX2 and JX, Mitsubishi FR-D700 and FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine and TopLine.",
+"tr": "Probado en variadores reales: Hitachi L200, WL200 y WJ-C1, Allen-Bradley PowerFlex 40 y 525 (también a través del ServMod Box), Danfoss FC 280, FC 302 y VLT 2800, Lenze 8400 StateLine C, Mitsubishi FR-E800, Siemens MM420 y SIMOVERT P 6SE21. Parcialmente probado: Hitachi WJ200 y SJ200, Danfoss FC 51, Schneider ATV320. Construido a partir de los manuales y aún no probado en un variador: Omron MX2 y JX, Mitsubishi FR-D700 y FR-E700, Siemens V20, Delta MS300, INVT GD200A, ABB ACS355, Inovance MD500, Yaskawa GA500, Danfoss iC2-Micro, Lenze 8400 BaseLine C, HighLine y TopLine.",
+"v": 3
+},
+"5c0254f58efeb9cd": {
+"en": "Back up, compare, edit, restore and run the motor manually on drives from Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance and Yaskawa, and look up fault causes. Tested on real drives: Hitachi L200, WL200 and WJ-C1, Allen-Bradley PowerFlex 40 and 525, Danfoss FC 280, FC 302 and VLT 2800, Lenze 8400 over CAN, Mitsubishi FR-E800 and Siemens MM420 and SIMOVERT P 6SE21. Partly tested: Hitachi WJ200 and SJ200, Danfoss FC 51 and Schneider ATV320. The rest are built from the manuals and not yet tried on a drive; every drive has its own status on the Drives page.",
+"tr": "Realice copias de seguridad, compare, edite, restaure y ejecute el motor manualmente en variadores de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance y Yaskawa, y consulte las causas de los fallos. Probado en variadores reales: Hitachi L200, WL200 y WJ-C1, Allen-Bradley PowerFlex 40 y 525, Danfoss FC 280, FC 302 y VLT 2800, Lenze 8400 a través de CAN, Mitsubishi FR-E800 y Siemens MM420 y SIMOVERT P 6SE21. Parcialmente probado: Hitachi WJ200 y SJ200, Danfoss FC 51 y Schneider ATV320. El resto se ha construido a partir de los manuales y aún no se ha probado en un variador; cada variador tiene su propio estado en la página de Variadores.",
+"v": 3
 }
 }

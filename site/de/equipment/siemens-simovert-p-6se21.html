@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Siemens SIMOVERT P 6SE21: Parameter sichern und wiederherstellen mit einem Android-Telefon - ServMod</title>
-<meta name="description" content="Siemens SIMOVERT P 6SE21: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a drive: read, write, control and factory reset.">
+<meta name="description" content="Siemens SIMOVERT P 6SE21: wie verbinde ich es mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Getestet an einem Umrichter: Lesen, Schreiben, Steuern und Werkseinstellungen zurücksetzen.">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://servmod.com/de/equipment/siemens-simovert-p-6se21.html">
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
-<meta property="og:title" content="Siemens SIMOVERT P 6SE21: Parameter sichern und wiederherstellen mit einem Android-Telefon - ServMod"><meta property="og:description" content="Siemens SIMOVERT P 6SE21: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a drive: read, write, control and factory reset.">
+<meta property="og:title" content="Siemens SIMOVERT P 6SE21: Parameter sichern und wiederherstellen mit einem Android-Telefon - ServMod"><meta property="og:description" content="Siemens SIMOVERT P 6SE21: wie verbinde ich es mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Getestet an einem Umrichter: Lesen, Schreiben, Steuern und Werkseinstellungen zurücksetzen.">
 <meta property="og:url" content="https://servmod.com/equipment/siemens-simovert-p-6se21.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -28,7 +28,7 @@
 <p class="hint"><a href="/de/equipment.html">Unterstützte Geräte</a> / Siemens SIMOVERT P 6SE21</p>
 <h1>Siemens SIMOVERT P 6SE21: Parameter sichern und wiederherstellen mit einem Android-Telefon</h1>
 <p class="intro">Erstellen Sie eine Sicherung der Einstellungen eines Siemens SIMOVERT P 6SE21 auf Ihrem Telefon und stellen Sie diese in wenigen Minuten auf einem Ersatz-Umrichter wieder her. Kein Laptop, kein mobiles Signal und keine Software, die auf einem PC installiert werden muss.</p>
-<p><span class="st test">Tested on a drive</span> Tested on a drive: read, write, control and factory reset.</p>
+<p><span class="st test">An einem Frequenzumrichter getestet</span> An einem Umrichter getestet: Lesen, Schreiben, Steuern und Werkseinstellungen zurücksetzen.</p>
 <p class="actions"><a class="btn" data-dl href="/de/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Kostenlos für Android herunterladen</a><a class="btn ghost" href="/de/connect.html#p6se21">Alle Anschlusspläne</a></p>
 <h2>So verbinden Sie es</h2>
 <ul><li>USB-RS485 Adapter an Anschluss X11, Klemmen 14 und 15, mit 0 V an X11.22. Tauschen Sie A und B, wenn der Umrichter stumm bleibt.</li><li>ServMod Box RS-485 Kanal zu den gleichen Klemmen.</li></ul>
@@ -37,7 +37,7 @@
 <h2>Was Sie damit in ServMod machen können</h2>
 <ul><li>Alle Parameter auslesen und als Sicherungsdatei auf dem Telefon speichern. Free.</li><li>Vergleichen Sie eine Sicherung mit einem Umrichter und sehen Sie jeden Unterschied. Free.</li><li>Live-Werte und Störungsverlauf anzeigen sowie Ursachen von Störungen nachschlagen. Free.</li><li>Parameter bearbeiten, eine Sicherung auf einen neuen Umrichter wiederherstellen, den Motor manuell starten und Störungen zurücksetzen. Teil des Pro Plans.</li></ul>
 <h2>Gut zu wissen</h2>
-<ul><li>USS-Protokoll, 9600 8E1 (P22 = 2), Adresse in P21 (0-30).</li><li>USS must be switched on by hand on the drive keypad. The app does not change P20. Use the simple protocol: P20 = 000 or 001. Set P22 before P20.</li><li>49 parameters (P00-P52). The last fault code is P48; there is no fault history.</li><li>Factory reset works over the link. After it P41 = 1 and the link goes silent: set P20, P21 and P22 again from the keypad.</li><li>ServMod ist ein unabhängiges Werkzeug. Es wird nicht von Siemens hergestellt, unterstützt oder genehmigt.</li></ul>
+<ul><li>USS-Protokoll, 9600 8E1 (P22 = 2), Adresse in P21 (0-30).</li><li>USS muss manuell auf dem Umrichterbedienfeld eingeschaltet werden. Die App ändert P20 nicht. Verwenden Sie das einfache Protokoll: P20 = 000 oder 001. Setzen Sie P22 vor P20.</li><li>49 Parameter (P00-P52). Der letzte Störungscode ist P48; es gibt keine Störhistorie.</li><li>Fabrikreset funktioniert über die Verbindung. Danach ist P41 = 1 und die Verbindung wird stumm: Setzen Sie P20, P21 und P22 erneut vom Bedienfeld aus.</li><li>ServMod ist ein unabhängiges Werkzeug. Es wird nicht von Siemens hergestellt, unterstützt oder genehmigt.</li></ul>
 <p>Gleiche Marke: <a href="/de/equipment/siemens-sinamics-v20.html">Siemens SINAMICS V20</a>, <a href="/de/equipment/siemens-op17.html">Siemens OP17 operator panel</a>, <a href="/de/equipment/siemens-micromaster-420.html">Siemens MICROMASTER 420</a>.</p>
 <p>Verwenden Sie einen anderen Umrichter? <a href="/de/requests.html">Teilen Sie uns mit, welchen</a>. Sehen Sie auch die benötigten <a href="/de/connect.html#cables">Kabel und Adapter</a>.</p>
 </div></div>

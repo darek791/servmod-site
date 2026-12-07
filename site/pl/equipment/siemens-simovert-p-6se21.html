@@ -4,14 +4,14 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Kopia zapasowa i przywracanie parametrów Siemens SIMOVERT P 6SE21 z telefonu z Androidem - ServMod</title>
-<meta name="description" content="Siemens SIMOVERT P 6SE21: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a drive: read, write, control and factory reset.">
+<meta name="description" content="Siemens SIMOVERT P 6SE21: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski sterownicze) oraz wykonać kopię zapasową, porównać i przywrócić jego parametry za pomocą aplikacji ServMod. Przetestowano na falowniku: odczyt, zapis, sterowanie i reset fabryczny.">
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://servmod.com/pl/equipment/siemens-simovert-p-6se21.html">
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
-<meta property="og:title" content="Kopia zapasowa i przywracanie parametrów Siemens SIMOVERT P 6SE21 z telefonu z Androidem - ServMod"><meta property="og:description" content="Siemens SIMOVERT P 6SE21: how to connect it to an Android phone (wiring, adapter, terminals) and back up, compare and restore its parameters with the ServMod app. Tested on a drive: read, write, control and factory reset.">
+<meta property="og:title" content="Kopia zapasowa i przywracanie parametrów Siemens SIMOVERT P 6SE21 z telefonu z Androidem - ServMod"><meta property="og:description" content="Siemens SIMOVERT P 6SE21: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski sterownicze) oraz wykonać kopię zapasową, porównać i przywrócić jego parametry za pomocą aplikacji ServMod. Przetestowano na falowniku: odczyt, zapis, sterowanie i reset fabryczny.">
 <meta property="og:url" content="https://servmod.com/equipment/siemens-simovert-p-6se21.html"><meta name="p:domain_verify" content="d3d0d5627071baaf4ef495d2c081324a"><meta property="og:image" content="https://servmod.com/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 
@@ -28,7 +28,7 @@
 <p class="hint"><a href="/pl/equipment.html">Obsługiwane urządzenia</a> / Siemens SIMOVERT P 6SE21</p>
 <h1>Kopia zapasowa i przywracanie parametrów Siemens SIMOVERT P 6SE21 z telefonu z Androidem</h1>
 <p class="intro">Wykonaj kopię zapasową ustawień Siemens SIMOVERT P 6SE21 na swoim telefonie, a następnie przywróć je do zapasowego falownika w kilka minut. Nie potrzebujesz laptopa, sygnału komórkowego ani oprogramowania do instalacji na komputerze.</p>
-<p><span class="st test">Tested on a drive</span> Tested on a drive: read, write, control and factory reset.</p>
+<p><span class="st test">Sprawdzone na falowniku</span> Sprawdzone na falowniku: odczyt, zapis, sterowanie i reset do ustawień fabrycznych.</p>
 <p class="actions"><a class="btn" data-dl href="/pl/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Pobierz za darmo na Androida</a><a class="btn ghost" href="/pl/connect.html#p6se21">Wszystkie schematy podłączeń</a></p>
 <h2>Jak to podłączyć</h2>
 <ul><li>Adapter USB-RS485 na złączu X11, zaciski 14 i 15, przy 0 V na X11.22. Zamień A i B jeśli falownik pozostaje wyciszony.</li><li>Kanał RS-485 ServMod Box do tych samych zacisków.</li></ul>
@@ -37,7 +37,7 @@
 <h2>Co można z nim zrobić w ServMod</h2>
 <ul><li>Odczytaj wszystkie parametry i zapisz je jako kopię zapasową w telefonie. Za darmo.</li><li>Porównaj kopię zapasową z falownikiem i zobacz każdą różnicę. Free.</li><li>Oglądaj wartości na żywo i historię awarii oraz wyszukuj przyczyny awarii. Za darmo.</li><li>Edytuj parametry, przywróć kopię zapasową do nowego falownika, uruchom silnik ręcznie i resetuj błędy. Część planu Pro.</li></ul>
 <h2>Warto wiedzieć</h2>
-<ul><li>Protokół USS, 9600 8E1 (P22 = 2), adres w P21 (0-30).</li><li>USS must be switched on by hand on the drive keypad. The app does not change P20. Use the simple protocol: P20 = 000 or 001. Set P22 before P20.</li><li>49 parameters (P00-P52). The last fault code is P48; there is no fault history.</li><li>Factory reset works over the link. After it P41 = 1 and the link goes silent: set P20, P21 and P22 again from the keypad.</li><li>ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Siemens.</li></ul>
+<ul><li>Protokół USS, 9600 8E1 (P22 = 2), adres w P21 (0-30).</li><li>USS musi być włączony ręcznie za pomocą panelu sterowania falownika. Aplikacja nie zmienia P20. Użyj prostego protokołu: P20 = 000 lub 001. Ustaw P22 przed P20.</li><li>49 parametrów (P00-P52). Ostatni kod błędu to P48; brak historii błędów.</li><li>Reset fabryczny działa przez link. Po jego wykonaniu P41 = 1 i link jest wyciszony: ustaw ponownie P20, P21 i P22 z panelu sterowania.</li><li>ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Siemens.</li></ul>
 <p>Ta sama marka: <a href="/pl/equipment/siemens-sinamics-v20.html">Siemens SINAMICS V20</a>, <a href="/pl/equipment/siemens-op17.html">Siemens OP17 operator panel</a>, <a href="/pl/equipment/siemens-micromaster-420.html">Siemens MICROMASTER 420</a>.</p>
 <p>Używasz innego falownika? <a href="/pl/requests.html">Powiedz nam, którego potrzebujesz</a>. Zobacz także <a href="/pl/connect.html#cables">kable i adaptery</a>, których potrzebujesz.</p>
 </div></div>
@@ -49,7 +49,7 @@
     <div><h4>Pomoc</h4><ul><li><a href="/pl/support.html">Pomoc techniczna</a></li><li><a href="/pl/support.html#faq">FAQ</a></li><li><a href="/pl/requests.html">Zapytania</a></li><li><a href="/pl/about.html">O nas</a></li></ul></div>
     <div><h4>Prawne</h4><ul><li><a href="/terms.html">Warunki użytkowania</a></li><li><a href="/privacy.html">Polityka prywatności</a></li><li><a href="/app-privacy.html">Polityka prywatności aplikacji</a></li><li><a href="/delete-data.html">Usuń dane</a></li><li><a href="/refunds.html">Zwroty</a></li><li><a href="/licence.html">Licencja</a></li></ul></div>
   </div>
-  <p class="fine">ServMod is an independent tool. It is not made, approved or supported by Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell or any other manufacturer. Product and company names belong to their owners. Use it at your own risk and bench-test before working on production equipment; it is not a safety function and not an emergency stop. App release 0.99.351, in testing. Created by Dariusz Grabowski, United Kingdom.</p>
+  <p class="fine">ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i testuj na stole testowym przed pracą na urządzeniach produkcyjnych; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.351, w testach. Autor: Dariusz Grabowski, Wielka Brytania.</p>
 </div><p class="fine langs" style="text-align:center">Język: <a href="/equipment/siemens-simovert-p-6se21.html" hreflang="en" lang="en">English</a> · <strong>Polski</strong> · <a href="/de/equipment/siemens-simovert-p-6se21.html" hreflang="de" lang="de">Deutsch</a> · <a href="/es/equipment/siemens-simovert-p-6se21.html" hreflang="es" lang="es">Español</a> · <a href="/pt/equipment/siemens-simovert-p-6se21.html" hreflang="pt" lang="pt">Português (Brasil)</a> · <a href="/fr/equipment/siemens-simovert-p-6se21.html" hreflang="fr" lang="fr">Français</a> · <a href="/it/equipment/siemens-simovert-p-6se21.html" hreflang="it" lang="it">Italiano</a></p></footer>
 <script src="/site.js?v=ae200504" defer></script>
 </body>
