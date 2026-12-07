@@ -34280,5 +34280,100 @@
 "en": "Sicherung erstellen, vergleichen, bearbeiten, wiederherstellen und den Motor an Umrichtern von Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance und Yaskawa manuell betreiben sowie Störungsursachen nachschlagen. An echten Umrichtern getestet: Hitachi L200, WL200 und WJ-C1, Allen-Bradley PowerFlex 40 und 525, Danfoss FC 280, FC 302 und VLT 2800, Lenze 8400 über CAN, Mitsubishi FR-E800 und Siemens MM420 und SIMOVERT P 6SE21. Teilweise getestet: Hitachi WJ200 und SJ200, Danfoss FC 51 und Schneider ATV320. Der Rest wurde aus den Handbüchern erstellt und noch nicht an einem Umrichter ausprobiert; jeder Umrichter hat seinen eigenen Status auf der Seite 'Umrichter'.",
 "tr": "Sicherung erstellen, vergleichen, bearbeiten, wiederherstellen und den Motor an Frequenzumrichtern von Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance und Yaskawa manuell betreiben sowie Störungsursachen nachschlagen. An echten Umrichtern getestet: Hitachi L200, WL200 und WJ-C1, Allen-Bradley PowerFlex 40 und 525, Danfoss FC 280, FC 302 und VLT 2800, Lenze 8400 über CAN, Mitsubishi FR-E800 und Siemens MM420 und SIMOVERT P 6SE21. Teilweise getestet: Hitachi WJ200 und SJ200, Danfoss FC 51 und Schneider ATV320. Der Rest wurde aus den Handbüchern erstellt und noch nicht an einem Umrichter ausprobiert; jeder Umrichter hat seinen eigenen Status auf der Seite 'Umrichter'.",
 "v": 3
+},
+"2bebcb335283e462": {
+"en": "[1]Recommended[/1]",
+"tr": "[1]Empfohlen[/1]",
+"v": 3
+},
+"e240e8bcf213a1a7": {
+"en": "Get it on Google Play",
+"tr": "Auf Google Play herunterladen",
+"v": 3
+},
+"291e91fd5aa41f8f": {
+"en": "Updates come from the store.",
+"tr": "Updates erfolgen über den Store.",
+"v": 3
+},
+"4559b04a3ac2d2c7": {
+"en": "[1][s1] Direct APK download[/1]",
+"tr": "[1][s1] Direkter APK-Download[/1]",
+"v": 3
+},
+"45079c4998501ad1": {
+"en": "If Play Protect blocks the installation",
+"tr": "Wenn Play Protect die Installation blockiert",
+"v": 3
+},
+"bb9ec27fb12cb026": {
+"en": "[1]Direct APK download[/1] (beta and the latest fixes)",
+"tr": "[1]Direkter APK-Download[/1] (Beta und aktuellste Fehlerbehebungen)",
+"v": 3
+},
+"cf4d8a0dea5ada07": {
+"en": "Google Play and the Google Play logo are trademarks of Google LLC.",
+"tr": "Google Play und das Google Play Logo sind Marken von Google LLC.",
+"v": 3
+},
+"32a0db0a6c0b5f0d": {
+"en": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: kopia zapasowa i zapis z telefonu Android - ServMod",
+"tr": "JUMO safetyM STB/STW 701150 Temperaturbegrenzer: Sicherung und Speichern vom Android-Telefon - ServMod",
+"v": 3
+},
+"1ef1c509dd89db49": {
+"en": "Pick one source and stay with it: the Play version and the website APK are signed differently, so one cannot update the other.",
+"tr": "Wählen Sie eine Quelle und bleiben Sie dabei: Die Play-Version und die Website-APK sind unterschiedlich signiert, sodass eine nicht die andere aktualisieren kann.",
+"v": 3
+},
+"a3c345d9b134c687": {
+"en": "O que cada parte do ServMod faz hoje (28 ferramentas). Os status são honestos: a versão 0.99.351 está em teste, e os módulos marcados como Rascunho ainda não foram testados em equipamentos reais.",
+"tr": "Was jede Komponente von ServMod heute macht (28 Werkzeuge). Die Statusangaben sind ehrlich: Version 0.99.351 befindet sich im Feldtest, und Module, die als DraftEntwurf[/Draft] gekennzeichnet sind, wurden noch nicht an realen Geräten getestet.",
+"v": 3
+},
+"59ca93b82e8775de": {
+"en": "Cosa fa ServMod oggi (28 strumenti). Le etichette di stato sono oneste: la versione 0.99.351 è in prova sul campo, e i moduli contrassegnati come Bozza non sono ancora stati testati su apparecchiature reali.",
+"tr": "Was jede Komponente von ServMod heute macht (28 Werkzeuge). Die Statusangaben sind ehrlich: Version 0.99.351 befindet sich im Feldtest, und Module, die als DraftEntwurf[/Draft] gekennzeichnet sind, wurden noch nicht an realen Geräten getestet.",
+"v": 3
+},
+"ccea00f9dda1d552": {
+"en": "Pick one source and stay with it: the Play version and the website APK are signed differently, so one cannot update the other. To switch, make a backup in the app first, uninstall, then install the other one.",
+"tr": "Wählen Sie eine Quelle und bleiben Sie dabei: Die Play-Version und die Website-APK sind unterschiedlich signiert, sodass eine nicht die andere aktualisieren kann. Um zu wechseln, erstellen Sie zuerst ein SicherungBackup[/Sicherung] in der App, deinstallieren Sie sie und installieren Sie dann die andere.",
+"v": 3
+},
+"490c665160617e90": {
+"en": "Para qué sirve cada parte de ServMod hoy (28 herramientas). Las etiquetas de estado son honestas: la versión 0.99.351 está en pruebas, y los módulos marcados como Borrador no se han probado aún con equipos reales.",
+"tr": "Was jede Komponente von ServMod heute macht (28 Werkzeuge). Die Statusangaben sind ehrlich: Version 0.99.351 befindet sich im Testbetrieb, und Module, die als DraftBorrador[/Draft] gekennzeichnet sind, wurden noch nicht mit realen Geräten getestet.",
+"v": 3
+},
+"28763b55cd98923a": {
+"en": "When you install the APK, Play Protect may ask to scan the file or may block the installation, for example on a company network. Then install over mobile data or another network, or switch off Play Protect scanning while you install.",
+"tr": "Beim Installieren der APK kann Play Protect dazu auffordern, die Datei zu scannen oder die Installation beispielsweise in einem Unternehmensnetzwerk blockieren. Installieren Sie dann über mobile Daten oder ein anderes Netzwerk, oder deaktivieren Sie die Play-Protect-Überprüfung während der Installation.",
+"v": 3
+},
+"ee8c00d94d22ff37": {
+"en": "Tap [1]Direct APK download[/1] and wait for the file. Chrome says the file might be harmful, as it does for every APK. Tap [2]Download anyway[/2]. If you downloaded it before, Chrome asks \"Download file again?\": tap [3]Download again[/3].",
+"tr": "TippenTap[/Tippen] auf [1]Direkter APK-Download[/1] und warten Sie auf die Datei. Chrome meldet, dass die Datei schädlich sein könnte, wie bei jeder APK. TippenTap[/Tippen] auf [2]Dennoch herunterladen[/2]. Wenn Sie sie bereits heruntergeladen haben, fragt Chrome: „Datei erneut herunterladen?“: TippenTap[/Tippen] auf [3]Erneut herunterladen[/3].",
+"v": 3
+},
+"d0eac08e7b196b4a": {
+"en": "These steps are for the direct APK download. Android shows a few warnings for every app installed from outside the store. If you want none of them, install from Google Play instead. In every screenshot below, the orange frame marks what to tap.",
+"tr": "Diese Schritte gelten für den direkten APK-Download. Android zeigt bei jeder App, die außerhalb des Stores installiert wird, einige Warnungen an. Wenn Sie keine davon wünschen, installieren Sie sie stattdessen aus Google Play. In jedem Screenshot unten markiert der orangefarbene Rahmen, was tippentap[/tippen] werden soll.",
+"v": 3
+},
+"953be5f07fbae3b7": {
+"en": "ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni ningún otro fabricante. Los nombres de productos y empresas pertenecen a sus respectivos propietarios. Úselo bajo su propio riesgo y pruébelo en un banco antes de trabajar en equipos de producción; no es una función de seguridad ni un paro de emergencia. Versión de la aplicación 0.99.351, en pruebas. Autor: Dariusz Grabowski, Reino Unido.",
+"tr": "ServMod ist ein unabhängiges Werkzeug. Es wird nicht von Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell oder einem anderen Hersteller hergestellt, genehmigt oder unterstützt. Produkt- und Firmennamen gehören ihren jeweiligen Eigentümern. Verwenden Sie es auf eigenes Risiko und testen Sie es am Prüfstand, bevor Sie an Produktionsanlagen arbeiten; es ist keine Sicherheitsfunktion und kein Not-Aus. App Version 0.99.351, im Test. Autor: Dariusz Grabowski, Vereinigtes Königreich.",
+"v": 3
+},
+"38dca1761eea5c65": {
+"en": "ServMod ist ein unabhängiges Werkzeug. Es wird nicht von Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell oder einem anderen Hersteller hergestellt, genehmigt oder unterstützt. Produkt- und Firmennamen gehören ihren jeweiligen Eigentümern. Verwenden Sie es auf eigenes Risiko und testen Sie es am Prüfstand, bevor Sie an Produktionsanlagen arbeiten; es ist keine Sicherheitsfunktion und kein Not-Aus. App Version 0.99.351, im Test. Autor: Dariusz Grabowski, Vereinigtes Königreich.",
+"tr": "ServMod ist ein unabhängiges Werkzeug. Es wird nicht von Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell oder einem anderen Hersteller hergestellt, genehmigt oder unterstützt. Produkt- und Firmennamen gehören ihren jeweiligen Eigentümern. Verwenden Sie es auf eigenes Risiko und testen Sie es am Prüfstand, bevor Sie an Produktionsanlagen arbeiten; es ist keine Sicherheitsfunktion und kein Not-Aus. App Version 0.99.351, im Test. Autor: Dariusz Grabowski, Vereinigtes Königreich.",
+"v": 3
+},
+"62211b483264f2f3": {
+"en": "Faça backup, compare, edite, restaure e execute o motor manualmente em inversores de frequência de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance e Yaskawa, e procure as causas de falhas. Testado em inversores reais: Hitachi L200, WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525, Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 e Siemens MM420 e SIMOVERT P 6SE21. Parcialmente testado: Hitachi WJ200 e SJ200, Danfoss FC 51 e Schneider ATV320. O restante é construído a partir dos manuais e ainda não foi testado em um inversor; cada inversor tem seu próprio status na página de Inversores.",
+"tr": "Erstellen Sie eine Sicherung, vergleichen, bearbeiten, wiederherstellen Sie und steuern Sie den Motor manuell in Frequenzumrichtern von Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance und Yaskawa, und suchen Sie nach Ursachen für Störungen. Getestet an realen Umrichtern: Hitachi L200, WL200 und WJ-C1, Allen-Bradley PowerFlex 40 und 525, Danfoss FC 280, FC 302 und VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 und Siemens MM420 und SIMOVERT P 6SE21. Teilweise getestet: Hitachi WJ200 und SJ200, Danfoss FC 51 und Schneider ATV320. Der Rest basiert auf Handbüchern und wurde noch nicht an einem Umrichter getestet; jeder Umrichter hat seinen eigenen Status auf der Seite Inverter.",
+"v": 3
 }
 }

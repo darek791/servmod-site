@@ -34250,5 +34250,145 @@
 "en": "Sicherung erstellen, vergleichen, bearbeiten, wiederherstellen und den Motor an Umrichtern von Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance und Yaskawa manuell betreiben sowie Störungsursachen nachschlagen. An echten Umrichtern getestet: Hitachi L200, WL200 und WJ-C1, Allen-Bradley PowerFlex 40 und 525, Danfoss FC 280, FC 302 und VLT 2800, Lenze 8400 über CAN, Mitsubishi FR-E800 und Siemens MM420 und SIMOVERT P 6SE21. Teilweise getestet: Hitachi WJ200 und SJ200, Danfoss FC 51 und Schneider ATV320. Der Rest wurde aus den Handbüchern erstellt und noch nicht an einem Umrichter ausprobiert; jeder Umrichter hat seinen eigenen Status auf der Seite 'Umrichter'.",
 "tr": "Criar, comparar, editar, restaurar backup e operar o motor manualmente em inversores de frequência de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance e Yaskawa, além de pesquisar causas de falhas. Testado em inversores reais: Hitachi L200, WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525, Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 e Siemens MM420 e SIMOVERT P 6SE21. Parcialmente testado: Hitachi WJ200 e SJ200, Danfoss FC 51 e Schneider ATV320. O restante foi criado a partir dos manuais e ainda não foi testado em um inversor; cada inversor tem seu próprio status na página 'Inversores'.",
 "v": 3
+},
+"2bebcb335283e462": {
+"en": "[1]Recommended[/1]",
+"tr": "[1]Recomendado[/1]",
+"v": 3
+},
+"e240e8bcf213a1a7": {
+"en": "Get it on Google Play",
+"tr": "Obtenha no Google Play",
+"v": 3
+},
+"291e91fd5aa41f8f": {
+"en": "Updates come from the store.",
+"tr": "As atualizações vêm da loja.",
+"v": 3
+},
+"4559b04a3ac2d2c7": {
+"en": "[1][s1] Direct APK download[/1]",
+"tr": "[1][s1] Download direto do APK[/1]",
+"v": 3
+},
+"45079c4998501ad1": {
+"en": "If Play Protect blocks the installation",
+"tr": "Se o Play Protect bloquear a instalação",
+"v": 3
+},
+"bb9ec27fb12cb026": {
+"en": "[1]Direct APK download[/1] (beta and the latest fixes)",
+"tr": "[1]Download direto do APK[/1] (beta e as últimas correções)",
+"v": 3
+},
+"cf4d8a0dea5ada07": {
+"en": "Google Play and the Google Play logo are trademarks of Google LLC.",
+"tr": "Google Play e o logotipo do Google Play são marcas registradas da Google LLC.",
+"v": 3
+},
+"32a0db0a6c0b5f0d": {
+"en": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: kopia zapasowa i zapis z telefonu Android - ServMod",
+"tr": "Controlador de temperatura JUMO safetyM STB/STW 701150: backup e gravação a partir do telefone Android - ServMod",
+"v": 3
+},
+"1ef1c509dd89db49": {
+"en": "Pick one source and stay with it: the Play version and the website APK are signed differently, so one cannot update the other.",
+"tr": "Escolha uma fonte e mantenha-se com ela: a versão do Play e o APK do site são assinados de forma diferente, então um não pode atualizar o outro.",
+"v": 3
+},
+"03f630a333cacf89": {
+"en": "RS-485 através do ServMod Box. Conecte na porta RJ45 sob a tampa de borracha ao lado do teclado: o pino 5 é A (+), o pino 6 é B (-).",
+"tr": "RS-485 através do ServMod Box. Conecte na porta RJ45 sob a tampa de borracha ao lado do teclado: o pino 5 é A (+), o pino 6 é B (-).",
+"v": 3
+},
+"cd4fb4a3fc289aeb": {
+"en": "RS-485 über die ServMod Box. In den RJ45-Anschluss unter der Gummikappe neben dem Bedienfeld stecken: Pin 5 ist A (+), Pin 6 ist B (-).",
+"tr": "RS-485 über die ServMod Box. In den RJ45-Anschluss unter der Gummikappe neben dem Bedienfeld stecken: Pin 5 ist A (+), Pin 6 ist B (-).",
+"v": 3
+},
+"772782c7d9fd2d7d": {
+"en": "RS-485 a través del ServMod Box. Conecte al puerto RJ45 debajo de la cubierta de goma junto al teclado: el pin 5 es A (+), el pin 6 es B (-).",
+"tr": "RS-485 a través del ServMod Box. Conecte al puerto RJ45 debajo de la cubierta de goma junto al teclado: el pin 5 es A (+), el pin 6 es B (-).",
+"v": 3
+},
+"b891e9c2e88a96cb": {
+"en": "RS-485 tramite la ServMod Box. Collegare alla porta RJ45 sotto la copertura in gomma accanto al tastierino: il pin 5 è A (+), il pin 6 è B (-).",
+"tr": "RS-485 tramite la ServMod Box. Collegare alla porta RJ45 sotto la copertura in gomma accanto al tastierino: il pin 5 è A (+), il pin 6 è B (-).",
+"v": 3
+},
+"0e2467698ff361a0": {
+"en": "Reset de fábrica funciona através da conexão. Após a execução, P41 = 1 e a conexão fica silenciosa: defina P20, P21 e P22 novamente pelo teclado.",
+"tr": "Reset de fábrica funciona através da conexão. Após a execução, P41 = 1 e a conexão fica silenciosa: defina P20, P21 e P22 novamente pelo teclado.",
+"v": 3
+},
+"e50f4992763e2c24": {
+"en": "Fabrikreset funktioniert über die Verbindung. Danach ist P41 = 1 und die Verbindung wird stumm: Setzen Sie P20, P21 und P22 erneut vom Bedienfeld aus.",
+"tr": "Fabrikreset funktioniert über die Verbindung. Danach ist P41 = 1 und die Verbindung wird stumm: Setzen Sie P20, P21 und P22 erneut vom Bedienfeld aus.",
+"v": 3
+},
+"59ca93b82e8775de": {
+"en": "Cosa fa ServMod oggi (28 strumenti). Le etichette di stato sono oneste: la versione 0.99.351 è in prova sul campo, e i moduli contrassegnati come Bozza non sono ancora stati testati su apparecchiature reali.",
+"tr": "O que o ServMod faz hoje (28 ferramentas). As etiquetas de status são honestas: a versão 0.99.351 está em teste de campo, e os módulos marcados como Rascunho ainda não foram testados em equipamentos reais.",
+"v": 3
+},
+"ccea00f9dda1d552": {
+"en": "Pick one source and stay with it: the Play version and the website APK are signed differently, so one cannot update the other. To switch, make a backup in the app first, uninstall, then install the other one.",
+"tr": "Escolha uma fonte e mantenha-se nela: a versão do Play e o APK do site são assinados de forma diferente, então um não pode atualizar o outro. Para mudar, faça um backup no aplicativo primeiro, desinstale e instale o outro.",
+"v": 3
+},
+"28763b55cd98923a": {
+"en": "When you install the APK, Play Protect may ask to scan the file or may block the installation, for example on a company network. Then install over mobile data or another network, or switch off Play Protect scanning while you install.",
+"tr": "Ao instalar o APK, o Play Protect pode pedir para escanear o arquivo ou pode bloquear a instalação, por exemplo em uma rede corporativa. Então instale usando dados móveis ou outra rede, ou desligue a verificação do Play Protect durante a instalação.",
+"v": 3
+},
+"ee8c00d94d22ff37": {
+"en": "Tap [1]Direct APK download[/1] and wait for the file. Chrome says the file might be harmful, as it does for every APK. Tap [2]Download anyway[/2]. If you downloaded it before, Chrome asks \"Download file again?\": tap [3]Download again[/3].",
+"tr": "Toque em [1]Download direto do APK[/1] e espere pelo arquivo. O Chrome diz que o arquivo pode ser prejudicial, como faz com todos os APKs. Toque em [2]Fazer download de qualquer forma[/2]. Se você já baixou antes, o Chrome pergunta \"Baixar o arquivo novamente?\": toque em [3]Baixar novamente[/3].",
+"v": 3
+},
+"d0eac08e7b196b4a": {
+"en": "These steps are for the direct APK download. Android shows a few warnings for every app installed from outside the store. If you want none of them, install from Google Play instead. In every screenshot below, the orange frame marks what to tap.",
+"tr": "Esses passos são para o download direto do APK. O Android mostra alguns avisos para cada aplicativo instalado fora da loja. Se você não quiser nenhum deles, instale pelo Google Play. Em todas as capturas de tela abaixo, a moldura laranja marca o que tocar.",
+"v": 3
+},
+"a79661f72cd2cca3": {
+"en": "Limitatore di temperatura JUMO safetyM STB/STW 701150: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Testato: tutte le funzioni dell'app funzionano su un modulo di test (29 novembre 2026). Non testare su un modulo che protegge un",
+"tr": "Limitatore di temperatura JUMO safetyM STB/STW 701150: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Testato: tutte le funzioni dell'app funzionano su un modulo di test (29 novembre 2026). Non testare su un modulo che protegge un",
+"v": 3
+},
+"e749e04c7ce9f59c": {
+"en": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testować na module chroniącym",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testować na module chroniącym",
+"v": 3
+},
+"00674a59fddb012d": {
+"en": "JUMO safetyM STB/STW 701150 limitador de temperatura: como conectá-lo a um telefone Android (fiação, adaptador, bornes de controle) e fazer backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado: todas as funções do aplicativo funcionam em um módulo de teste (29 de novembro de 2026). Não testar em um módulo que protege um",
+"tr": "JUMO safetyM STB/STW 701150 limitador de temperatura: como conectá-lo a um telefone Android (fiação, adaptador, bornes de controle) e fazer backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado: todas as funções do aplicativo funcionam em um módulo de teste (29 de novembro de 2026). Não testar em um módulo que protege um",
+"v": 3
+},
+"e871fed1602bde7c": {
+"en": "JUMO safetyM STB/STW 701150 Temperaturregler: wie verbinde ich es mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Getestet: Alle Funktionen der App funktionieren auf einem Testmodul (29 November 2026). Nicht an einem Modul testen, das einen",
+"tr": "Controlador de temperatura JUMO safetyM STB/STW 701150: como conectá-lo a um telefone Android (cablagem, adaptador, bornes) e criar um backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado: todas as funções do aplicativo funcionam em um módulo de teste (29 de novembro de 2026). Não testar em um módulo que protege um",
+"v": 3
+},
+"5016ebd41153ecf7": {
+"en": "JUMO safetyM STB/STW 701150 régulateur de température : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé : toutes les fonctions de l'application fonctionnent sur un module de test (29 novembre 2026). Ne pas tester sur un module qui protège un",
+"tr": "Contrôleur de température JUMO safetyM STB/STW 701150 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé : toutes les fonctions de l'application fonctionnent sur un module de test (29 novembre 2026). Ne pas tester sur un module qui protège un",
+"v": 3
+},
+"af3caaa3f8d0c68c": {
+"en": "Limitador de temperatura JUMO safetyM STB/STW 701150: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado: todas las funciones de la aplicación funcionan en un módulo de prueba (29 de noviembre de 2026). No probar en un módulo que proteja a",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado: todas las funciones de la aplicación funcionan en un módulo de prueba (29 de noviembre de 2026). No probar en un módulo que proteja a",
+"v": 3
+},
+"38dca1761eea5c65": {
+"en": "ServMod ist ein unabhängiges Werkzeug. Es wird nicht von Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell oder einem anderen Hersteller hergestellt, genehmigt oder unterstützt. Produkt- und Firmennamen gehören ihren jeweiligen Eigentümern. Verwenden Sie es auf eigenes Risiko und testen Sie es am Prüfstand, bevor Sie an Produktionsanlagen arbeiten; es ist keine Sicherheitsfunktion und kein Not-Aus. App Version 0.99.351, im Test. Autor: Dariusz Grabowski, Vereinigtes Königreich.",
+"tr": "ServMod é uma ferramenta independente. Não é fabricado, aprovado ou suportado por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ou qualquer outro fabricante. Os nomes de produtos e empresas pertencem a seus respectivos proprietários. Use por sua conta e risco e teste em um bancada de testes antes de trabalhar em equipamentos de produção; não é uma função de segurança e nem um desligamento de emergência. Versão do aplicativo 0.99.351, em teste. Autor: Dariusz Grabowski, Reino Unido.",
+"v": 3
+},
+"a418a34c4e5ca5f9": {
+"en": "ServMod est un outil indépendant. Il n'est pas fabriqué, approuvé ou supporté par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni aucun autre fabricant. Les noms de produits et d'entreprises appartiennent à leurs propriétaires. Utilisez-le à vos propres risques et testez-le en banc avant de travailler sur des équipements de production ; ce n'est pas une fonction de sécurité et pas un arrêt d'urgence. Version de l'application 0.99.351, en test. Auteur : Dariusz Grabowski, Royaume-Uni.",
+"tr": "ServMod est un outil indépendant. Il n'est pas fabriqué, approuvé ou supporté par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni aucun autre fabricant. Les noms de produits et d'entreprises appartiennent à leurs propriétaires. Utilisez-le à vos propres risques et testez-le en banc avant de travailler sur des équipements de production ; ce n'est pas une fonction de sécurité et pas un arrêt d'urgence. Version de l'application 0.99.351, en test. Auteur : Dariusz Grabowski, Royaume-Uni.",
+"v": 3
 }
 }

@@ -34255,5 +34255,75 @@
 "en": "Sicherung erstellen, vergleichen, bearbeiten, wiederherstellen und den Motor an Umrichtern von Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance und Yaskawa manuell betreiben sowie Störungsursachen nachschlagen. An echten Umrichtern getestet: Hitachi L200, WL200 und WJ-C1, Allen-Bradley PowerFlex 40 und 525, Danfoss FC 280, FC 302 und VLT 2800, Lenze 8400 über CAN, Mitsubishi FR-E800 und Siemens MM420 und SIMOVERT P 6SE21. Teilweise getestet: Hitachi WJ200 und SJ200, Danfoss FC 51 und Schneider ATV320. Der Rest wurde aus den Handbüchern erstellt und noch nicht an einem Umrichter ausprobiert; jeder Umrichter hat seinen eigenen Status auf der Seite 'Umrichter'.",
 "tr": "Crear, comparar, editar y restaurar copias de seguridad, y operar el motor manualmente en variadores de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance y Yaskawa, así como buscar las causas de los fallos. Probado en variadores reales: Hitachi L200, WL200 y WJ-C1, Allen-Bradley PowerFlex 40 y 525, Danfoss FC 280, FC 302 y VLT 2800, Lenze 8400 a través de CAN, Mitsubishi FR-E800 y Siemens MM420 y SIMOVERT P 6SE21. Parcialmente probado: Hitachi WJ200 y SJ200, Danfoss FC 51 y Schneider ATV320. El resto se ha creado a partir de los manuales y aún no se ha probado en un variador; cada variador tiene su propio estado en la página 'Variadores'.",
 "v": 3
+},
+"2bebcb335283e462": {
+"en": "[1]Recommended[/1]",
+"tr": "[1]Recomendado[/1]",
+"v": 3
+},
+"e240e8bcf213a1a7": {
+"en": "Get it on Google Play",
+"tr": "Descárgalo en Google Play",
+"v": 3
+},
+"291e91fd5aa41f8f": {
+"en": "Updates come from the store.",
+"tr": "Las actualizaciones provienen de la tienda.",
+"v": 3
+},
+"4559b04a3ac2d2c7": {
+"en": "[1][s1] Direct APK download[/1]",
+"tr": "[1][s1] Descarga directa del APK[/1]",
+"v": 3
+},
+"45079c4998501ad1": {
+"en": "If Play Protect blocks the installation",
+"tr": "Si Play Protect bloquea la instalación",
+"v": 3
+},
+"bb9ec27fb12cb026": {
+"en": "[1]Direct APK download[/1] (beta and the latest fixes)",
+"tr": "[1]Descarga directa del APK[/1] (beta y las últimas correcciones)",
+"v": 3
+},
+"cf4d8a0dea5ada07": {
+"en": "Google Play and the Google Play logo are trademarks of Google LLC.",
+"tr": "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+"v": 3
+},
+"32a0db0a6c0b5f0d": {
+"en": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: kopia zapasowa i zapis z telefonu Android - ServMod",
+"tr": "JUMO safetyM STB/STW 701150 limitador de temperatura: copia de seguridad y grabación desde un teléfono Android - ServMod",
+"v": 3
+},
+"1ef1c509dd89db49": {
+"en": "Pick one source and stay with it: the Play version and the website APK are signed differently, so one cannot update the other.",
+"tr": "Elige una fuente y mantente con ella: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro.",
+"v": 3
+},
+"03f630a333cacf89": {
+"en": "RS-485 através do ServMod Box. Conecte na porta RJ45 sob a tampa de borracha ao lado do teclado: o pino 5 é A (+), o pino 6 é B (-).",
+"tr": "RS-485 a través del ServMod Box. Conecta en el puerto RJ45 bajo la tapa de goma junto al teclado: el pin 5 es A (+), el pin 6 es B (-).",
+"v": 3
+},
+"6a36138ba70c6ef4": {
+"en": "Reset fabryczny działa przez link. Po jego wykonaniu P41 = 1 i link jest wyciszony: ustaw ponownie P20, P21 i P22 z panelu sterowania.",
+"tr": "El restablecimiento de fábrica funciona a través del enlace. Después de ejecutarlo, P41 = 1 y el enlace se silencia: vuelve a configurar P20, P21 y P22 desde el panel de control.",
+"v": 3
+},
+"ccea00f9dda1d552": {
+"en": "Pick one source and stay with it: the Play version and the website APK are signed differently, so one cannot update the other. To switch, make a backup in the app first, uninstall, then install the other one.",
+"tr": "Elige una fuente y mantente con ella: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro. Para cambiar, haz una copia de seguridad en la aplicación primero, desinstala y luego instala la otra.",
+"v": 3
+},
+"28763b55cd98923a": {
+"en": "When you install the APK, Play Protect may ask to scan the file or may block the installation, for example on a company network. Then install over mobile data or another network, or switch off Play Protect scanning while you install.",
+"tr": "Cuando instales el APK, Play Protect podría pedirte escanear el archivo o bloquear la instalación, por ejemplo en una red de empresa. Luego instala a través de datos móviles u otra red, o desactiva el escaneo de Play Protect mientras instalas.",
+"v": 3
+},
+"ee8c00d94d22ff37": {
+"en": "Tap [1]Direct APK download[/1] and wait for the file. Chrome says the file might be harmful, as it does for every APK. Tap [2]Download anyway[/2]. If you downloaded it before, Chrome asks \"Download file again?\": tap [3]Download again[/3].",
+"tr": "Toca [1]Descarga directa del APK[/1] y espera al archivo. Chrome dice que el archivo podría ser dañino, como lo hace con todos los APK. Toca [2]Descargar de todas formas[/2]. Si ya lo descargaste antes, Chrome pregunta \"¿Volver a descargar el archivo?\": toca [3]Volver a descargar[/3].",
+"v": 3
 }
 }
