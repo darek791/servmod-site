@@ -6,6 +6,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 OUT = os.environ.get("OUT", os.path.join(HERE, "..", "site"))
 DOMAIN = "https://servmod.com"
 APP_VERSION = "0.99.351"
+PLAY_URL = "https://play.google.com/store/apps/details?id=com.servmod.app"
+def play_badge(h=56):
+    return f'<a class="playbadge" href="{PLAY_URL}" rel="noopener" data-play><img src="/assets/badges/play-en.png" width="{round(h*646/250)}" height="{h}" alt="Get it on Google Play"></a>'
+
 TODAY = datetime.date.today().isoformat()
 ICON_SVG = '<svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
@@ -96,7 +100,8 @@ def hero():
   <div>
     <h1>Back up and restore VFD parameters from your Android phone</h1>
     <p class="lead">Read every parameter of a frequency inverter, keep the backup on your phone, compare it with the drive and write it to the replacement in minutes. USB or RS-485, no laptop, no mobile signal, no PC software. Wiring and fault codes are in the app too.</p>
-    <div class="actions"><a class="btn" data-dl href="/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Download free for Android</a><a class="btn ghost" href="#job">See how a job goes</a></div>
+    <div class="actions">{play_badge(56)}<a class="btn ghost" data-dl href="/download.html"><svg class="ico" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg> Direct APK download</a><a class="btn ghost" href="#job">See how a job goes</a></div>
+    <p class="hint" style="margin-top:10px;max-width:34em">Pick one source and stay with it: the Play version and the website APK are signed differently, so one cannot update the other.</p>
     <ul class="facts"><li>Works offline, no account needed</li><li><a href="/download.html#install">How to install</a></li><li>Android 7.0 or newer</li><li>Hitachi, Allen-Bradley, Danfoss, Lenze and more</li></ul>
   </div>
   <figure class="heroimg"><p class="herobadge"><b>One app.</b> 25 tools.</p><img src="/assets/app/hero-home.jpg" width="1600" height="1000" fetchpriority="high" alt="Three Android phones showing ServMod: the list of supported inverters, the home screen with all 25 tools and the wheel style of the home screen"></figure>
@@ -497,31 +502,39 @@ def download():
 <h1>Download ServMod</h1>
 <p class="intro">The free version for Android 7.0 or newer. It needs no account and no code, and it works without a mobile signal.</p>
 <div class="dlcard" id="dl-card">
+  <p class="hint" style="margin:0 0 6px"><b>Recommended</b></p>
+  <p style="margin:0 0 6px">__PLAY__</p>
+  <p class="hint" style="margin:0 0 18px">Updates come from the store.</p>
+  <p class="hint" style="margin:0 0 10px"><b>Direct APK download</b> (beta and the latest fixes)</p>
   <p id="dl-status" class="hint">Checking the latest version...</p>
-  <p id="dl-main" hidden><a class="btn" id="dl-btn" href="/servmod/latest.apk">__ICON__ Download free version</a></p>
+  <p id="dl-main" hidden><a class="btn" id="dl-btn" href="/servmod/latest.apk">__ICON__ Direct APK download</a></p>
   <p id="dl-meta" class="hint" hidden></p>
   <p class="hint">Chrome will warn that the file "might be harmful": tap <b>Download anyway</b>. <a href="#install">How to install</a></p>
+  <p class="hint">Pick one source and stay with it: the Play version and the website APK are signed differently, so one cannot update the other. To switch, make a backup in the app first, uninstall, then install the other one.</p>
+  <p class="hint" style="font-size:.78rem">Google Play and the Google Play logo are trademarks of Google LLC.</p>
   <div id="dl-none" hidden><p>The download is not available right now. Please try again later or write to <a href="mailto:support@servmod.com">support@servmod.com</a>.</p></div>
 </div>
 <h2 style="font-size:1.4rem;margin-top:34px">What the free version does</h2>
 <p>Reads and saves drive parameters, compares a backup with a drive, shows faults, and has the cable and wiring cheat sheets. Writing parameters back, restore and manual control are in Pro, which you buy inside the app. <a href="/pricing.html">Plans and prices</a>.</p>
 </div><div class="prose">
 <h2 id="install" style="margin-top:0">How to install</h2>
-<p class="hint">Android shows a few warnings, because ServMod is not on Google Play yet. They appear for every app installed from outside the store. In every screenshot below, the orange frame marks what to tap.</p>
+<p class="hint">These steps are for the direct APK download. Android shows a few warnings for every app installed from outside the store. If you want none of them, install from Google Play instead. In every screenshot below, the orange frame marks what to tap.</p>
 <ol class="isteps">
-<li class="istep"><span class="inum" aria-hidden="true">1</span><div><h3>Download the file</h3><p>Tap <b>Download free version</b> and wait for the file. Chrome says the file might be harmful, as it does for every APK. Tap <b>Download anyway</b>. If you downloaded it before, Chrome asks "Download file again?": tap <b>Download again</b>.</p><div class="ishots"><figure class="instshot"><img src="/assets/install/s1-chrome.jpg" width="560" height="1213" loading="lazy" alt="Chrome: tap Download anyway"><figcaption>Chrome: tap Download anyway</figcaption></figure></div></div></li>
+<li class="istep"><span class="inum" aria-hidden="true">1</span><div><h3>Download the file</h3><p>Tap <b>Direct APK download</b> and wait for the file. Chrome says the file might be harmful, as it does for every APK. Tap <b>Download anyway</b>. If you downloaded it before, Chrome asks "Download file again?": tap <b>Download again</b>.</p><div class="ishots"><figure class="instshot"><img src="/assets/install/s1-chrome.jpg" width="560" height="1213" loading="lazy" alt="Chrome: tap Download anyway"><figcaption>Chrome: tap Download anyway</figcaption></figure></div></div></li>
 <li class="istep"><span class="inum" aria-hidden="true">2</span><div><h3>Open the file</h3><p>When the download finishes, tap <b>Open</b> on the "File downloaded" message. You can also open the file from your Downloads folder. If Android asks, allow your browser or Files app to install apps from this source.</p><div class="ishots"><figure class="instshot"><img src="/assets/install/s2-open.jpg" width="560" height="1213" loading="lazy" alt="Tap Open"><figcaption>Tap Open</figcaption></figure></div></div></li>
 <li class="istep"><span class="inum" aria-hidden="true">3</span><div><h3>Tap Install</h3><p>Android asks "Do you want to install this app?". Tap <b>Install</b>.</p><div class="ishots"><figure class="instshot"><img src="/assets/install/s3-install.jpg" width="560" height="487" loading="lazy" alt="Android: tap Install"><figcaption>Android: tap Install</figcaption></figure></div></div></li>
 <li class="istep"><span class="inum" aria-hidden="true">4</span><div><h3>Play Protect: continue the installation</h3><p>Google Play Protect has not seen the app before, so it asks about a security check. Your phone shows one of these two screens. On the first, tap <b>Don't send</b>: nothing is uploaded and the installation continues. (<b>Send this time</b> uploads only the ServMod app file to Google for a check; it is up to you.) On the second, tap <b>More details</b>, then <b>Install without scanning</b>. Do not tap <b>Don't install app</b>.</p><div class="ishots"><figure class="instshot"><img src="/assets/install/s4a-playprotect.jpg" width="560" height="1213" loading="lazy" alt="Screen A: tap Don't send"><figcaption>Screen A: tap Don't send</figcaption></figure><figure class="instshot"><img src="/assets/install/s4b-details.jpg" width="560" height="1213" loading="lazy" alt="Screen B: tap More details"><figcaption>Screen B: tap More details</figcaption></figure><figure class="instshot"><img src="/assets/install/s4c-without-scan.jpg" width="560" height="1213" loading="lazy" alt="Screen B: tap Install without scanning"><figcaption>Screen B: tap Install without scanning</figcaption></figure></div></div></li>
 <li class="istep"><span class="inum" aria-hidden="true">5</span><div><h3>Open ServMod and accept the terms</h3><p>Tap <b>Open</b> when the installation is done. Read the terms, tick the box and tap <b>Accept and continue</b>.</p><div class="ishots"><figure class="instshot"><img src="/assets/install/s5-terms.jpg" width="560" height="1213" loading="lazy" alt="Terms: tick the box, then tap Accept and continue"><figcaption>Terms: tick the box, then tap Accept and continue</figcaption></figure></div></div></li>
 <li class="istep"><span class="inum" aria-hidden="true">6</span><div><h3>Start using it</h3><p>You land on the home screen with all the tools. The <b>FREE</b> label shows that no code is needed. Plug in your OTG adapter and cable when you reach a drive.</p><div class="ishots"><figure class="instshot"><img src="/assets/install/s6-home.jpg" width="560" height="1213" loading="lazy" alt="ServMod home screen"><figcaption>ServMod home screen</figcaption></figure></div></div></li>
 </ol>
+<h3>If Play Protect blocks the installation</h3>
+<p>When you install the APK, Play Protect may ask to scan the file or may block the installation, for example on a company network. Then install over mobile data or another network, or switch off Play Protect scanning while you install.</p>
 <h2>Updates</h2>
 <p>See <a href="/whats-new.html">what is new</a> in each version. The app checks this site for a new version and tells you. It downloads only a small version file. Nothing else is sent.</p>
 <h2>Check the file</h2>
 <p class="hint">SHA-256 of the current file, to compare after the download:</p><p id="dl-sha" class="mono" style="word-break:break-all;font-size:.85rem"></p>
 <p>Questions? See <a href="/connect.html">Connect: cables and wiring</a> or <a href="/support.html">support</a>.</p>
-</div></div></div>""".replace("__ICON__", ICON_SVG)
+</div></div></div>""".replace("__ICON__", ICON_SVG).replace("__PLAY__", play_badge(64))
     return page("", "Download", "Download the free version of ServMod for Android: parameter backup and compare for inverters, with cable and wiring cheat sheets.", body, "/download.html")
 
 def manuals():
@@ -930,7 +943,7 @@ def _build_i18n(bust):
             if not e: miss[0] += 1; return None
             return T.clean(t, e["tr"], lang)
         for up, h in pages.items():
-            res = add_menu(T.localize(h, up, lang, paths, tr_of), up, lang)
+            res = add_menu(T.localize(h, up, lang, paths, tr_of), up, lang).replace("/assets/badges/play-en.png", "/assets/badges/play-%s.png" % lang)
             res = res.replace("</footer>", switcher(up, lang) + "</footer>", 1) if "</footer>" in res else res
             f = T.out_file(OUT, lang, up); os.makedirs(os.path.dirname(f), exist_ok=True)
             open(f, "w", encoding="utf-8").write(res)

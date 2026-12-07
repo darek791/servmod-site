@@ -341,3 +341,5 @@ html:not([lang=en]) .nav a{font-size:14px;white-space:nowrap}
   .lang div{right:0}
 }
 @media (max-width:400px){.brand img{height:21px}.acct{padding:7px 8px;font-size:12px}.menu{padding:7px 9px;font-size:13px}.lang summary{padding:7px 7px}}
+
+.playbadge{display:inline-block;line-height:0}.playbadge img{display:block;height:auto;max-width:100%}.hero .actions{align-items:center}
