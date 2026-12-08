@@ -141,23 +141,67 @@
 },
 "/de/learn//": {
 "d": "2026-12-08",
-"h": "a5adaee7a578"
+"h": "952b536f8537"
+},
+"/de/learn/4-20ma-speed-reference-setup.html": {
+"d": "2026-12-08",
+"h": "32b6c6c9d29f"
 },
 "/de/learn/back-up-vfd-parameters.html": {
 "d": "2026-12-08",
-"h": "d6514a09c6d8"
+"h": "840af7ac5462"
+},
+"/de/learn/compare-vfd-parameters.html": {
+"d": "2026-12-08",
+"h": "e16d776a2efa"
+},
+"/de/learn/connect-android-phone-to-inverter.html": {
+"d": "2026-12-08",
+"h": "198ced9fd2bd"
+},
+"/de/learn/inverter-overcurrent-fault.html": {
+"d": "2026-12-08",
+"h": "aabc9002e56f"
+},
+"/de/learn/inverter-overtemperature-fault.html": {
+"d": "2026-12-08",
+"h": "6101ec1b7085"
+},
+"/de/learn/inverter-overvoltage-fault.html": {
+"d": "2026-12-08",
+"h": "50d487cfd01d"
+},
+"/de/learn/inverter-undervoltage-and-phase-loss.html": {
+"d": "2026-12-08",
+"h": "74c2490d7ed9"
+},
+"/de/learn/modbus-rtu-basics-for-maintenance.html": {
+"d": "2026-12-08",
+"h": "92e7b2e041e2"
+},
+"/de/learn/motor-runs-backwards-after-drive-swap.html": {
+"d": "2026-12-08",
+"h": "06c3350f90b2"
 },
 "/de/learn/replace-inverter-checklist.html": {
 "d": "2026-12-08",
-"h": "2eaf589ab9a7"
+"h": "f6bf0b3f0841"
 },
 "/de/learn/rs485-modbus-wiring-for-inverters.html": {
 "d": "2026-12-08",
-"h": "6a4b620f338d"
+"h": "9b7bd8064b04"
+},
+"/de/learn/vfd-factory-reset-what-it-clears.html": {
+"d": "2026-12-08",
+"h": "cbef46dd6327"
+},
+"/de/learn/vfd-motor-data-and-autotune.html": {
+"d": "2026-12-08",
+"h": "6fa4f1820591"
 },
 "/de/learn/vfd-not-communicating-troubleshooting.html": {
 "d": "2026-12-08",
-"h": "b1aa763b78af"
+"h": "214dc0e03d53"
 },
 "/de/pricing.html": {
 "d": "2026-12-08",
@@ -409,23 +453,67 @@
 },
 "/es/learn//": {
 "d": "2026-12-08",
-"h": "fceac46246c7"
+"h": "e3ea93ad780f"
+},
+"/es/learn/4-20ma-speed-reference-setup.html": {
+"d": "2026-12-08",
+"h": "a8527900c88e"
 },
 "/es/learn/back-up-vfd-parameters.html": {
 "d": "2026-12-08",
-"h": "1f2975ac14f2"
+"h": "54ba6d5580e6"
+},
+"/es/learn/compare-vfd-parameters.html": {
+"d": "2026-12-08",
+"h": "89a12157a96e"
+},
+"/es/learn/connect-android-phone-to-inverter.html": {
+"d": "2026-12-08",
+"h": "508028bc769f"
+},
+"/es/learn/inverter-overcurrent-fault.html": {
+"d": "2026-12-08",
+"h": "650c57989d9f"
+},
+"/es/learn/inverter-overtemperature-fault.html": {
+"d": "2026-12-08",
+"h": "43493d922a1a"
+},
+"/es/learn/inverter-overvoltage-fault.html": {
+"d": "2026-12-08",
+"h": "1fb39fa0694a"
+},
+"/es/learn/inverter-undervoltage-and-phase-loss.html": {
+"d": "2026-12-08",
+"h": "7bc79321fa57"
+},
+"/es/learn/modbus-rtu-basics-for-maintenance.html": {
+"d": "2026-12-08",
+"h": "4ad0070b62c8"
+},
+"/es/learn/motor-runs-backwards-after-drive-swap.html": {
+"d": "2026-12-08",
+"h": "3d611c03cb04"
 },
 "/es/learn/replace-inverter-checklist.html": {
 "d": "2026-12-08",
-"h": "450ff87c0e5e"
+"h": "a62eb558ddfd"
 },
 "/es/learn/rs485-modbus-wiring-for-inverters.html": {
 "d": "2026-12-08",
-"h": "e0c566f17a94"
+"h": "9b1dad7815e4"
+},
+"/es/learn/vfd-factory-reset-what-it-clears.html": {
+"d": "2026-12-08",
+"h": "f42cb4324ad7"
+},
+"/es/learn/vfd-motor-data-and-autotune.html": {
+"d": "2026-12-08",
+"h": "0d55c44619d6"
 },
 "/es/learn/vfd-not-communicating-troubleshooting.html": {
 "d": "2026-12-08",
-"h": "7452e35b0220"
+"h": "5b131c614b6f"
 },
 "/es/pricing.html": {
 "d": "2026-12-08",
@@ -2801,23 +2889,67 @@
 },
 "/fr/learn//": {
 "d": "2026-12-08",
-"h": "2e2a86d1d3e8"
+"h": "8dc23964eb71"
+},
+"/fr/learn/4-20ma-speed-reference-setup.html": {
+"d": "2026-12-08",
+"h": "fb357ef640a6"
 },
 "/fr/learn/back-up-vfd-parameters.html": {
 "d": "2026-12-08",
-"h": "9a0b863e670c"
+"h": "52b27baef83e"
+},
+"/fr/learn/compare-vfd-parameters.html": {
+"d": "2026-12-08",
+"h": "a28c2094663c"
+},
+"/fr/learn/connect-android-phone-to-inverter.html": {
+"d": "2026-12-08",
+"h": "56156e477a31"
+},
+"/fr/learn/inverter-overcurrent-fault.html": {
+"d": "2026-12-08",
+"h": "4c680ce0aa9f"
+},
+"/fr/learn/inverter-overtemperature-fault.html": {
+"d": "2026-12-08",
+"h": "66645daafa20"
+},
+"/fr/learn/inverter-overvoltage-fault.html": {
+"d": "2026-12-08",
+"h": "47f5d00d4fb1"
+},
+"/fr/learn/inverter-undervoltage-and-phase-loss.html": {
+"d": "2026-12-08",
+"h": "d3627c22c8b7"
+},
+"/fr/learn/modbus-rtu-basics-for-maintenance.html": {
+"d": "2026-12-08",
+"h": "5362217ce84a"
+},
+"/fr/learn/motor-runs-backwards-after-drive-swap.html": {
+"d": "2026-12-08",
+"h": "a29c5d488f5e"
 },
 "/fr/learn/replace-inverter-checklist.html": {
 "d": "2026-12-08",
-"h": "aeac23c446a7"
+"h": "4fa6e5ac1c6d"
 },
 "/fr/learn/rs485-modbus-wiring-for-inverters.html": {
 "d": "2026-12-08",
-"h": "db2e61a6c2f6"
+"h": "605190aaccce"
+},
+"/fr/learn/vfd-factory-reset-what-it-clears.html": {
+"d": "2026-12-08",
+"h": "c4fe27c32e19"
+},
+"/fr/learn/vfd-motor-data-and-autotune.html": {
+"d": "2026-12-08",
+"h": "34f4d3b38424"
 },
 "/fr/learn/vfd-not-communicating-troubleshooting.html": {
 "d": "2026-12-08",
-"h": "2d3958cc12c3"
+"h": "e8b88bdb44f9"
 },
 "/fr/pricing.html": {
 "d": "2026-12-08",
@@ -2957,23 +3089,67 @@
 },
 "/it/learn//": {
 "d": "2026-12-08",
-"h": "4d7f700b9078"
+"h": "c311b0759423"
+},
+"/it/learn/4-20ma-speed-reference-setup.html": {
+"d": "2026-12-08",
+"h": "b07c4f118aa2"
 },
 "/it/learn/back-up-vfd-parameters.html": {
 "d": "2026-12-08",
-"h": "48c1e04ad6d8"
+"h": "3e5bc84e68e6"
+},
+"/it/learn/compare-vfd-parameters.html": {
+"d": "2026-12-08",
+"h": "fecea4015c7e"
+},
+"/it/learn/connect-android-phone-to-inverter.html": {
+"d": "2026-12-08",
+"h": "c6c8c9ad0e59"
+},
+"/it/learn/inverter-overcurrent-fault.html": {
+"d": "2026-12-08",
+"h": "060c23deb497"
+},
+"/it/learn/inverter-overtemperature-fault.html": {
+"d": "2026-12-08",
+"h": "d55f0ae2c280"
+},
+"/it/learn/inverter-overvoltage-fault.html": {
+"d": "2026-12-08",
+"h": "29a8c6e196a7"
+},
+"/it/learn/inverter-undervoltage-and-phase-loss.html": {
+"d": "2026-12-08",
+"h": "335b84849d05"
+},
+"/it/learn/modbus-rtu-basics-for-maintenance.html": {
+"d": "2026-12-08",
+"h": "8b6b1eb6c998"
+},
+"/it/learn/motor-runs-backwards-after-drive-swap.html": {
+"d": "2026-12-08",
+"h": "b4b6ee33e9b9"
 },
 "/it/learn/replace-inverter-checklist.html": {
 "d": "2026-12-08",
-"h": "83b47f8895c2"
+"h": "40676d3ac8c0"
 },
 "/it/learn/rs485-modbus-wiring-for-inverters.html": {
 "d": "2026-12-08",
-"h": "f69fbfc77556"
+"h": "bf3abb8cd769"
+},
+"/it/learn/vfd-factory-reset-what-it-clears.html": {
+"d": "2026-12-08",
+"h": "f6b822bf7d63"
+},
+"/it/learn/vfd-motor-data-and-autotune.html": {
+"d": "2026-12-08",
+"h": "4ac02a3bb3a4"
 },
 "/it/learn/vfd-not-communicating-troubleshooting.html": {
 "d": "2026-12-08",
-"h": "1e3f6eb03004"
+"h": "019095f1cca2"
 },
 "/it/pricing.html": {
 "d": "2026-12-08",
@@ -2989,23 +3165,67 @@
 },
 "/learn/": {
 "d": "2026-12-08",
-"h": "89286fa95028"
+"h": "0c582a03b3ca"
+},
+"/learn/4-20ma-speed-reference-setup.html": {
+"d": "2026-12-08",
+"h": "843115a624d4"
 },
 "/learn/back-up-vfd-parameters.html": {
 "d": "2026-12-08",
-"h": "9ee442197ea5"
+"h": "d8659d261272"
+},
+"/learn/compare-vfd-parameters.html": {
+"d": "2026-12-08",
+"h": "9524bcbadc8c"
+},
+"/learn/connect-android-phone-to-inverter.html": {
+"d": "2026-12-08",
+"h": "08cafb1a0233"
+},
+"/learn/inverter-overcurrent-fault.html": {
+"d": "2026-12-08",
+"h": "3757c96d5ab7"
+},
+"/learn/inverter-overtemperature-fault.html": {
+"d": "2026-12-08",
+"h": "2e8ea7197158"
+},
+"/learn/inverter-overvoltage-fault.html": {
+"d": "2026-12-08",
+"h": "12f6dcb1b066"
+},
+"/learn/inverter-undervoltage-and-phase-loss.html": {
+"d": "2026-12-08",
+"h": "47a2ddf4154b"
+},
+"/learn/modbus-rtu-basics-for-maintenance.html": {
+"d": "2026-12-08",
+"h": "c7224cc8dd98"
+},
+"/learn/motor-runs-backwards-after-drive-swap.html": {
+"d": "2026-12-08",
+"h": "b6c392cf5724"
 },
 "/learn/replace-inverter-checklist.html": {
 "d": "2026-12-08",
-"h": "267320eed6b0"
+"h": "1818d5c12cf2"
 },
 "/learn/rs485-modbus-wiring-for-inverters.html": {
 "d": "2026-12-08",
-"h": "0e344f17548d"
+"h": "019dba38dc7d"
+},
+"/learn/vfd-factory-reset-what-it-clears.html": {
+"d": "2026-12-08",
+"h": "09469f01fa9d"
+},
+"/learn/vfd-motor-data-and-autotune.html": {
+"d": "2026-12-08",
+"h": "d53493670563"
 },
 "/learn/vfd-not-communicating-troubleshooting.html": {
 "d": "2026-12-08",
-"h": "9b8c3ff9d58c"
+"h": "08394849b5c8"
 },
 "/licence.html": {
 "d": "2026-12-08",
@@ -3161,23 +3381,67 @@
 },
 "/pl/learn//": {
 "d": "2026-12-08",
-"h": "637b0f45fe7d"
+"h": "3e315c7a0c94"
+},
+"/pl/learn/4-20ma-speed-reference-setup.html": {
+"d": "2026-12-08",
+"h": "2499987bcfc6"
 },
 "/pl/learn/back-up-vfd-parameters.html": {
 "d": "2026-12-08",
-"h": "e86a79095ca6"
+"h": "9b49de194bec"
+},
+"/pl/learn/compare-vfd-parameters.html": {
+"d": "2026-12-08",
+"h": "c514b0fee530"
+},
+"/pl/learn/connect-android-phone-to-inverter.html": {
+"d": "2026-12-08",
+"h": "6cb207fd6bba"
+},
+"/pl/learn/inverter-overcurrent-fault.html": {
+"d": "2026-12-08",
+"h": "d871a7345029"
+},
+"/pl/learn/inverter-overtemperature-fault.html": {
+"d": "2026-12-08",
+"h": "ee80010167e7"
+},
+"/pl/learn/inverter-overvoltage-fault.html": {
+"d": "2026-12-08",
+"h": "f674650eae28"
+},
+"/pl/learn/inverter-undervoltage-and-phase-loss.html": {
+"d": "2026-12-08",
+"h": "77d2b7d1f859"
+},
+"/pl/learn/modbus-rtu-basics-for-maintenance.html": {
+"d": "2026-12-08",
+"h": "635fc7e853ec"
+},
+"/pl/learn/motor-runs-backwards-after-drive-swap.html": {
+"d": "2026-12-08",
+"h": "7f1327f2b188"
 },
 "/pl/learn/replace-inverter-checklist.html": {
 "d": "2026-12-08",
-"h": "d873f160d29f"
+"h": "44df112c3d7b"
 },
 "/pl/learn/rs485-modbus-wiring-for-inverters.html": {
 "d": "2026-12-08",
-"h": "42450ecbddc8"
+"h": "2bda6cc5b2b3"
+},
+"/pl/learn/vfd-factory-reset-what-it-clears.html": {
+"d": "2026-12-08",
+"h": "4f0e77200d9d"
+},
+"/pl/learn/vfd-motor-data-and-autotune.html": {
+"d": "2026-12-08",
+"h": "0527d242d10a"
 },
 "/pl/learn/vfd-not-communicating-troubleshooting.html": {
 "d": "2026-12-08",
-"h": "cfa906bab85f"
+"h": "820d38883a82"
 },
 "/pl/pricing.html": {
 "d": "2026-12-08",
@@ -3325,23 +3589,67 @@
 },
 "/pt/learn//": {
 "d": "2026-12-08",
-"h": "ffdfe58e18bd"
+"h": "bf6f54f73442"
+},
+"/pt/learn/4-20ma-speed-reference-setup.html": {
+"d": "2026-12-08",
+"h": "cf1b4ad490bf"
 },
 "/pt/learn/back-up-vfd-parameters.html": {
 "d": "2026-12-08",
-"h": "a5fba2ad6d72"
+"h": "9cff6ae8c36b"
+},
+"/pt/learn/compare-vfd-parameters.html": {
+"d": "2026-12-08",
+"h": "af0d2afc7b4a"
+},
+"/pt/learn/connect-android-phone-to-inverter.html": {
+"d": "2026-12-08",
+"h": "9bcafe521404"
+},
+"/pt/learn/inverter-overcurrent-fault.html": {
+"d": "2026-12-08",
+"h": "3f6a43ed24fd"
+},
+"/pt/learn/inverter-overtemperature-fault.html": {
+"d": "2026-12-08",
+"h": "ae467278a37d"
+},
+"/pt/learn/inverter-overvoltage-fault.html": {
+"d": "2026-12-08",
+"h": "f4dbe75938b1"
+},
+"/pt/learn/inverter-undervoltage-and-phase-loss.html": {
+"d": "2026-12-08",
+"h": "2f06c4045690"
+},
+"/pt/learn/modbus-rtu-basics-for-maintenance.html": {
+"d": "2026-12-08",
+"h": "f373d68b00ed"
+},
+"/pt/learn/motor-runs-backwards-after-drive-swap.html": {
+"d": "2026-12-08",
+"h": "29dc9386b1e0"
 },
 "/pt/learn/replace-inverter-checklist.html": {
 "d": "2026-12-08",
-"h": "6fd80ea256e4"
+"h": "8c1556b37fbd"
 },
 "/pt/learn/rs485-modbus-wiring-for-inverters.html": {
 "d": "2026-12-08",
-"h": "d9b060c2b6d0"
+"h": "3887d398759e"
+},
+"/pt/learn/vfd-factory-reset-what-it-clears.html": {
+"d": "2026-12-08",
+"h": "5fb75b9a5328"
+},
+"/pt/learn/vfd-motor-data-and-autotune.html": {
+"d": "2026-12-08",
+"h": "287eb1360d50"
 },
 "/pt/learn/vfd-not-communicating-troubleshooting.html": {
 "d": "2026-12-08",
-"h": "1fbfca204b13"
+"h": "43d95e4883cd"
 },
 "/pt/pricing.html": {
 "d": "2026-12-08",
