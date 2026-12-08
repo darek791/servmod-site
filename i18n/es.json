@@ -34325,5 +34325,1885 @@
 "en": "Tap [1]Direct APK download[/1] and wait for the file. Chrome says the file might be harmful, as it does for every APK. Tap [2]Download anyway[/2]. If you downloaded it before, Chrome asks \"Download file again?\": tap [3]Download again[/3].",
 "tr": "Toca [1]Descarga directa del APK[/1] y espera al archivo. Chrome dice que el archivo podría ser dañino, como lo hace con todos los APK. Toca [2]Descargar de todas formas[/2]. Si ya lo descargaste antes, Chrome pregunta \"¿Volver a descargar el archivo?\": toca [3]Volver a descargar[/3].",
 "v": 3
+},
+"cdd7bb2816b7a8f8": {
+"en": "Setup",
+"tr": "Configuración",
+"v": 3
+},
+"20a2a4ea19330a7b": {
+"en": "Fixes",
+"tr": "Soluciones",
+"v": 3
+},
+"5aea12fd289d3fe1": {
+"en": "Causes",
+"tr": "Causas",
+"v": 3
+},
+"5165daf49b08b132": {
+"en": "Fitting",
+"tr": "Montaje",
+"v": 3
+},
+"62ba118d2b2aed69": {
+"en": "Autotune",
+"tr": "Autoajuste",
+"v": 3
+},
+"61b2946469884156": {
+"en": "Checklist",
+"tr": "Lista de verificación",
+"v": 3
+},
+"5f74dc0ddee9e7d6": {
+"en": "Registers",
+"tr": "Registros",
+"v": 3
+},
+"46d30f01b619edcf": {
+"en": "Afterwards",
+"tr": "Posteriormente",
+"v": 3
+},
+"4f10e4cfdcb5a8e1": {
+"en": "Safe order",
+"tr": "Pedido seguro",
+"v": 3
+},
+"78809f276b9e56b5": {
+"en": "CAN drives",
+"tr": "Variadores CAN",
+"v": 3
+},
+"3be40669838b8ac0": {
+"en": "More guides",
+"tr": "Más guías",
+"v": 3
+},
+"98a3969604ae00bb": {
+"en": "[1]Guides[/1]",
+"tr": "[1]Guías[/1]",
+"v": 3
+},
+"805c0dc773936fb9": {
+"en": "Swap A and B.",
+"tr": "Intercambia A y B.",
+"v": 3
+},
+"8643e286e282010a": {
+"en": "Why it happens",
+"tr": "Por qué ocurre",
+"v": 3
+},
+"f2f7ba316149a99f": {
+"en": "Fixes, in order",
+"tr": "Soluciones, en orden",
+"v": 3
+},
+"c2300219ed35c920": {
+"en": "Still no answer",
+"tr": "Aún no hay respuesta",
+"v": 3
+},
+"811aa7b43b57a45b": {
+"en": "Values to enter",
+"tr": "Valores a introducir",
+"v": 3
+},
+"62264fc11aa6b691": {
+"en": "Common mistakes",
+"tr": "Errores comunes",
+"v": 3
+},
+"b16f8e2927a2cb67": {
+"en": "[1]Empfohlen[/1]",
+"tr": "[1]Empfohlen[/1]",
+"v": 3
+},
+"1c634b4e87f1db69": {
+"en": "Typical problems",
+"tr": "Problemas típicos",
+"v": 3
+},
+"47b4baab5a52ae77": {
+"en": "When did it trip?",
+"tr": "¿Cuándo se disparó?",
+"v": 3
+},
+"cb379cb6b53a948b": {
+"en": "[1]Recommandé[/1]",
+"tr": "[1]Recommandé[/1]",
+"v": 3
+},
+"7e4f586bc9de48ed": {
+"en": "Intermittent trips",
+"tr": "Disparos intermitentes",
+"v": 3
+},
+"a72136f33a89a93c": {
+"en": "A CRC-16 checksum.",
+"tr": "Una suma de comprobación CRC-16.",
+"v": 3
+},
+"39835b23962114f6": {
+"en": "[1]Recomendado[/1]",
+"tr": "[1]Recomendado[/1]",
+"v": 3
+},
+"8fcd4325a52f45c5": {
+"en": "[1]Consigliato[/1]",
+"tr": "[1]Consigliato[/1]",
+"v": 3
+},
+"2cac7ea5a2d42759": {
+"en": "Check in this order",
+"tr": "Verificar en este orden",
+"v": 3
+},
+"135ebe3664e04f26": {
+"en": "What can go missing",
+"tr": "Qué puede faltar",
+"v": 3
+},
+"9ce3d56e70e0de6e": {
+"en": "2. USB-RS485 adapter",
+"tr": "2. Adaptador USB-RS485",
+"v": 3
+},
+"8a9f7254462ebe3b": {
+"en": "Two wires, two names",
+"tr": "Dos cables, dos nombres",
+"v": 3
+},
+"ec21d12d886b890a": {
+"en": "[1]Rekomendowane[/1]",
+"tr": "[1]Rekomendowane[/1]",
+"v": 3
+},
+"49f12d43c471e2c3": {
+"en": "When to take a backup",
+"tr": "Cuándo hacer una copia de seguridad",
+"v": 3
+},
+"faa6069d975ab08f": {
+"en": "Three ways to take it",
+"tr": "Tres formas de hacerlo",
+"v": 3
+},
+"ea301ef8e3ff3a81": {
+"en": "Check before you start",
+"tr": "Verifica antes de empezar",
+"v": 3
+},
+"48cf5c9e4efea7da": {
+"en": "Do not mix up the RJ45",
+"tr": "No confundas los RJ45",
+"v": 3
+},
+"c9744dce31e1b802": {
+"en": "Obtenha no Google Play",
+"tr": "Obtén en Google Play",
+"v": 3
+},
+"eb9499749fbc5524": {
+"en": "What a request contains",
+"tr": "Qué contiene una solicitud",
+"v": 3
+},
+"10621f18f4718052": {
+"en": "Three useful comparisons",
+"tr": "Tres comparaciones útiles",
+"v": 3
+},
+"9357a636931a9a9c": {
+"en": "Setting up the new drive",
+"tr": "Configurando el nuevo variador",
+"v": 3
+},
+"d2b07df93c18dbe4": {
+"en": "Settings that must match",
+"tr": "Ajustes que deben coincidir",
+"v": 3
+},
+"53b6a97c9ba6f843": {
+"en": "Scaricalo da Google Play",
+"tr": "Descárgalo de Google Play",
+"v": 3
+},
+"0f2f9909dc9d1ca2": {
+"en": "1. Drives with a USB port",
+"tr": "1. Variadores con puerto USB",
+"v": 3
+},
+"91ef8b890e2584b1": {
+"en": "Before you touch anything",
+"tr": "Antes de tocar nada",
+"v": 3
+},
+"d2ae56f8a25aa992": {
+"en": "Note the motor nameplate.",
+"tr": "Anota la placa del motor.",
+"v": 3
+},
+"9e333b33598f95c4": {
+"en": "Descárgalo en Google Play",
+"tr": "Descárgalo en Google Play",
+"v": 3
+},
+"15b1bee7b9346d73": {
+"en": "How to read the difference",
+"tr": "Cómo leer la diferencia",
+"v": 3
+},
+"4ea559cb4d79c57c": {
+"en": "3. A gateway (ServMod Box)",
+"tr": "3. Una pasarela (ServMod Box)",
+"v": 3
+},
+"b447aa21e9164c93": {
+"en": "[1]A and B.[/1] Swap them.",
+"tr": "[1]A y B.[/1] Intercámbialos.",
+"v": 3
+},
+"eb980c812fc6fd4a": {
+"en": "Disponible sur Google Play",
+"tr": "Disponible en Google Play",
+"v": 3
+},
+"42821095c5d5f4da": {
+"en": "What a good backup contains",
+"tr": "Qué contiene una buena copia de seguridad",
+"v": 3
+},
+"dcbcf3e589d5e9f4": {
+"en": "If the speed does not follow",
+"tr": "Si la velocidad no responde",
+"v": 3
+},
+"2f021c86c31db44f": {
+"en": "Mixing 50 Hz and 60 Hz data.",
+"tr": "Mezclar datos de 50 Hz y 60 Hz.",
+"v": 3
+},
+"8e080b439fb33069": {
+"en": "As atualizações vêm da loja.",
+"tr": "Las actualizaciones provienen de la tienda.",
+"v": 3
+},
+"4c3b66cb511c3bfe": {
+"en": "Auf Google Play herunterladen",
+"tr": "Descargar desde Google Play",
+"v": 3
+},
+"73e85b268d86fdb4": {
+"en": "The slave address (1 to 247).",
+"tr": "La dirección del esclavo (de 1 a 247).",
+"v": 3
+},
+"1cd4f6f60ab0bb0a": {
+"en": "Ground, shield and termination",
+"tr": "Tierra, blindaje y terminación",
+"v": 3
+},
+"b7f41c47a59c37ea": {
+"en": "Lengthen the deceleration ramp.",
+"tr": "Alargue la rampa de desaceleración.",
+"v": 3
+},
+"c62e4b090984e1e4": {
+"en": "Updates erfolgen über den Store.",
+"tr": "Las actualizaciones se realizan a través de la tienda.",
+"v": 3
+},
+"f19a537f107a0d76": {
+"en": "Guides for maintenance engineers",
+"tr": "Guías para ingenieros de mantenimiento",
+"v": 3
+},
+"5c83097f6483a161": {
+"en": "Restoring to a replacement drive",
+"tr": "Restaurar a un variador de repuesto",
+"v": 3
+},
+"89f6ce0904ae7ec7": {
+"en": "The start address and the count.",
+"tr": "La dirección de inicio y el recuento.",
+"v": 3
+},
+"be7e1bcd0a8ad4f3": {
+"en": "[1][s1] Download diretto APK[/1]",
+"tr": "[1][s1] Descarga directa APK[/1]",
+"v": 3
+},
+"bd4d806468c96b5c": {
+"en": "Aktualizacje pochodzą ze sklepu.",
+"tr": "Las actualizaciones provienen de la tienda.",
+"v": 3
+},
+"b41de7012e3f1937": {
+"en": "[1][s1] Direkter APK-Download[/1]",
+"tr": "[1][s1] Descarga directa APK[/1]",
+"v": 3
+},
+"228e6205526565f3": {
+"en": "On some drives the fault history.",
+"tr": "En algunos variadores, el historial de fallos.",
+"v": 3
+},
+"e8efdb258007a527": {
+"en": "[1][s1] Download direto do APK[/1]",
+"tr": "[1][s1] Descarga directa del APK[/1]",
+"v": 3
+},
+"5b24a5b044cb0eea": {
+"en": "[1][s1] Descarga directa del APK[/1]",
+"tr": "[1][s1] Descarga directa del APK[/1]",
+"v": 3
+},
+"75462861e7b2e8fe": {
+"en": "Si Play Protect bloque l'installation",
+"tr": "Si Play Protect bloquea la instalación",
+"v": 3
+},
+"71de6cb8358a34d5": {
+"en": "A data cable, not a charge-only cable.",
+"tr": "Un cable de datos, no un cable solo para cargar.",
+"v": 3
+},
+"b83087408b2a52a2": {
+"en": "Si Play Protect bloquea la instalación",
+"tr": "Si Play Protect bloquea la instalación",
+"v": 3
+},
+"958ad9071bf9d705": {
+"en": "Se Play Protect blocca l'installazione",
+"tr": "Se Play Protect blocca l'installazione",
+"v": 3
+},
+"7a4eb4ba872356ca": {
+"en": "Save all parameters first ([1]how[/1]).",
+"tr": "Guarde todos los parámetros primero ([1]cómo[/1]).",
+"v": 3
+},
+"113111ed78c3a7d9": {
+"en": "Power factor, if the drive asks for it.",
+"tr": "Factor de potencia, si el variador lo solicita.",
+"v": 3
+},
+"81d477f4bc4109ee": {
+"en": "[1][s1] Bezpośrednie pobieranie APK[/1]",
+"tr": "[1][s1] Descarga directa del APK[/1]",
+"v": 3
+},
+"09a411af6e63ecf2": {
+"en": "Se o Play Protect bloquear a instalação",
+"tr": "Si Play Protect bloquea la instalación",
+"v": 3
+},
+"5ffcb2f8ae963a3a": {
+"en": "Les mises à jour proviennent du magasin.",
+"tr": "Las actualizaciones provienen de la tienda.",
+"v": 3
+},
+"1b038191e45dda52": {
+"en": "Run unloaded before you couple the motor.",
+"tr": "Ejecute sin carga antes de acoplar el motor.",
+"v": 3
+},
+"3590834872c120b8": {
+"en": "Gli aggiornamenti provengono dallo store.",
+"tr": "Las actualizaciones provienen de la tienda.",
+"v": 3
+},
+"3029008d3bfebd4b": {
+"en": "Add a small filter if the signal is noisy.",
+"tr": "Añada un pequeño filtro si la señal es ruidosa.",
+"v": 3
+},
+"e8c4193407642668": {
+"en": "[1][s1] Téléchargement direct de l'APK[/1]",
+"tr": "[1][s1] Descarga directa del APK[/1]",
+"v": 3
+},
+"760b354323b07640": {
+"en": "[1]Slave address[/1] (1 to 247 for Modbus).",
+"tr": "[1]Dirección del esclavo[/1] (de 1 a 247 para Modbus).",
+"v": 3
+},
+"76ef8ee3c4abf357": {
+"en": "Las actualizaciones provienen de la tienda.",
+"tr": "Las actualizaciones provienen de la tienda.",
+"v": 3
+},
+"bc4808397bb5e5ca": {
+"en": "Wenn Play Protect die Installation blockiert",
+"tr": "Si Play Protect bloquea la instalación",
+"v": 3
+},
+"f44a0cee0a4eed24": {
+"en": "Move the wires one by one and tick them off.",
+"tr": "Mueve los cables uno por uno y márcalos al completarlos.",
+"v": 3
+},
+"f403cd70e7cc11ce": {
+"en": "[1]Baud rate[/1], for example 9600 or 19200.",
+"tr": "[1]Velocidad de transmisión[/1], por ejemplo 9600 o 19200.",
+"v": 3
+},
+"2ea437d7a0b346db": {
+"en": "Set the reference source to the analog input.",
+"tr": "Establece la fuente de referencia en la entrada analógica.",
+"v": 3
+},
+"2b90aef38fcd238a": {
+"en": "The model, the firmware version and the date.",
+"tr": "El modelo, la versión del firmware y la fecha.",
+"v": 3
+},
+"3ce26b1cc65dc2ab": {
+"en": "Check the loop supply (24 V) and the polarity.",
+"tr": "Comprueba la alimentación de bucle (24 V) y la polaridad.",
+"v": 3
+},
+"89205c5e3dd7414b": {
+"en": "Try another address or slow down the baud rate.",
+"tr": "Prueba otra dirección o reduce la velocidad de transmisión.",
+"v": 3
+},
+"28ad934742787356": {
+"en": "Set the communication parameters on the keypad.",
+"tr": "Configura los parámetros de comunicación en el teclado (del variador).",
+"v": 3
+},
+"d5cbbe3ad6d540c6": {
+"en": "See also the [1]drive replacement checklist[/1].",
+"tr": "Consulta también la [1]lista de verificación de reemplazo del variador[/1].",
+"v": 3
+},
+"ed3d91548c955c63": {
+"en": "Inverter overtemperature fault: cooling checklist",
+"tr": "Fallo por sobretemperatura del inverter: lista de comprobación del sistema de refrigeración.",
+"v": 3
+},
+"df92724b9c074d64": {
+"en": "Check the mains voltage against the drive rating.",
+"tr": "Comprueba la tensión de alimentación frente a las características del variador.",
+"v": 3
+},
+"dc1e33f3c17060e6": {
+"en": "Note the nameplate of the drive and of the motor.",
+"tr": "Anota la placa de características del variador y del motor.",
+"v": 3
+},
+"9b2583fb2f71c2c4": {
+"en": "Write down what was different from the old drive.",
+"tr": "Escribe qué era diferente en el variador anterior.",
+"v": 3
+},
+"d9904f09a00978ac": {
+"en": "The USB permission prompt on the phone: accept it.",
+"tr": "El aviso de permiso USB en el teléfono: acéptalo.",
+"v": 3
+},
+"2c4fa1466dadbcf7": {
+"en": "Check the line reactor or filter if one is fitted.",
+"tr": "Compruebe el reactor o filtro de línea si está instalado.",
+"v": 3
+},
+"960fd93da274fd38": {
+"en": "Inverter guides for maintenance engineers - ServMod",
+"tr": "Guías de variadores para ingenieros de mantenimiento - ServMod",
+"v": 3
+},
+"569b3e0d2b7112f5": {
+"en": "How to compare VFD parameters and find what changed",
+"tr": "Cómo comparar parámetros de VFD y encontrar qué cambió",
+"v": 3
+},
+"729cccf160d3596d": {
+"en": "Set the communication parameters and test the link.",
+"tr": "Configure los parámetros de comunicación y pruebe la conexión.",
+"v": 3
+},
+"d27e9d9f7e436a66": {
+"en": "Check the three settings above on the drive keypad.",
+"tr": "Compruebe en el teclado del variador las tres configuraciones anteriores.",
+"v": 3
+},
+"c7ec006610ef6f2c": {
+"en": "Inverter overcurrent fault: causes and what to check",
+"tr": "Fallo de sobrecorriente del variador: causas y qué comprobar",
+"v": 3
+},
+"9f6b016624f8855c": {
+"en": "Turn the motor shaft by hand. It should move freely.",
+"tr": "Gire el eje del motor a mano. Debe moverse libremente.",
+"v": 3
+},
+"8f4085d28b3d5114": {
+"en": "VFD factory reset: what it clears and how to prepare",
+"tr": "Restablecimiento de fábrica del VFD: qué borra y cómo prepararse",
+"v": 3
+},
+"6b86197017d33418": {
+"en": "Check motor insulation and cable before you power up.",
+"tr": "Comprueba el aislamiento del motor y el cable antes de alimentar.",
+"v": 3
+},
+"7b75e7f9b2138390": {
+"en": "Bench-test before you connect to a production machine.",
+"tr": "Prueba en banco antes de conectar a una máquina en producción.",
+"v": 3
+},
+"092e067b43182309": {
+"en": "[1]Inverter overtemperature fault: cooling checklist[/1]",
+"tr": "[1]Fallo por sobretemperatura del variador: lista de comprobación del sistema de refrigeración[/1]",
+"v": 3
+},
+"6862646e261f910c": {
+"en": "Short, practical pages written by a maintenance engineer.",
+"tr": "Páginas cortas y prácticas escritas por un ingeniero de mantenimiento.",
+"v": 3
+},
+"ccf11d3ec8bd6e2e": {
+"en": "[1]Download diretto APK[/1] (beta e le ultime correzioni)",
+"tr": "[1]Descargar APK directo[/1] (beta y las últimas correcciones)",
+"v": 3
+},
+"58016f7aa050baa6": {
+"en": "[1]How to compare VFD parameters and find what changed[/1]",
+"tr": "[1]Cómo comparar parámetros del variador y encontrar los cambios[/1]",
+"v": 3
+},
+"a0be8cf0ea145dd2": {
+"en": "Check the input contactor and its contacts for burn marks.",
+"tr": "Comprueba el contactor de entrada y sus contactos en busca de marcas de quemaduras.",
+"v": 3
+},
+"acf9b8de0e2168bb": {
+"en": "Leaving the default motor size of a different power class.",
+"tr": "Dejar el tamaño predeterminado del motor de una clase de potencia diferente.",
+"v": 3
+},
+"0afd9da11bbd43d0": {
+"en": "[1]Inverter overcurrent fault: causes and what to check[/1]",
+"tr": "[1]Fallo de sobrecorriente del variador: causas y qué comprobar[/1]",
+"v": 3
+},
+"44737b04d0306abb": {
+"en": "[1]VFD factory reset: what it clears and how to prepare[/1]",
+"tr": "[1]Restablecimiento de fábrica del VFD: qué borra y cómo prepararse[/1]",
+"v": 3
+},
+"d450e10ed1a1ddaa": {
+"en": "Inverter overtemperature fault: cooling checklist - ServMod",
+"tr": "Fallo de sobretemperatura del variador: lista de comprobación de refrigeración - ServMod",
+"v": 3
+},
+"e1840ead3813cdcd": {
+"en": "[1]Download direto do APK[/1] (beta e as últimas correções)",
+"tr": "[1]Descarga direta do APK[/1] (beta e as últimas correções)",
+"v": 3
+},
+"cede6c0695ceb0f1": {
+"en": "4-20 mA speed reference for a VFD: setup and troubleshooting",
+"tr": "Referencia de velocidad 4-20 mA para un VFD: configuración y solución de problemas",
+"v": 3
+},
+"5920aa732eb3f09c": {
+"en": "Inverter overvoltage fault on deceleration: causes and fixes",
+"tr": "Fallo de sobretensión del variador durante la deceleración: causas y soluciones",
+"v": 3
+},
+"e5efb9be15fefcb7": {
+"en": "How to compare VFD parameters and find what changed - ServMod",
+"tr": "Cómo comparar parámetros del VFD y encontrar qué cambió - ServMod",
+"v": 3
+},
+"301193906a3a2d40": {
+"en": "VFD motor data and autotune: what to enter from the nameplate",
+"tr": "Datos del motor del VFD y autotune: qué introducir a partir de la placa de características",
+"v": 3
+},
+"1c7e9ba2261de40a": {
+"en": "Check the shield and keep the cable away from the motor cable.",
+"tr": "Comprueba el blindaje y mantén el cable alejado del cable del motor.",
+"v": 3
+},
+"be7620329554d8a2": {
+"en": "There are three ways, and the drive decides which one you use.",
+"tr": "Hay tres opciones, y el variador decide cuál utilizas.",
+"v": 3
+},
+"4c2984e70112b507": {
+"en": "Wiring diagrams for each drive are on the [1]Connect page[/1].",
+"tr": "Los esquemas de conexión para cada variador están en la página [1]Connect[/1].",
+"v": 3
+},
+"de2c058f9b6c9212": {
+"en": "Inverter overcurrent fault: causes and what to check - ServMod",
+"tr": "Fallo de sobrecorriente del inversor: causas y qué comprobar - ServMod",
+"v": 3
+},
+"7061c782f5a670b7": {
+"en": "VFD factory reset: what it clears and how to prepare - ServMod",
+"tr": "Restablecimiento de fábrica del VFD: qué borra y cómo prepararse - ServMod",
+"v": 3
+},
+"d49caa9251010547": {
+"en": "Ramps, limits and the control source (terminals, keypad, bus).",
+"tr": "Rampas, límites y la fuente de control (bornes, teclado, bus).",
+"v": 3
+},
+"45e0c86fbf130ae0": {
+"en": "How to back up VFD parameters (and restore them to a new drive)",
+"tr": "Cómo hacer una copia de seguridad de los parámetros del VFD (y restaurarlos a un nuevo variador)",
+"v": 3
+},
+"f6a4eaa78ce7aa74": {
+"en": "Google Play und das Google Play Logo sind Marken von Google LLC.",
+"tr": "Google Play und das Google Play Logo sind Marken von Google LLC.",
+"v": 3
+},
+"25cd0cff75d086f3": {
+"en": "An overhauling load (a lowering hoist, a long downhill conveyor).",
+"tr": "Una carga de regeneración (un elevador que baja, un transportador largo en pendiente descendente).",
+"v": 3
+},
+"83b32b4655a1dfa8": {
+"en": "Inverter undervoltage and mains phase loss: how to find the cause",
+"tr": "Bajo voltaje del variador y pérdida de fase de la alimentación: cómo encontrar la causa.",
+"v": 3
+},
+"a03934271d4fe5d0": {
+"en": "Motor runs in the wrong direction after a drive swap: quick fixes",
+"tr": "El motor gira en la dirección incorrecta después de cambiar el variador: soluciones rápidas.",
+"v": 3
+},
+"70b906c1fc227f01": {
+"en": "The control wiring uses the direction inputs the other way round.",
+"tr": "El cableado de control utiliza las entradas de dirección al revés.",
+"v": 3
+},
+"47c3eaecebb39600": {
+"en": "Photograph the wiring, the terminals and any jumpers or switches.",
+"tr": "Fotografía el cableado, los bornes y cualquier puente o interruptor.",
+"v": 3
+},
+"8f44b212089c7437": {
+"en": "Save a new backup of the working drive and file it with the date.",
+"tr": "Guarda una nueva copia de seguridad del variador que funciona y archívala con la fecha.",
+"v": 3
+},
+"a39be36941ef40d0": {
+"en": "Use a twisted, shielded pair. Connect the shield at one end only.",
+"tr": "Utiliza un par trenzado blindado. Conecta el blindaje en un solo extremo.",
+"v": 3
+},
+"939b57ff245fb6fe": {
+"en": "[1]Descarga directa del APK[/1] (beta y las últimas correcciones)",
+"tr": "[1]Descarga directa del APK[/1] (beta y las últimas correcciones)",
+"v": 3
+},
+"64daced331da605c": {
+"en": "A deceleration ramp that is too short for the inertia of the load.",
+"tr": "Una rampa de desaceleración demasiado corta para la inercia de la carga.",
+"v": 3
+},
+"5c9ccceeec0e6772": {
+"en": "The phase order at the motor terminals differs from the old setup.",
+"tr": "El orden de las fases en los bornes del motor difiere de la configuración anterior.",
+"v": 3
+},
+"df848a85dd154b70": {
+"en": "[1]Direkter APK-Download[/1] (Beta und aktuellste Fehlerbehebungen)",
+"tr": "[1]Descarga directa de APK[/1] (Beta y últimas correcciones de errores)",
+"v": 3
+},
+"08f3d04f200548b1": {
+"en": "[1]Inverter overvoltage fault on deceleration: causes and fixes[/1]",
+"tr": "[1]Fallo por sobretensión del variador durante la desaceleración: causas y soluciones[/1]",
+"v": 3
+},
+"6fc0c12e87e61f32": {
+"en": "[1]4-20 mA speed reference for a VFD: setup and troubleshooting[/1]",
+"tr": "[1]Referencia de velocidad 4-20 mA para un variador: configuración y resolución de problemas[/1]",
+"v": 3
+},
+"b7b69c2300dd0b97": {
+"en": "[1]Téléchargement direct de l'APK[/1] (bêta et derniers correctifs)",
+"tr": "[1]Téléchargement direct de l'APK[/1] (bêta et derniers correctifs)",
+"v": 3
+},
+"001fbdb822c282e4": {
+"en": "[1]VFD motor data and autotune: what to enter from the nameplate[/1]",
+"tr": "[1]Datos del motor del variador y autoajuste: qué introducir a partir de la placa de características[/1]",
+"v": 3
+},
+"94ba4337d407b61a": {
+"en": "The communication settings of the drive: address, baud rate, parity.",
+"tr": "La configuración de comunicación del variador: dirección, velocidad de transmisión, paridad.",
+"v": 3
+},
+"38e0f42951fe96f7": {
+"en": "Look up the exact code of your drive in the [1]fault code lists[/1].",
+"tr": "Busca el código exacto de tu variador en las [1]listas de códigos de fallo[/1].",
+"v": 3
+},
+"5dba615ec0a4e843": {
+"en": "Keep the old drive's fault code and cause in the maintenance record.",
+"tr": "Conserva el código de fallo y la causa del antiguo variador en el registro de mantenimiento.",
+"v": 3
+},
+"10f092347ca3c231": {
+"en": "All parameters of the drive, not only the ones you remember changing.",
+"tr": "Todos los parámetros del variador, no solo los que recuerdes haber cambiado.",
+"v": 3
+},
+"60a0cefb00c17d59": {
+"en": "4-20 mA speed reference for a VFD: setup and troubleshooting - ServMod",
+"tr": "Referencia de velocidad 4-20 mA para un variador: configuración y solución de problemas - ServMod",
+"v": 3
+},
+"41c6b57b554d7239": {
+"en": "[1]How to back up VFD parameters (and restore them to a new drive)[/1]",
+"tr": "[1]Cómo hacer una copia de seguridad de los parámetros del variador (y restaurarlos a un nuevo variador)[/1]",
+"v": 3
+},
+"1413b71cdda84f66": {
+"en": "Inverter overvoltage fault on deceleration: causes and fixes - ServMod",
+"tr": "Fallo por sobretensión del inversor durante la deceleración: causas y soluciones - ServMod",
+"v": 3
+},
+"1e8c4c8aeef926db": {
+"en": "Isolate and lock out. Wait for the DC bus to discharge and measure it.",
+"tr": "Aísla y bloquea. Espera a que se descargue el bus de CC y mídalo.",
+"v": 3
+},
+"77545f51d3760c50": {
+"en": "Run unloaded, then loaded. Watch current, direction and the stop ramp.",
+"tr": "Ejecuta sin carga, luego con carga. Observa la corriente, la dirección y la rampa de parada.",
+"v": 3
+},
+"d946c33d6b1e30ef": {
+"en": "Number of poles, if the drive asks for it (it follows from the speed).",
+"tr": "Número de polos, si el variador lo solicita (se deduce de la velocidad).",
+"v": 3
+},
+"e6345579f54137d7": {
+"en": "VFD not communicating: troubleshooting Modbus, USS and CAN connections",
+"tr": "Variador no comunicando: solución de problemas de conexiones Modbus, USS y CAN.",
+"v": 3
+},
+"5362fb4e7f6e0abe": {
+"en": "Google Play i logo Google Play są znakami towarowymi firmy Google LLC.",
+"tr": "El logotipo de Google Play es una marca comercial de Google LLC.",
+"v": 3
+},
+"f43a38c34c5babe6": {
+"en": "Fault codes: [1]all ABB ACS355 fault codes with meaning and checks[/1].",
+"tr": "Códigos de fallo: [1]todos los códigos de fallo ABB ACS355 con significado y comprobaciones[/1].",
+"v": 3
+},
+"37bbc6f82021ef6d": {
+"en": "Write down the reason for every change you keep, and save a new backup.",
+"tr": "Anota la razón de cada cambio que guardes, y guarda una nueva copia de seguridad.",
+"v": 3
+},
+"a74a7da770e0b451": {
+"en": "The new drive has a different default for forward and reverse commands.",
+"tr": "El nuevo variador tiene un valor predeterminado diferente para los comandos de avance y retroceso.",
+"v": 3
+},
+"c9736d20b9e481a7": {
+"en": "Reset to factory settings first, so no old values hide in the new unit.",
+"tr": "Restablece a la configuración de fábrica primero, para que no queden valores antiguos en la nueva unidad.",
+"v": 3
+},
+"4658653898e118a6": {
+"en": "VFD motor data and autotune: what to enter from the nameplate - ServMod",
+"tr": "Datos del motor del variador y autoajuste: qué introducir a partir de la placa de características - ServMod",
+"v": 3
+},
+"cc916d9b56485d60": {
+"en": "Google Play e il logo Google Play sono marchi registrati di Google LLC.",
+"tr": "Google Play y el logotipo de Google Play son marcas registradas de Google LLC.",
+"v": 3
+},
+"2ff0a589ad47041f": {
+"en": "Scale: 4 mA = minimum frequency (often 0 Hz), 20 mA = maximum frequency.",
+"tr": "Escala: 4 mA = frecuencia mínima (a menudo 0 Hz), 20 mA = frecuencia máxima.",
+"v": 3
+},
+"b609ebcbbf917011": {
+"en": "[1]Inverter undervoltage and mains phase loss: how to find the cause[/1]",
+"tr": "[1]Fallo de subtensión del variador y pérdida de fase de la red eléctrica: cómo encontrar la causa[/1]",
+"v": 3
+},
+"5f7ecd5f00549055": {
+"en": "[1]Motor runs in the wrong direction after a drive swap: quick fixes[/1]",
+"tr": "[1]El motor gira en la dirección incorrecta después de cambiar el variador: soluciones rápidas[/1]",
+"v": 3
+},
+"3de64b8a87c9399e": {
+"en": "Motor data (current, voltage, speed, frequency) and any autotune result.",
+"tr": "Datos del motor (corriente, voltaje, velocidad, frecuencia) y cualquier resultado de autoajuste.",
+"v": 3
+},
+"856c1e377762570e": {
+"en": "How to back up VFD parameters (and restore them to a new drive) - ServMod",
+"tr": "Cómo hacer una copia de seguridad de los parámetros del variador (y restaurarlos a un nuevo variador) - ServMod",
+"v": 3
+},
+"08806926d3a8bb68": {
+"en": "After every change that is a keeper, with a note of what changed and why.",
+"tr": "Después de cada cambio que se conserve, con una nota de lo que cambió y por qué.",
+"v": 3
+},
+"6950a39c48f67f3b": {
+"en": "High mains voltage, especially at night when the load on the grid is low.",
+"tr": "Alto voltaje de la red eléctrica, especialmente por la noche cuando la carga en la red es baja.",
+"v": 3
+},
+"5a5c0836e7a84ab7": {
+"en": "Tighten the terminals. A loose input terminal causes intermittent faults.",
+"tr": "Apriete los bornes. Un borne de entrada suelto causa fallos intermitentes.",
+"v": 3
+},
+"32af82997ed5e380": {
+"en": "Replacing a VFD: a maintenance checklist that avoids the second breakdown",
+"tr": "Reemplazo de un variador: una lista de comprobación para evitar la segunda avería",
+"v": 3
+},
+"362e2c13380fdc82": {
+"en": "Regional defaults. Some drives load 60 Hz and 460 V values after a reset.",
+"tr": "Valores predeterminados regionales. Algunos variadores cargan valores de 60 Hz y 460 V después de un reinicio.",
+"v": 3
+},
+"75ccc1caf7050d4b": {
+"en": "Isolate the drive and lock out. Disconnect the motor cable from the drive.",
+"tr": "Aísle el variador y bloquee. Desconecte el cable del motor del variador.",
+"v": 3
+},
+"d96e4ed8060c57c0": {
+"en": "A braking resistor or brake chopper that is missing, too small, or damaged.",
+"tr": "Una resistencia de frenado o chopper de freno que falta, es demasiado pequeño o está dañado.",
+"v": 3
+},
+"4a0d69d871113a0e": {
+"en": "Inverter undervoltage and mains phase loss: how to find the cause - ServMod",
+"tr": "Bajo voltaje del inversor y pérdida de fase de la red eléctrica: cómo encontrar la causa - ServMod",
+"v": 3
+},
+"a30f13f787c6db78": {
+"en": "Motor runs in the wrong direction after a drive swap: quick fixes - ServMod",
+"tr": "El motor gira en la dirección incorrecta después de cambiar el variador: soluciones rápidas - ServMod",
+"v": 3
+},
+"49ed796a6e876654": {
+"en": "Google Play et le logo Google Play sont des marques déposées de Google LLC.",
+"tr": "Google Play y el logotipo de Google Play son marcas registradas de Google LLC.",
+"v": 3
+},
+"277e78c07bcc2bce": {
+"en": "[1]Bezpośrednie pobieranie pliku APK[/1] (wersja beta i najnowsze poprawki)",
+"tr": "[1]Descarga directa del archivo APK[/1] (versión beta y las últimas correcciones)",
+"v": 3
+},
+"26f3e90b13fe77ab": {
+"en": "A line about the control: terminals, fieldbus, run source, reference source.",
+"tr": "Información sobre los bornes de control, el bus de campo, la fuente de marcha y la fuente de referencia.",
+"v": 3
+},
+"2dbd4680c7519cd7": {
+"en": "Fault codes: [1]all Danfoss VLT 2800 fault codes with meaning and checks[/1].",
+"tr": "Códigos de fallo: [1]todos los códigos de fallo de Danfoss VLT 2800 con significado y comprobaciones[/1].",
+"v": 3
+},
+"4f90d065ccf9e6a8": {
+"en": "[1]VFD not communicating: troubleshooting Modbus, USS and CAN connections[/1]",
+"tr": "[1]Variador no comunicando: solución de problemas de las conexiones Modbus, USS y CAN[/1]",
+"v": 3
+},
+"d01cee5642c7c863": {
+"en": "Right after commissioning, when the drive runs the machine the way it should.",
+"tr": "Inmediatamente después de la puesta en marcha, cuando el variador hace funcionar la máquina como debería.",
+"v": 3
+},
+"9834e64396fd786e": {
+"en": "Look first at motor data, ramps, limits and the control and reference source.",
+"tr": "Compruebe primero los datos del motor, las rampas, los límites y la fuente de control y referencia.",
+"v": 3
+},
+"bcfa918bfc5c57f4": {
+"en": "Check the fuses and the breaker. A blown fuse often leaves one phase missing.",
+"tr": "Verifique los fusibles y el interruptor automático. Un fusible fundido a menudo deja una fase sin alimentación.",
+"v": 3
+},
+"29c329277dedea51": {
+"en": "Looking for the meaning of a code? See the [1]fault codes[/1] for your drive.",
+"tr": "¿Busca el significado de un código? Consulte los [1]códigos de fallo[/1] para su variador.",
+"v": 3
+},
+"30e6875c43b1fa43": {
+"en": "On most drives the new communication settings only apply after a power cycle.",
+"tr": "En la mayoría de los variadores, la nueva configuración de comunicación solo se aplica después de un ciclo de encendido.",
+"v": 3
+},
+"e68bcf3cef330bfd": {
+"en": "Google Play e o logotipo do Google Play são marcas registradas da Google LLC.",
+"tr": "Google Play y el logotipo de Google Play son marcas registradas de Google LLC.",
+"v": 3
+},
+"35b3a9cd9523aa6f": {
+"en": "Modbus RTU basics for maintenance engineers: registers, function codes and CRC",
+"tr": "Conceptos básicos de Modbus RTU para ingenieros de mantenimiento: registros, códigos de función y CRC",
+"v": 3
+},
+"ad5515aae08ec60f": {
+"en": "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+"tr": "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+"v": 3
+},
+"8981d0218591f5d4": {
+"en": "Before any change: a new ramp, a new motor, a firmware update, a factory reset.",
+"tr": "Antes de cualquier cambio: una nueva rampa, un nuevo motor, una actualización de firmware, un restablecimiento de fábrica.",
+"v": 3
+},
+"cba680a0a7cf4164": {
+"en": "Lengthen the acceleration and deceleration ramps and see if the trip goes away.",
+"tr": "Alargue las rampas de aceleración y desaceleración y compruebe si se elimina el fallo.",
+"v": 3
+},
+"708d0422b88755b6": {
+"en": "[1]Replacing a VFD: a maintenance checklist that avoids the second breakdown[/1]",
+"tr": "[1]Sustitución de un variador: una lista de comprobación para mantenimiento que evita la segunda avería[/1]",
+"v": 3
+},
+"7ca4b7c9886859ce": {
+"en": "How to connect an Android phone to an inverter: OTG, USB cable or RS-485 adapter",
+"tr": "Cómo conectar un teléfono Android a un inversor: OTG, cable USB o adaptador RS-485",
+"v": 3
+},
+"3e81a78d37d3d30a": {
+"en": "If the drive trips with the motor disconnected, the output stage may be damaged.",
+"tr": "Si el variador se dispara con el motor desconectado, la etapa de salida podría estar dañada.",
+"v": 3
+},
+"8faaf56a374edee5": {
+"en": "VFD not communicating: troubleshooting Modbus, USS and CAN connections - ServMod",
+"tr": "Variador no comunicando: resolución de problemas de conexiones Modbus, USS y CAN - ServMod",
+"v": 3
+},
+"8aaa44e1cc4fda30": {
+"en": "Fault codes: [1]all Siemens SINAMICS V20 fault codes with meaning and checks[/1].",
+"tr": "Códigos de fallo: [1]todos los códigos de fallo Siemens SINAMICS V20 con significado y comprobaciones[/1].",
+"v": 3
+},
+"d38a86ecf473a978": {
+"en": "[1]Drive against its own backup.[/1] Shows every change since the last good state.",
+"tr": "[1]Variador contra su propia copia de seguridad.[/1] Muestra cada cambio desde el último estado correcto.",
+"v": 3
+},
+"6a3c0239e41e63ab": {
+"en": "Replacing a VFD: a maintenance checklist that avoids the second breakdown - ServMod",
+"tr": "Reemplazo de un variador: una lista de verificación de mantenimiento que evita la segunda avería - ServMod",
+"v": 3
+},
+"7effe68e3fb7278d": {
+"en": "RS-485 and Modbus RTU wiring for frequency inverters: A/B, termination and settings",
+"tr": "Cableado RS-485 y Modbus RTU para inversores de frecuencia: A/B, terminación y ajustes",
+"v": 3
+},
+"e434cb5ebef9d039": {
+"en": "Enter the motor data, then write the saved parameters or set the application again.",
+"tr": "Introduzca los datos del motor, luego escriba los parámetros guardados o configure la aplicación nuevamente.",
+"v": 3
+},
+"66742860b846c35a": {
+"en": "Fault codes: [1]all Siemens MICROMASTER 420 fault codes with meaning and checks[/1].",
+"tr": "Códigos de fallo: [1]todos los códigos de fallo Siemens MICROMASTER 420 con significado y comprobaciones[/1].",
+"v": 3
+},
+"f010d183da849a29": {
+"en": "[1]Modbus RTU basics for maintenance engineers: registers, function codes and CRC[/1]",
+"tr": "[1]Conceptos básicos de Modbus RTU para ingenieros de mantenimiento: registros, códigos de función y CRC[/1]",
+"v": 3
+},
+"3295d9472afecefb": {
+"en": "Fault codes: [1]all Allen-Bradley PowerFlex 40 fault codes with meaning and checks[/1].",
+"tr": "Códigos de fallo: [1]todos los códigos de fallo de Allen-Bradley PowerFlex 40 con significado y comprobaciones[/1].",
+"v": 3
+},
+"77c7ec68a4d0300f": {
+"en": "[1]How to connect an Android phone to an inverter: OTG, USB cable or RS-485 adapter[/1]",
+"tr": "[1]Cómo conectar un teléfono Android a un variador: OTG, cable USB o adaptador RS-485[/1]",
+"v": 3
+},
+"8b6446bb3eb86dc1": {
+"en": "Modbus RTU basics for maintenance engineers: registers, function codes and CRC - ServMod",
+"tr": "Conceptos básicos de Modbus RTU para ingenieros de mantenimiento: registros, códigos de función y CRC - ServMod",
+"v": 3
+},
+"ebabf05a8dc77adb": {
+"en": "Entering the 400 V current for a motor wired in delta for 230 V, or the other way round.",
+"tr": "Introduzca la corriente de 400 V para un motor conectado en delta para 230 V, o viceversa.",
+"v": 3
+},
+"455bb9fc0353ccab": {
+"en": "Fault codes: [1]all Mitsubishi FR-D700 / FR-E700 fault codes with meaning and checks[/1].",
+"tr": "Códigos de fallo: [1]todos los códigos de fallo de Mitsubishi FR-D700 / FR-E700 con significado y comprobaciones[/1].",
+"v": 3
+},
+"1b73d41c5a8d14ad": {
+"en": "Check motor data against the nameplate, then run the motor unloaded before you couple it.",
+"tr": "Compruebe los datos del motor en la placa de características y luego haga funcionar el motor sin carga antes de acoplarlo.",
+"v": 3
+},
+"c73281a43a5474c5": {
+"en": "[1]RS-485 and Modbus RTU wiring for frequency inverters: A/B, termination and settings[/1]",
+"tr": "[1]Cableado RS-485 y Modbus RTU para variadores de frecuencia: A/B, terminación y ajustes[/1]",
+"v": 3
+},
+"3eef212e4a4ac860": {
+"en": "How to connect an Android phone to an inverter: OTG, USB cable or RS-485 adapter - ServMod",
+"tr": "Cómo conectar un teléfono Android a un variador: OTG, cable USB o adaptador RS-485 – ServMod",
+"v": 3
+},
+"e462fd97b291ba26": {
+"en": "Always isolate and wait for the DC bus to discharge before you measure inside the cabinet.",
+"tr": "Aísle siempre y espere a que se descargue el bus de CC antes de medir dentro del armario.",
+"v": 3
+},
+"4c04bebcbbb7ab18": {
+"en": "Ignore live values and counters that change by themselves (run time, energy, temperatures).",
+"tr": "Ignore los valores en vivo y contadores que cambian por sí solos (tiempo de funcionamiento, energía, temperaturas).",
+"v": 3
+},
+"0ef463147e25eda0": {
+"en": "Decide what happens when the signal is lost (below 4 mA): stop, run at a set speed or fault.",
+"tr": "Decida qué ocurre cuando se pierde la señal (por debajo de 4 mA): detener, funcionar a una velocidad fija o fallo.",
+"v": 3
+},
+"54e281114049b34e": {
+"en": "Compare the motor data in the drive with the nameplate (current, voltage, frequency, speed).",
+"tr": "Compare los datos del motor en el variador con la placa de características (corriente, voltaje, frecuencia, velocidad).",
+"v": 3
+},
+"b72ec43c8189ed06": {
+"en": "Check the communication parameters, because a changed address or format explains a dead link.",
+"tr": "Compruebe los parámetros de comunicación, ya que una dirección o formato cambiado explica un enlace muerto.",
+"v": 3
+},
+"b6693b2b08066749": {
+"en": "RS-485 and Modbus RTU wiring for frequency inverters: A/B, termination and settings - ServMod",
+"tr": "Cableado RS-485 y Modbus RTU para variadores de frecuencia: A/B, terminación y configuración – ServMod",
+"v": 3
+},
+"d66b0a702462d97f": {
+"en": "Go in this order. Each step takes a minute, and the cause is nearly always in the first five.",
+"tr": "Proceda en este orden. Cada paso tarda un minuto, y la causa casi siempre está en los primeros cinco.",
+"v": 3
+},
+"a0ae56bd5a2867b9": {
+"en": "Write the saved file. Compare the drive with the file afterwards and look at every difference.",
+"tr": "Escribe el archivo guardado. Compara el variador con el archivo después y observa cada diferencia.",
+"v": 3
+},
+"b3f74a64719e11f6": {
+"en": "[1]Working drive against a replacement.[/1] Shows what is missing before you start the machine.",
+"tr": "[1]Variador en funcionamiento frente a uno de reemplazo.[/1] Muestra lo que falta antes de arrancar la máquina.",
+"v": 3
+},
+"c936fbc3e8c7c510": {
+"en": "Overcurrent is the most common drive trip. The moment it happens tells you where to look first.",
+"tr": "La sobrecorriente es la causa más común de parada del variador. El momento en que ocurre te indica dónde buscar primero.",
+"v": 3
+},
+"373f5931a843c256": {
+"en": "[1]Control input.[/1] Check which input means forward and which reverse, and what the PLC sends.",
+"tr": "[1]Entrada de control.[/1] Comprueba qué entrada significa avance y cuál retroceso, y qué envía el PLC.",
+"v": 3
+},
+"3833ff5de2e65fb6": {
+"en": "The [1]connection[/1] (star or delta) that matches the voltage on the nameplate for your supply.",
+"tr": "La [1]conexión[/1] (estrella o delta) que coincida con el voltaje indicado en la placa características para tu alimentación.",
+"v": 3
+},
+"8d5986de2c88436d": {
+"en": "[1]At constant speed:[/1] a sudden load change, a jam, a failing bearing, a motor or cable fault.",
+"tr": "[1]A velocidad constante:[/1] un cambio repentino de carga, un atasco, un rodamiento defectuoso, un fallo del motor o del cable.",
+"v": 3
+},
+"d77de9de39f5d44d": {
+"en": "A new drive, the same wires, and the motor turns backwards. It is annoying and it is easy to fix.",
+"tr": "Un variador nuevo, los mismos cables y el motor gira al revés. Es molesto y fácil de solucionar.",
+"v": 3
+},
+"1961b96326d78e84": {
+"en": "Enter the motor data from the nameplate, then write the backup or set the application parameters.",
+"tr": "Introduce los datos del motor de la placa características, luego escribe la copia de seguridad o ajusta los parámetros de aplicación.",
+"v": 3
+},
+"ccbac649f9f83cb3": {
+"en": "The drive controls the motor from a model. The model is only as good as the motor data you enter.",
+"tr": "El variador controla el motor a partir de un modelo. El modelo es tan bueno como los datos del motor que introduzca.",
+"v": 3
+},
+"a3d3665314ae7ca1": {
+"en": "After a drive swap, motor data is the first thing to check: see the [1]replacement checklist[/1].",
+"tr": "Después de cambiar el variador, los datos del motor son lo primero que hay que comprobar: consulte la [1]lista de comprobación de reemplazo[/1].",
+"v": 3
+},
+"b35de885305f73c5": {
+"en": "Save the parameters of the old drive if it still talks (see [1]how to back up VFD parameters[/1]).",
+"tr": "Guarde los parámetros del variador antiguo si todavía responde (consulte [1]cómo hacer una copia de seguridad de los parámetros del VFD[/1]).",
+"v": 3
+},
+"d110b8a539648175": {
+"en": "[1]Fan.[/1] Does the fan run? Is it noisy, slow or stopped? Fans wear out and are cheap to replace.",
+"tr": "[1]Ventilador.[/1] ¿Funciona el ventilador? ¿Es ruidoso, lento o está parado? Los ventiladores se desgastan y son baratos de reemplazar.",
+"v": 3
+},
+"402e1e3a234732de": {
+"en": "Check that the resistor and its wiring are intact. Measure its resistance with the supply isolated.",
+"tr": "Compruebe que la resistencia y su cableado estén intactos. Mida su resistencia con la alimentación desconectada.",
+"v": 3
+},
+"09e887524fbbe157": {
+"en": "Measure the current in series with the loop, or the voltage across the input resistor if you know it.",
+"tr": "Mida la corriente en serie con el bucle, o el voltaje a través de la resistencia de entrada si lo conoce.",
+"v": 3
+},
+"f649df6eb34fa9a3": {
+"en": "Fit the same model if you can. If not, compare ratings, the control terminals and the fieldbus option.",
+"tr": "Si es posible, instale el mismo modelo. Si no, compare las características nominales, los bornes de control y la opción de bus de campo.",
+"v": 3
+},
+"a3ca17120caea417": {
+"en": "[1]No answer:[/1] A and B swapped, wrong address, baud rate or parity. See [2]the wiring checklist[/2].",
+"tr": "[1]Sin respuesta:[/1] A y B invertidos, dirección, velocidad en baudios o paridad incorrectas. Consulte [2]la lista de comprobación del cableado[/2].",
+"v": 3
+},
+"5f8052f2413160fd": {
+"en": "Check that the drive allows control over the bus, and that the local/remote setting is not blocking it.",
+"tr": "Compruebe que el variador permite el control por bus y que la configuración local/remota no lo bloquea.",
+"v": 3
+},
+"12493932118cf87c": {
+"en": "[1]Rated power[/1] (kW or hp), [2]voltage[/2], [3]current[/3], [4]frequency[/4] and [5]speed[/5] (rpm).",
+"tr": "[1]Potencia nominal[/1] (kW o hp), [2]tensión[/2], [3]corriente[/3], [4]frecuencia[/4] y [5]velocidad[/5] (rpm).",
+"v": 3
+},
+"565d0760cfca57a5": {
+"en": "[1]Noise.[/1] Keep the data cable away from motor cables. A shielded pair, shield connected at one end.",
+"tr": "[1]Ruido.[/1] Mantenga el cable de datos alejado de los cables del motor. Un par blindado, con la pantalla conectada en un extremo.",
+"v": 3
+},
+"903c1ba5f52633e0": {
+"en": "\"It worked yesterday\" is a common sentence. A parameter comparison turns it into a list of what changed.",
+"tr": "\"Funcionaba ayer\" es una frase común. Una comparación de parámetros lo convierte en una lista de lo que cambió.",
+"v": 3
+},
+"14db591ed4e4fbf9": {
+"en": "General information. Check the manual of your drive, and work on live equipment only if you are qualified.",
+"tr": "Información general. Consulte el manual de su variador y trabaje en equipos energizados solo si está cualificado.",
+"v": 3
+},
+"62f8491879d6f772": {
+"en": "[1]At start, instantly:[/1] a short circuit or earth fault in the cable or motor, or a failed output stage.",
+"tr": "[1]Al inicio, instantáneamente:[/1] un cortocircuito o fallo a tierra en el cable o motor, o una etapa de salida defectuosa.",
+"v": 3
+},
+"d94d2733a68fd2e1": {
+"en": "Check the cable length. Long cables add charging current. An output reactor or a dV/dt filter may be needed.",
+"tr": "Compruebe la longitud del cable. Los cables largos añaden corriente de carga. Puede que se necesite un reactor de salida o un filtro dV/dt.",
+"v": 3
+},
+"bc340d845760b9a3": {
+"en": "[1]Sensor.[/1] A wrong reading is rare, but a drive that trips cold with a good fan may have a failed sensor.",
+"tr": "[1]Sensor.[/1] Una lectura incorrecta es rara, pero un variador que falla en frío con un buen ventilador puede tener un sensor defectuoso.",
+"v": 3
+},
+"cf09332c3edc0e29": {
+"en": "Many drives lose the fault history when they are reset to factory settings. Save the [1]parameters[/1] first.",
+"tr": "Muchos variadores pierden el historial de fallos cuando se restablecen a la configuración de fábrica. Guarde los [1]parámetros[/1] primero.",
+"v": 3
+},
+"95a6470be32b47bd": {
+"en": "[1]Writes do nothing:[/1] some parameters only change when the drive is stopped, and some need a power cycle.",
+"tr": "[1]Las escrituras no tienen efecto:[/1] algunos parámetros solo cambian cuando el variador está detenido, y otros necesitan un ciclo de encendido/apagado.",
+"v": 3
+},
+"70721dd0c107d208": {
+"en": "Check the frequency limits, and whether another reference source (keypad, bus, multi-speed input) has priority.",
+"tr": "Compruebe los límites de frecuencia y si otra fuente de referencia (teclado, bus, entrada multi-velocidad) tiene prioridad.",
+"v": 3
+},
+"ec692787338f4a4d": {
+"en": "Set the communication parameters on the keypad first (address, baud rate, parity) so you can talk to the drive.",
+"tr": "Configure primero los parámetros de comunicación en el teclado (dirección, velocidad de transmisión, paridad) para poder comunicarse con el variador.",
+"v": 3
+},
+"787a476ce8a19c8f": {
+"en": "[1]Data format:[/1] data bits, parity and stop bits, for example 8-N-1 or 8-E-1. This is the one people forget.",
+"tr": "[1]Formato de datos:[/1] bits de datos, paridad y bits de parada, por ejemplo 8-N-1 u 8-E-1. Este es el que la gente olvida.",
+"v": 3
+},
+"7c7e5772f30147ba": {
+"en": "Measure insulation of the motor and cable to earth, and resistance between the phases. All three should be equal.",
+"tr": "Mida el aislamiento del motor y el cable a tierra, y la resistencia entre las fases. Las tres deben ser iguales.",
+"v": 3
+},
+"322dee45bf39d704": {
+"en": "Check fault history: a drive that failed from an earth fault or a locked motor will fail the new one the same way.",
+"tr": "Compruebe el historial de fallos: un variador que falló por una fuga a tierra o un motor bloqueado fallará el nuevo de la misma manera.",
+"v": 3
+},
+"d185e957ea873c83": {
+"en": "Heat is the main enemy of a drive. Most overtemperature trips come from a blocked path for air, not from the drive.",
+"tr": "El calor es el principal enemigo de un variador. La mayoría de las disparadas por sobretemperatura provienen de una vía bloqueada para el aire, no del propio variador.",
+"v": 3
+},
+"6209d6a5c14f413f": {
+"en": "A function code: [1]03[/1] reads holding registers, [2]06[/2] writes one register, [3]16[/3] (0x10) writes several.",
+"tr": "Un código de función: [1]03[/1] lee registros de retención, [2]06[/2] escribe un registro, [3]16[/3] (0x10) escribe varios.",
+"v": 3
+},
+"80f149dd02489e57": {
+"en": "[1]Two phases.[/1] Isolate and lock out the drive. Swap any two of the three motor leads, at the drive or the motor.",
+"tr": "[1]Dos fases.[/1] Aísle y bloquee el variador. Intercambie dos de los tres cables del motor, en el variador o en el motor.",
+"v": 3
+},
+"8c6d8704c1c8e79b": {
+"en": "Always isolate and lock out the supply before you open a drive or touch the wiring. Wait for the DC bus to discharge.",
+"tr": "Aísle siempre y bloquee la alimentación antes de abrir un variador o tocar el cableado. Espere a que se descargue el bus de CC.",
+"v": 3
+},
+"07804442cd76135c": {
+"en": "[1]Cable.[/1] Check continuity of both wires. Look for a corroded plug, a crushed cable or a wire in the wrong terminal.",
+"tr": "[1]Cable.[/1] Compruebe la continuidad de ambos cables. Busque un conector corroído, un cable aplastado o un cable en la borna incorrecta.",
+"v": 3
+},
+"c73e2cebe8e9bb67": {
+"en": "Do the reset with the motor stopped, and with the drive safe to run (nothing connected that can hurt anyone if it starts).",
+"tr": "Realice el reinicio con el motor detenido y con el variador seguro para funcionar (nada conectado que pueda dañar a alguien si se pone en marcha).",
+"v": 3
+},
+"8be82ac7ca681b10": {
+"en": "[1]Ambient temperature.[/1] Check the cabinet temperature. Check the rated ambient in the manual, and the derating above it.",
+"tr": "[1]Temperatura ambiente.[/1] Compruebe la temperatura del armario. Compruebe la temperatura ambiente nominal en el manual, y la reducción de potencia por encima de ella.",
+"v": 3
+},
+"c4471f074b6d0732": {
+"en": "ServMod handles the register maps of the [1]supported drives[/1] for you, and shows the raw reply when something goes wrong.",
+"tr": "ServMod gestiona los mapas de registros de los [1]variadores soportados[/1] por usted, y muestra la respuesta sin procesar cuando algo sale mal.",
+"v": 3
+},
+"01f2c520c18d6b33": {
+"en": "Confirm the adapter chip is supported by the phone (FTDI, CP210x, CH340 and CH343 work well) and that you used a data cable.",
+"tr": "Confirme que el chip adaptador es compatible con el teléfono (FTDI, CP210x, CH340 y CH343 funcionan bien) y que utilizó un cable de datos.",
+"v": 3
+},
+"cabbc06296413e1d": {
+"en": "[1]Clearance.[/1] Leave the free space around the drive that the manual asks for. A second drive right above warms the first.",
+"tr": "[1]Espacio libre.[/1] Deje el espacio libre alrededor del variador que indica el manual. Un segundo variador encima calienta el primero.",
+"v": 3
+},
+"4fa6efa895de9868": {
+"en": "Fit a braking resistor and enable the brake chopper in the drive. Size the resistor and its power from the manual of the drive.",
+"tr": "Instale una resistencia de frenado y active el chopper de freno en el variador. Dimensionar la resistencia y su potencia a partir del manual del variador.",
+"v": 3
+},
+"8245eeb9b1d14308": {
+"en": "[1]CRC error:[/1] noise, a wrong parity setting, or a response that is cut short. Slow down the baud rate and check the shield.",
+"tr": "[1]Error CRC:[/1] ruido, una configuración de paridad incorrecta o una respuesta que se interrumpe. Reduzca la velocidad de transmisión y verifique el blindaje.",
+"v": 3
+},
+"cce3f1df19c3ad4f": {
+"en": "Which motor nameplate values a drive needs, why wrong motor data causes overcurrent and poor control, and when to use autotune.",
+"tr": "Qué valores de la placa identificativa del motor necesita un variador, por qué los datos incorrectos del motor causan sobrecorriente y un control deficiente, y cuándo usar autotune.",
+"v": 3
+},
+"395d32d92a22a7b5": {
+"en": "[1]During deceleration:[/1] the ramp is too short for the inertia, or a mechanical brake is closing while the drive still drives.",
+"tr": "[1]Durante la deceleración:[/1] la rampa es demasiado corta para la inercia o un freno mecánico se está cerrando mientras el variador sigue impulsando.",
+"v": 3
+},
+"121dd0fb44ee415d": {
+"en": "[1]Termination and ground.[/1] Terminator at the two ends only. A common reference between adapter and drive helps on long lines.",
+"tr": "[1]Terminación y tierra.[/1] Terminador solo en los dos extremos. Una referencia común entre el adaptador y el variador ayuda en líneas largas.",
+"v": 3
+},
+"d28f1690cf94cf2b": {
+"en": "[1]Adapter and phone.[/1] A charge-only cable, a missing OTG adapter or a refused USB permission looks exactly like a dead drive.",
+"tr": "[1]Adaptador y teléfono.[/1] Un cable de carga solamente, un adaptador OTG faltante o un permiso USB rechazado se ve exactamente como un variador muerto.",
+"v": 3
+},
+"1d5d6a52c4cd1777": {
+"en": "[1]PC software of the manufacturer.[/1] Reliable, but it needs a laptop, a cable and often a licence, on the machine, in the dust.",
+"tr": "[1]Software del fabricante para PC.[/1] Fiable, pero necesita una laptop, un cable y a menudo una licencia, en la máquina, en el polvo.",
+"v": 3
+},
+"b4cd7fa777bdba8f": {
+"en": "[1]Load.[/1] A motor running near or over the rated current for hours heats the drive. Compare the output current with the rating.",
+"tr": "[1]Carga.[/1] Un motor funcionando cerca o por encima de la corriente nominal durante horas calienta el variador. Compare la corriente de salida con la especificación.",
+"v": 3
+},
+"979ce3418b45b903": {
+"en": "For the connection details of your drive, open the [1]equipment page[/1] of the model. If the drive is not listed, [2]tell us[/2].",
+"tr": "Para los detalles de conexión de su variador, abra la [1]página del equipo[/1] del modelo. Si el variador no está listado, [2]contáctenos[/2].",
+"v": 3
+},
+"f112d408bd66a854": {
+"en": "Measure the three phase voltages at the drive input while it is trying to run, not only when idle. A weak contact drops under load.",
+"tr": "Mida las tres tensiones de fase en la entrada del variador mientras intenta funcionar, no solo cuando está inactivo. Un contacto débil falla bajo carga.",
+"v": 3
+},
+"6a725bdd73c8a4a8": {
+"en": "The [1]Connect page[/1] has wiring diagrams per drive, and the [2]equipment list[/2] shows which drives ServMod has been tested on.",
+"tr": "La [1]página de conexión[/1] tiene esquemas de conexión por variador, y la [2]lista de equipos[/2] muestra en qué variadores se ha probado ServMod.",
+"v": 3
+},
+"d0f13e73d1f9d549": {
+"en": "Why a drive trips on heatsink or overtemperature, and what to check: fans, filters, ambient temperature, carrier frequency and load.",
+"tr": "Por qué un variador dispara por sobretemperatura del disipador o temperatura excesiva, y qué comprobar: ventiladores, filtros, temperatura ambiente, frecuencia portadora y carga.",
+"v": 3
+},
+"7fbd8d13506c10e0": {
+"en": "The motor nameplate (power, voltage, current, speed, frequency), because a replacement drive may need it for motor data and autotune.",
+"tr": "La placa de características del motor (potencia, tensión, corriente, velocidad, frecuencia), porque un variador de reemplazo puede necesitarla para los datos del motor y la autoajuste.",
+"v": 3
+},
+"2aead6cf2ff26b1c": {
+"en": "Fit the same model if you can. A different size or firmware needs a check of the parameter list: some numbers move or change meaning.",
+"tr": "Instale el mismo modelo si es posible. Un tamaño o firmware diferente requiere una revisión de la lista de parámetros: algunos números se mueven o cambian de significado.",
+"v": 3
+},
+"f8d14e2300288c4e": {
+"en": "Why an inverter trips on DC bus overvoltage while slowing down a load, and how to fix it: ramp time, braking resistor, supply voltage.",
+"tr": "Por qué un inversor dispara por sobretensión en el bus CC al reducir la velocidad de una carga, y cómo solucionarlo: tiempo de rampa, resistencia de frenado, tensión de alimentación.",
+"v": 3
+},
+"ef7394d99d4b8132": {
+"en": "A phone makes this quick: read the drive, open the backup, and the app lists the differences. See [1]how to back up VFD parameters[/1].",
+"tr": "Un teléfono hace esto rápido: lee el variador, abre la copia de seguridad y la app lista las diferencias. Vea [1]cómo hacer una copia de seguridad de los parámetros del VFD[/1].",
+"v": 3
+},
+"53c7d7caac067ba9": {
+"en": "[1]Carrier (switching) frequency.[/1] A higher carrier frequency means more losses. Lowering it reduces heat but increases motor noise.",
+"tr": "[1]Frecuencia (de conmutación) portadora.[/1] Una frecuencia portadora más alta significa más pérdidas. Bajarla reduce el calor pero aumenta el ruido del motor.",
+"v": 3
+},
+"bbf95a15b4f6060d": {
+"en": "Short practical guides: VFD parameter backup, RS-485 and Modbus wiring, communication troubleshooting and a drive replacement checklist.",
+"tr": "Guías prácticas y concisas: copia de seguridad de parámetros del VFD, cableado RS-485 y Modbus, solución de problemas de comunicación y una lista de verificación para reemplazar un variador.",
+"v": 3
+},
+"28c82a3e212b42a9": {
+"en": "Record the heatsink temperature if the drive shows it, with the load and the room temperature. A trend tells you more than a single trip.",
+"tr": "Registre la temperatura del disipador si el variador la muestra, con la carga y la temperatura ambiente. Una tendencia le dice más que un único disparo.",
+"v": 3
+},
+"e329aaec8ac50c60": {
+"en": "What to note and check when you swap a frequency inverter: nameplate, parameters, wiring photos, motor data, first run and documentation.",
+"tr": "Qué anotar y verificar al intercambiar un inversor de frecuencia: placa de características, parámetros, fotos del cableado, datos del motor, primera puesta en marcha y documentación.",
+"v": 3
+},
+"967fb217db81ae38": {
+"en": "Switch on the 120 ohm termination at the two ends of the line only. On a short bench cable it is often not needed, on a long cable it is.",
+"tr": "Active la terminación de 120 ohmios solo en los dos extremos de la línea. En un cable corto de banco a menudo no es necesaria, en un cable largo sí lo es.",
+"v": 3
+},
+"14e699ae6d6787f0": {
+"en": "[1]Filters and heatsink.[/1] Dust in the filter mat or between the fins blocks the air. Blow it out with dry air, with the supply isolated.",
+"tr": "[1]Filtros y disipador.[/1] El polvo en la estera del filtro o entre las aletas bloquea el aire. Soplelo con aire seco, con la alimentación desconectada.",
+"v": 3
+},
+"ce596be987d7f3a8": {
+"en": "What an undervoltage or phase loss fault means on a frequency inverter, and how to check supply, fuses, contactors and the input rectifier.",
+"tr": "Qué significa un fallo por subtensión o pérdida de fase en un inversor de frecuencia, y cómo verificar la alimentación, los fusibles, los contactores y el rectificador de entrada.",
+"v": 3
+},
+"2c96e94c1323253c": {
+"en": "Why a motor turns the wrong way after a new inverter is fitted and how to fix it safely: swap two phases or change the direction parameter.",
+"tr": "Por qué un motor gira en la dirección incorrecta después de instalar un nuevo variador y cómo solucionarlo de forma segura: intercambiar dos fases o cambiar el parámetro de dirección.",
+"v": 3
+},
+"7200645df833250c": {
+"en": "[1]Parameter.[/1] Many drives have a motor direction or phase order parameter. This is the cleanest fix, because the cabling stays as it is.",
+"tr": "[1]Parámetro.[/1] Muchos variadores tienen un parámetro de dirección del motor o de orden de las fases. Esta es la solución más limpia, ya que el cableado permanece igual.",
+"v": 3
+},
+"881d115fa36110c7": {
+"en": "[1]Drive limits.[/1] Some drives only answer a few registers per request, or only when the control source allows it. Read one parameter first.",
+"tr": "[1]Límites del variador.[/1] Algunos variadores solo responden a unos pocos registros por solicitud, o solo cuando lo permite la fuente de control. Lea un parámetro primero.",
+"v": 3
+},
+"fe804e9858cbbf87": {
+"en": "Why a frequency inverter needs a parameter backup, when to take it, what to write down, and how to restore the settings on a replacement drive.",
+"tr": "Por qué un variador de frecuencia necesita una copia de seguridad de los parámetros, cuándo realizarla, qué anotar y cómo restaurar la configuración en un variador de reemplazo.",
+"v": 3
+},
+"cacc6a97c8149149": {
+"en": "Undervoltage and phase-loss faults point to the supply side of the drive: the mains, the fuses, the contactor or the input of the drive itself.",
+"tr": "Los fallos por subtensión y pérdida de fase indican el lado de alimentación del variador: la red eléctrica, los fusibles, el contactor o la entrada del propio variador.",
+"v": 3
+},
+"7c089f9cb3745641": {
+"en": "What a factory reset does on a frequency inverter, what you lose, and a safe order of steps: backup, reset, motor data, communication, restore.",
+"tr": "Qué hace un restablecimiento de fábrica en un variador de frecuencia, qué se pierde y un orden seguro de pasos: copia de seguridad, restablecimiento, datos del motor, comunicación, restaurar.",
+"v": 3
+},
+"813939a4ac0648a1": {
+"en": "Why a frequency inverter trips on overcurrent (during acceleration, at constant speed or during deceleration) and a checklist to find the cause.",
+"tr": "Por qué un variador de frecuencia dispara por sobrecorriente (durante la aceleración, a velocidad constante o durante la deceleración) y una lista de verificación para encontrar la causa.",
+"v": 3
+},
+"270f4f9ae5f72e06": {
+"en": "Escolha uma fonte e mantenha-se com ela: a versão do Play e o APK do site são assinados de forma diferente, então um não pode atualizar o outro.",
+"tr": "Escolha uma fonte e mantenha-se com ela: a versão do Play e o APK do site são assinados de forma diferente, então um não pode atualizar o outro.",
+"v": 3
+},
+"1322a7943a2358b8": {
+"en": "[1]During acceleration:[/1] the ramp is too short for the load, the torque boost is too high, the motor is too small, or the motor data is wrong.",
+"tr": "[1]Durante la aceleración:[/1] la rampa es demasiado corta para la carga, el aumento de par es demasiado alto, el motor es demasiado pequeño o los datos del motor son incorrectos.",
+"v": 3
+},
+"d1b72fe71d617f07": {
+"en": "How to wire a USB-RS485 adapter or a gateway to an inverter: A and B, ground, shield, 120 ohm termination, and the three settings that must match.",
+"tr": "Cómo cablear un adaptador USB-RS485 o una puerta de enlace a un variador: A y B, tierra, blindaje, terminación de 120 ohmios y los tres ajustes que deben coincidir.",
+"v": 3
+},
+"b3a6e492e315e963": {
+"en": "[1]Address, baud rate and parity.[/1] They must be identical on both sides. 9600 8-E-1 and 9600 8-N-1 look the same and do not talk to each other.",
+"tr": "[1]Dirección, velocidad de transmisión y paridad.[/1] Deben ser idénticos en ambos lados. 9600 8-E-1 y 9600 8-N-1 parecen iguales y no se comunican entre sí.",
+"v": 3
+},
+"c05550e66226ade1": {
+"en": "Communication settings. After a reset the link to a phone or PLC may go silent until you set the address, baud rate and parity again on the keypad.",
+"tr": "Ajustes de comunicación. Después de un reinicio, el enlace a un teléfono o PLC puede quedar silenciado hasta que configure la dirección, la velocidad de transmisión y la paridad nuevamente en el teclado (del variador).",
+"v": 3
+},
+"3804478fb512d20c": {
+"en": "Connect the signal ground (0 V or SG) between the adapter and the drive if the drive has such a terminal, and use an isolated adapter where you can.",
+"tr": "Conecte la tierra de señal (0 V o SG) entre el adaptador y el variador si el variador tiene dicho borne, y utilice un adaptador aislado donde sea posible.",
+"v": 3
+},
+"11d923b4d98c3851": {
+"en": "Choisissez une seule source et restez-y : la version Play et l'APK du site web sont signés différemment, donc l'un ne peut pas mettre à jour l'autre.",
+"tr": "Choisissez une seule source et restez-y : la version Play et l'APK du site web sont signés différemment, donc l'un ne peut pas mettre à jour l'autre.",
+"v": 3
+},
+"87616c4c9b97d8cc": {
+"en": "How to set a drive to follow a 4-20 mA speed reference: analog input type, scaling, signal loss behaviour and what to measure when it does not follow.",
+"tr": "Cómo configurar un variador para que siga una referencia de velocidad de 4-20 mA: tipo de entrada analógica, escalado, comportamiento ante pérdida de señal y qué medir cuando no la sigue.",
+"v": 3
+},
+"6ed12fcf57209d74": {
+"en": "What you need to connect an Android phone to a frequency inverter: OTG adapter, a USB cable for drives with a USB port, or a USB-RS485 adapter or box.",
+"tr": "Qué necesita para conectar un teléfono Android a un inversor de frecuencia: adaptador OTG, un cable USB para variadores con puerto USB o un adaptador o ServMod Box USB-RS485.",
+"v": 3
+},
+"615aba787b15886f": {
+"en": "Modbus RTU is a simple master and slave protocol. One master (a PLC, a PC or a phone) asks, and the slaves answer. A drive is a slave with an address.",
+"tr": "Modbus RTU es un protocolo maestro-esclavo simple. Un maestro (un PLC, una PC o un teléfono) pregunta, y los esclavos responden. Un variador es un esclavo con una dirección.",
+"v": 3
+},
+"345b58afdad1b15b": {
+"en": "[1]Keypad copy.[/1] Many drives have a copy function to the keypad or a memory card. It works, but the file stays inside that keypad and is easy to lose.",
+"tr": "[1]Copia desde el teclado.[/1] Muchos variadores tienen una función de copia al teclado o a una memoria card. Funciona, pero el archivo permanece dentro de ese teclado y es fácil de perder.",
+"v": 3
+},
+"df056160d05b4afa": {
+"en": "How to find the difference between two parameter sets of a frequency inverter: a drive against a backup, two drives, or a drive against factory settings.",
+"tr": "Cómo encontrar la diferencia entre dos conjuntos de parámetros de un inversor de frecuencia: un variador contra una copia de seguridad, dos variadores, o un variador contra los ajustes de fábrica.",
+"v": 3
+},
+"ae524f333579c68f": {
+"en": "A short, practical introduction to Modbus RTU for drives and instruments: slave address, holding registers, function codes 03, 06 and 16, and CRC errors.",
+"tr": "Una introducción breve y práctica a Modbus RTU para variadores e instrumentos: dirección del esclavo, registros de retención, códigos de función 03, 06 y 16, y errores CRC.",
+"v": 3
+},
+"d502ad820d1dd3a5": {
+"en": "Set the analog input to [1]current[/1] (a switch or a parameter on most drives). A voltage setting on a current signal gives a wrong and unstable reading.",
+"tr": "Establece la entrada analógica a [1]corriente[/1] (un interruptor o un parámetro en la mayoría de los variadores). Un ajuste de voltaje en una señal de corriente da una lectura incorrecta e inestable.",
+"v": 3
+},
+"2ff997839132c500": {
+"en": "[1]Drive against factory settings.[/1] Shows everything that was ever set, which is the shortest way to learn how a drive you did not commission is set up.",
+"tr": "[1]Variador contra ajustes de fábrica.[/1] Muestra todo lo que se ha configurado alguna vez, que es la forma más rápida de aprender cómo está configurado un variador que no has puesto en marcha.",
+"v": 3
+},
+"dbdbf7b18c1bd5c3": {
+"en": "Scegli una sorgente e mantienila: la versione di Play e l'APK del sito web sono firmati in modo diverso, quindi non è possibile aggiornare l'uno con l'altro.",
+"tr": "Elige una fuente y mantente con ella: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro.",
+"v": 3
+},
+"ee296929eb65a07b": {
+"en": "Elige una fuente y mantente con ella: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro.",
+"tr": "Elige una fuente y mantente con ella: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro.",
+"v": 3
+},
+"e0055edabff65c29": {
+"en": "A swap done in a hurry often causes the second stop: a wrong parameter, a swapped wire, a missed jumper. Ten minutes of preparation saves an hour of searching.",
+"tr": "Un cambio hecho con prisa a menudo causa la segunda parada: un parámetro incorrecto, un cable intercambiado, un puente olvidado. Diez minutos de preparación ahorran una hora de búsqueda.",
+"v": 3
+},
+"07f8f8a2d11dc851": {
+"en": "CAN needs terminators (120 ohm) at both ends, the same bit rate on every node, and CAN-High and CAN-Low in the right terminals. The node number must be unique.",
+"tr": "CAN necesita terminadores (120 ohmios) en ambos extremos, la misma velocidad de transmisión en cada nodo y CAN-High y CAN-Low en los bornes correctos. El número de nodo debe ser único.",
+"v": 3
+},
+"f983254442481799": {
+"en": "Wybierz jedno źródło i trzymaj się go: wersja ze Sklepu Play i plik APK ze strony internetowej są podpisane inaczej, więc jeden nie może aktualizować drugiego.",
+"tr": "Elige una fuente y mantente con ella: la versión de Google Play y el archivo APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro.",
+"v": 3
+},
+"d6d2541ee7d88a87": {
+"en": "A short troubleshooting path for inverters that do not answer over RS-485, Modbus, USS or CAN: cable, A/B, settings, termination and what to check on the drive.",
+"tr": "Una ruta corta para solucionar problemas en variadores que no responden a través de RS-485, Modbus, USS o CAN: cable, A/B, configuración, terminación y qué comprobar en el variador.",
+"v": 3
+},
+"e523ae02f8ba6320": {
+"en": "Wählen Sie eine Quelle und bleiben Sie dabei: Die Play-Version und die Website-APK sind unterschiedlich signiert, sodass eine nicht die andere aktualisieren kann.",
+"tr": "Wählen Sie eine Quelle und bleiben Sie dabei: Die Play-Version und die Website-APK sind unterschiedlich signiert, sodass eine nicht die andere aktualisieren kann.",
+"v": 3
+},
+"c418dfbdfe02334a": {
+"en": "[1]Power and state.[/1] Is the drive powered and not in a fault that blocks the port? Some drives need a power cycle after you change the communication parameters.",
+"tr": "[1]Alimentación y estado.[/1] ¿Está el variador alimentado y no presenta un fallo que bloquee el puerto? Algunos variadores necesitan un ciclo de encendido después de cambiar los parámetros de comunicación.",
+"v": 3
+},
+"f3d43b3dc5dea251": {
+"en": "If the supply is good and the drive still reports phase loss, the input rectifier or the DC bus capacitors may be worn. This is common on drives that are many years old.",
+"tr": "Si la alimentación es buena y el variador sigue informando de pérdida de fase, el rectificador de entrada o los condensadores del bus CC pueden estar desgastados. Esto es común en variadores que tienen muchos años.",
+"v": 3
+},
+"0d9c24ecba60e59f": {
+"en": "A drive that fails at 3 a.m. is a small problem if its settings are saved, and a long one if they are not. A parameter backup is the cheapest insurance in a maintenance job.",
+"tr": "Un variador que falla a las 3 a.m. es un pequeño problema si su configuración se guarda y uno largo si no lo está. Una copia de seguridad de parámetros es el seguro más barato en un trabajo de mantenimiento.",
+"v": 3
+},
+"898c9150ec1ddfd5": {
+"en": "[1]Exception reply:[/1] the drive heard you and refused: an unknown register, a value out of range, or a write that is not allowed in this state (for example while running).",
+"tr": "[1]Respuesta de excepción:[/1] el variador le ha oído y se niega: un registro desconocido, un valor fuera de rango o una escritura que no está permitida en este estado (por ejemplo, mientras está funcionando).",
+"v": 3
+},
+"67c737be5917ebaa": {
+"en": "Most \"the drive does not answer\" cases are one of four things: A and B swapped, a wrong setting, a missing ground reference or a missing terminator. This page is the checklist.",
+"tr": "La mayoría de los casos de \"el variador no responde\" son uno de cuatro cosas: A y B invertidos, una configuración incorrecta, una referencia a tierra faltante o un terminador faltante. Esta página es la lista de verificación.",
+"v": 3
+},
+"2729304ea8e8e0f8": {
+"en": "When a motor slows a heavy load faster than friction does, it works as a generator and pumps energy back into the DC bus of the drive. The bus voltage rises and the drive trips.",
+"tr": "Cuando un motor ralentiza una carga pesada más rápido de lo que lo hace la fricción, funciona como generador y bombea energía de vuelta al bus CC del variador. El voltaje del bus aumenta y el variador se dispara.",
+"v": 3
+},
+"f1279f5176887eb3": {
+"en": "A factory reset is a useful tool, and a destructive one. It loads the default value into every parameter, so the drive forgets the motor, the control source and the communication setup.",
+"tr": "Un restablecimiento de fábrica es una herramienta útil, y destructiva. Carga el valor predeterminado en cada parámetro, por lo que el variador olvida el motor, la fuente de control y la configuración de comunicación.",
+"v": 3
+},
+"aa5b029e63ded54a": {
+"en": "A 4-20 mA signal is the usual way for a PLC or a controller to give a speed or a PID reference. It is robust, and it has a built-in wire break check: 4 mA is zero and anything below is a fault.",
+"tr": "Una señal de 4-20 mA es la forma habitual para un PLC o un controlador de dar una referencia de velocidad o PID. Es robusta y tiene una verificación integrada de cable roto: 4 mA es cero y cualquier valor por debajo es un fallo.",
+"v": 3
+},
+"a2718d544d139c45": {
+"en": "[1]A phone.[/1] With a USB-RS485 adapter or a ServMod Box the phone reads every parameter and saves a file you can mail to yourself. This is what ServMod does for the [2]drives it supports[/2].",
+"tr": "[1]Un teléfono.[/1] Con un adaptador USB-RS485 o un ServMod Box, el teléfono lee cada parámetro y guarda un archivo que puede enviarse por correo electrónico. Esto es lo que hace ServMod para los [2]variadores que soporta[/2].",
+"v": 3
+},
+"e7ee223e5865dfa1": {
+"en": "Some drives put RS-485 on an RJ45 socket that looks like Ethernet. Never plug an Ethernet cable into it, and check the pin numbers in the manual before you wire. Some pins carry a supply voltage.",
+"tr": "Algunos variadores ponen RS-485 en un conector RJ45 que parece Ethernet. Nunca conecte un cable Ethernet a él y compruebe los números de pin en el manual antes de conectar. Algunos pines llevan voltaje de alimentación.",
+"v": 3
+},
+"4bf9a29da6143bcf": {
+"en": "Check the direction with the load uncoupled where the machine allows it. A pump, a fan or a conveyor that runs backwards can be damaged, and some fans move very little air that way and give no warning.",
+"tr": "Compruebe la dirección con la carga desacoplada donde la máquina lo permita. Una bomba, un ventilador o una cinta transportadora que funcione hacia atrás puede dañarse, y algunos ventiladores mueven muy poco aire de esa manera y no dan ninguna advertencia.",
+"v": 3
+},
+"0ac716e4eda9b2dd": {
+"en": "A box on the machine talks RS-485, USB host or CAN to the drive and links to the phone over Wi-Fi or Bluetooth. This is useful when the drive is out of reach or when the phone should not hang on a cable.",
+"tr": "Una caja en la máquina se comunica mediante RS-485, USB host o CAN con el variador y se conecta al teléfono a través de Wi-Fi o Bluetooth. Esto es útil cuando el variador está fuera de alcance o cuando no se desea conectar el teléfono por cable.",
+"v": 3
+},
+"08e603adae553044": {
+"en": "[1][2]Inverter overtemperature fault: cooling checklist[/2][/1][br][3]Why a drive trips on heatsink or overtemperature, and what to check: fans, filters, ambient temperature, carrier frequency and load.[/3]",
+"tr": "[1][2]Fallo de sobretemperatura del inversor: lista de verificación de refrigeración[/2][/1][br][3]Por qué un variador dispara por sobrecalentamiento y qué comprobar: ventiladores, filtros, temperatura ambiente, frecuencia portadora y carga.[/3]",
+"v": 3
+},
+"59ca93b82e8775de": {
+"en": "Cosa fa ServMod oggi (28 strumenti). Le etichette di stato sono oneste: la versione 0.99.351 è in prova sul campo, e i moduli contrassegnati come Bozza non sono ancora stati testati su apparecchiature reali.",
+"tr": "Qué hace ServMod hoy (28 herramientas). Las etiquetas de estado son honestas: la versión 0.99.351 está en pruebas de campo, y los módulos marcados como Borrador aún no se han probado en equipos reales.",
+"v": 3
+},
+"7de4e47ab45e9d5a": {
+"en": "Enable the DC bus voltage controller (often called overvoltage controller or deceleration stall prevention). The drive then stretches the ramp by itself. It cannot hold a load that keeps pushing, such as a hoist.",
+"tr": "Habilite el controlador de voltaje del bus de CC (a menudo llamado controlador de sobretensión o prevención de parada por desaceleración). El variador entonces extiende la rampa por sí solo. No puede mantener una carga que siga empujando, como un elevador.",
+"v": 3
+},
+"a20984cd7ad9c313": {
+"en": "[1][2]VFD motor data and autotune: what to enter from the nameplate[/2][/1][br][3]Which motor nameplate values a drive needs, why wrong motor data causes overcurrent and poor control, and when to use autotune.[/3]",
+"tr": "[1][2]Datos del motor del VFD y autoajuste: qué introducir a partir de la placa de características[/2][/1][br][3]Qué valores de la placa de características del motor necesita un variador, por qué datos incorrectos del motor causan sobrecorriente y control deficiente, y cuándo usar el autoajuste.[/3]",
+"v": 3
+},
+"2e8cea4288b3535b": {
+"en": "[1][2]Inverter overvoltage fault on deceleration: causes and fixes[/2][/1][br][3]Why an inverter trips on DC bus overvoltage while slowing down a load, and how to fix it: ramp time, braking resistor, supply voltage.[/3]",
+"tr": "[1][2]Fallo de sobretensión del inversor durante la desaceleración: causas y soluciones[/2][/1][br][3]Por qué un inversor dispara por sobretensión del bus de CC al frenar una carga, y cómo solucionarlo: tiempo de rampa, resistencia de frenado, voltaje de alimentación.[/3]",
+"v": 3
+},
+"4ab59cc7c38b12d7": {
+"en": "[1][2]VFD factory reset: what it clears and how to prepare[/2][/1][br][3]What a factory reset does on a frequency inverter, what you lose, and a safe order of steps: backup, reset, motor data, communication, restore.[/3]",
+"tr": "[1][2]Restablecimiento de fábrica del VFD: qué borra y cómo prepararse[/2][/1][br][3]Qué hace un restablecimiento de fábrica en un inversor de frecuencia, lo que se pierde y un orden seguro de pasos: copia de seguridad, restablecer, datos del motor, comunicación, restaurar.[/3]",
+"v": 3
+},
+"ee1fac866246bfa8": {
+"en": "[1][2]Inverter overcurrent fault: causes and what to check[/2][/1][br][3]Why a frequency inverter trips on overcurrent (during acceleration, at constant speed or during deceleration) and a checklist to find the cause.[/3]",
+"tr": "[1][2]Fallo de sobrecorriente del inversor: causas y qué comprobar[/2][/1][br][3]Por qué un inversor de frecuencia dispara por sobrecorriente (durante la aceleración, a velocidad constante o durante la desaceleración) y una lista de verificación para encontrar la causa.[/3]",
+"v": 3
+},
+"74f449600d91b10a": {
+"en": "Escolha uma fonte e mantenha-se nela: a versão do Play e o APK do site são assinados de forma diferente, então um não pode atualizar o outro. Para mudar, faça um backup no aplicativo primeiro, desinstale e instale o outro.",
+"tr": "Elige una fuente y manténla: la versión de Play y el APK del sitio están firmados de forma diferente, por lo que uno no puede actualizar al otro. Para cambiar, haz una copia de seguridad en la aplicación primero, desinstala e instala el otro.",
+"v": 3
+},
+"fdfdbb9983a8b2c3": {
+"en": "[1]Protocol.[/1] Modbus RTU, USS (Siemens), the FC protocol (Danfoss) and CAN are different. A drive set to the FC protocol does not answer Modbus, and a Siemens drive can speak USS only. Check the protocol parameter first.",
+"tr": "[1]Protocolo.[/1] Modbus RTU, USS (Siemens), el protocolo FC (Danfoss) y CAN son diferentes. Un variador configurado para el protocolo FC no responde a Modbus, y un variador Siemens solo puede hablar USS. Comprueba primero el parámetro de protocolo.",
+"v": 3
+},
+"7ac2ed3555a23613": {
+"en": "[1][2]Inverter undervoltage and mains phase loss: how to find the cause[/2][/1][br][3]What an undervoltage or phase loss fault means on a frequency inverter, and how to check supply, fuses, contactors and the input rectifier.[/3]",
+"tr": "[1][2]Bajo voltaje del inversor y pérdida de fase de la red: cómo encontrar la causa[/2][/1][br][3]Qué significa un fallo por bajo voltaje o pérdida de fase en un variador de frecuencia, y cómo comprobar la alimentación, los fusibles, los contactores y el rectificador de entrada.[/3]",
+"v": 3
+},
+"41ff4852acaa6171": {
+"en": "[1][2]How to compare VFD parameters and find what changed[/2][/1][br][3]How to find the difference between two parameter sets of a frequency inverter: a drive against a backup, two drives, or a drive against factory settings.[/3]",
+"tr": "[1][2]Cómo comparar parámetros de VFD y encontrar qué cambió[/2][/1][br][3]Cómo encontrar la diferencia entre dos conjuntos de parámetros de un variador de frecuencia: un variador contra una copia de seguridad, dos variadores o un variador contra los ajustes de fábrica.[/3]",
+"v": 3
+},
+"b4777640c3ede902": {
+"en": "[1][2]Motor runs in the wrong direction after a drive swap: quick fixes[/2][/1][br][3]Why a motor turns the wrong way after a new inverter is fitted and how to fix it safely: swap two phases or change the direction parameter.[/3]",
+"tr": "[1][2]El motor gira en la dirección incorrecta después de cambiar el variador: soluciones rápidas[/2][/1][br][3]Por qué un motor gira en sentido contrario después de instalar un nuevo inversor y cómo solucionarlo de forma segura: intercambia dos fases o cambia el parámetro de dirección.[/3]",
+"v": 3
+},
+"df366ccc72b2e924": {
+"en": "A register holds 16 bits. Values larger than that use two registers. Drive manuals list their registers in decimal or hexadecimal, and some number from 0 while others from 1. If you read the wrong parameter, check the offset of 1.",
+"tr": "Un registro contiene 16 bits. Los valores más grandes utilizan dos registros. Los manuales del variador enumeran sus registros en decimal o hexadecimal, y algunos números a partir de 0 mientras que otros a partir de 1. Si lees el parámetro incorrecto, comprueba el desplazamiento de 1.",
+"v": 3
+},
+"83ecf6711d13c838": {
+"en": "[1][2]How to back up VFD parameters (and restore them to a new drive)[/2][/1][br][3]Why a frequency inverter needs a parameter backup, when to take it, what to write down, and how to restore the settings on a replacement drive.[/3]",
+"tr": "[1][2]Cómo hacer una copia de seguridad de los parámetros de VFD (y restaurarlos en un nuevo variador)[/2][/1][br][3]Por qué un variador de frecuencia necesita una copia de seguridad de los parámetros, cuándo realizarla, qué anotar y cómo restaurar la configuración en un variador de reemplazo.[/3]",
+"v": 3
+},
+"b31c4f71e23c4f0d": {
+"en": "[1][2]Replacing a VFD: a maintenance checklist that avoids the second breakdown[/2][/1][br][3]What to note and check when you swap a frequency inverter: nameplate, parameters, wiring photos, motor data, first run and documentation.[/3]",
+"tr": "[1][2]Reemplazar un VFD: una lista de comprobación de mantenimiento que evita la segunda avería[/2][/1][br][3]Qué debes tener en cuenta y comprobar cuando sustituyas un variador de frecuencia: placa de características, parámetros, fotos del cableado, datos del motor, primera puesta en marcha y documentación.[/3]",
+"v": 3
+},
+"bb3e5482bd0c25da": {
+"en": "[1][2]4-20 mA speed reference for a VFD: setup and troubleshooting[/2][/1][br][3]How to set a drive to follow a 4-20 mA speed reference: analog input type, scaling, signal loss behaviour and what to measure when it does not follow.[/3]",
+"tr": "[1][2]Referencia de velocidad 4-20 mA para un variador: configuración y solución de problemas[/2][/1][br][3]Cómo configurar un variador para que siga una referencia de velocidad de 4-20 mA: tipo de entrada analógica, escalado, comportamiento en caso de pérdida de señal y qué medir cuando no la sigue.[/3]",
+"v": 3
+},
+"5b5130efc0db7bc4": {
+"en": "Scegli una sorgente e mantienila: la versione di Play e l'APK del sito web sono firmati in modo diverso, quindi non è possibile aggiornare l'uno con l'altro. Per cambiare, esegui un backup nell'app, disinstalla, quindi installa l'altra.",
+"tr": "Elige una fuente y manténla: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que no se puede actualizar uno con el otro. Para cambiar, haz una copia de seguridad en la aplicación, desinstala y luego instala la otra.",
+"v": 3
+},
+"ad23dca745d3e81b": {
+"en": "Po zainstalowaniu APK, Play Protect może poprosić o przeskanowanie pliku lub zablokować instalację, na przykład w sieci firmowej. Następnie zainstaluj przez dane mobilne lub inną sieć, albo wyłącz skanowanie Play Protect podczas instalacji.",
+"tr": "Después de instalar el APK, Play Protect podría pedirte escanear el archivo o bloquear la instalación, por ejemplo en una red corporativa. Luego instala a través de datos móviles u otra red, o desactiva el escaneo de Play Protect durante la instalación.",
+"v": 3
+},
+"3a1e1ac4acde6738": {
+"en": "Cuando instales el APK, Play Protect podría pedirte escanear el archivo o bloquear la instalación, por ejemplo en una red de empresa. Luego instala a través de datos móviles u otra red, o desactiva el escaneo de Play Protect mientras instalas.",
+"tr": "Cuando instales el APK, Play Protect podría pedirte escanear el archivo o bloquear la instalación, por ejemplo en una red de empresa. Luego instala a través de datos móviles u otra red, o desactiva el escaneo de Play Protect mientras instalas.",
+"v": 3
+},
+"d0eac08e7b196b4a": {
+"en": "These steps are for the direct APK download. Android shows a few warnings for every app installed from outside the store. If you want none of them, install from Google Play instead. In every screenshot below, the orange frame marks what to tap.",
+"tr": "Estos pasos son para la descarga directa del APK. Android muestra algunas advertencias para cada aplicación instalada desde fuera de la tienda. Si no quieres ninguna de ellas, instala desde Google Play en su lugar. En cada captura de pantalla a continuación, el marco naranja marca lo que debes toca.",
+"v": 3
+},
+"37ee7927560e2b1d": {
+"en": "Wybierz jedno źródło i trzymaj się go: wersja ze Sklepu Play i APK z witryny są podpisane inaczej, więc jeden nie może aktualizować drugiego. Aby przełączyć, najpierw wykonaj kopię zapasową w aplikacji, odinstaluj, a następnie zainstaluj drugi.",
+"tr": "Elige una fuente y manténla: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro. Para cambiar, primero haz una copia de seguridad en la aplicación, desinstala y luego instala la otra.",
+"v": 3
+},
+"7974e3e15a35bf5c": {
+"en": "Ao instalar o APK, o Play Protect pode pedir para escanear o arquivo ou pode bloquear a instalação, por exemplo em uma rede corporativa. Então instale usando dados móveis ou outra rede, ou desligue a verificação do Play Protect durante a instalação.",
+"tr": "Ao instalar o APK, o Play Protect pode pedir para escanear o arquivo ou pode bloquear a instalação, por exemplo em uma rede corporativa. Então instale usando dados móveis ou outra rede, ou desligue a verificação do Play Protect durante a instalação.",
+"v": 3
+},
+"c8f6d3c93b19efa4": {
+"en": "Choisissez une seule source et restez-y : la version Play et l'APK du site web sont signés différemment, donc l'un ne peut pas mettre à jour l'autre. Pour changer, faites d'abord une sauvegarde dans l'application, désinstallez, puis installez l'autre.",
+"tr": "Elige una fuente y manténla: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro. Para cambiar, haz primero una copia de seguridad en la aplicación, desinstala y luego instala la otra.",
+"v": 3
+},
+"7b2d9571855cdd19": {
+"en": "Some drives have a USB port on the keypad or the front (mini-USB, micro-USB or USB-B). A USB-C phone with the right cable can talk to the drive directly. If the phone cannot power the drive over USB, power the drive from the mains and use a data cable.",
+"tr": "Algunos variadores tienen un puerto USB en el teclado o en la parte frontal (mini-USB, micro-USB o USB-B). Un teléfono USB-C con el cable adecuado puede comunicarse directamente con el variador. Si el teléfono no puede alimentar el variador a través de USB, alimente el variador desde la red eléctrica y utilice un cable de datos.",
+"v": 3
+},
+"9da775436e5f9f33": {
+"en": "RS-485 uses a twisted pair. Manufacturers call the two lines A and B, D+ and D-, P and N, or +/-, and they do not agree on which is which. If the drive stays silent, swap the two wires. It cannot damage anything and it fixes a large share of the cases.",
+"tr": "RS-485 utiliza un par trenzado. Los fabricantes denominan las dos líneas A y B, D+ y D-, P y N, o +/- y no se ponen de acuerdo sobre cuál es cuál. Si el variador permanece en silencio, intercambie los dos cables. No puede dañar nada y soluciona una gran cantidad de casos.",
+"v": 3
+},
+"05197fda6fda3baa": {
+"en": "[1][2]RS-485 and Modbus RTU wiring for frequency inverters: A/B, termination and settings[/2][/1][br][3]How to wire a USB-RS485 adapter or a gateway to an inverter: A and B, ground, shield, 120 ohm termination, and the three settings that must match.[/3]",
+"tr": "[1][2]Cableado RS-485 y Modbus RTU para variadores de frecuencia: A/B, terminación y ajustes[/2][/1][br][3]Cómo conectar un adaptador USB-RS485 o una puerta de enlace a un inversor: A y B, tierra, blindaje, terminación de 120 ohmios y los tres ajustes que deben coincidir.[/3]",
+"v": 3
+},
+"ae4622d95a2b9efd": {
+"en": "Short mains dips, a heavy motor starting on the same supply, or a weak transformer cause undervoltage trips that cannot be seen later. A recorded supply voltage over a few days shows it. Some drives can ride through a short dip if the setting is enabled.",
+"tr": "Caídas breves de tensión en la red eléctrica, el arranque de un motor pesado en la misma alimentación o un transformador débil provocan disparos por subtensión que no se pueden ver más tarde. Un voltaje de suministro registrado durante unos días lo muestra. Algunos variadores pueden superar una caída breve si la configuración está habilitada.",
+"v": 3
+},
+"5b6d33f95db76b3c": {
+"en": "[1][2]VFD not communicating: troubleshooting Modbus, USS and CAN connections[/2][/1][br][3]A short troubleshooting path for inverters that do not answer over RS-485, Modbus, USS or CAN: cable, A/B, settings, termination and what to check on the drive.[/3]",
+"tr": "[1][2]Variador sin comunicación: resolución de problemas de conexiones Modbus, USS y CAN[/2][/1][br][3]Una ruta corta para la resolución de problemas de inversores que no responden a través de RS-485, Modbus, USS o CAN: cable, A/B, ajustes, terminación y qué comprobar en el variador.[/3]",
+"v": 3
+},
+"18ba05a1d5bdd6e5": {
+"en": "[1][2]How to connect an Android phone to an inverter: OTG, USB cable or RS-485 adapter[/2][/1][br][3]What you need to connect an Android phone to a frequency inverter: OTG adapter, a USB cable for drives with a USB port, or a USB-RS485 adapter or box.[/3]",
+"tr": "[1][2]Cómo conectar un teléfono Android a un inversor: OTG, cable USB o adaptador RS-485[/2][/1][br][3]Lo que necesita para conectar un teléfono Android a un variador de frecuencia: adaptador OTG, un cable USB para variadores con puerto USB, o un adaptador o ServMod Box USB-RS485.[/3]",
+"v": 3
+},
+"05c6252fca4f1f1b": {
+"en": "[1][2]Modbus RTU basics for maintenance engineers: registers, function codes and CRC[/2][/1][br][3]A short, practical introduction to Modbus RTU for drives and instruments: slave address, holding registers, function codes 03, 06 and 16, and CRC errors.[/3]",
+"tr": "[1][2]Conceptos básicos de Modbus RTU para ingenieros de mantenimiento: registros, códigos de función y CRC[/2][/1][br][3]Una introducción breve y práctica a Modbus RTU para variadores e instrumentos: dirección del esclavo, registros de retención, códigos de función 03, 06 y 16, y errores CRC.[/3]",
+"v": 3
+},
+"011f0269ccf21a50": {
+"en": "Esses passos são para o download direto do APK. O Android mostra alguns avisos para cada aplicativo instalado fora da loja. Se você não quiser nenhum deles, instale pelo Google Play. Em todas as capturas de tela abaixo, a moldura laranja marca o que tocar.",
+"tr": "Estos pasos son para la descarga directa del APK. Android muestra algunas advertencias para cada aplicación instalada fuera de la tienda. Si no quieres ninguna de ellas, instálala a través de Google Play. En todas las capturas de pantalla que se muestran a continuación, el marco naranja marca lo que toca.",
+"v": 3
+},
+"06ecb45732f4ec36": {
+"en": "Tocca [1]Download diretto APK[/1] e attendi il file. Chrome avvisa che il file potrebbe essere dannoso, come fa per ogni APK. Tocca [2]Scarica comunque[/2]. Se lo hai scaricato prima, Chrome chiede \"Scaricare di nuovo il file?\": tocca [3]Scarica di nuovo[/3].",
+"tr": "Toca [1]Descarga directa del APK[/1] y espera el archivo. Chrome te avisará que el archivo podría ser dañino, como lo hace con cada APK. Toca [2]Descargar de todos modos[/2]. Si ya lo has descargado antes, Chrome preguntará \"¿Volver a descargar el archivo?\": toca [3]Volver a descargar[/3].",
+"v": 3
+},
+"9e0cb5a7a6507fc7": {
+"en": "Elige una fuente y mantente con ella: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro. Para cambiar, haz una copia de seguridad en la aplicación primero, desinstala y luego instala la otra.",
+"tr": "Elige una fuente y mantente con ella: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro. Para cambiar, haz una copia de seguridad en la aplicación primero, desinstala y luego instala la otra.",
+"v": 3
+},
+"6b0d4467ba0bf2b9": {
+"en": "Questi passaggi sono per il download diretto dell'APK. Android mostra alcuni avvisi per ogni app installata al di fuori dello store. Se non vuoi nessuno di essi, installa da Google Play invece. In ogni schermata qui sotto, la cornice arancione indica cosa toccare.",
+"tr": "Estos pasos son para la descarga directa del APK. Android muestra algunas advertencias para cada app instalada fuera de la tienda. Si no quieres ver ninguna de ellas, instala desde Google Play en su lugar. En cada captura de pantalla a continuación, el marco naranja indica qué tocar.",
+"v": 3
+},
+"d28b7f97702a3c5d": {
+"en": "For drives with an RS-485 port, use a USB-RS485 adapter on the phone (with an OTG adapter if the phone needs one). Use an adapter with a common chip (FTDI, CP210x, CH340 or CH343) and, if you can, an isolated one. Wire A and B to the drive terminals as in the manual.",
+"tr": "Para variadores con un puerto RS-485, usa un adaptador USB-RS485 en el teléfono (con un adaptador OTG si el teléfono lo necesita). Usa un adaptador con un chip común (FTDI, CP210x, CH340 o CH343) y, si puedes, uno aislado. Conecta A y B a los bornes del variador como se indica en el manual.",
+"v": 3
+},
+"7fc99388eef7c149": {
+"en": "Te kroki dotyczą bezpośredniego pobierania APK. Android wyświetla kilka ostrzeżeń dla każdej aplikacji zainstalowanej spoza sklepu. Jeśli nie chcesz ich widzieć, zainstaluj ze Sklepu Google Play. Na każdym zrzucie ekranu poniżej pomarańczowa ramka oznacza, co dotknąć.",
+"tr": "Estos pasos son para la descarga directa del APK. Android muestra algunas advertencias para cada app instalada fuera de la tienda. Si no quieres ver ninguna de ellas, instala desde Google Play en su lugar. En cada captura de pantalla a continuación, el marco naranja indica qué tocar.",
+"v": 3
+},
+"bd61fc1232b651ec": {
+"en": "Quando installi l'APK, Play Protect potrebbe chiedere di scansionare il file o potrebbe bloccare l'installazione, ad esempio su una rete aziendale. Quindi installa tramite dati mobili o un'altra rete, oppure disattiva la scansione di Play Protect durante l'installazione.",
+"tr": "Cuando instales el APK, Play Protect podría pedirte que escanees el archivo o podría bloquear la instalación, por ejemplo, en una red corporativa. Por lo tanto, instala a través de datos móviles o una red diferente, o desactiva el escaneo de Play Protect durante la instalación.",
+"v": 3
+},
+"672686b79fac2dda": {
+"en": "Dotknij [1]Bezpośrednie pobieranie APK[/1] i poczekaj na plik. Chrome ostrzega, że plik może być szkodliwy, tak jak robi to dla każdego APK. Dotknij [2]Pobierz mimo wszystko[/2]. Jeśli pobrałeś go wcześniej, Chrome pyta \"Pobierz ponownie?\": dotknij [3]Pobierz ponownie[/3].",
+"tr": "Toca [1]Descarga directa del APK[/1] y espera el archivo. Chrome te avisará que el archivo podría ser dañino, como lo hace con cada APK. Toca [2]Descargar de todos modos[/2]. Si ya lo has descargado antes, Chrome preguntará \"¿Volver a descargar?\": toca [3]Volver a descargar[/3].",
+"v": 3
+},
+"9f91c2e501c38abe": {
+"en": "Lorsque vous installez l'APK, Play Protect peut demander de scanner le fichier ou peut bloquer l'installation, par exemple sur un réseau d'entreprise. Ensuite, installez via les données mobiles ou un autre réseau, ou désactivez la numérisation Play Protect pendant l'installation.",
+"tr": "Cuando instales el APK, Play Protect puede solicitar escanear el archivo o bloquear la instalación, por ejemplo en una red empresarial. Luego, instala a través de datos móviles u otra red, o desactiva el escaneo de Play Protect durante la instalación.",
+"v": 3
+},
+"bafbe0603ac01e10": {
+"en": "Toca [1]Descarga directa del APK[/1] y espera al archivo. Chrome dice que el archivo podría ser dañino, como lo hace con todos los APK. Toca [2]Descargar de todas formas[/2]. Si ya lo descargaste antes, Chrome pregunta \"¿Volver a descargar el archivo?\": toca [3]Volver a descargar[/3].",
+"tr": "Toca [1]Descarga directa del APK[/1] y espera al archivo. Chrome indica que el archivo podría ser dañino, como lo hace con todos los APK. Toca [2]Descargar de todas formas[/2]. Si ya lo descargaste antes, Chrome pregunta \"¿Volver a descargar el archivo?\": toca [3]Volver a descargar[/3].",
+"v": 3
+},
+"a585eb79dab83beb": {
+"en": "Toque em [1]Download direto do APK[/1] e espere pelo arquivo. O Chrome diz que o arquivo pode ser prejudicial, como faz com todos os APKs. Toque em [2]Fazer download de qualquer forma[/2]. Se você já baixou antes, o Chrome pergunta \"Baixar o arquivo novamente?\": toque em [3]Baixar novamente[/3].",
+"tr": "Toca en [1]Download direto do APK[/1] y espera al archivo. Chrome indica que el archivo puede ser perjudicial, como hace con todos los APKs. Toca en [2]Fazer download de qualquer forma[/2]. Si ya lo descargaste antes, Chrome pregunta \"¿Descargar el archivo nuevamente?\": toca en [3]Baixar novamente[/3].",
+"v": 3
+},
+"11d0ce7a2bd815c6": {
+"en": "Wählen Sie eine Quelle und bleiben Sie dabei: Die Play-Version und die Website-APK sind unterschiedlich signiert, sodass eine nicht die andere aktualisieren kann. Um zu wechseln, erstellen Sie zuerst ein SicherungBackup[/Sicherung] in der App, deinstallieren Sie sie und installieren Sie dann die andere.",
+"tr": "Elige una fuente y quédate con ella: la versión de Play y el APK del sitio web están firmados de manera diferente, por lo que uno no puede actualizar al otro. Para cambiar, crea primero una copia de seguridadBackup[/Sicherung], desinstálala y luego instala la otra.",
+"v": 3
+},
+"3117ac1c4bb02db8": {
+"en": "Beim Installieren der APK kann Play Protect dazu auffordern, die Datei zu scannen oder die Installation beispielsweise in einem Unternehmensnetzwerk blockieren. Installieren Sie dann über mobile Daten oder ein anderes Netzwerk, oder deaktivieren Sie die Play-Protect-Überprüfung während der Installation.",
+"tr": "Al instalar el APK, Play Protect puede solicitar escanear el archivo o bloquear la instalación, por ejemplo en una red empresarial. Luego, instala a través de datos móviles u otra red, o desactiva la comprobación de Play Protect durante la instalación.",
+"v": 3
+},
+"17745f7df1099919": {
+"en": "Diese Schritte gelten für den direkten APK-Download. Android zeigt bei jeder App, die außerhalb des Stores installiert wird, einige Warnungen an. Wenn Sie keine davon wünschen, installieren Sie sie stattdessen aus Google Play. In jedem Screenshot unten markiert der orangefarbene Rahmen, was tippentap[/tippen] werden soll.",
+"tr": "Estos pasos se aplican para la descarga directa del APK. Android muestra algunas advertencias con cada aplicación instalada fuera de la tienda. Si no desea verlas, instálela en su lugar desde Google Play. En cada captura de pantalla a continuación, el marco naranja marca lo que debe tocar.",
+"v": 3
+},
+"3fcba17d27fe8ff8": {
+"en": "Appuyez sur [1]Téléchargement direct de l'APK[/1] et attendez le fichier. Chrome indique que le fichier pourrait être dangereux, comme il le fait pour chaque APK. Appuyez sur [2]Télécharger quand même[/2]. Si vous l'avez déjà téléchargé, Chrome demande « Télécharger à nouveau ? » : appuyez sur [3]Télécharger à nouveau[/3].",
+"tr": "Pulsa [1]Descarga directa del APK[/1] y espera al archivo. Chrome indica que el archivo podría ser peligroso, como hace con cada APK. Pulsa [2]Descargar de todos modos[/2]. Si ya lo has descargado, Chrome pregunta «¿Volver a descargar?»: pulsa [3]Volver a descargar[/3].",
+"v": 3
+},
+"a84744417ce4e53a": {
+"en": "Most drives have a standstill or a rotating autotune that measures stator resistance and sometimes more. Use it when the drive runs a vector mode, when the motor cable is long, or when the motor is a different make from the standard. A rotating autotune needs the motor uncoupled from the load. Follow the manual of your drive.",
+"tr": "La mayoría de los variadores tienen un autotune en paro o rotatorio que mide la resistencia del estator y, a veces, más. Úsalo cuando el variador funcione en modo vectorial, cuando el cable del motor sea largo o cuando el motor sea de una marca diferente a la estándar. Un autotune rotatorio necesita que el motor esté desacoplado de la carga. Sigue el manual de tu variador.",
+"v": 3
+},
+"a79661f72cd2cca3": {
+"en": "Limitatore di temperatura JUMO safetyM STB/STW 701150: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Testato: tutte le funzioni dell'app funzionano su un modulo di test (29 novembre 2026). Non testare su un modulo che protegge un",
+"tr": "Limitatore di temperatura JUMO safetyM STB/STW 701150: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes de control) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la app ServMod. Probado: todas las funciones de la app funcionan en un módulo de prueba (29 de noviembre de 2026). No probar en un módulo que protege un",
+"v": 3
+},
+"e749e04c7ce9f59c": {
+"en": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testować na module chroniącym",
+"tr": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes de control) y realizar una copia de seguridad, comparar y restaurar sus parámetros con la app ServMod. Probado: todas las funciones de la app funcionan en un módulo de prueba (29 de noviembre de 2026). No probar en un módulo que protege un",
+"v": 3
+},
+"75ec7f97f2829bfb": {
+"en": "TippenTap[/Tippen] auf [1]Direkter APK-Download[/1] und warten Sie auf die Datei. Chrome meldet, dass die Datei schädlich sein könnte, wie bei jeder APK. TippenTap[/Tippen] auf [2]Dennoch herunterladen[/2]. Wenn Sie sie bereits heruntergeladen haben, fragt Chrome: „Datei erneut herunterladen?“: TippenTap[/Tippen] auf [3]Erneut herunterladen[/3].",
+"tr": "Toca [1]Descarga directa del APK[/1] y espera al archivo. Chrome indica que el archivo podría ser peligroso, como hace con cada APK. Toca [2]Descargar de todos modos[/2]. Si ya lo has descargado, Chrome pregunta «¿Volver a descargar?»: toca [3]Volver a descargar[/3].",
+"v": 3
+},
+"00674a59fddb012d": {
+"en": "JUMO safetyM STB/STW 701150 limitador de temperatura: como conectá-lo a um telefone Android (fiação, adaptador, bornes de controle) e fazer backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado: todas as funções do aplicativo funcionam em um módulo de teste (29 de novembro de 2026). Não testar em um módulo que protege um",
+"tr": "JUMO safetyM STB/STW 701150 limitador de temperatura: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes de control) y hacer una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado: todas las funciones de la aplicación funcionan en un módulo de prueba (29 de noviembre de 2026). No probar en un módulo que protege un",
+"v": 3
+},
+"e871fed1602bde7c": {
+"en": "JUMO safetyM STB/STW 701150 Temperaturregler: wie verbinde ich es mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Getestet: Alle Funktionen der App funktionieren auf einem Testmodul (29 November 2026). Nicht an einem Modul testen, das einen",
+"tr": "Controlador de temperatura JUMO safetyM STB/STW 701150: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y crear una copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado: todas las funciones de la aplicación funcionan en un módulo de prueba (29 de noviembre de 2026). No probar en un módulo que proteja a",
+"v": 3
+},
+"5016ebd41153ecf7": {
+"en": "JUMO safetyM STB/STW 701150 régulateur de température : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurer ses paramètres avec l'application ServMod. Testé : toutes les fonctions de l'application fonctionnent sur un module de test (29 novembre 2026). Ne pas tester sur un module qui protège un",
+"tr": "Régulateur de température JUMO safetyM STB/STW 701150 : comment le connecter à un téléphone Android (câblage, adaptateur, bornes) et sauvegarder, comparer et restaurar ses paramètres avec l'application ServMod. Testé : toutes les fonctions de l'application fonctionnent sur un module de test (29 novembre 2026). Ne pas tester sur un module qui protège a",
+"v": 3
+},
+"af3caaa3f8d0c68c": {
+"en": "Limitador de temperatura JUMO safetyM STB/STW 701150: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado: todas las funciones de la aplicación funcionan en un módulo de prueba (29 de noviembre de 2026). No probar en un módulo que proteja a",
+"tr": "Limitador de temperatura JUMO safetyM STB/STW 701150: cómo conectarlo a un teléfono Android (cableado, adaptador, bornes) y hacer copia de seguridad, comparar y restaurar sus parámetros con la aplicación ServMod. Probado: todas las funciones de la aplicación funcionan en un módulo de prueba (29 de noviembre de 2026). No probar en un módulo que proteja a",
+"v": 3
+},
+"38dca1761eea5c65": {
+"en": "ServMod ist ein unabhängiges Werkzeug. Es wird nicht von Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell oder einem anderen Hersteller hergestellt, genehmigt oder unterstützt. Produkt- und Firmennamen gehören ihren jeweiligen Eigentümern. Verwenden Sie es auf eigenes Risiko und testen Sie es am Prüfstand, bevor Sie an Produktionsanlagen arbeiten; es ist keine Sicherheitsfunktion und kein Not-Aus. App Version 0.99.351, im Test. Autor: Dariusz Grabowski, Vereinigtes Königreich.",
+"tr": "ServMod es una herramienta independiente. No está fabricado, aprobado o soportado por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni ningún otro fabricante. Los nombres de productos y empresas pertenecen a sus respectivos propietarios. Utilícelo bajo su propio riesgo y pruébelo en un banco de pruebas antes de trabajar en equipos de producción; no es una función de seguridad ni un paro de emergencia. Versión de la aplicación 0.99.351, en test. Autor: Dariusz Grabowski, Reino Unido.",
+"v": 3
+},
+"a418a34c4e5ca5f9": {
+"en": "ServMod est un outil indépendant. Il n'est pas fabriqué, approuvé ou supporté par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni aucun autre fabricant. Les noms de produits et d'entreprises appartiennent à leurs propriétaires. Utilisez-le à vos propres risques et testez-le en banc avant de travailler sur des équipements de production ; ce n'est pas une fonction de sécurité et pas un arrêt d'urgence. Version de l'application 0.99.351, en test. Auteur : Dariusz Grabowski, Royaume-Uni.",
+"tr": "ServMod est un outil indépendant. Il n'est pas fabriqué, approuvé ou supporté par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni aucun autre fabricant. Les noms de produits et d'entreprises appartiennent à leurs propriétaires. Utilisez-le à vos propres risques et testez-le en banc avant de travailler sur des équipements de production ; ce n'est pas une fonction de sécurité et pas un arrêt d'urgence. Version de l'application 0.99.351, en test. Auteur : Dariusz Grabowski, Royaume-Uni.",
+"v": 3
 }
 }
