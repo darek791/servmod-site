@@ -7,6 +7,7 @@ OUT = os.environ.get("OUT", os.path.join(HERE, "..", "site"))
 DOMAIN = "https://servmod.com"
 APP_VERSION = "0.99.351"
 PLAY_URL = "https://play.google.com/store/apps/details?id=com.servmod.app"
+APP_LD = '<script type="application/ld+json">' + json.dumps({"@context": "https://schema.org", "@type": "MobileApplication", "name": "ServMod", "operatingSystem": "Android 7.0+", "applicationCategory": "BusinessApplication", "description": "Back up, compare and write VFD and frequency inverter parameters from an Android phone, with fault codes, wiring diagrams and field tools. Works offline.", "url": "https://servmod.com/", "installUrl": PLAY_URL, "downloadUrl": PLAY_URL, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "GBP"}, "author": {"@type": "Person", "name": "Dariusz Grabowski"}}) + "</script>"
 def play_badge(h=56):
     return f'<a class="playbadge" href="{PLAY_URL}" rel="noopener" data-play><img src="/assets/badges/play-en.png" width="{round(h*646/250)}" height="{h}" alt="Get it on Google Play"></a>'
 
@@ -295,7 +296,7 @@ def home():
   </div>
 </div></section>""".replace("__ICON__", ICON_SVG)
     return page("home", "ServMod - VFD and frequency inverter backup, parameters and fault codes on Android",
-        "Back up, compare and write the parameters of VFDs, frequency inverters and AC drives from an Android phone (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, plus fault codes, wiring diagrams and 25+ service tools. Works offline.", body, "/")
+        "Back up, compare and write the parameters of VFDs, frequency inverters and AC drives from an Android phone (USB-RS485, USB, CAN). Hitachi, Allen-Bradley, Danfoss, Lenze, Omron, plus fault codes, wiring diagrams and 25+ service tools. Works offline.", body, "/", extra_head=APP_LD)
 
 def features():
     cards = [
