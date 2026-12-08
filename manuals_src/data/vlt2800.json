@@ -1,0 +1,301 @@
+{
+ "id": "vlt2800",
+ "maker": "Danfoss",
+ "title": "Danfoss VLT 2800",
+ "models": "VLT 2800",
+ "doc": {
+  "name": "the manufacturer's manual",
+  "number": "",
+  "date": "",
+  "url": ""
+ },
+ "faults": [
+  {
+   "code": "2",
+   "name": "Live zero error",
+   "meaning": "The signal on terminal 53 or 60 is below 50 % of the minimum scaling set in parameter 309 or 315.",
+   "checks": [
+    "Check the wiring and the signal source of the analog input"
+   ]
+  },
+  {
+   "code": "4",
+   "name": "Mains phase loss",
+   "meaning": "No phase on the supply side (3-phase supply only). It can also appear with a pulsing load.",
+   "checks": [
+    "Check the supply voltage",
+    "Dampen load pulses, for example with an inertia disc"
+   ]
+  },
+  {
+   "code": "5",
+   "name": "Voltage warning high",
+   "meaning": "DC-link voltage is above the warning limit. The motor keeps running. If it stays high the drive trips with alarm 7.",
+   "checks": [
+    "Check the supply voltage and lengthen the ramp-down time"
+   ]
+  },
+  {
+   "code": "6",
+   "name": "Voltage warning low",
+   "meaning": "DC-link voltage is below the warning limit. The motor keeps running. A short warning 6 appears when the drive is switched off.",
+   "checks": [
+    "Check the supply voltage"
+   ]
+  },
+  {
+   "code": "7",
+   "name": "Overvoltage (DC link)",
+   "meaning": "DC-link voltage went over the overvoltage limit. The inverter stops, and trips after 5 to 10 s if the voltage stays high.",
+   "checks": [
+    "Lengthen the ramp-down time",
+    "Check the supply voltage, consider a brake resistor"
+   ]
+  },
+  {
+   "code": "8",
+   "name": "Undervoltage (DC link)",
+   "meaning": "DC-link voltage went under the undervoltage limit. The inverter stops, and trips after 2 to 15 s if the voltage stays low. A short alarm 8 appears when the drive is switched off.",
+   "checks": [
+    "Check that the supply voltage suits the drive"
+   ]
+  },
+  {
+   "code": "9",
+   "name": "Inverter overload",
+   "meaning": "The electronic thermal protection warns at 98 % and trips at 100 %. Reset is possible only when the counter is below 90 %.",
+   "checks": [
+    "The drive was overloaded for too long: reduce the load",
+    "Check the motor size"
+   ]
+  },
+  {
+   "code": "10",
+   "name": "Motor overloaded",
+   "meaning": "The electronic motor protection considers the motor too hot (load above 100 % for too long). Parameter 128 selects warning or alarm.",
+   "checks": [
+    "Check the load and the motor data in parameters 102 to 106"
+   ]
+  },
+  {
+   "code": "11",
+   "name": "Motor thermistor",
+   "meaning": "The motor is too hot or the thermistor connection is open. Parameter 128 selects warning or alarm.",
+   "checks": [
+    "Check the PTC thermistor between terminal 18, 19, 27 or 29 and terminal 50 (+10 V)"
+   ]
+  },
+  {
+   "code": "12",
+   "name": "Current limit",
+   "meaning": "Output current is above the value in parameter 221. The drive trips after the time set in parameter 409.",
+   "checks": [
+    "Check the load and parameters 221 and 409"
+   ]
+  },
+  {
+   "code": "13",
+   "name": "Overcurrent",
+   "meaning": "The inverter peak current (about 200 % of rated) was exceeded. The warning lasts 1 to 2 s, then the drive trips.",
+   "checks": [
+    "Switch off",
+    "Check that the motor shaft turns and that the motor size suits the drive"
+   ]
+  },
+  {
+   "code": "14",
+   "name": "Earth fault",
+   "meaning": "Discharge from the output phases to earth, in the motor cable or in the motor.",
+   "checks": [
+    "Switch off and remove the earth fault",
+    "Test the cable and motor insulation"
+   ]
+  },
+  {
+   "code": "15",
+   "name": "Switch mode fault",
+   "meaning": "Fault in the switch mode (internal) power supply.",
+   "checks": [
+    "Contact your Danfoss supplier"
+   ]
+  },
+  {
+   "code": "16",
+   "name": "Short-circuit",
+   "meaning": "Short circuit on the motor terminals or in the motor.",
+   "checks": [
+    "Disconnect the mains and remove the short circuit"
+   ]
+  },
+  {
+   "code": "17",
+   "name": "Serial communication timeout",
+   "meaning": "No serial communication to the drive. Active only if parameter 514 is not OFF. With Stop and trip the drive first warns, then ramps down and trips.",
+   "checks": [
+    "Check the master and the cable, or increase parameter 513"
+   ]
+  },
+  {
+   "code": "18",
+   "name": "HPFB bus timeout",
+   "meaning": "No communication to the fieldbus option card. Active only if parameter 804 is not OFF.",
+   "checks": [
+    "Check the option card, or increase parameter 803"
+   ]
+  },
+  {
+   "code": "33",
+   "name": "Out of frequency range",
+   "meaning": "Output frequency reached the low limit (parameter 201) or high limit (parameter 202). Shown in the display only in closed-loop process regulation; otherwise bit 008000 of the extended status word is set.",
+   "checks": [
+    "Check parameters 201 and 202 and the reference"
+   ]
+  },
+  {
+   "code": "34",
+   "name": "HPFB communication fault",
+   "meaning": "Communication fault, only on fieldbus versions.",
+   "checks": [
+    "See parameter 953 and the fieldbus literature"
+   ]
+  },
+  {
+   "code": "35",
+   "name": "Inrush fault",
+   "meaning": "The drive was connected to the mains too many times within 1 minute.",
+   "checks": [
+    "Wait and switch on again"
+   ]
+  },
+  {
+   "code": "36",
+   "name": "Overtemperature",
+   "meaning": "Power module temperature is above 75 to 85 degrees C (warning, switching frequency is reduced) or above 92 to 100 degrees C (cut-out). It resets below 70 degrees C.",
+   "checks": [
+    "Check ambient temperature, motor cable length and supply voltage"
+   ]
+  },
+  {
+   "code": "37",
+   "name": "Internal fault 0",
+   "meaning": "Communication fault between control card and BMC.",
+   "checks": [
+    "Contact Danfoss"
+   ]
+  },
+  {
+   "code": "38",
+   "name": "Internal fault 1",
+   "meaning": "Flash EEPROM fault on the control card.",
+   "checks": [
+    "Contact Danfoss",
+    "After restart alarm 37 is shown, read parameter 615 for the real code"
+   ]
+  },
+  {
+   "code": "39",
+   "name": "Internal fault 2",
+   "meaning": "RAM fault on the control card.",
+   "checks": [
+    "Contact Danfoss"
+   ]
+  },
+  {
+   "code": "40",
+   "name": "Internal fault 3",
+   "meaning": "Calibration constant in EEPROM.",
+   "checks": [
+    "Contact Danfoss"
+   ]
+  },
+  {
+   "code": "41",
+   "name": "Internal fault 4",
+   "meaning": "Data values in EEPROM.",
+   "checks": [
+    "Contact Danfoss"
+   ]
+  },
+  {
+   "code": "42",
+   "name": "Internal fault 5",
+   "meaning": "Fault in the motor parameter database.",
+   "checks": [
+    "Contact Danfoss"
+   ]
+  },
+  {
+   "code": "43",
+   "name": "Internal fault 6",
+   "meaning": "General power card fault.",
+   "checks": [
+    "Contact Danfoss"
+   ]
+  },
+  {
+   "code": "44",
+   "name": "Internal fault 7",
+   "meaning": "Minimum software version of control card or BMC.",
+   "checks": [
+    "Contact Danfoss"
+   ]
+  },
+  {
+   "code": "45",
+   "name": "Internal fault 8",
+   "meaning": "I/O fault (digital input or output, relay, or analog input or output).",
+   "checks": [
+    "Contact Danfoss"
+   ]
+  },
+  {
+   "code": "50",
+   "name": "AMT not possible",
+   "meaning": "The calculated RS value is out of limits, the motor current in a phase is too low, or the motor is too small for AMT.",
+   "checks": [
+    "Check the motor data"
+   ]
+  },
+  {
+   "code": "51",
+   "name": "AMT nameplate data fault",
+   "meaning": "The entered motor data are inconsistent.",
+   "checks": [
+    "Check the motor data of the active set-up"
+   ]
+  },
+  {
+   "code": "52",
+   "name": "AMT missing motor phase",
+   "meaning": "AMT detected a missing motor phase.",
+   "checks": [
+    "Check the motor cable"
+   ]
+  },
+  {
+   "code": "55",
+   "name": "AMT timeout",
+   "meaning": "Calculations take too long, possibly because of noise on the motor cables.",
+   "checks": [
+    "Check the motor cable and its screening"
+   ]
+  },
+  {
+   "code": "56",
+   "name": "Warning during AMT",
+   "meaning": "A drive warning was given while AMT was running.",
+   "checks": [
+    "Clear the warning and repeat AMT"
+   ]
+  },
+  {
+   "code": "99",
+   "name": "Locked",
+   "meaning": "Parameter changes are locked.",
+   "checks": [
+    "See parameter 18"
+   ]
+  }
+ ],
+ "params": []
+}

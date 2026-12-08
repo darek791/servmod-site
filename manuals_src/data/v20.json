@@ -1,0 +1,272 @@
+{
+ "id": "v20",
+ "maker": "Siemens",
+ "title": "Siemens SINAMICS V20",
+ "models": "6SL3210-5BB",
+ "doc": {
+  "name": "the manufacturer's manual",
+  "number": "",
+  "date": "",
+  "url": ""
+ },
+ "faults": [
+  {
+   "code": "F3",
+   "name": "Undervoltage",
+   "meaning": "• Main supply failed.\n• Shock load outside specified limits. r0949 = 0: Hardware reported r0949 = 1 or 2: Software reported",
+   "checks": [
+    "Check supply voltage"
+   ]
+  },
+  {
+   "code": "F4",
+   "name": "Inverter overtemperature",
+   "meaning": "• Inverter overloaded\n• Ventilation inadequate\n• Pulse frequency too high\n• Surrounding temperature too high\n• Fan inoperative",
+   "checks": [
+    "Check the following:\n• Load or load cycle too high?\n• Motor power (P0307) must match inverter power (r0206)\n• Pulse frequency must be set to default value\n• Surrounding temperature too high?\n• Fan must turn when inverter is running"
+   ]
+  },
+  {
+   "code": "F5",
+   "name": "Inverter I2t",
+   "meaning": "• Inverter overloaded.\n• Load cycle too demanding.\n• Motor power (P0307) exceeds inverter power capability (r0206).",
+   "checks": [
+    "Check the following:\n• Load cycle must lie within specified limits.\n• Motor power (P0307) must match inverter power (r0206) Note: F5 cannot be cleared until the inverter overload utilization (r0036) is lower than the inverter I2t warning (P0294)"
+   ]
+  },
+  {
+   "code": "F6",
+   "name": "Chip temperature rise exceeds critical levels",
+   "meaning": "• Load at start-up is too high\n• Load step is too high\n• Ramp-up rate is too fast",
+   "checks": [
+    "Check the following:\n• Load or load step too high?\n• Increase ramp-up time (P1120).\n• Motor power (P0307) must match inverter power (r0206).\n• Use setting P0290 = 0 or 2 for preventing F6"
+   ]
+  },
+  {
+   "code": "F20",
+   "name": "DC ripple too high",
+   "meaning": "The calculated DC ripple level has exceeded the safe threshold. This is commonly caused by loss of one of the mains input phases.",
+   "checks": [
+    "Check the mains supply wiring"
+   ]
+  },
+  {
+   "code": "F60",
+   "name": "Asic timeout",
+   "meaning": "Internal communications failure.",
+   "checks": [
+    "Check inverter",
+    "Fault appears sporadically: Note:\n• r0949 = 0: Hardware reported link fail\n• r0949 = 1: Software reported link fail\n• r0949 = 6: Feedback is not disabled for reading inverter data\n• r0949 = 7: During inverter download, message didn't transmit to disable feedback\n• Communication failure due to EMC problems\n• Check - and if necessary - improve EMC\n• Use EMC filter"
+   ]
+  },
+  {
+   "code": "F62",
+   "name": "Parameter cloning contents invalid",
+   "meaning": "File exists but the contents are not valid control word corruption.",
+   "checks": [
+    "Recopy and ensure operation completes"
+   ]
+  },
+  {
+   "code": "F63",
+   "name": "Parameter cloning contents incompatible",
+   "meaning": "File exists but was not the correct inverter type.",
+   "checks": [
+    "Ensure clone from compatible inverter type"
+   ]
+  },
+  {
+   "code": "F64",
+   "name": "Inverter attempted to do an automatic clone during startup",
+   "meaning": "No Clone00.bin file in the correct directory /USER/SINAMICS/DATA.",
+   "checks": [
+    "If an automatic clone is required:\n• Insert the MMC/SD card with correct file and power-cycle",
+    "If no automatic clone is required:\n• Remove the card if not needed and power-cycle.\n• Reset P8458 = 0 and power-cycle",
+    "Note: Fault can only be cleared by a power-cycle"
+   ]
+  },
+  {
+   "code": "F71",
+   "name": "USS setpoint fault",
+   "meaning": "No setpoint values from USS during telegram off time",
+   "checks": [
+    "Check USS master"
+   ]
+  },
+  {
+   "code": "F72",
+   "name": "USS/MODBUS setpoint fault",
+   "meaning": "No setpoint values from USS/MODBUS during telegram off time",
+   "checks": [
+    "Check USS/MODBUS master"
+   ]
+  },
+  {
+   "code": "F85",
+   "name": "External fault",
+   "meaning": "External fault triggered via command input via control word 2, bit 13.",
+   "checks": [
+    "• Check P2106.\n• Disable control word 2 bit 13 as command source.\n• Disable terminal input for fault trigger"
+   ]
+  },
+  {
+   "code": "F101",
+   "name": "Stack overflow",
+   "meaning": "Software error or processor failure.",
+   "checks": [
+    "Contact service department or change inverter"
+   ]
+  },
+  {
+   "code": "F221",
+   "name": "PID feedback below minimum value",
+   "meaning": "PID feedback below minimum value P2268.",
+   "checks": [
+    "• Change value of P2268.\n• Adjust feedback gain"
+   ]
+  },
+  {
+   "code": "F222",
+   "name": "PID feedback above maximum value",
+   "meaning": "PID feedback above maximum value P2267.",
+   "checks": [
+    "• Change value of P2267.\n• Adjust feedback gain"
+   ]
+  },
+  {
+   "code": "F410",
+   "name": "Cavitation protection failure",
+   "meaning": "Conditions exist for cavitation damage. Cavitation damage is damage caused to a pump in pumping systems when the fluid is not flowing sufficiently. This can lead to heat build up and subsequent damage to the pump.",
+   "checks": [
+    "If cavitation is not occurring, reduce the cavitation threshhold P2361, or increase the cavitation protection delay",
+    "Ensure sensor feedback is working"
+   ]
+  },
+  {
+   "code": "A501",
+   "name": "Current limit",
+   "meaning": "• Motor power does not correspond to the inverter power\n• Motor leads are too long\n• Earth faults\n• Small motors (120 W) under FCC and light load may cause a high current",
+   "checks": [
+    "See F1",
+    "Use V/f operation for very small motors"
+   ]
+  },
+  {
+   "code": "A502",
+   "name": "Overvoltage limit",
+   "meaning": "Overvoltage limit is reached. This warning can occur during ramp down, if the Vdc controller is disabled (P1240 = 0).",
+   "checks": [
+    "If this warning is displayed permanently",
+    "Check inverter input voltage"
+   ]
+  },
+  {
+   "code": "A503",
+   "name": "Undervoltage limit",
+   "meaning": "• Main supply failed.\n• Main supply and consequently DC-link voltage (r0026) below specified limit.",
+   "checks": [
+    "Check main supply voltage"
+   ]
+  },
+  {
+   "code": "A505",
+   "name": "Inverter I2t",
+   "meaning": "Warning level exceeded, current will be reduced if parameterized (P0610 = 1).",
+   "checks": [
+    "Check that load cycle lies within specified limits"
+   ]
+  },
+  {
+   "code": "A506",
+   "name": "IGBT junction temperature rise warning",
+   "meaning": "Overload warning. Difference between heat sink and IGBT junction temperature exceeds warning limits.",
+   "checks": [
+    "Check that load steps and shock loads lie within specified limits"
+   ]
+  },
+  {
+   "code": "A507",
+   "name": "Inverter temperature signal lost",
+   "meaning": "Inverter heat sink temperature signal loss. Possible sensor fallen off.",
+   "checks": [
+    "Contact service department or change inverter"
+   ]
+  },
+  {
+   "code": "A535",
+   "name": "Braking resistor overload",
+   "meaning": "The braking energy is too large. The braking resistor is not suited for the application.",
+   "checks": [
+    "Reduce the braking energy",
+    "Use a braking resistor with a higher rating"
+   ]
+  },
+  {
+   "code": "A600",
+   "name": "RTOS overrun warning",
+   "meaning": "Internal time slice overrun",
+   "checks": [
+    "Contact service department"
+   ]
+  },
+  {
+   "code": "A911",
+   "name": "Vdc_max controller active",
+   "meaning": "The Vdc_max controller works to keep the DC-link voltage (r0026) below the level specified in r1242.",
+   "checks": [
+    "Check the following:\n• Supply voltage must lie within limits indicated on rating plate.\n• Ramp-down time (P1121) must match inertia of load",
+    "Note: Higher inertia requires longer ramp times",
+    "Otherwise, apply braking resistor"
+   ]
+  },
+  {
+   "code": "A921",
+   "name": "Analog output parameters not set properly",
+   "meaning": "Analog output parameters (P0777 and P0779) should not be set to identical values, since this would produce illogical results.",
+   "checks": [
+    "Check the following:\n• Parameter settings for output identical\n• Parameter settings for input identical\n• Parameter settings for output do not correspond to analog output type Set P0777 and P0779 to different values"
+   ]
+  },
+  {
+   "code": "A922",
+   "name": "No load applied to inverter",
+   "meaning": "No Load is applied to the inverter. As a result, some functions may not work as under normal load conditions.",
+   "checks": [
+    "Check that motor is connected to inverter"
+   ]
+  },
+  {
+   "code": "A923",
+   "name": "Both JOG left and JOG right are requested",
+   "meaning": "Both JOG right and JOG left (P1055 / P1056) have been requested. This freezes the RFG output frequency at its current value.",
+   "checks": [
+    "Do not press JOG right and left simultaneously"
+   ]
+  },
+  {
+   "code": "A930",
+   "name": "Cavitation protection warn",
+   "meaning": "Conditions exist for possible cavitation damage.",
+   "checks": [
+    "See F410"
+   ]
+  },
+  {
+   "code": "A936",
+   "name": "PID autotuning active",
+   "meaning": "PID autotuning (P2350) selected or running",
+   "checks": [
+    "Warning disappears when PID autotuning has finished"
+   ]
+  },
+  {
+   "code": "A952",
+   "name": "Load monitoring warning",
+   "meaning": "Load conditions on motor indicate belt failure or mechanical fault.",
+   "checks": [
+    "See F452"
+   ]
+  }
+ ],
+ "params": []
+}

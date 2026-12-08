@@ -1,0 +1,947 @@
+{
+ "id": "fc302",
+ "maker": "Danfoss",
+ "title": "Danfoss VLT AutomationDrive FC 302",
+ "models": "FC 301/302",
+ "doc": {
+  "name": "Danfoss VLT AutomationDrive FC 301/302 Programming Guide M0013101, chapter 6 Troubleshooting",
+  "number": "",
+  "date": "",
+  "url": ""
+ },
+ "faults": [
+  {
+   "code": "1",
+   "name": "10 volts low",
+   "meaning": "The 10 V supply on terminal 50 is pulled down, usually by too much load or a short.",
+   "checks": [
+    "Unplug the wires from terminal 50",
+    "If the warning goes away, the wiring or potentiometer is at fault (limit 15 mA)",
+    "If it stays, the control card is suspect"
+   ]
+  },
+  {
+   "code": "2",
+   "name": "Live zero error",
+   "meaning": "An analog input signal fell below half of the minimum set for it, so the signal wire is broken or the sender has failed. Active only when par. 6-01 enables it.",
+   "checks": [
+    "Check the wiring to terminals 53/54/55 and any I/O option",
+    "Check the input type switches against the signal, and measure the signal at the terminals"
+   ]
+  },
+  {
+   "code": "3",
+   "name": "No motor",
+   "meaning": "The drive does not see a motor on its output.",
+   "checks": [
+    "Check the motor cable and the motor connections",
+    "Check par. 1-80 if this is expected at stop"
+   ]
+  },
+  {
+   "code": "4",
+   "name": "Mains phase loss",
+   "meaning": "One supply phase is missing or the phases are badly unbalanced. A faulty input rectifier gives the same message.",
+   "checks": [
+    "Check supply voltage, fuses and incoming connections",
+    "Response is set in par. 14-12"
+   ]
+  },
+  {
+   "code": "5",
+   "name": "DC-link voltage high",
+   "meaning": "The DC bus is above the warning limit for the drive voltage class. The drive keeps running.",
+   "checks": [
+    "Check supply voltage",
+    "Lengthen the deceleration ramp or add a brake resistor if the load regenerates"
+   ]
+  },
+  {
+   "code": "6",
+   "name": "DC-link voltage low",
+   "meaning": "The DC bus is below the warning limit. The drive keeps running.",
+   "checks": [
+    "Check that supply voltage matches the drive rating and that the mains is not sagging"
+   ]
+  },
+  {
+   "code": "7",
+   "name": "DC overvoltage",
+   "meaning": "The DC bus went over its trip limit and the drive stops after a short time. Usually the motor feeds energy back during braking.",
+   "checks": [
+    "Connect a brake resistor",
+    "Lengthen the ramp",
+    "Enable overvoltage control (par. 2-17), or use kinetic back-up for mains dips"
+   ]
+  },
+  {
+   "code": "8",
+   "name": "DC undervoltage",
+   "meaning": "The DC bus dropped below the undervoltage limit. Without an external 24 V back-up the drive trips after a size-dependent delay.",
+   "checks": [
+    "Check supply voltage against the nameplate",
+    "Test the input voltage, and test the soft-charge circuit"
+   ]
+  },
+  {
+   "code": "9",
+   "name": "Inverter overloaded",
+   "meaning": "The thermal model of the inverter counted more than 100 % load for too long. Warning at 98 %, alarm at 100 %; reset only after the counter falls under 90 %.",
+   "checks": [
+    "Compare LCP output current with the drive rating and with the measured motor current",
+    "Watch the thermal load readout",
+    "Fit a larger drive if the load is real"
+   ]
+  },
+  {
+   "code": "10",
+   "name": "Motor ETR overtemperature",
+   "meaning": "The electronic motor thermal protection says the motor is too hot after running above 100 % load for too long.",
+   "checks": [
+    "Check for motor overheating, mechanical overload, motor current in 1-24 and motor data 1-20..1-25, fan setting in 1-91",
+    "Run AMA (1-29) to tune the drive to the motor"
+   ]
+  },
+  {
+   "code": "11",
+   "name": "Motor thermistor overtemperature",
+   "meaning": "The thermistor input shows the motor too hot, or the thermistor is disconnected.",
+   "checks": [
+    "Check motor temperature and load, thermistor wiring (terminal 53/54 to 50, or the selected digital input), the voltage/current switch for the input, and par. 1-93"
+   ]
+  },
+  {
+   "code": "12",
+   "name": "Torque limit",
+   "meaning": "Torque went past the motor or generator torque limit (par. 4-16, 4-17).",
+   "checks": [
+    "Lengthen the ramp that caused it, raise the limit if the machine can take it, or find why the load is so high",
+    "Par. 14-25 turns the warning into an alarm after a delay"
+   ]
+  },
+  {
+   "code": "13",
+   "name": "Overcurrent",
+   "meaning": "Peak inverter current (about 200 % of rated) was exceeded. Shock load or fast acceleration of a heavy inertia are typical causes.",
+   "checks": [
+    "Remove power and turn the motor shaft by hand",
+    "Check motor size against the drive and motor data 1-20..1-25",
+    "Lengthen the acceleration ramp"
+   ]
+  },
+  {
+   "code": "14",
+   "name": "Earth (ground) fault",
+   "meaning": "Current is leaking from an output phase to earth, in the motor cable or in the motor.",
+   "checks": [
+    "Remove power",
+    "Measure insulation of motor and cable with a megohmmeter",
+    "After a power card change, redo the current sensor offset by initialisation or a full AMA"
+   ]
+  },
+  {
+   "code": "15",
+   "name": "Hardware mismatch",
+   "meaning": "A fitted option does not work with the present control card hardware or software.",
+   "checks": [
+    "Write down parameters 15-40..15-61 (type, software versions, option versions) and contact Danfoss"
+   ]
+  },
+  {
+   "code": "16",
+   "name": "Short circuit",
+   "meaning": "Short circuit in the motor or its wiring.",
+   "checks": [
+    "Remove power and find and repair the short in cable or motor"
+   ]
+  },
+  {
+   "code": "17",
+   "name": "Control word timeout",
+   "meaning": "No valid communication reached the drive within the timeout. Active only if par. 8-04 is not off.",
+   "checks": [
+    "Check the serial cable",
+    "Raise 8-03 timeout time",
+    "Check the master device and EMC installation"
+   ]
+  },
+  {
+   "code": "20",
+   "name": "Temp. input error",
+   "meaning": "The temperature sensor input has no sensor connected.",
+   "checks": [
+    "Check the sensor and its wiring"
+   ]
+  },
+  {
+   "code": "21",
+   "name": "Param error",
+   "meaning": "A parameter is outside its valid range. The parameter number is shown on the display.",
+   "checks": [
+    "Set the named parameter to a valid value"
+   ]
+  },
+  {
+   "code": "22",
+   "name": "Hoist mech. brake",
+   "meaning": "Brake control for hoisting failed. Report value 0 = torque reference not reached in time (2-27); 1 = brake feedback did not arrive in time (2-23, 2-25).",
+   "checks": [
+    "Check brake feedback wiring and the brake delay times"
+   ]
+  },
+  {
+   "code": "23",
+   "name": "Internal fans",
+   "meaning": "The internal fan is not running or not fitted properly.",
+   "checks": [
+    "Check fan operation, power-cycle and see if the fan runs briefly at start-up, check fan sensors on the control card",
+    "Monitor can be disabled in 14-53"
+   ]
+  },
+  {
+   "code": "24",
+   "name": "External fans",
+   "meaning": "The heat-sink fan is not running or not fitted properly.",
+   "checks": [
+    "Check the fan",
+    "Power-cycle and listen for a short run at start-up",
+    "Check sensors on the heat sink"
+   ]
+  },
+  {
+   "code": "25",
+   "name": "Brake resistor short-circuited",
+   "meaning": "The brake resistor is shorted, so the brake function is switched off while the drive stays usable.",
+   "checks": [
+    "Remove power and replace the brake resistor, then check par. 2-15"
+   ]
+  },
+  {
+   "code": "26",
+   "name": "Brake resistor power limit",
+   "meaning": "Average power in the brake resistor over the last 120 s passed 90 % of its rating (trip at 100 % if par. 2-13 is set to trip).",
+   "checks": [
+    "Check the resistor value and rating",
+    "Lengthen decel ramps",
+    "Reduce regenerative load"
+   ]
+  },
+  {
+   "code": "27",
+   "name": "Brake chopper short-circuited",
+   "meaning": "The brake transistor is shorted, so power flows into the resistor all the time.",
+   "checks": [
+    "Remove power and disconnect the brake resistor",
+    "The drive needs service"
+   ]
+  },
+  {
+   "code": "28",
+   "name": "Brake check",
+   "meaning": "The brake resistor is not connected or not working.",
+   "checks": [
+    "Check the resistor and its wiring, and par. 2-15"
+   ]
+  },
+  {
+   "code": "29",
+   "name": "Heat sink temp",
+   "meaning": "Heat sink too hot. Reset only after it has cooled to a size-dependent temperature.",
+   "checks": [
+    "Check ambient temperature, motor cable length, blocked airflow, clearances, damaged fan, dirty heat sink"
+   ]
+  },
+  {
+   "code": "30",
+   "name": "Motor phase U missing",
+   "meaning": "Output phase U between drive and motor is open.",
+   "checks": [
+    "Remove power and check phase U in cable, terminals and motor"
+   ]
+  },
+  {
+   "code": "31",
+   "name": "Motor phase V missing",
+   "meaning": "Output phase V between drive and motor is open.",
+   "checks": [
+    "Remove power and check phase V in cable, terminals and motor"
+   ]
+  },
+  {
+   "code": "32",
+   "name": "Motor phase W missing",
+   "meaning": "Output phase W between drive and motor is open.",
+   "checks": [
+    "Remove power and check phase W in cable, terminals and motor"
+   ]
+  },
+  {
+   "code": "33",
+   "name": "Inrush fault",
+   "meaning": "Too many power-ups in a short time.",
+   "checks": [
+    "Let the unit cool down and wait before powering up again"
+   ]
+  },
+  {
+   "code": "34",
+   "name": "Fieldbus communication fault",
+   "meaning": "The fieldbus option card is not communicating.",
+   "checks": [
+    "Check the fieldbus cable, the option card and the master"
+   ]
+  },
+  {
+   "code": "35",
+   "name": "Option fault",
+   "meaning": "An option card reported an alarm. Most often a power-up or communication fault.",
+   "checks": [
+    "Check the option card installation and wiring, then cycle power"
+   ]
+  },
+  {
+   "code": "36",
+   "name": "Mains failure",
+   "meaning": "Supply was lost while par. 14-10 is not set to no function.",
+   "checks": [
+    "Check mains supply and fuses"
+   ]
+  },
+  {
+   "code": "37",
+   "name": "Imbalance of supply voltage",
+   "meaning": "Current imbalance between power units (large drives).",
+   "checks": [
+    "Check that the option is properly installed and look for loose or missing wiring"
+   ]
+  },
+  {
+   "code": "38",
+   "name": "Internal fault",
+   "meaning": "An internal fault with a code number (see Table 6.5 in the manual, e.g. 256-258 power EEPROM defective, 512-519 and 1024-1284 contact Danfoss, 3072-5122 parameter out of limits or option hardware incompatible).",
+   "checks": [
+    "Note the code number",
+    "Power-cycle, and contact Danfoss service if it returns"
+   ]
+  },
+  {
+   "code": "39",
+   "name": "Heat sink sensor",
+   "meaning": "No signal from the IGBT temperature sensor on the power card. Possible causes are the power card, the gate drive card or the ribbon cable between them.",
+   "checks": [
+    "Service needed: check the ribbon cable and replace the card concerned"
+   ]
+  },
+  {
+   "code": "40",
+   "name": "Overload of digital output terminal 27",
+   "meaning": "Terminal 27 output is overloaded or shorted.",
+   "checks": [
+    "Check the load on terminal 27 and par. 5-00 and 5-01"
+   ]
+  },
+  {
+   "code": "41",
+   "name": "Overload of digital output terminal 29",
+   "meaning": "Terminal 29 output is overloaded or shorted.",
+   "checks": [
+    "Check the load on terminal 29 and par. 5-00 and 5-02"
+   ]
+  },
+  {
+   "code": "42",
+   "name": "Ovrld X30/6-7",
+   "meaning": "A digital output on the MCB 101 option (X30/6 or X30/7) is overloaded.",
+   "checks": [
+    "Check the load on that terminal and par. 5-32 / 5-33"
+   ]
+  },
+  {
+   "code": "43",
+   "name": "Ext. supply (option)",
+   "meaning": "Relay option MCB 113 is fitted without an external 24 V DC supply.",
+   "checks": [
+    "Connect 24 V DC or set par. 14-80 to No (a power cycle is needed after changing it)"
+   ]
+  },
+  {
+   "code": "45",
+   "name": "Ground fault 2",
+   "meaning": "Ground fault detected by the second monitor.",
+   "checks": [
+    "Check earthing and loose connections, wire size, motor cable for shorts or leakage, and look for a defective control card or overvoltage on an option card"
+   ]
+  },
+  {
+   "code": "46",
+   "name": "Pwr. card supply",
+   "meaning": "A supply on the power card (24 V, 5 V, +-18 V) is out of range. A defective heat sink fan can also cause it.",
+   "checks": [
+    "Check the power card, control card, option cards, the external 24 V supply if used, and the heat sink fan"
+   ]
+  },
+  {
+   "code": "47",
+   "name": "24 V supply low",
+   "meaning": "The 24 V, 5 V or +-18 V supply made by the SMPS on the power card is out of range.",
+   "checks": [
+    "Check for a defective power card, control card or option card",
+    "Check the external 24 V supply"
+   ]
+  },
+  {
+   "code": "48",
+   "name": "1.8 V supply low",
+   "meaning": "The 1.8 V supply on the control card is outside its limits.",
+   "checks": [
+    "Control card is suspect",
+    "Check also any option cards"
+   ]
+  },
+  {
+   "code": "49",
+   "name": "Speed limit",
+   "meaning": "Speed is outside the range set in 4-11 and 4-13.",
+   "checks": [
+    "Check the limits and the reference"
+   ]
+  },
+  {
+   "code": "50",
+   "name": "AMA calibration failed",
+   "meaning": "Automatic Motor Adaptation could not calibrate.",
+   "checks": [
+    "Contact the Danfoss supplier or service"
+   ]
+  },
+  {
+   "code": "51",
+   "name": "AMA check Unom and Inom",
+   "meaning": "Motor voltage, current or power in the motor data is wrong.",
+   "checks": [
+    "Check parameters 1-20..1-25 against the motor nameplate"
+   ]
+  },
+  {
+   "code": "52",
+   "name": "AMA low Inom",
+   "meaning": "Motor current is too low for the AMA.",
+   "checks": [
+    "Check the motor current setting in par. 1-24"
+   ]
+  },
+  {
+   "code": "53",
+   "name": "AMA motor too big",
+   "meaning": "The motor is too large for the AMA to run.",
+   "checks": [
+    "Use manual motor data entry"
+   ]
+  },
+  {
+   "code": "54",
+   "name": "AMA motor too small",
+   "meaning": "The motor is too small for the AMA to run.",
+   "checks": [
+    "Use manual motor data entry"
+   ]
+  },
+  {
+   "code": "55",
+   "name": "AMA parameter out of range",
+   "meaning": "Motor parameter values are outside what the AMA can work with.",
+   "checks": [
+    "Check motor data, then repeat the AMA"
+   ]
+  },
+  {
+   "code": "56",
+   "name": "AMA interrupted by user",
+   "meaning": "The AMA was stopped by hand.",
+   "checks": [
+    "Repeat the AMA without interrupting it"
+   ]
+  },
+  {
+   "code": "57",
+   "name": "AMA time-out",
+   "meaning": "The AMA did not finish in time.",
+   "checks": [
+    "Restart the AMA",
+    "Repeated tries can overheat the motor"
+   ]
+  },
+  {
+   "code": "58",
+   "name": "AMA internal fault",
+   "meaning": "Internal fault during the AMA.",
+   "checks": [
+    "Contact the Danfoss supplier"
+   ]
+  },
+  {
+   "code": "59",
+   "name": "Current limit",
+   "meaning": "Motor current is above the limit in par. 4-18.",
+   "checks": [
+    "Check motor data 1-20..1-25 and raise the limit only if the system can safely take it"
+   ]
+  },
+  {
+   "code": "60",
+   "name": "External interlock",
+   "meaning": "A digital input programmed as external interlock has called a trip.",
+   "checks": [
+    "Clear the external fault, put 24 V back on the interlock terminal and reset"
+   ]
+  },
+  {
+   "code": "61",
+   "name": "Feedback error",
+   "meaning": "Speed calculated by the drive and speed measured by the feedback device disagree.",
+   "checks": [
+    "Check par. 4-30, 4-31, 4-32, the encoder and its wiring"
+   ]
+  },
+  {
+   "code": "62",
+   "name": "Output frequency at maximum limit",
+   "meaning": "Output frequency reached the maximum in 4-19. If the drive cannot hold it (flux mode), it trips.",
+   "checks": [
+    "Look for the cause in the application",
+    "Raise the limit only if safe"
+   ]
+  },
+  {
+   "code": "63",
+   "name": "Mechanical brake low",
+   "meaning": "Motor current did not exceed the brake release current within the start delay.",
+   "checks": [
+    "Check the brake release current (2-20) and the brake delay"
+   ]
+  },
+  {
+   "code": "64",
+   "name": "Voltage limit",
+   "meaning": "Load and speed together need a motor voltage higher than the present DC-link voltage.",
+   "checks": [
+    "Reduce load or speed, or check supply voltage"
+   ]
+  },
+  {
+   "code": "65",
+   "name": "Control card overtemperature",
+   "meaning": "Control card cut-out temperature (85 C) reached.",
+   "checks": [
+    "Check ambient temperature, clogged filters, fans and the control card"
+   ]
+  },
+  {
+   "code": "66",
+   "name": "Heat sink temperature low",
+   "meaning": "The drive is too cold to operate, measured at the IGBT module.",
+   "checks": [
+    "Warm the room",
+    "A small holding current (2-00 at 5 %) can keep the drive warm at stop"
+   ]
+  },
+  {
+   "code": "67",
+   "name": "Option configuration has changed",
+   "meaning": "Options were added or removed since the last power-down.",
+   "checks": [
+    "Confirm the change is intended, then reset"
+   ]
+  },
+  {
+   "code": "68",
+   "name": "Safe stop",
+   "meaning": "Safe Torque Off (terminal 37) is active.",
+   "checks": [
+    "Apply 24 V to terminal 37, then reset by bus, digital input or [Reset]",
+    "If it appears at start-up, check the 4-pole disconnect is closed"
+   ]
+  },
+  {
+   "code": "69",
+   "name": "Pwr. card temp",
+   "meaning": "Power card temperature sensor reads too hot or too cold.",
+   "checks": [
+    "Check ambient temperature, filters, fan and the power card"
+   ]
+  },
+  {
+   "code": "70",
+   "name": "Illegal FC configuration",
+   "meaning": "Control card and power card are not compatible.",
+   "checks": [
+    "Send the nameplate type code and the card part numbers to the Danfoss supplier"
+   ]
+  },
+  {
+   "code": "71",
+   "name": "PTC 1 safe stop",
+   "meaning": "STO was triggered by the PTC thermistor card MCB 112 because the motor is too warm.",
+   "checks": [
+    "Wait for the motor to cool, then reset by bus, digital I/O or [Reset]"
+   ]
+  },
+  {
+   "code": "72",
+   "name": "Dangerous failure",
+   "meaning": "STO with trip lock: an unexpected combination of STO signals occurred (MCB 112 related).",
+   "checks": [
+    "Check the MCB 112 wiring and the STO settings in par. 5-19"
+   ]
+  },
+  {
+   "code": "73",
+   "name": "Safe Stop Auto Restart",
+   "meaning": "STO is active. With auto restart enabled the motor can start again when the cause clears.",
+   "checks": [
+    "Check safety wiring and par. 5-19"
+   ]
+  },
+  {
+   "code": "74",
+   "name": "PTC Thermistor",
+   "meaning": "Alarm from the MCB 112 PTC thermistor card: the PTC loop is not working.",
+   "checks": [
+    "Check the PTC wiring and card"
+   ]
+  },
+  {
+   "code": "75",
+   "name": "Illegal Profile Sel.",
+   "meaning": "A profile parameter was written while the motor was running.",
+   "checks": [
+    "Stop the motor before writing par. 8-10"
+   ]
+  },
+  {
+   "code": "76",
+   "name": "Power unit setup",
+   "meaning": "The number of required power units does not match what is detected (large frame size, after replacing a module).",
+   "checks": [
+    "Check the spare part and its power card part number"
+   ]
+  },
+  {
+   "code": "77",
+   "name": "Reduced power mode",
+   "meaning": "The drive runs with fewer inverter sections than normal.",
+   "checks": [
+    "Check par. 14-59 and the power modules"
+   ]
+  },
+  {
+   "code": "78",
+   "name": "Tracking error",
+   "meaning": "Difference between setpoint and actual value is larger than par. 4-35.",
+   "checks": [
+    "Check the mechanics and encoder wiring",
+    "Adjust 4-34, 4-35, 4-37"
+   ]
+  },
+  {
+   "code": "79",
+   "name": "Illegal PS config",
+   "meaning": "Scaling card has the wrong part number or is not fitted.",
+   "checks": [
+    "Check the scaling card on the power card"
+   ]
+  },
+  {
+   "code": "80",
+   "name": "Drive initialized to default value",
+   "meaning": "Parameters were set back to factory values after a reset.",
+   "checks": [
+    "Reset the unit (on the LCP) to clear the alarm, then reload your settings"
+   ]
+  },
+  {
+   "code": "81",
+   "name": "CSIV corrupt",
+   "meaning": "The customer start-up file has a syntax error.",
+   "checks": [
+    "Replace or repair the CSIV file"
+   ]
+  },
+  {
+   "code": "82",
+   "name": "CSIV parameter error",
+   "meaning": "The customer start-up file could not set a parameter.",
+   "checks": [
+    "Check the CSIV file contents"
+   ]
+  },
+  {
+   "code": "83",
+   "name": "Illegal option combination",
+   "meaning": "The fitted options cannot work together.",
+   "checks": [
+    "Remove the incompatible option"
+   ]
+  },
+  {
+   "code": "84",
+   "name": "No safety option",
+   "meaning": "The safety option was removed without a general reset.",
+   "checks": [
+    "Put the safety option back"
+   ]
+  },
+  {
+   "code": "88",
+   "name": "Option detection",
+   "meaning": "Option layout changed while par. 14-89 is set to frozen configuration.",
+   "checks": [
+    "Enable layout changes in 14-89 or restore the original options"
+   ]
+  },
+  {
+   "code": "89",
+   "name": "Mechanical brake sliding",
+   "meaning": "The hoist brake monitor sees motor speed above 10 rpm.",
+   "checks": [
+    "Check the brake"
+   ]
+  },
+  {
+   "code": "90",
+   "name": "Feedback monitor",
+   "meaning": "Feedback device (encoder or resolver) is not responding.",
+   "checks": [
+    "Check the encoder/resolver connection and the option card"
+   ]
+  },
+  {
+   "code": "91",
+   "name": "Analog input 54 wrong settings",
+   "meaning": "Switch S202 is wrong for a KTY sensor on terminal 54.",
+   "checks": [
+    "Set S202 to OFF (voltage input)"
+   ]
+  },
+  {
+   "code": "99",
+   "name": "Locked rotor",
+   "meaning": "The rotor is blocked.",
+   "checks": [
+    "Free the motor shaft and check the load"
+   ]
+  },
+  {
+   "code": "101",
+   "name": "Speed monitor",
+   "meaning": "Monitored motor speed is out of range.",
+   "checks": [
+    "See par. 4-43"
+   ]
+  },
+  {
+   "code": "104",
+   "name": "Mixing fans",
+   "meaning": "The mixing fan is not turning.",
+   "checks": [
+    "Power-cycle and see if it returns",
+    "Monitor setting in 14-53"
+   ]
+  },
+  {
+   "code": "122",
+   "name": "Mot. rotat. unexp.",
+   "meaning": "A function that needs the motor stopped (for example DC hold on a PM motor) found it turning.",
+   "checks": [
+    "Make sure the motor is at standstill before starting that function"
+   ]
+  },
+  {
+   "code": "123",
+   "name": "Motor mod. changed",
+   "meaning": "The motor model selected in par. 1-11 is not correct.",
+   "checks": [
+    "Check the motor model"
+   ]
+  },
+  {
+   "code": "157",
+   "name": "Power Limit Mot.",
+   "meaning": "Output power went above the motor-mode power limit (4-82).",
+   "checks": [
+    "Check the limit and the load"
+   ]
+  },
+  {
+   "code": "158",
+   "name": "Power Limit Gen.",
+   "meaning": "Generating power went above the limit in 4-83.",
+   "checks": [
+    "Check the limit and the regenerative load"
+   ]
+  },
+  {
+   "code": "163",
+   "name": "ATEX ETR cur.lim.warning",
+   "meaning": "The drive has run above its ATEX characteristic curve for over 50 s.",
+   "checks": [
+    "Reduce load"
+   ]
+  },
+  {
+   "code": "164",
+   "name": "ATEX ETR cur.lim.alarm",
+   "meaning": "Operation above the curve for more than 60 s within 600 s.",
+   "checks": [
+    "Reduce load",
+    "The drive tripped"
+   ]
+  },
+  {
+   "code": "165",
+   "name": "ATEX ETR freq.lim.warning",
+   "meaning": "The drive ran below the allowed minimum frequency (1-98) for over 50 s.",
+   "checks": [
+    "Raise frequency or change the application"
+   ]
+  },
+  {
+   "code": "166",
+   "name": "ATEX ETR freq.lim.alarm",
+   "meaning": "Ran below the allowed minimum frequency for over 60 s within 600 s.",
+   "checks": [
+    "Raise frequency or change the application"
+   ]
+  },
+  {
+   "code": "210",
+   "name": "Position tracking",
+   "meaning": "Position error is larger than par. 4-71.",
+   "checks": [
+    "Check mechanics and settings 4-70..4-72"
+   ]
+  },
+  {
+   "code": "211",
+   "name": "Position limit",
+   "meaning": "Position is outside the limits 3-06 / 3-07.",
+   "checks": [
+    "Check the limits and par. 4-73"
+   ]
+  },
+  {
+   "code": "212",
+   "name": "Homing not done",
+   "meaning": "Absolute positioning was commanded before homing finished.",
+   "checks": [
+    "Complete homing first (17-80)"
+   ]
+  },
+  {
+   "code": "213",
+   "name": "Homing timeout",
+   "meaning": "Homing did not finish within the time in 17-85.",
+   "checks": [
+    "Check the homing sensor and the timeout"
+   ]
+  },
+  {
+   "code": "214",
+   "name": "No sensor input",
+   "meaning": "A homing or touch-probe function needs a sensor input and none is assigned.",
+   "checks": [
+    "Assign a sensor input"
+   ]
+  },
+  {
+   "code": "215",
+   "name": "Start fwd/rev",
+   "meaning": "A hardware end-limit (enable start forward/reverse) is active.",
+   "checks": [
+    "Check the limit switches and par. 4-74"
+   ]
+  },
+  {
+   "code": "216",
+   "name": "Touch timeout",
+   "meaning": "The touch probe was not found within the time in 4-75.",
+   "checks": [
+    "Check the probe and the timeout"
+   ]
+  },
+  {
+   "code": "220",
+   "name": "Configuration file version not supported",
+   "meaning": "The drive does not support this configuration file version.",
+   "checks": [
+    "Use a matching file version"
+   ]
+  },
+  {
+   "code": "246",
+   "name": "Pwr.card supply",
+   "meaning": "Same as alarm 46 for large (F-size) drives; the report value tells which module.",
+   "checks": [
+    "See alarm 46"
+   ]
+  },
+  {
+   "code": "249",
+   "name": "Rect. low temperature",
+   "meaning": "Rectifier heat sink is colder than expected.",
+   "checks": [
+    "Check the temperature sensor"
+   ]
+  },
+  {
+   "code": "250",
+   "name": "New spare part",
+   "meaning": "Power card or SMPS was exchanged.",
+   "checks": [
+    "Set the correct type code in par. 14-23 from the drive label and save to EEPROM"
+   ]
+  },
+  {
+   "code": "251",
+   "name": "New type code",
+   "meaning": "Power card or other parts replaced and the type code changed.",
+   "checks": [
+    "Confirm the type code and reset"
+   ]
+  },
+  {
+   "code": "253",
+   "name": "Digital output X49/9 overload",
+   "meaning": "Digital output X49/9 is overloaded.",
+   "checks": [
+    "Check the load"
+   ]
+  },
+  {
+   "code": "254",
+   "name": "Digital output X49/11 overload",
+   "meaning": "Digital output X49/11 is overloaded.",
+   "checks": [
+    "Check the load"
+   ]
+  },
+  {
+   "code": "255",
+   "name": "Digital output X49/7 overload",
+   "meaning": "Digital output X49/7 is overloaded.",
+   "checks": [
+    "Check the load"
+   ]
+  },
+  {
+   "code": "430",
+   "name": "PWM Disabled",
+   "meaning": "PWM on the power card is disabled.",
+   "checks": [
+    "Power-cycle",
+    "If it stays, service is needed"
+   ]
+  }
+ ],
+ "params": []
+}

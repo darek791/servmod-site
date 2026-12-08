@@ -1,0 +1,432 @@
+{
+ "id": "mm420",
+ "maker": "Siemens",
+ "title": "Siemens MICROMASTER 420",
+ "models": "6SE6420",
+ "doc": {
+  "name": "the MICROMASTER 420 Parameter List 6SE6400-5BA00-0BP0 (issue 10/06), chapter 5 Faults and Alarms",
+  "number": "",
+  "date": "",
+  "url": ""
+ },
+ "faults": [
+  {
+   "code": "F0001",
+   "name": "Overcurrent",
+   "meaning": "Output current too high: short circuit or earth fault on the output, motor much larger than the drive (P0307 > r0206) or a failed power stage.",
+   "checks": [
+    "Check motor cable length",
+    "Look for a short or earth fault in cable and motor",
+    "Compare motor data with the nameplate",
+    "Check for overload or a blocked rotor",
+    "Lengthen the acceleration ramp",
+    "Check stator resistance P0350"
+   ]
+  },
+  {
+   "code": "F0002",
+   "name": "Overvoltage",
+   "meaning": "DC bus voltage (r0026) went above the trip level, usually from fast braking of a high-inertia or overhauling load, or from high supply voltage.",
+   "checks": [
+    "Check the supply voltage",
+    "Enable the Vdc-max controller (P1240)",
+    "Lengthen the deceleration ramp (P1121, P1135)",
+    "Clear any earth fault",
+    "Add a braking resistor if braking energy is high"
+   ]
+  },
+  {
+   "code": "F0003",
+   "name": "Undervoltage",
+   "meaning": "Supply voltage dropped out or dipped below the allowed range.",
+   "checks": [
+    "Check that the supply is within range and stable (dips, loose connections, missing phase)"
+   ]
+  },
+  {
+   "code": "F0004",
+   "name": "Inverter overtemperature",
+   "meaning": "Heatsink too hot: poor cooling or ambient temperature too high.",
+   "checks": [
+    "Check the fan runs while the drive is on",
+    "Clear the air path",
+    "Check ambient temperature",
+    "Reduce the load, return pulse frequency P1800 to factory value"
+   ]
+  },
+  {
+   "code": "F0005",
+   "name": "Inverter I2T",
+   "meaning": "Drive overloaded for too long (utilisation r0036 reached 100 %), or motor rated higher than the drive.",
+   "checks": [
+    "Check the duty cycle against the drive rating",
+    "Use a motor matched to the drive (P0307 vs r0206)"
+   ]
+  },
+  {
+   "code": "F0011",
+   "name": "Motor overtemperature I2T",
+   "meaning": "Calculated motor temperature too high: motor overloaded.",
+   "checks": [
+    "Check the load cycle, the motor thermal time constant P0611 and the motor I2t warning threshold"
+   ]
+  },
+  {
+   "code": "F0035",
+   "name": "Restart after n",
+   "meaning": "Automatic restart failed after the number of attempts set in P1211.",
+   "checks": [
+    "Find the original fault that triggered the restarts",
+    "Check P1210/P1211 settings"
+   ]
+  },
+  {
+   "code": "F0041",
+   "name": "Failure, motor data identification",
+   "meaning": "Motor identification run did not complete; the fault value r0949 tells why (0 = no motor, 1-40 = data or current problem).",
+   "checks": [
+    "Check the motor is connected, motor data P0304-P0311 and the star/delta connection"
+   ]
+  },
+  {
+   "code": "F0051",
+   "name": "Parameter EEPROM fault",
+   "meaning": "Saving parameters to the internal memory failed.",
+   "checks": [
+    "Reset to factory settings and set the parameters again",
+    "Replace the drive if it repeats"
+   ]
+  },
+  {
+   "code": "F0052",
+   "name": "Power stack fault",
+   "meaning": "Power module data could not be read or is invalid.",
+   "checks": [
+    "Replace the drive"
+   ]
+  },
+  {
+   "code": "F0060",
+   "name": "Asic time slice overflow",
+   "meaning": "Internal communication error inside the drive.",
+   "checks": [
+    "Power cycle",
+    "If it returns, replace the drive"
+   ]
+  },
+  {
+   "code": "F0070",
+   "name": "CB setpoint fault",
+   "meaning": "No setpoint from the fieldbus module within the telegram timeout (follows A0702-A0704).",
+   "checks": [
+    "Check the communication module, the cable and the master",
+    "The master must send a valid control word"
+   ]
+  },
+  {
+   "code": "F0071",
+   "name": "USS (BOP link) setpoint fault",
+   "meaning": "No USS telegram on the BOP link within the telegram timeout.",
+   "checks": [
+    "Check the USS master, wiring and the timeout setting"
+   ]
+  },
+  {
+   "code": "F0072",
+   "name": "USS (COMM link) setpoint fault",
+   "meaning": "No USS telegram on terminals 14/15 within the telegram timeout.",
+   "checks": [
+    "Check the USS master, RS-485 wiring and the timeout setting"
+   ]
+  },
+  {
+   "code": "F0080",
+   "name": "ADC input signal lost",
+   "meaning": "Analog input signal lost: broken wire or value outside the set limits.",
+   "checks": [
+    "Check analog input wiring and the signal source"
+   ]
+  },
+  {
+   "code": "F0085",
+   "name": "External fault",
+   "meaning": "External fault requested through a digital input.",
+   "checks": [
+    "Find the cause of the external signal",
+    "Check the input assignment"
+   ]
+  },
+  {
+   "code": "F0101",
+   "name": "Stack overflow",
+   "meaning": "Software or processor error.",
+   "checks": [
+    "Power cycle",
+    "If it repeats, replace the drive"
+   ]
+  },
+  {
+   "code": "F0221",
+   "name": "PID feedback below minimum",
+   "meaning": "PID feedback fell below the limit P2268.",
+   "checks": [
+    "Check the feedback sensor and wiring, the limit P2268 and the feedback gain"
+   ]
+  },
+  {
+   "code": "F0222",
+   "name": "PID feedback above maximum",
+   "meaning": "PID feedback rose above the limit P2267.",
+   "checks": [
+    "Check the feedback sensor and wiring, the limit P2267 and the feedback gain"
+   ]
+  },
+  {
+   "code": "F0422",
+   "name": "No load applied to inverter",
+   "meaning": "No motor load detected; some functions may behave differently.",
+   "checks": [
+    "Check the motor is connected and output contactors are closed"
+   ]
+  },
+  {
+   "code": "F0450",
+   "name": "Failure BIST tests",
+   "meaning": "Power-up self test failed (fault value r0949 names the area); the drive may run but some functions are unreliable.",
+   "checks": [
+    "Replace the drive"
+   ]
+  },
+  {
+   "code": "A0501",
+   "name": "Current limit value",
+   "meaning": "Current limit reached: motor too large for the drive, long motor cables or an earth fault.",
+   "checks": [
+    "Compare motor and drive ratings",
+    "Check cable length",
+    "Look for a short or earth fault",
+    "Check motor data"
+   ]
+  },
+  {
+   "code": "A0502",
+   "name": "Overvoltage limit value",
+   "meaning": "DC bus voltage is at the overvoltage limit (r0026 > r1242).",
+   "checks": [
+    "Check the supply voltage, the Vdc-max controller (P1240) and ramp times for high-inertia loads"
+   ]
+  },
+  {
+   "code": "A0503",
+   "name": "Undervoltage limit value",
+   "meaning": "Supply or DC bus voltage below the warning limit.",
+   "checks": [
+    "Check the supply voltage"
+   ]
+  },
+  {
+   "code": "A0504",
+   "name": "Inverter overtemperature",
+   "meaning": "Heatsink warning threshold exceeded; the drive may reduce pulse or output frequency (P0610).",
+   "checks": [
+    "Check ambient temperature, cooling and the duty cycle"
+   ]
+  },
+  {
+   "code": "A0505",
+   "name": "Inverter I2T",
+   "meaning": "Drive overload warning (P0294); output may be reduced (P0290).",
+   "checks": [
+    "Check the duty cycle against the drive rating"
+   ]
+  },
+  {
+   "code": "A0511",
+   "name": "Motor overtemperature I2T",
+   "meaning": "Motor overload warning.",
+   "checks": [
+    "Check the load, motor time constant P0611 and the warning level P0614"
+   ]
+  },
+  {
+   "code": "A0541",
+   "name": "Motor data identification routine active",
+   "meaning": "Motor identification (P1910) is selected and runs at the next start.",
+   "checks": [
+    "Information only",
+    "Give a run command to complete it or reset P1910"
+   ]
+  },
+  {
+   "code": "A0571",
+   "name": "Auto restart after fault present",
+   "meaning": "An automatic restart is pending.",
+   "checks": [
+    "Information only",
+    "Keep clear of the machine"
+   ]
+  },
+  {
+   "code": "A0600",
+   "name": "RTOS data loss alarm",
+   "meaning": "Internal processing time exceeded.",
+   "checks": [
+    "Reduce the USS baud rate or switch off unused drive functions"
+   ]
+  },
+  {
+   "code": "A0700",
+   "name": "CB alarm 1",
+   "meaning": "Fieldbus master sent invalid parameters or configuration.",
+   "checks": [
+    "Correct the fieldbus configuration"
+   ]
+  },
+  {
+   "code": "A0701",
+   "name": "CB alarm 2",
+   "meaning": "Communication module specific warning.",
+   "checks": [
+    "See the communication module manual"
+   ]
+  },
+  {
+   "code": "A0702",
+   "name": "CB alarm 3",
+   "meaning": "Fieldbus link interrupted.",
+   "checks": [
+    "Check connector, cable and master"
+   ]
+  },
+  {
+   "code": "A0703",
+   "name": "CB alarm 4",
+   "meaning": "No valid setpoint or control word from the fieldbus master.",
+   "checks": [
+    "Check the master setpoints and that the PLC is in RUN"
+   ]
+  },
+  {
+   "code": "A0704",
+   "name": "CB alarm 5",
+   "meaning": "A configured cross-traffic sender is not active.",
+   "checks": [
+    "Activate or check the sending station"
+   ]
+  },
+  {
+   "code": "A0705",
+   "name": "CB alarm 6",
+   "meaning": "Communication module gets no actual values from the drive.",
+   "checks": [
+    "Fault is in the drive"
+   ]
+  },
+  {
+   "code": "A0706",
+   "name": "CB alarm 7",
+   "meaning": "Software error on the fieldbus board.",
+   "checks": [
+    "See the board diagnostic parameter"
+   ]
+  },
+  {
+   "code": "A0707",
+   "name": "CB alarm 8",
+   "meaning": "Communication module specific warning.",
+   "checks": [
+    "See the communication module manual"
+   ]
+  },
+  {
+   "code": "A0708",
+   "name": "CB alarm 9",
+   "meaning": "Communication module specific warning.",
+   "checks": [
+    "See the communication module manual"
+   ]
+  },
+  {
+   "code": "A0709",
+   "name": "CB alarm 10",
+   "meaning": "Communication module specific warning.",
+   "checks": [
+    "See the communication module manual"
+   ]
+  },
+  {
+   "code": "A0710",
+   "name": "CB communications error",
+   "meaning": "Drive lost contact with the communication module.",
+   "checks": [
+    "Check the module is seated and working"
+   ]
+  },
+  {
+   "code": "A0711",
+   "name": "CB communications error",
+   "meaning": "Communication module reports an error.",
+   "checks": [
+    "Check the module parameters"
+   ]
+  },
+  {
+   "code": "A0910",
+   "name": "Vdc-max controller disabled",
+   "meaning": "Vdc-max controller switched itself off because it could not hold the DC bus voltage (supply permanently high or motor regenerating continuously).",
+   "checks": [
+    "Check input voltage setting P0756 and the load cycle"
+   ]
+  },
+  {
+   "code": "A0911",
+   "name": "Vdc-max controller active",
+   "meaning": "Deceleration is being lengthened automatically to limit DC bus voltage.",
+   "checks": [
+    "Information",
+    "Consider longer ramps or a braking resistor"
+   ]
+  },
+  {
+   "code": "A0912",
+   "name": "Vdc-min controller active",
+   "meaning": "DC bus voltage low; motor energy is used to support it, so the drive slows down.",
+   "checks": [
+    "Check the supply for dips"
+   ]
+  },
+  {
+   "code": "A0920",
+   "name": "ADC parameters not correctly set",
+   "meaning": "Analog input scaling uses identical points, which gives no valid scale.",
+   "checks": [
+    "Set different values for the two scaling points"
+   ]
+  },
+  {
+   "code": "A0921",
+   "name": "DAC parameters not set properly",
+   "meaning": "Analog output scaling uses identical points (P0777/P0779 or P0778/P0780).",
+   "checks": [
+    "Set different values for the two scaling points"
+   ]
+  },
+  {
+   "code": "A0922",
+   "name": "No load at the inverter",
+   "meaning": "No motor load detected; some functions may behave differently.",
+   "checks": [
+    "Check the motor connection"
+   ]
+  },
+  {
+   "code": "A0923",
+   "name": "JOG left and right both requested",
+   "meaning": "Both jog directions (P1055/P1056) are active, so the ramp output is held.",
+   "checks": [
+    "Remove one of the jog commands"
+   ]
+  }
+ ],
+ "params": []
+}

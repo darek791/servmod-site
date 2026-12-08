@@ -1,0 +1,511 @@
+{
+ "id": "fre800",
+ "maker": "Mitsubishi",
+ "title": "Mitsubishi FR-E800",
+ "models": "FR-E800",
+ "doc": {
+  "name": "FR-E800 Instruction Manual (Maintenance) IB-0600874ENG-N, ch. 2",
+  "number": "",
+  "date": "",
+  "url": ""
+ },
+ "faults": [
+  {
+   "code": "E.OC2",
+   "name": "Overcurrent at constant speed",
+   "meaning": "Output current exceeded the protection level while running at steady speed.",
+   "checks": [
+    "Sudden load change",
+    "Output short circuit or earth fault",
+    "Stall prevention level too high",
+    "For PM control: drive and motor size match and no start command given while the motor coasts"
+   ]
+  },
+  {
+   "code": "E.OC3",
+   "name": "Overcurrent during deceleration or stop",
+   "meaning": "Output current exceeded the protection level while slowing down or stopped (not accelerating, not at constant speed).",
+   "checks": [
+    "Deceleration too fast",
+    "Output short circuit",
+    "Motor mechanical brake closing too early",
+    "Stall prevention level too high",
+    "Restart while the motor was still coasting (PM control)"
+   ]
+  },
+  {
+   "code": "E.OV1",
+   "name": "Regenerative overvoltage during acceleration",
+   "meaning": "DC bus voltage rose above the limit because of regenerative energy or a supply surge while accelerating.",
+   "checks": [
+    "Acceleration too slow for the load (e.g. vertical lift going down)",
+    "Pr.22 stall prevention level not below no-load current",
+    "Large inertia",
+    "Restart after a power dip",
+    "Use the regeneration avoidance function, a brake resistor/unit or a regenerative converter"
+   ]
+  },
+  {
+   "code": "E.OV2",
+   "name": "Regenerative overvoltage at constant speed",
+   "meaning": "DC bus voltage exceeded the limit during steady running (regeneration from the load, or a supply surge).",
+   "checks": [
+    "Sudden load changes",
+    "Ramp times too short",
+    "Pr.22 setting",
+    "Large inertia",
+    "Keep the load stable, use regeneration avoidance or a brake resistor/unit"
+   ]
+  },
+  {
+   "code": "E.OV3",
+   "name": "Regenerative overvoltage during deceleration or stop",
+   "meaning": "DC bus voltage exceeded the limit while slowing down or stopped, normally from regenerated energy.",
+   "checks": [
+    "Deceleration too fast for the load inertia",
+    "Braking cycles too frequent",
+    "Lengthen the deceleration time, use regeneration avoidance, add a brake resistor/unit or regenerative converter"
+   ]
+  },
+  {
+   "code": "E.THT",
+   "name": "Drive overload (electronic thermal)",
+   "meaning": "The drive's output stage heat model reached its limit: current stayed above rating without an overcurrent trip (150% for 60 s class).",
+   "checks": [
+    "Ramp times too short",
+    "Torque boost too high",
+    "Wrong load pattern selection",
+    "Motor overloaded",
+    "Encoder/motor wiring in vector modes",
+    "Reduce the load or lengthen ramps",
+    "Resetting clears the accumulated heat value"
+   ]
+  },
+  {
+   "code": "E.THM",
+   "name": "Motor overload (electronic thermal)",
+   "meaning": "The motor thermal model reached its limit (overload or poor cooling at low speed). Pre-alarm TH appears at 85% of the Pr.9 value.",
+   "checks": [
+    "Motor really overloaded",
+    "Pr.71 applied motor set correctly (use the constant-torque motor setting for such motors)",
+    "Stall prevention settings",
+    "Special motors (multi-pole, several motors on one drive) need an external thermal relay"
+   ]
+  },
+  {
+   "code": "E.FIN",
+   "name": "Heat sink overheat",
+   "meaning": "The heat sink temperature sensor tripped. The FIN output can warn at about 85% of the trip temperature.",
+   "checks": [
+    "Ambient temperature",
+    "Clogged heat sink",
+    "Cooling fan stopped (FN shown) or fitted the wrong way round",
+    "Clean, cool, replace the fan"
+   ]
+  },
+  {
+   "code": "E.UVT",
+   "name": "Undervoltage",
+   "meaning": "With a PM motor: after a power dip the converter voltage fell, the motor coasted and the automatic restart repeated, so the drive stopped.",
+   "checks": [
+    "Check the supply for dips or faults and supply proper power"
+   ]
+  },
+  {
+   "code": "E.ILF",
+   "name": "Input phase loss",
+   "meaning": "One of the three supply phases is missing (only when Pr.872 input phase loss protection is enabled; three-phase models only).",
+   "checks": [
+    "Broken or loose supply cable, fuse or contactor on the input side",
+    "Repair the wiring"
+   ]
+  },
+  {
+   "code": "E.OLT",
+   "name": "Stall prevention stop",
+   "meaning": "Stall prevention pulled the output down to about 1 Hz for 3 s (V/F, magnetic flux), or under speed control the frequency fell to the low speed level while torque stayed above the OLT level for 3 s.",
+   "checks": [
+    "Motor overloaded or jammed",
+    "Pr.22, Pr.865 and Pr.874 values",
+    "For PM control that a motor is actually connected",
+    "Reduce the load or change the settings"
+   ]
+  },
+  {
+   "code": "E.SOT",
+   "name": "Loss of synchronism (PM motor)",
+   "meaning": "The PM motor fell out of step with the drive output (PM sensorless vector control only).",
+   "checks": [
+    "Overload",
+    "Start command while the motor was coasting (use restart after power failure with Pr.57)",
+    "Motor connected and really a PM motor",
+    "Offline auto tuning done",
+    "Lengthen acceleration or reduce the load"
+   ]
+  },
+  {
+   "code": "E.LUP",
+   "name": "Upper limit fault",
+   "meaning": "Load rose above the upper detection range of the load characteristic function (inactive while Pr.1490 = 9999).",
+   "checks": [
+    "Too much load on the equipment",
+    "Load characteristic settings Pr.1481 to Pr.1487",
+    "Inspect the machine"
+   ]
+  },
+  {
+   "code": "E.LDN",
+   "name": "Lower limit fault",
+   "meaning": "Load fell below the lower detection range of the load characteristic function (inactive while Pr.1491 = 9999).",
+   "checks": [
+    "Load unusually light (belt or coupling broken, dry run)",
+    "Load characteristic settings Pr.1481 to Pr.1487",
+    "Inspect the machine"
+   ]
+  },
+  {
+   "code": "E.BE",
+   "name": "Brake transistor fault",
+   "meaning": "The brake circuit (transistor) is damaged. Switch the drive off immediately.",
+   "checks": [
+    "Load inertia and brake duty too high",
+    "The drive normally needs replacing"
+   ]
+  },
+  {
+   "code": "E.GF",
+   "name": "Output earth fault",
+   "meaning": "Earth leakage current flowed on the output side (motor or cable).",
+   "checks": [
+    "Insulation of the motor and the motor cable to earth",
+    "Remove the earth fault before restarting"
+   ]
+  },
+  {
+   "code": "E.LF",
+   "name": "Output phase loss",
+   "meaning": "One of the output phases U, V, W is missing.",
+   "checks": [
+    "Motor wiring and terminals",
+    "Motor smaller than the drive",
+    "Start while coasting (PM control)"
+   ]
+  },
+  {
+   "code": "E.OHT",
+   "name": "External thermal relay tripped",
+   "meaning": "The external thermal relay or motor thermal contact opened (needs OH function 7 assigned to an input; inactive by default).",
+   "checks": [
+    "Motor overheating",
+    "The OH signal assigned correctly in Pr.178 to Pr.184",
+    "Reduce load or duty",
+    "The drive stays stopped even if the contact closes again until reset"
+   ]
+  },
+  {
+   "code": "E.PTC",
+   "name": "PTC thermistor trip",
+   "meaning": "The motor PTC thermistor on terminals 2 and 10 stayed above the Pr.561 level for the Pr.1016 time (inactive while Pr.561 = 9999).",
+   "checks": [
+    "Thermistor wiring",
+    "Pr.561 and Pr.1016",
+    "Motor overload",
+    "Reduce the load"
+   ]
+  },
+  {
+   "code": "E.OPT",
+   "name": "Option fault",
+   "meaning": "Torque command from a plug-in option selected with no option fitted, option's manufacturer switch changed, or a communication option fitted while password lock level is 0 or 100.",
+   "checks": [
+    "Option connected",
+    "Pr.804",
+    "Password lock Pr.296 (not 0 or 100 when using a communication option)",
+    "Option switch back to initial position"
+   ]
+  },
+  {
+   "code": "E.OP1",
+   "name": "Communication option fault",
+   "meaning": "A communication line error occurred in the plug-in communication option.",
+   "checks": [
+    "Option seated in its connector",
+    "Communication cable",
+    "Terminating resistor",
+    "Option settings",
+    "If it returns after reset, contact the supplier"
+   ]
+  },
+  {
+   "code": "E.16 to E.20",
+   "name": "User fault from PLC function",
+   "meaning": "The PLC program wrote 16 to 20 into special register SD1214 on purpose. Only with the PLC function enabled (Pr.414).",
+   "checks": [
+    "What your own program does with SD1214",
+    "Use another value if this was not intended"
+   ]
+  },
+  {
+   "code": "E.PE6",
+   "name": "Internal storage device fault",
+   "meaning": "Writing to the internal storage failed (power lost during a parameter operation, parameter clear/copy, auto tuning, or frequent frequency writes).",
+   "checks": [
+    "Was power lost during parameter work",
+    "Too frequent EEPROM writes",
+    "Read Pr.890: 7 or lower, or 9 to 15 means All parameter clear and re-entering your settings",
+    "8 means checking Pr.75, Pr.145, Pr.414, Pr.570, Pr.888, Pr.889",
+    "Use Pr.342 = 1 for frequent writes over communication"
+   ]
+  },
+  {
+   "code": "E.PE",
+   "name": "Parameter storage fault (control board)",
+   "meaning": "Parameter data in the EEPROM is damaged, or access to the slave information failed over EtherCAT.",
+   "checks": [
+    "Too many parameter writes",
+    "An interrupted firmware update",
+    "Reset",
+    "For frequent writes by communication use Pr.342 = 1 (RAM only, lost at power off)"
+   ]
+  },
+  {
+   "code": "E.PUE",
+   "name": "PU disconnection",
+   "meaning": "The operation panel/PU connection was lost, or RS-485 communication through the PU connector failed repeatedly or timed out (Pr.121, Pr.122).",
+   "checks": [
+    "PU cable and connector",
+    "Pr.75 disconnection detection setting"
+   ]
+  },
+  {
+   "code": "E.RET",
+   "name": "Retry count exceeded",
+   "meaning": "The drive could not resume within the number of retries set in Pr.67 (inactive while Pr.67 = 0).",
+   "checks": [
+    "Find and remove the fault that caused the earlier trips"
+   ]
+  },
+  {
+   "code": "E.PE2",
+   "name": "Parameter storage fault (main board)",
+   "meaning": "A fault in the drive's model information stored on the main circuit board.",
+   "checks": [
+    "No user check available",
+    "Contact the supplier"
+   ]
+  },
+  {
+   "code": "E.CPU",
+   "name": "CPU fault (E.5, E.6, E.7)",
+   "meaning": "Communication between the drive's internal CPUs failed.",
+   "checks": [
+    "Electrical noise around the drive",
+    "Ethernet cable if used",
+    "A cable between PC and SD terminals (E.6, E.7)",
+    "Remove noise sources or the PC-SD link",
+    "If it persists contact the supplier"
+   ]
+  },
+  {
+   "code": "E.CDO",
+   "name": "Output current detection fault",
+   "meaning": "Output current exceeded the Pr.150 level (only when Pr.167 = 1; inactive by default).",
+   "checks": [
+    "Pr.150, Pr.151, Pr.166 and Pr.167 settings"
+   ]
+  },
+  {
+   "code": "E.IOH",
+   "name": "Inrush current limit circuit fault",
+   "meaning": "The inrush limiting resistor overheated or the circuit is faulty.",
+   "checks": [
+    "Frequent power on/off cycles",
+    "Blown 5 A fuse in the inrush contactor supply",
+    "Damaged contactor circuit",
+    "Avoid fast power cycling",
+    "If it persists contact the supplier"
+   ]
+  },
+  {
+   "code": "E.AIE",
+   "name": "Analog input fault",
+   "meaning": "Current of 30 mA or more, or voltage above about 7.5 V, was applied to a terminal selected for current input (terminal 2 by Pr.73, terminal 4 by Pr.267).",
+   "checks": [
+    "Pr.73, Pr.267 and the voltage/current switch",
+    "Feed less than 30 mA, or switch the input to voltage"
+   ]
+  },
+  {
+   "code": "E.USB",
+   "name": "USB communication fault",
+   "meaning": "USB communication was lost for longer than the Pr.548 check interval.",
+   "checks": [
+    "USB cable seated",
+    "Pr.548 (raise it or set 9999)"
+   ]
+  },
+  {
+   "code": "E.SAF",
+   "name": "Safety circuit fault",
+   "meaning": "Safety stop wiring fault (S1-PC or S2-PC opened), or with safety stop unused the shorting wires were removed.",
+   "checks": [
+    "Safety relay module and wiring",
+    "Without safety stop, jumper S1-PC and S2-PC",
+    "On the safety communication model this is a functional safety fault, see its separate manual"
+   ]
+  },
+  {
+   "code": "E.OS",
+   "name": "Overspeed",
+   "meaning": "Motor speed exceeded the Pr.374 detection level under encoder feedback, sensorless vector, vector or PM control.",
+   "checks": [
+    "Pr.374",
+    "Encoder pulse count Pr.369",
+    "Motor heating in real sensorless vector control (enable online auto tuning Pr.95 = 1)"
+   ]
+  },
+  {
+   "code": "E.OSD",
+   "name": "Speed deviation excess",
+   "meaning": "Under vector or PM control the motor could not follow the speed command (Pr.285 and Pr.853 deviation limit).",
+   "checks": [
+    "Pr.285, Pr.853",
+    "Sudden load changes",
+    "Pr.369 encoder pulses"
+   ]
+  },
+  {
+   "code": "E.ECT",
+   "name": "Encoder signal loss",
+   "meaning": "Encoder signal lost under orientation, encoder feedback or vector control (off by default; Pr.376).",
+   "checks": [
+    "Encoder specification, connector, option board switch, encoder supply present and at the right voltage, and not powered later than the drive"
+   ]
+  },
+  {
+   "code": "E.OD",
+   "name": "Excessive position fault",
+   "meaning": "Difference between position command and feedback exceeded Pr.427 (position control only).",
+   "checks": [
+    "Encoder mounting direction",
+    "Load too heavy",
+    "Pr.427 and Pr.369",
+    "With Pr.538 = 11 or 12 wait at least 1 s before power-off or reset after shutoff"
+   ]
+  },
+  {
+   "code": "E.MB1 to E.MB7",
+   "name": "Brake sequence fault",
+   "meaning": "A sequence error occurred in the brake sequence function (Pr.278 to Pr.285; off by default).",
+   "checks": [
+    "Find which step failed",
+    "Check the set parameters and the brake wiring"
+   ]
+  },
+  {
+   "code": "E.EP",
+   "name": "Encoder phase fault",
+   "meaning": "During offline auto tuning the rotation direction seen by the encoder differed from the commanded direction.",
+   "checks": [
+    "Encoder cable wiring",
+    "Pr.359 direction setting"
+   ]
+  },
+  {
+   "code": "E.OA",
+   "name": "Acceleration error",
+   "meaning": "Motor speed rose faster than the Pr.375 faulty-acceleration level (off by default).",
+   "checks": [
+    "Sudden load drop",
+    "Pr.375",
+    "Very steep ramps (set Pr.375 = 9999 to disable if normal operation triggers it)"
+   ]
+  },
+  {
+   "code": "E.IAH",
+   "name": "Abnormal internal temperature (IP67 model)",
+   "meaning": "Internal temperature of the IP67 drive reached its limit.",
+   "checks": [
+    "Ambient temperature",
+    "Cooling fan stopped",
+    "Improve cooling, replace the fan"
+   ]
+  },
+  {
+   "code": "E.EHR",
+   "name": "Ethernet communication fault",
+   "meaning": "Ethernet communication was interrupted or timed out (Pr.1431, Pr.1432, Pr.1457), or a protocol-specific condition occurred (CC-Link IE Field Basic timeout, BACnet/IP address clash, PROFINET master stopped, EtherNet/IP inactivity timeout).",
+   "checks": [
+    "Ethernet cable and connector",
+    "Pr.1432 not too small",
+    "Noise (earth the cable shield)",
+    "Status of the master/PLC"
+   ]
+  },
+  {
+   "code": "E.CMB",
+   "name": "Board combination fault",
+   "meaning": "The control terminal circuit board does not fit this drive or is not connected.",
+   "checks": [
+    "Terminal block circuit board connected and screwed down (about 0.33 to 0.40 N m)",
+    "If it persists contact the supplier"
+   ]
+  },
+  {
+   "code": "E.PID",
+   "name": "PID signal fault",
+   "meaning": "During PID control the measured value passed the PID upper or lower limit, or the deviation exceeded the limit (Pr.131, Pr.132, Pr.553, Pr.554; off by default).",
+   "checks": [
+    "Sensor or transmitter failure/break",
+    "The parameter values"
+   ]
+  },
+  {
+   "code": "E.1",
+   "name": "Option fault (E.1)",
+   "meaning": "Contact problem between the drive and a plug-in option, or the option's manufacturer switch was changed.",
+   "checks": [
+    "Option seated",
+    "Noise",
+    "Restore the option's manufacturer switch",
+    "If it persists contact the supplier"
+   ]
+  },
+  {
+   "code": "E.10",
+   "name": "Inverter output fault",
+   "meaning": "The drive detected an output current fault such as an earth fault on the load side.",
+   "checks": [
+    "Motor and cable insulation to earth",
+    "Remove the fault"
+   ]
+  },
+  {
+   "code": "E.11",
+   "name": "Opposite rotation deceleration fault",
+   "meaning": "In real sensorless vector torque control the direction changed and the motor did not decelerate at low speed; the drive stopped on overload (off in V/F control).",
+   "checks": [
+    "Avoid changing direction during torque control",
+    "Otherwise contact the supplier"
+   ]
+  },
+  {
+   "code": "E.13",
+   "name": "Internal circuit fault",
+   "meaning": "Fault in the drive's internal circuit.",
+   "checks": [
+    "No user check available",
+    "Contact the supplier"
+   ]
+  },
+  {
+   "code": "E.0",
+   "name": "No fault history",
+   "meaning": "Not a fault: no fault record is stored (history empty or cleared).",
+   "checks": [
+    "Nothing to do"
+   ]
+  }
+ ],
+ "params": []
+}

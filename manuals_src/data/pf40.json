@@ -1,0 +1,235 @@
+{
+ "id": "pf40",
+ "maker": "Allen-Bradley",
+ "title": "Allen-Bradley PowerFlex 40",
+ "models": "22B",
+ "doc": {
+  "name": "the PowerFlex 40 User Manual 22B-UM001, chapter 4",
+  "number": "",
+  "date": "",
+  "url": ""
+ },
+ "faults": [
+  {
+   "code": "F2",
+   "name": "Auxiliary Input",
+   "meaning": "The auxiliary input interlock (a digital input set to Aux Fault) is open.",
+   "checks": [
+    "Check the remote wiring of the input and the programming of the intentional fault"
+   ]
+  },
+  {
+   "code": "F3",
+   "name": "Power Loss",
+   "meaning": "Excessive DC bus ripple.",
+   "checks": [
+    "Check the supply for a missing phase or an imbalance and check the input fuses"
+   ]
+  },
+  {
+   "code": "F4",
+   "name": "UnderVoltage",
+   "meaning": "The DC bus voltage fell below the minimum value.",
+   "checks": [
+    "Check the incoming line for low voltage or interruptions"
+   ]
+  },
+  {
+   "code": "F5",
+   "name": "OverVoltage",
+   "meaning": "The DC bus voltage exceeded the maximum value.",
+   "checks": [
+    "Check the line for high voltage or transients",
+    "Regeneration from the motor can cause it: lengthen the decel time or fit a dynamic brake"
+   ]
+  },
+  {
+   "code": "F6",
+   "name": "Motor Stalled",
+   "meaning": "The drive cannot accelerate the motor.",
+   "checks": [
+    "Increase the accel time (P039, A067) or reduce the load so the current stays below A089 [Current Limit 1]"
+   ]
+  },
+  {
+   "code": "F7",
+   "name": "Motor Overload",
+   "meaning": "The internal electronic overload tripped.",
+   "checks": [
+    "Reduce the motor load so the current stays below P033 [Motor OL Current] and check the A084 [Boost Select] setting"
+   ]
+  },
+  {
+   "code": "F8",
+   "name": "Heatsink OvrTmp",
+   "meaning": "The heatsink temperature exceeds the allowed value.",
+   "checks": [
+    "Clean the heatsink fins",
+    "Check the ambient temperature (40 °C for IP30 / NEMA Type 1, 50 °C for IP20 / open type) and check the fan"
+   ]
+  },
+  {
+   "code": "F12",
+   "name": "HW OverCurrent",
+   "meaning": "The output current exceeded the hardware limit.",
+   "checks": [
+    "Check the programming, an excessive load, a wrong A084 [Boost Select] or a DC brake voltage set too high"
+   ]
+  },
+  {
+   "code": "F13",
+   "name": "Ground Fault",
+   "meaning": "A current path to earth was detected at the output terminals.",
+   "checks": [
+    "Check the motor and the wiring from the drive to the motor for a grounded phase"
+   ]
+  },
+  {
+   "code": "F29",
+   "name": "Analog Input Loss",
+   "meaning": "An analog input is set to fault on loss of signal and the signal was lost.",
+   "checks": [
+    "Check A122 [Analog In Loss] and look for a broken or loose connection at the input"
+   ]
+  },
+  {
+   "code": "F33",
+   "name": "Auto Rstrt Tries",
+   "meaning": "The drive failed to reset a fault and resume running the number of times set in A092.",
+   "checks": [
+    "Correct the cause of the fault and clear it manually"
+   ]
+  },
+  {
+   "code": "F38",
+   "name": "Phase U to Gnd",
+   "meaning": "A phase-to-ground fault between the drive and the motor on phase U.",
+   "checks": [
+    "Check the wiring to the motor and the motor for a grounded phase",
+    "Replace the drive if the fault stays"
+   ]
+  },
+  {
+   "code": "F39",
+   "name": "Phase V to Gnd",
+   "meaning": "A phase-to-ground fault between the drive and the motor on phase V.",
+   "checks": [
+    "Check the wiring to the motor and the motor for a grounded phase",
+    "Replace the drive if the fault stays"
+   ]
+  },
+  {
+   "code": "F40",
+   "name": "Phase W to Gnd",
+   "meaning": "A phase-to-ground fault between the drive and the motor on phase W.",
+   "checks": [
+    "Check the wiring to the motor and the motor for a grounded phase",
+    "Replace the drive if the fault stays"
+   ]
+  },
+  {
+   "code": "F41",
+   "name": "Phase UV Short",
+   "meaning": "Excessive current between output terminals U and V.",
+   "checks": [
+    "Check the motor and the output wiring for a short",
+    "Replace the drive if the fault stays"
+   ]
+  },
+  {
+   "code": "F42",
+   "name": "Phase UW Short",
+   "meaning": "Excessive current between output terminals U and W.",
+   "checks": [
+    "Check the motor and the output wiring for a short",
+    "Replace the drive if the fault stays"
+   ]
+  },
+  {
+   "code": "F43",
+   "name": "Phase VW Short",
+   "meaning": "Excessive current between output terminals V and W.",
+   "checks": [
+    "Check the motor and the output wiring for a short",
+    "Replace the drive if the fault stays"
+   ]
+  },
+  {
+   "code": "F48",
+   "name": "Params Defaulted",
+   "meaning": "The drive was told to write the default values to EEPROM.",
+   "checks": [
+    "Clear the fault or cycle power, then program the parameters again"
+   ]
+  },
+  {
+   "code": "F63",
+   "name": "SW OverCurrent",
+   "meaning": "The software current trip set in A098 was exceeded.",
+   "checks": [
+    "Check the load and the A098 [SW Current Trip] setting"
+   ]
+  },
+  {
+   "code": "F64",
+   "name": "Drive Overload",
+   "meaning": "The drive rating of 150 % for 1 minute or 200 % for 3 seconds was exceeded.",
+   "checks": [
+    "Reduce the load or lengthen the accel time"
+   ]
+  },
+  {
+   "code": "F70",
+   "name": "Power Unit",
+   "meaning": "A failure in the power section.",
+   "checks": [
+    "Cycle power",
+    "Replace the drive if the fault stays"
+   ]
+  },
+  {
+   "code": "F71",
+   "name": "Net Loss",
+   "meaning": "The communication network faulted.",
+   "checks": [
+    "Cycle power",
+    "Check the cabling, the network adapter setting and the external network status"
+   ]
+  },
+  {
+   "code": "F80",
+   "name": "SVC Autotune",
+   "meaning": "The autotune was cancelled or failed.",
+   "checks": [
+    "Restart the autotune procedure"
+   ]
+  },
+  {
+   "code": "F81",
+   "name": "Comm Loss",
+   "meaning": "The RS-485 (DSI) port stopped communicating (see A105 and A106).",
+   "checks": [
+    "Check the wiring and the connection to the port",
+    "If the master was disconnected on purpose, change A105 [Comm Loss Action]"
+   ]
+  },
+  {
+   "code": "F100",
+   "name": "Parameter Checksum",
+   "meaning": "The checksum read from the board does not match the calculated one.",
+   "checks": [
+    "Reset the parameters with P041 = 1"
+   ]
+  },
+  {
+   "code": "F122",
+   "name": "I/O Board Fail",
+   "meaning": "A failure in the control and I/O section.",
+   "checks": [
+    "Cycle power",
+    "Replace the drive if the fault stays"
+   ]
+  }
+ ],
+ "params": []
+}

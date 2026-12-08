@@ -1,0 +1,215 @@
+{
+ "id": "frd700",
+ "maker": "Mitsubishi",
+ "title": "Mitsubishi FR-D700",
+ "models": "FR-D700",
+ "doc": {
+  "name": "the manufacturer's manual",
+  "number": "",
+  "date": "",
+  "url": ""
+ },
+ "faults": [
+  {
+   "code": "E.OC1",
+   "name": "Overcurrent during acceleration",
+   "meaning": "Output short-circuit, locked motor shaft or heavy load caused excessive current and the drive stopped.",
+   "checks": [
+    "Check motor and cable insulation, the shaft, and the load",
+    "Lengthen the acceleration time (Pr.7)",
+    "Check the torque boost (Pr.0) and V/F settings"
+   ]
+  },
+  {
+   "code": "E.OC2",
+   "name": "Overcurrent at constant speed",
+   "meaning": "Output short-circuit, locked motor shaft or heavy load caused excessive current and the drive stopped.",
+   "checks": [
+    "Check for a sudden load change, a short circuit or an earth fault at the output"
+   ]
+  },
+  {
+   "code": "E.OC3",
+   "name": "Overcurrent during deceleration",
+   "meaning": "Output short-circuit, locked motor shaft or heavy load caused excessive current and the drive stopped.",
+   "checks": [
+    "Lengthen the deceleration time (Pr.8)",
+    "Check the motor brake and the load"
+   ]
+  },
+  {
+   "code": "E.OV1",
+   "name": "Regenerative overvoltage during acceleration",
+   "meaning": "The DC bus voltage rose above the limit because of regenerative energy from the motor, or the supply voltage is too high.",
+   "checks": [
+    "Lengthen the acceleration time",
+    "Check the supply voltage",
+    "Fit a brake resistor if the load regenerates"
+   ]
+  },
+  {
+   "code": "E.OV2",
+   "name": "Regenerative overvoltage at constant speed",
+   "meaning": "The DC bus voltage rose above the limit while running at constant speed.",
+   "checks": [
+    "Check for an overhauling load and the supply voltage"
+   ]
+  },
+  {
+   "code": "E.OV3",
+   "name": "Regenerative overvoltage during deceleration or stop",
+   "meaning": "The DC bus voltage rose above the limit while slowing down.",
+   "checks": [
+    "Lengthen the deceleration time (Pr.8)",
+    "Use a brake resistor or the regeneration avoidance function (Pr.882...)"
+   ]
+  },
+  {
+   "code": "E.THT",
+   "name": "Inverter overload (electronic thermal relay)",
+   "meaning": "The inverter's own thermal protection tripped because of too high a current for too long.",
+   "checks": [
+    "Check the load and the acceleration time",
+    "Check the V/F pattern and the stall prevention level"
+   ]
+  },
+  {
+   "code": "E.THM",
+   "name": "Motor overload (electronic thermal relay)",
+   "meaning": "The electronic thermal relay detected a motor overload.",
+   "checks": [
+    "Check the load, the motor current setting (Pr.9) against the nameplate, and the motor cooling"
+   ]
+  },
+  {
+   "code": "E.FIN",
+   "name": "Heatsink overheat",
+   "meaning": "The heatsink temperature went above the limit.",
+   "checks": [
+    "Check the cooling fan, the ambient temperature, dust on the heatsink and the mounting clearance"
+   ]
+  },
+  {
+   "code": "E.ILF",
+   "name": "Input phase loss",
+   "meaning": "One phase of the three-phase input is missing or the supply is strongly unbalanced.",
+   "checks": [
+    "Check the supply wiring, fuses and the terminal screws",
+    "Pr.872 selects the protection"
+   ]
+  },
+  {
+   "code": "E.OLT",
+   "name": "Stall prevention (output stop)",
+   "meaning": "The stall prevention function was active for too long and the drive stopped the output.",
+   "checks": [
+    "Reduce the load",
+    "Lengthen the acceleration time",
+    "Check the stall prevention level (Pr.22)"
+   ]
+  },
+  {
+   "code": "E.BE",
+   "name": "Brake transistor alarm",
+   "meaning": "A fault was detected in the brake transistor, e.g. a damaged brake circuit or a short in the brake resistor.",
+   "checks": [
+    "Check the brake resistor and its wiring",
+    "Contact service if it repeats"
+   ]
+  },
+  {
+   "code": "E.GF",
+   "name": "Output earth (ground) fault overcurrent",
+   "meaning": "An earth fault was detected on the output side of the drive.",
+   "checks": [
+    "Check the motor and cable insulation to earth",
+    "Disconnect the motor and test again"
+   ]
+  },
+  {
+   "code": "E.LF",
+   "name": "Output phase loss",
+   "meaning": "One phase of the output (motor) is open.",
+   "checks": [
+    "Check the motor cable, connectors and the motor windings"
+   ]
+  },
+  {
+   "code": "E.OHT",
+   "name": "External thermal relay operation",
+   "meaning": "The external thermal relay input (OH signal) was activated.",
+   "checks": [
+    "Check the motor's thermal relay or thermal switch and its wiring, and the Pr.178...Pr.182 assignment"
+   ]
+  },
+  {
+   "code": "E.PTC",
+   "name": "PTC thermistor operation",
+   "meaning": "The PTC thermistor input detected a motor overtemperature.",
+   "checks": [
+    "Check the motor temperature, the thermistor wiring and Pr.561"
+   ]
+  },
+  {
+   "code": "E.PE",
+   "name": "Parameter storage device fault",
+   "meaning": "The EEPROM that holds the parameters failed (write error).",
+   "checks": [
+    "Cycle the power and re-enter the parameters",
+    "If it repeats, the drive needs service"
+   ]
+  },
+  {
+   "code": "E.PUE",
+   "name": "PU disconnection",
+   "meaning": "The PU (operation panel or RS-485 connector) was disconnected or the communication check time (Pr.122) ran out.",
+   "checks": [
+    "Check the PU cable and the communication settings",
+    "With Modbus, keep sending requests more often than Pr.122"
+   ]
+  },
+  {
+   "code": "E.RET",
+   "name": "Retry count exceeded",
+   "meaning": "The drive tried to restart automatically (Pr.67) more often than allowed and the fault is still present.",
+   "checks": [
+    "Find the original fault first (see the fault history)"
+   ]
+  },
+  {
+   "code": "E.CPU",
+   "name": "CPU error",
+   "meaning": "The built-in CPU had a communication or internal fault.",
+   "checks": [
+    "Cycle the power",
+    "If it repeats, contact service"
+   ]
+  },
+  {
+   "code": "E.CDO",
+   "name": "Output current detection value exceeded",
+   "meaning": "The output current went above the level set in Pr.150 for the time in Pr.151 (when the function is set to trip).",
+   "checks": [
+    "Check the load and Pr.150 / Pr.151 / Pr.167"
+   ]
+  },
+  {
+   "code": "E.IOH",
+   "name": "Inrush current limit circuit fault",
+   "meaning": "The inrush current limit circuit is overheated or faulty.",
+   "checks": [
+    "Do not switch the power on and off repeatedly",
+    "Contact service if it repeats"
+   ]
+  },
+  {
+   "code": "E.AIE",
+   "name": "Analog input error",
+   "meaning": "A current of 30 mA or more (or a voltage of 7.5 V or more) was applied to terminal 4 while it is set for current input.",
+   "checks": [
+    "Check the signal on terminal 4 and Pr.73 / Pr.267"
+   ]
+  }
+ ],
+ "params": []
+}
