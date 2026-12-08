@@ -61,7 +61,7 @@ def page(key, title, desc, body, path, extra_head="", noindex=False):
 FOOTER = f"""<footer><div class="wrap">
   <div class="block">
     <div><img src="/assets/logo-wide.png" width="196" height="34" alt="ServMod"><p>Service toolbox for Android, made for maintenance engineers.</p></div>
-    <div><h4>Product</h4><ul><li><a href="/equipment.html">Drives</a></li><li><a href="/features.html">Tools and modules</a></li><li><a href="/connect.html">Connect: cables and wiring</a></li><li><a href="/modbox.html">Build your own Box (Pro)</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/whats-new.html">What's new</a></li></ul></div>
+    <div><h4>Product</h4><ul><li><a href="/equipment.html">Drives</a></li><li><a href="/features.html">Tools and modules</a></li><li><a href="/connect.html">Connect: cables and wiring</a></li><li><a href="/modbox.html">Build your own Box (Pro)</a></li><li><a href="/pricing.html">Pricing</a></li><li><a href="/download.html">Download</a></li><li><a href="/learn/">Guides</a></li><li><a href="/whats-new.html">What's new</a></li></ul></div>
     <div><h4>Help</h4><ul><li><a href="/support.html">Support</a></li><li><a href="/support.html#faq">FAQ</a></li><li><a href="/requests.html">Requests</a></li><li><a href="/about.html">About</a></li></ul></div>
     <div><h4>Legal</h4><ul><li><a href="/terms.html">Terms of use</a></li><li><a href="/privacy.html">Privacy</a></li><li><a href="/app-privacy.html">App privacy</a></li><li><a href="/delete-data.html">Delete data</a></li><li><a href="/refunds.html">Refunds</a></li><li><a href="/licence.html">Licence</a></li></ul></div>
   </div>
@@ -759,6 +759,7 @@ def connect_page():
 
 from devices import DEVICES
 import faults as FAULTS
+import learn as LEARN
 def device_pages():
     out = {}
     badge = {**PBADGE, "D": '<span class="st draft">Draft</span>'}
@@ -869,6 +870,7 @@ PAGES = {
  "licence.html": doc("", "Licence", "How the ServMod licence and activation work.", "/licence.html", LICENCE, draft=False),
  "manuals/index.html": manuals(),
  **FAULTS.make(page, DOMAIN, ICON_SVG, HERE),
+ **LEARN.make(page, DOMAIN, ICON_SVG),
  "account/index.html": account(),
  "404.html": not_found(),
 }
