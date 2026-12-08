@@ -16,6 +16,8 @@ DRIVES.update({
     "fre800": dict(name="Mitsubishi FR-E800", maker="Mitsubishi", dev=None, wiring=None),
     "mm420": dict(name="Siemens MICROMASTER 420", short="MM420", maker="Siemens", dev="siemens-micromaster-420", wiring="mm420"),
     "v20": dict(name="Siemens SINAMICS V20", short="V20", maker="Siemens", dev="siemens-sinamics-v20", wiring="v20"),
+    "sj200": dict(name="Hitachi SJ200", maker="Hitachi", dev=None, wiring=None),
+    "lenze8400": dict(name="Lenze 8400 StateLine C", short="Lenze 8400", maker="Lenze", dev="lenze-8400", wiring="lenze8400"),
 })
 FAULT_LINK = {v["dev"]: f"/fault-codes/{k}/" for k, v in DRIVES.items() if v["dev"]}
 e = html.escape

@@ -1,0 +1,188 @@
+{
+ "id": "sj200",
+ "maker": "Hitachi",
+ "title": "Hitachi SJ200",
+ "models": "SJ200",
+ "doc": {
+  "name": "the manufacturer's manual",
+  "number": "",
+  "date": "",
+  "url": ""
+ },
+ "faults": [
+  {
+   "code": "E01",
+   "name": "Over-current at constant speed",
+   "meaning": "The inverter output was short-circuited, or the motor shaft is locked or has a heavy load, so the output current was excessive. A dual-voltage motor wired wrongly can cause it too.",
+   "checks": [
+    "Check motor cable and motor for short circuit or earth fault, free the shaft",
+    "Check the load and the motor wiring (star / delta for the supply voltage)"
+   ]
+  },
+  {
+   "code": "E02",
+   "name": "Over-current during deceleration",
+   "meaning": "As E01, during deceleration.",
+   "checks": [
+    "Lengthen the deceleration time",
+    "Check for a braking resistor or load regeneration",
+    "Check cable and motor insulation"
+   ]
+  },
+  {
+   "code": "E03",
+   "name": "Over-current during acceleration",
+   "meaning": "As E01, during acceleration. Also a dual-voltage motor wired incorrectly.",
+   "checks": [
+    "Lengthen the acceleration time",
+    "Check the torque boost (A042 / A046)",
+    "Check the motor wiring and the load"
+   ]
+  },
+  {
+   "code": "E04",
+   "name": "Over-current during other conditions",
+   "meaning": "As E01, in conditions other than constant speed, acceleration or deceleration.",
+   "checks": [
+    "Check motor cable, motor and load",
+    "Check for loose terminals"
+   ]
+  },
+  {
+   "code": "E05",
+   "name": "Overload protection",
+   "meaning": "The electronic thermal function detected a motor overload and the inverter turned its output off.",
+   "checks": [
+    "Check the load and the mechanics",
+    "Compare b012 (electronic thermal level) with the motor rating",
+    "Check the V/f setting (A044)"
+   ]
+  },
+  {
+   "code": "E06",
+   "name": "Braking resistor overload",
+   "meaning": "The regenerative braking resistor exceeded the usage time allowance or usage ratio (b090).",
+   "checks": [
+    "Check the braking resistor and b090",
+    "Lengthen the deceleration time"
+   ]
+  },
+  {
+   "code": "E07",
+   "name": "Over-voltage protection",
+   "meaning": "The DC bus voltage exceeded the threshold, because of regenerative energy from the motor (or a high supply voltage).",
+   "checks": [
+    "Lengthen the deceleration time",
+    "Fit a braking resistor",
+    "Check the supply voltage"
+   ]
+  },
+  {
+   "code": "E08",
+   "name": "EEPROM error",
+   "meaning": "The built-in EEPROM has a problem due to noise or excessive temperature. The output is turned off. Also happens when the power is switched off while the [RS] terminal is ON.",
+   "checks": [
+    "After the trip check that all parameter values are still correct (compare with a backup)",
+    "Reduce noise",
+    "Do not power off with [RS] active"
+   ]
+  },
+  {
+   "code": "E09",
+   "name": "Under-voltage error",
+   "meaning": "The internal DC bus voltage fell below a threshold, which can cause a control circuit fault, excessive motor heat or low torque. The output is turned off.",
+   "checks": [
+    "Check the supply voltage, the supply wiring and terminals, and the other loads on the same supply"
+   ]
+  },
+  {
+   "code": "E11",
+   "name": "CPU error",
+   "meaning": "A malfunction in the built-in CPU occurred (E11 and E22 have the same cause).",
+   "checks": [
+    "Switch the power off and on",
+    "If it repeats, check for noise and replace the drive"
+   ]
+  },
+  {
+   "code": "E22",
+   "name": "CPU error",
+   "meaning": "A malfunction in the built-in CPU occurred (E11 and E22 have the same cause).",
+   "checks": [
+    "Switch the power off and on",
+    "If it repeats, check for noise and replace the drive"
+   ]
+  },
+  {
+   "code": "E12",
+   "name": "External trip",
+   "meaning": "A signal on an input terminal configured as EXT has occurred; the output is turned off.",
+   "checks": [
+    "Find which terminal is assigned EXT (C001...C006 = 12) and what activates it",
+    "Check its active state (C011...C016)"
+   ]
+  },
+  {
+   "code": "E13",
+   "name": "USP (unattended start protection)",
+   "meaning": "With USP enabled, power was applied while a run signal was present. The drive does not run until the error is cleared.",
+   "checks": [
+    "Remove the run command before powering on, then reset"
+   ]
+  },
+  {
+   "code": "E14",
+   "name": "Ground fault",
+   "meaning": "A ground fault between the inverter output and the motor was detected during the power-up test. This protects the inverter, not people.",
+   "checks": [
+    "Check the motor and the motor cable insulation (megger)",
+    "Disconnect the motor and try again"
+   ]
+  },
+  {
+   "code": "E15",
+   "name": "Input over-voltage",
+   "meaning": "The inverter tests the input voltage after 100 seconds in stop mode; an over-voltage condition makes it trip. After the fault is cleared the drive can run again.",
+   "checks": [
+    "Check the supply voltage"
+   ]
+  },
+  {
+   "code": "E21",
+   "name": "Inverter thermal trip",
+   "meaning": "The internal temperature exceeded the threshold; the thermal sensor of the power devices tripped the output off.",
+   "checks": [
+    "Check the cooling fan (b092)",
+    "Clean the heat sink",
+    "Check the ambient temperature and the carrier frequency (b083)"
+   ]
+  },
+  {
+   "code": "E23",
+   "name": "Gate array error",
+   "meaning": "An internal error occurred in the communication between the CPU and the gate array IC.",
+   "checks": [
+    "Switch the power off and on",
+    "If it repeats, the drive needs service"
+   ]
+  },
+  {
+   "code": "E35",
+   "name": "Thermistor",
+   "meaning": "A thermistor on terminals [6] and [L] sensed that the temperature of the motor is too high.",
+   "checks": [
+    "Check the motor temperature, the thermistor and its wiring, and the terminal [6] setting (C006 = 19)"
+   ]
+  },
+  {
+   "code": "E60",
+   "name": "Communications error",
+   "meaning": "The watchdog timer of the communications network has timed out.",
+   "checks": [
+    "Check cable, A / B polarity, the communication settings (C071...C078) and the time-out (C077)",
+    "A pause longer than the time-out between requests gives this error"
+   ]
+  }
+ ],
+ "params": []
+}

@@ -1,0 +1,627 @@
+{
+ "id": "lenze8400",
+ "maker": "Lenze",
+ "title": "Lenze 8400 StateLine C",
+ "models": "8400",
+ "doc": {
+  "name": "the manufacturer's manual",
+  "number": "",
+  "date": "",
+  "url": ""
+ },
+ "faults": [
+  {
+   "code": "Su02",
+   "name": "One mains phase is missing",
+   "meaning": "One mains phase of a three-phase supply has failed.",
+   "checks": [
+    "Check mains connection (terminal X100)"
+   ]
+  },
+  {
+   "code": "Su04",
+   "name": "CU Insufficiently Supplied",
+   "meaning": "After switching on the device, the 24V supply voltage for the control electronics is too low (100 ms after switch-on U is < 19V).\n• The current supply voltage is displayed in C00065.",
+   "checks": [
+    "With internal supply voltage via the power electronics, the inverter must be replaced",
+    "With external supply voltage, check the correct connection and/or the stability of the supply voltage"
+   ]
+  },
+  {
+   "code": "Su06",
+   "name": "Mains input overload",
+   "meaning": "In order to protect the device from overload, the following device outputs have a hardware detection in the mains input: 7.5 kW, 11 kW, 15 kW, 30 kW, 37 kW, 45 kW. In case of the error message \"Su06\", this hardware detection has responded.",
+   "checks": [
+    "• Check whether all mains phases are connected (a 2- phase supply may be existent).\n• Provide for sufficient cooling of the device"
+   ]
+  },
+  {
+   "code": "oH1",
+   "name": "Heatsink overtemperature",
+   "meaning": "The heatsink temperature is higher than the fixed limit temperature (90 ° C). Maybe the ambient temperature of the inverter is too high or the fan or its ventilation slots are dirty.",
+   "checks": [
+    "• Check control cabinet temperature.\n• Clean filter.\n• Clean the inverter.\n• If required",
+    "Clean or replace the fan.\n• Provide for sufficient cooling of the device"
+   ]
+  },
+  {
+   "code": "oH7",
+   "name": "Motor temperature resolver >= C121",
+   "meaning": "The motor temperature detected via the resolver interface has reached the warning threshold set in C00121/1.",
+   "checks": [
+    "• Check motor temperature monitoring.\n• Provide for sufficient cooling of the motor.\n• Check terminals for open circuit or loose contact"
+   ]
+  },
+  {
+   "code": "oH9",
+   "name": "Motor overtemperature resolver",
+   "meaning": "The motor temperature detected via the resolver interface has reached the fixed limit temperature (150 °C).",
+   "checks": [
+    "• Check motor temperature monitoring.\n• Provide for sufficient cooling of the motor.\n• Check terminals for open circuit or loose contact"
+   ]
+  },
+  {
+   "code": "Sd6",
+   "name": "Error thermal detector resolver",
+   "meaning": "The signals of the encoder connected to the resolver interface are outside the defined operating range of the motor temperature detection.",
+   "checks": [
+    "• Check contacts of the encoder cable at the motor and inverter.\n• Check the selected motor temperature sensor in C01190/1 as to whether it complies with the assembly in the motor.\n• If required",
+    "Switch off thermal sensor monitoring (C00583/5=\"0\")"
+   ]
+  },
+  {
+   "code": "oH3",
+   "name": "Motor temperature (X106) triggered",
+   "meaning": "The motor temperature monitoring function at the plug connector X106, terminal T1 /T2, has tripped. Possible causes:\n• The motor is overheated so that the thermal contact integrated into the motor has been switched.\n• An open circuit or a loose contact at the connections mentioned above has occurred.",
+   "checks": [
+    "• Check motor temperature monitoring.\n• Provide for sufficient cooling of the motor.\n• Check terminals for open circuit or loose contact"
+   ]
+  },
+  {
+   "code": "oH6",
+   "name": "Motor temperature MultiEncoder >= C121",
+   "meaning": "The motor temperature detected via the encoder interface has reached the warning threshold set in C00121/2.",
+   "checks": [
+    "• Check motor temperature monitoring.\n• Provide for sufficient cooling of the motor.\n• Check terminals for open circuit or loose contact"
+   ]
+  },
+  {
+   "code": "oH12",
+   "name": "Motor overtemperature MultiEncoder",
+   "meaning": "The motor temperature detected via the encoder interface has reached the fixed limit temperature (150 °C).",
+   "checks": [
+    "• Check motor temperature monitoring.\n• Provide for sufficient cooling of the motor.\n• Check terminals for open circuit or loose contact"
+   ]
+  },
+  {
+   "code": "Sd12",
+   "name": "Error thermal detector MultiEncoder",
+   "meaning": "The signals of the encoder connected to the encoder interface are outside the defined operating range of the motor temperature detection.",
+   "checks": [
+    "• Check contacts of the encoder cable at the motor and inverter.\n• Check the selected motor temperature sensor in C01190/2 as to whether it complies with the assembly in the motor.\n• If required",
+    "Switch off thermal sensor monitoring (C00583/6=\"0\")"
+   ]
+  },
+  {
+   "code": "oC5",
+   "name": "Ixt overload",
+   "meaning": "The Ixt overload check has tripped.\n• Operating threshold = 100 % Ixt (adjustable in C00123) Possible causes:\n• Wrong dimensioning of the device with regard to its motor load.\n• Load cycles are not complied with.",
+   "checks": [
+    "• Check and, if required, correct dimensioning of the device and the motor load with regard to technical data.\n• Reduce motor load cycles (observe load cycles according to documentation)"
+   ]
+  },
+  {
+   "code": "oC7",
+   "name": "Motor overcurrent",
+   "meaning": "Maximum current monitoring has tripped.\n• The instantaneous value of the motor current has exceeded the limit value set in C00939.",
+   "checks": [
+    "Check and, if required, correct dimensioning of the load with regard to the installed device power"
+   ]
+  },
+  {
+   "code": "Sd2",
+   "name": "Resolver open circuit",
+   "meaning": "• Encoder signal interferences (EMC).\n• Resolver cable interrupted.\n• Resolver defective.",
+   "checks": [
+    "• Check resolver cable.\n• Check resolver.\n• Switch off monitoring (C00603/2 = \"0: No reaction\") when the resolver is not used"
+   ]
+  },
+  {
+   "code": "Sd7",
+   "name": "Error encoder communication",
+   "meaning": "• Encoder cable interrupted.\n• Encoder defective.",
+   "checks": [
+    "• Check encoder cable\n• Check encoder.\n• Check parameter setting"
+   ]
+  },
+  {
+   "code": "Sd4",
+   "name": "MultiEncoder open circuit",
+   "meaning": "• Encoder cable interrupted.\n• Encoder defective.\n• Supply voltage for the encoder not sufficient.",
+   "checks": [
+    "• Check encoder cable.\n• Check encoder.\n• Check the set encoder supply voltage in C00421",
+    "Adapt setting to the max. permissible encoder supply voltage",
+    "If required, additional voltage drops of the encoder cable have to be taken into consideration.\n• Switch off monitoring (C00603/1 = \"0: No reaction\") when the encoder is not used"
+   ]
+  },
+  {
+   "code": "oC10",
+   "name": "Maximum current reached",
+   "meaning": "The device displays that the maximum current has been reached.",
+   "checks": [
+    "• Check and, if required, correct dimensioning of the load with regard to the installed device power.\n• Check the maximum current settings in C00022 (Imax in motor mode) and C00023 (Imax in generator mode)"
+   ]
+  },
+  {
+   "code": "oC17",
+   "name": "Clamp sets pulse inhibit",
+   "meaning": "Due to a short overcurrent, the inverter was switched off for a short time (clamp disconnection).",
+   "checks": [
+    "• Check and, if required, correct dimensioning of the load with regard to the installed device power.\n• Reduce the dynamics of the setpoint change or speed control"
+   ]
+  },
+  {
+   "code": "oS1",
+   "name": "Maximum speed limit reached",
+   "meaning": "The device has recognised that the maximum speed has been reached.",
+   "checks": [
+    "• Limit setpoint selection to maximum values.\n• Adjust set speed limitation (C00909) and frequency limitation (C00910)"
+   ]
+  },
+  {
+   "code": "oS2",
+   "name": "Max. motor speed",
+   "meaning": "The device has recognised that the maximally permissible motor speed has been reached.",
+   "checks": [
+    "• Limit setpoint selection to the maximally permissible motor speed.\n• If required, adapt set maximum motor speed (C00965)"
+   ]
+  },
+  {
+   "code": "oC18",
+   "name": "Current monitoring overload",
+   "meaning": "The current monitoring overload has tripped because the apparent motor current has exceeded the switch-off threshold set in C00124/1 for the delay time set in C00563/1C00563/1.",
+   "checks": [
+    "• Reduce overload.\n• Increase switch-off threshold (C00124/1)"
+   ]
+  },
+  {
+   "code": "Id3",
+   "name": "CINH identification",
+   "meaning": "The device has detected controller inhibit during the motor data identification.\n• This cancels the identification process. The Lenze setting of the motor data is used.",
+   "checks": [
+    "• Do not set controller inhibit during the motor data identification.\n• Do not execute any device function which may activate controller inhibit"
+   ]
+  },
+  {
+   "code": "Id4",
+   "name": "Resistance identification error",
+   "meaning": "The device has recognised that an error has occurred in the calculation of the motor cable resistance.\n• The parameters for cable cross-section and cable length are implausible.",
+   "checks": [
+    "Enter sensible values for cable cross-section and motor cable length"
+   ]
+  },
+  {
+   "code": "Sd8",
+   "name": "Encoder angular drift monit.",
+   "meaning": "• Encoder signal interferences (EMC).\n• Encoder cable interrupted.\n• Encoder defective.\n• Faulty parameter setting of the encoder.",
+   "checks": [
+    "• Check encoder cable",
+    "Use shorter encoder cable if required.\n• Check encoder.\n• Check parameter setting.\n• If required",
+    "Switch off monitoring (C00603/3)"
+   ]
+  },
+  {
+   "code": "oC12",
+   "name": "I2xt brake resistor overload",
+   "meaning": "Too frequent and too long braking processes.",
+   "checks": [
+    "Check drive dimensioning"
+   ]
+  },
+  {
+   "code": "oC11",
+   "name": "Clamp operation active",
+   "meaning": "The device indicates that the \"CLAMP\" overcurrent limitation has been activated.\n• A permanent clamp operation causes an overload disconnection.",
+   "checks": [
+    "Reduce setpoint generation dynamics or motor load"
+   ]
+  },
+  {
+   "code": "FC01",
+   "name": "Switching frequency reduction",
+   "meaning": "Load-dependent switching frequency reduction",
+   "checks": [
+    "• Observe load requirements.\n• Correct dimensioning or reduce setpoint generation dynamics if necessary",
+    "Motor control"
+   ]
+  },
+  {
+   "code": "FC02",
+   "name": "Maximum speed for Fchop",
+   "meaning": "Maximum speed for chopper frequency has been reached.\n• The maximum speed has been exceeded depending on the switching frequency.",
+   "checks": [
+    "Select the correct maximum speed as a function of the switching frequency",
+    "Motor control: Determine speed limits"
+   ]
+  },
+  {
+   "code": "oC14",
+   "name": "Direct-axis current controller limitation",
+   "meaning": "Direct-axis current controller limitation is active.",
+   "checks": [
+    "• Observe load requirements.\n• Correct dimensioning or reduce setpoint generation dynamics if necessary",
+    "Motor control"
+   ]
+  },
+  {
+   "code": "oC15",
+   "name": "Cross current controller limitation",
+   "meaning": "Cross current controller limitation is active.",
+   "checks": [
+    "• Observe load requirements.\n• Correct dimensioning or reduce setpoint generation dynamics if necessary.\n• Check parameter setting of the current controller with regard to the motor controllers (e.g. reduce Vp)",
+    "Motor control"
+   ]
+  },
+  {
+   "code": "oC16",
+   "name": "Torque controller limitation",
+   "meaning": "Actuator limitation according to speed controller.",
+   "checks": [
+    "• Observe load requirements.\n• Correct dimensioning or reduce setpoint generation dynamics if necessary",
+    "Motor control"
+   ]
+  },
+  {
+   "code": "FC03",
+   "name": "Field controller limitation",
+   "meaning": "The output of the field controller has reached its maximum limit value. The drive is at the torque limit in the field weakening range.",
+   "checks": [
+    "• Observe load requirements.\n• Correct dimensioning or reduce setpoint from the field weakening range if necessary",
+    "Motor control"
+   ]
+  },
+  {
+   "code": "oC6",
+   "name": "I2xt motor overload",
+   "meaning": "Thermal overload of the motor.",
+   "checks": [
+    "Only self-ventilated motors can be monitored using the I2xt function.\n• Check whether is it a self-ventilated motor",
+    "If not, set C00606 to \"0: No Reaction\".\n• Observe load requirements.\n• Correct dimensioning if necessary.\n• For VFCplus control type: Check Vmin boost (C00016)",
+    "Set Vmin boost"
+   ]
+  },
+  {
+   "code": "LP1",
+   "name": "Motor phase failure",
+   "meaning": "Motor phase failure - power section\n• This error message is displayed if a motor phase carries less current of one half-wave than set in C00599.",
+   "checks": [
+    "• Check the motor connections and the corresponding plug connector on the device and, if necessary, the motor terminal box.\n• Check the trigger threshold (C00599)"
+   ]
+  },
+  {
+   "code": "Sd10",
+   "name": "Speed limit for feedback system 12",
+   "meaning": "Maximally permissible speed of the feedback system connected to DI1/DI2 reached.",
+   "checks": [
+    "Reduce speed of the rotation shaft/feedback system. nencoder <= (fmax x 60) / encoder increments (for fmax = 10 kHz)"
+   ]
+  },
+  {
+   "code": "Sd11",
+   "name": "Speed limit for feedback system 67",
+   "meaning": "Maximally permissible speed of the feedback system connected to DI6/DI7 reached.",
+   "checks": [
+    "Reduce speed of the rotation shaft/feedback system. nencoder <= (fmax x 60) / encoder increments (for fmax = 10 kHz)"
+   ]
+  },
+  {
+   "code": "Sd3",
+   "name": "Open circuit HTL 2-fold or 4-fold",
+   "meaning": "• HTL encoder cable interrupted.\n• HTL encoder is defective. Note: The reason can also be a very dynamic acceleration or an approach against a blocked motor shaft, e.g. with a a closed holding brake or when referencing to positive stop (mode 14/15) and a waiting time (C01223) >100 ms.",
+   "checks": [
+    "• Check HTL encoder cable.\n• Check HTL encoder.\n• Check related terminals.\n• Switch off monitoring (C00586 = \"0: No reaction\") when the HTL encoder is not used"
+   ]
+  },
+  {
+   "code": "Sd13",
+   "name": "Inaccuracy SinCos",
+   "meaning": "Only in case of \"Multi-Encoder\" speed encoder selection (C00495 = 3): A plausibility check for the digital and analog signals of the absolute value encoder (Hiperface) or sin/cos encoder has responded.\n• The reason for this are EMC interferences.\n• This information is given since angle errors (position error) can occur in such a case.",
+   "checks": [
+    "Eliminate EMC interference"
+   ]
+  },
+  {
+   "code": "Sd15",
+   "name": "Open circuit HTL 4-fold",
+   "meaning": "From version 15.00.00 onwards, Sd15 is triggered if due to different signal levels (4-fold evaluation of the digital inputs) an open circuit has been detected. The 4-fold evaluation gets active if C00495/1 or C00490/0 with \"5: Encoder signal FreqIn1267\" is selected as speed or position encoder.",
+   "checks": [
+    "• Check HTL encoder cable.\n• Check HTL encoder.\n• Check wiring of the input terminals for open circuit or loose contact"
+   ]
+  },
+  {
+   "code": "An01",
+   "name": "AIN1_I < 4 mA",
+   "meaning": "Open-circuit monitoring for analog input 1 has tripped.\n• Only if the analog input has been configured as a current loop of 4 ... 20 mA (C00034/1 = 2).",
+   "checks": [
+    "• Check wiring of the analog X3/A1I input terminal for open circuit.\n• Check minimum current values of the signal sources"
+   ]
+  },
+  {
+   "code": "An02",
+   "name": "AIN2_I < 4 mA",
+   "meaning": "Open-circuit monitoring for analog input 2 has tripped.\n• Only if the analog input has been configured as a current loop of 4 ... 20 mA (C00034/2 = 2).",
+   "checks": [
+    "• Check wiring of the analog X3/A2I input terminal for open circuit.\n• Check minimum current values of the signal sources"
+   ]
+  },
+  {
+   "code": "Ab02",
+   "name": "Axis bus IO error",
+   "meaning": "An axis bus node has put the IO axis bus into the \"error\" status with parameterised \"master/slave\" function (\"release cord\" principle).\n• In the \"Error\" status, all nodes start their adjustable response, e.g. a synchronised braking of the drive system or the master only brakes the network to standstill.",
+   "checks": [
+    "Remove the fault of the node which pulled the \"release cord\"",
+    "Note: The \"error\" status can only be reset by the node defined as \"master\""
+   ]
+  },
+  {
+   "code": "CE04",
+   "name": "MCI communication error",
+   "meaning": "Communication error with extension module in slot 1.",
+   "checks": [
+    "• Eliminate EMC interference.\n• Switch off inverter, plug in module correctly",
+    "Switch on inverter again.\n• Switch the mains or restart inverter.\n• Replace module/inverter.\n• Please contact Lenze if the problem occurs again"
+   ]
+  },
+  {
+   "code": "CE0F",
+   "name": "MCI control word",
+   "meaning": "Bit 14 (\"SetFail\") of the wMciCtrl control word of the LS_DriveInterface system block has been set.",
+   "checks": [
+    "Trace back signal source on the bus (e.g",
+    "PROFIBUS) that sets bit 14 (\"SetFail\")"
+   ]
+  },
+  {
+   "code": "CE4",
+   "name": "CAN Bus Off",
+   "meaning": "CAN on board: \"Bus off\" status\n• Received too many faulty telegrams.\n• Damaged cable (e.g. loose contact).\n• Two nodes with the same ID.",
+   "checks": [
+    "• Check wiring and bus terminating resistor.\n• Set identical baud rate for each bus node.\n• Assign different IDs to nodes.\n• Eliminate electrical interference (e.g",
+    "EMC)"
+   ]
+  },
+  {
+   "code": "CA06",
+   "name": "CAN CRC error",
+   "meaning": "CAN on board: A faulty CAN telegram has been detected.",
+   "checks": [
+    "• Check wiring and bus terminating resistor.\n• Eliminate electrical interference (e.g",
+    "EMC)"
+   ]
+  },
+  {
+   "code": "CE1",
+   "name": "CAN RPDO1",
+   "meaning": "CAN on board: Time monitoring for RPDO1 has been triggered.\n• RPDO1 has not been received within the monitoring time set in C00357/1 or was faulty.",
+   "checks": [
+    "• Set correct telegram length for CAN master (transmitter).\n• Eliminate electrical interference (e.g",
+    "EMC).\n• Adjust monitoring time C00357/1 or switch off time monitoring"
+   ]
+  },
+  {
+   "code": "CE2",
+   "name": "CAN RPDO2",
+   "meaning": "CAN on board: Time monitoring for RPDO2 has been triggered.\n• RPDO2 has not been received within the monitoring time set in C00357/2 or was faulty.",
+   "checks": [
+    "• Set correct telegram length for CAN master (transmitter).\n• Eliminate electrical interference (e.g",
+    "EMC).\n• Adjust monitoring time C00357/2 or switch off time monitoring"
+   ]
+  },
+  {
+   "code": "CE3",
+   "name": "CAN RPDO3",
+   "meaning": "CAN on board: Time monitoring for RPDO3 has been triggered.\n• RPDO3 has not been received within the monitoring time set in C00357/3 or was faulty.",
+   "checks": [
+    "• Set correct telegram length for CAN master (transmitter).\n• Eliminate electrical interference (e.g",
+    "EMC).\n• Adjust monitoring time C00357/3 or switch off time monitoring"
+   ]
+  },
+  {
+   "code": "CE5",
+   "name": "CAN RPDO4",
+   "meaning": "CAN on board: Time monitoring for RPDO4 has been triggered.\n• RPDO4 has not been received within the monitoring time set in C00357/4 or was faulty.",
+   "checks": [
+    "• Set correct telegram length for CAN master (transmitter).\n• Eliminate electrical interference (e.g",
+    "EMC).\n• Adjust monitoring time C00357/4 or switch off time monitoring"
+   ]
+  },
+  {
+   "code": "CI01",
+   "name": "Module missing/incompatible",
+   "meaning": "The optional communication module has been removed or there is a connection problem or incompatibility with the standard device.",
+   "checks": [
+    "• Check connection between the communication module and standard device.\n• Check if the module is plugged in correctly.\n• In case of an incompatibility, either the module or the software of the standard device is out of date",
+    "In this case, please contact Lenze"
+   ]
+  },
+  {
+   "code": "PS01",
+   "name": "No memory module",
+   "meaning": "Memory module is either not available or not snapped into place correctly.",
+   "checks": [
+    "• If a memory module has been provided: Plug the memory module into the slot of the standard device intended for this purpose.\n• If a memory module has been provided: Check if the memory module has been plugged-in correctly"
+   ]
+  },
+  {
+   "code": "PS07",
+   "name": "Invalid memory module par. set",
+   "meaning": "The parameter set saved to the memory module is invalid.\n• The error occurs while loading the parameter set.\n• The memory module plugged in the device lacks a code or a code is incorrect.",
+   "checks": [
+    "Please contact Lenze"
+   ]
+  },
+  {
+   "code": "PS08",
+   "name": "Invalid device par.",
+   "meaning": "The parameter set in the device is invalid.\n• The error occurs while loading the parameter set.\n• One code in the device is incorrect.",
+   "checks": [
+    "Please contact Lenze"
+   ]
+  },
+  {
+   "code": "PS09",
+   "name": "Invalid par. format",
+   "meaning": "The code format is invalid.\n• The error occurs while loading the parameter set.",
+   "checks": [
+    "Please contact Lenze"
+   ]
+  },
+  {
+   "code": "PS10",
+   "name": "Memory module binding invalid",
+   "meaning": "Device personalisation is active: The binding ID of the memory module does not comply with the binding ID of the inverter.",
+   "checks": [
+    "• Use memory module/ inverter with matching binding IDs.\n• Contact machine manufacturer",
+    "Note: It is not possible for Lenze to modify a replacement device via special accesses in such a way that it cooperates with a personalised memory module"
+   ]
+  },
+  {
+   "code": "dF10",
+   "name": "AutoTrip Reset",
+   "meaning": "Too frequent auto-trip reset.",
+   "checks": [
+    "• Check the error cause that activates the auto-trip reset.\n• Eliminate error cause and reset (acknowledge) error manually afterwards"
+   ]
+  },
+  {
+   "code": "Ck01",
+   "name": "Pos. HW limit switch",
+   "meaning": "MCK: The hardware limit switch in positive traversing direction has tripped.\n• The bLimitSwitchPos input for travel range monitoring via positive hardware limit switch has been set to FALSE (fail-safe).",
+   "checks": [
+    "Reset error message and retract limit switch"
+   ]
+  },
+  {
+   "code": "Ck02",
+   "name": "Neg. HW limit switch",
+   "meaning": "MCK: The hardware limit switch in negative traversing direction has tripped.\n• The bLimitSwitchNeg input for travel range monitoring via negative hardware limit switch has been set to FALSE (fail-safe).",
+   "checks": [
+    "Reset error message and retract limit switch"
+   ]
+  },
+  {
+   "code": "Ck15",
+   "name": "Error status sign. brake",
+   "meaning": "MCK: The status monitoring of the holding brake control has tripped.",
+   "checks": [
+    "• Check configuration of the bMBrakeApplied input for status detection of the brake (via a switching contact at the brake).\n• Check wiring/function of the switching contact.\n• Adapt waiting time (C02589/3).\n• Deactivate status monitoring (via bit 5 in C02582)"
+   ]
+  },
+  {
+   "code": "Ck03",
+   "name": "Pos. SW limit position",
+   "meaning": "MCK: The device has detected that the position is outside the positive software limit position (C01229/1).",
+   "checks": [
+    "• Increase permissible traversing range (change setting of the software limit positions).\n• Deactivate software limit position monitoring"
+   ]
+  },
+  {
+   "code": "Ck04",
+   "name": "Neg. SW limit position",
+   "meaning": "MCK: The device has detected that the position is outside the negative software limit position (C01229/2).",
+   "checks": [
+    "• Increase permissible traversing range (change setting of the software limit positions).\n• Deactivate software limit position monitoring"
+   ]
+  },
+  {
+   "code": "Ck14",
+   "name": "Target position beyond SW limit position",
+   "meaning": "MCK: It has been attempted to position a target outside the software limit positions (C01229/1 and C01229/2).",
+   "checks": [
+    "• Select a target within the software limit positions.\n• Increase permissible traversing range (change setting of the software limit positions).\n• Deactivate software limit position monitoring"
+   ]
+  },
+  {
+   "code": "Ck16",
+   "name": "Time overflow manual control",
+   "meaning": "PC manual control: The connection monitoring has tripped.\n• The online connection between the PC and the inverter has been interrupted for a longer period of time than the timeout set in C00464/1.",
+   "checks": [
+    "• Check communication link between PC and inverter.\n• Check voltage supply/function of the inverter.\n• Adjust the timeout (C00464/1)"
+   ]
+  },
+  {
+   "code": "Ck05",
+   "name": "Error following error 1",
+   "meaning": "MCK: Following error limit 1 (C01215/1) has been exceeded.",
+   "checks": [
+    "• Optimise control mode.\n• Increase following error limit.\n• Deactivate following error monitoring"
+   ]
+  },
+  {
+   "code": "Ck06",
+   "name": "Contouring error 2",
+   "meaning": "MCK: Following error limit 2 (C01215/2) has been exceeded.",
+   "checks": [
+    "• Optimise control mode.\n• Increase following error limit.\n• Deactivate following error monitoring"
+   ]
+  },
+  {
+   "code": "Ck07",
+   "name": "Travel range limit exceeded",
+   "meaning": "MCK: The maximum travel distance has been exceeded.\n• The maximum travel distance is displayed in C01213/1.",
+   "checks": [
+    "• Check profile parameters.\n• Deactivate travel range limit monitoring"
+   ]
+  },
+  {
+   "code": "Ck08",
+   "name": "Home position unknown",
+   "meaning": "MCK: Home position is unknown.",
+   "checks": [
+    "Perform homing"
+   ]
+  },
+  {
+   "code": "Ck09",
+   "name": "Invalid positioning mode",
+   "meaning": "MCK: The positioning mode defined via the wPosProfileMode input is not supported.",
+   "checks": [
+    "Define a valid positioning mode"
+   ]
+  },
+  {
+   "code": "Ck11",
+   "name": "Invalid operating mode",
+   "meaning": "MCK: The operating mode defined via the wMckOperationMode input is not supported.",
+   "checks": [
+    "Define a valid operating mode"
+   ]
+  },
+  {
+   "code": "Ck12",
+   "name": "Invalid profile no.",
+   "meaning": "MCK: The positioning profile number in the positioning operating mode specified via the wPosProfileNo input is invalid.",
+   "checks": [
+    "Define a valid profile number"
+   ]
+  },
+  {
+   "code": "Ck13",
+   "name": "Error FB MCKCtrlInterface",
+   "meaning": "MCK: An error in the L_MckCtrlInterface_1 function block has occurred.",
+   "checks": [
+    "Check the configuration and parameterisation of the L_MckCtrlInterface_1 FB",
+    "In this regard, also observe the status messages of the FB (wFailState or C01299 output)"
+   ]
+  },
+  {
+   "code": "dH10",
+   "name": "Fan failure",
+   "meaning": "The device fan has failed. Possible causes:\n• The short-circuit check of the fan connection has tripped.\n• The speed monitoring of the fan has tripped.",
+   "checks": [
+    "• Check the fan for short-circuit.\n• Clean the fan"
+   ]
+  }
+ ],
+ "params": []
+}
