@@ -7,6 +7,7 @@
   }
   hit('view');
   document.addEventListener('click', function (ev) { var a = ev.target.closest && ev.target.closest('#dl-btn, a[data-dl]'); if (a && (a.id === 'dl-btn' || /\.apk$/.test(a.href))) hit('download'); });
+  document.addEventListener('click', function (ev) { if (ev.target.closest && ev.target.closest('a[data-play]')) hit('play'); });
   var acct = document.getElementById('acct-link');
   if (acct && window.fetch) fetch('/api/me', { credentials: 'same-origin' }).then(function (r) { if (r.ok) acct.textContent = ({ pl: 'Moje konto', de: 'Mein Konto', es: 'Mi cuenta', pt: 'Minha conta', fr: 'Mon compte', it: 'Il mio account' })[document.documentElement.lang] || 'My account'; }).catch(function () {});
   var btn = document.querySelector('.menu'), nav = document.getElementById('nav');

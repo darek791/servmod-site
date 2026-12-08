@@ -220,10 +220,12 @@ def test_hit_counter_and_admin_stats(c):
     h = {**H, **ua}
     assert c.post("/api/hit", json={"p": "/pricing.html", "r": "https://google.com/x"}, headers=h).status_code == 200
     c.post("/api/hit", json={"p": "/download.html", "e": "download"}, headers=h)
+    c.post("/api/hit", json={"p": "/", "e": "play"}, headers=h)
     c.post("/api/hit", json={"p": "/"}, headers={**H, "User-Agent": "Googlebot/2.1"})
     from servmod_api import app as A
     s = A.visit_stats()
     assert s["today"]["views"] == 1 and s["today"]["visitors"] == 1 and s["today"]["downloads"] == 1
+    assert s["today"]["play"] == 1 and s["all"]["play"] == 1
     assert s["pages"][0]["path"] == "/pricing.html" and s["refs"][0]["ref"] == "google.com"
 
 def _box_files(tmp_path, monkeypatch):

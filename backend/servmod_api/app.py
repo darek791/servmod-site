@@ -226,7 +226,7 @@ async def hit(req: Request):
     d = await body(req)
     path = str(d.get("p") or "/")[:80]
     if not path.startswith("/") or "?" in path or "#" in path: path = path.split("?")[0].split("#")[0] or "/"
-    ev = "download" if d.get("e") == "download" else "view"
+    ev = d.get("e") if d.get("e") in ("download", "play") else "view"
     ref = ""
     try:
         host = (urlparse(str(d.get("r") or "")).hostname or "").lower()
@@ -241,13 +241,13 @@ async def hit(req: Request):
 def visit_stats():
     t = core.now(); today = time.strftime("%Y-%m-%d", time.gmtime(t))
     days = [time.strftime("%Y-%m-%d", time.gmtime(t - i * 86400)) for i in range(13, -1, -1)]
-    rows = {r["day"]: r for r in core.q("SELECT day, SUM(ev='view') v, COUNT(DISTINCT CASE WHEN ev='view' THEN vid END) u, SUM(ev='download') d FROM hits WHERE day>=? GROUP BY day", (days[0],)).fetchall()}
-    daily = [{"day": x, "views": (rows[x]["v"] or 0) if x in rows else 0, "visitors": (rows[x]["u"] or 0) if x in rows else 0, "downloads": (rows[x]["d"] or 0) if x in rows else 0} for x in days]
+    rows = {r["day"]: r for r in core.q("SELECT day, SUM(ev='view') v, COUNT(DISTINCT CASE WHEN ev='view' THEN vid END) u, SUM(ev='download') d, SUM(ev='play') g FROM hits WHERE day>=? GROUP BY day", (days[0],)).fetchall()}
+    daily = [{"day": x, "views": (rows[x]["v"] or 0) if x in rows else 0, "visitors": (rows[x]["u"] or 0) if x in rows else 0, "downloads": (rows[x]["d"] or 0) if x in rows else 0, "play": (rows[x]["g"] or 0) if x in rows else 0} for x in days]
     d7 = time.strftime("%Y-%m-%d", time.gmtime(t - 6 * 86400)); d30 = time.strftime("%Y-%m-%d", time.gmtime(t - 29 * 86400))
     def tot(since):
-        r = core.q("SELECT COALESCE(SUM(ev='view'),0) v, COUNT(DISTINCT CASE WHEN ev='view' THEN vid END) u, COALESCE(SUM(ev='download'),0) d FROM hits WHERE day>=?", (since,)).fetchone()
-        return {"views": r["v"], "visitors": r["u"], "downloads": r["d"]}
-    return {"since": (core.q("SELECT MIN(day) m FROM hits").fetchone()["m"]), "today": tot(today), "d7": tot(d7), "d30": tot(d30), "daily": daily,
+        r = core.q("SELECT COALESCE(SUM(ev='view'),0) v, COUNT(DISTINCT CASE WHEN ev='view' THEN vid END) u, COALESCE(SUM(ev='download'),0) d, COALESCE(SUM(ev='play'),0) g FROM hits WHERE day>=?", (since,)).fetchone()
+        return {"views": r["v"], "visitors": r["u"], "downloads": r["d"], "play": r["g"]}
+    return {"since": (core.q("SELECT MIN(day) m FROM hits").fetchone()["m"]), "today": tot(today), "d7": tot(d7), "d30": tot(d30), "all": tot("0000-00-00"), "daily": daily,
             "pages": [dict(r) for r in core.q("SELECT path, COUNT(*) n FROM hits WHERE ev='view' AND day>=? GROUP BY path ORDER BY n DESC LIMIT 12", (d30,)).fetchall()],
             "refs": [dict(r) for r in core.q("SELECT ref, COUNT(*) n FROM hits WHERE ev='view' AND ref IS NOT NULL AND day>=? GROUP BY ref ORDER BY n DESC LIMIT 8", (d30,)).fetchall()]}
 

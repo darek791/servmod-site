@@ -36,8 +36,8 @@ function licLoad(more){
 function tabs(name){['lic','vis','req','sup','grant'].forEach(function(t){var p=$('ad-p-'+t), b=document.querySelector('[data-tab="'+t+'"]'); if(p) p.hidden=(t!==name); if(b) b.className='chip'+(t===name?' on':'')})}
 function admin(){ $('a-admin').hidden=false; licLoad(false); api('GET','/api/admin/overview').then(function(o){
   (function(){var v=o.visits||{daily:[]};var max=Math.max.apply(null,[1].concat(v.daily.map(function(d){return d.views})));
-    function row(n,t){return '<b>'+n+'</b>: '+(t?t.views:0)+' views · '+(t?t.visitors:0)+' visitors · '+(t?t.downloads:0)+' download clicks'}
-    $('ad-v').innerHTML='<p>'+row('Today',v.today)+'<br>'+row('7 days',v.d7)+'<br>'+row('30 days',v.d30)+'</p>'
+    function row(n,t){return '<b>'+n+'</b>: '+(t?t.views:0)+' views · '+(t?t.visitors:0)+' visitors · '+(t?t.downloads:0)+' APK clicks · '+(t?t.play:0)+' Google Play clicks'}
+    $('ad-v').innerHTML='<p>'+row('Today',v.today)+'<br>'+row('7 days',v.d7)+'<br>'+row('30 days',v.d30)+'<br>'+row('All time',v.all)+'</p>'
      +'<div style="display:flex;gap:3px;align-items:flex-end;height:70px;margin:8px 0">'+v.daily.map(function(d){return '<div title="'+d.day+': '+d.views+' views, '+d.visitors+' visitors" style="flex:1;background:#eb8a00;min-height:2px;height:'+Math.max(2,Math.round(d.views/max*70))+'px"></div>'}).join('')+'</div>'
      +'<p class="hint">Last 14 days (views). Counted since '+esc(v.since||'today')+'. No cookies, no IP stored; bots and your own logged-in browser are excluded.</p>'
      +'<p><b>Top pages (30 days)</b><br>'+((v.pages||[]).map(function(p){return esc(p.path)+' · '+p.n}).join('<br>')||'none yet')+'</p>'
