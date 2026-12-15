@@ -4615,7 +4615,7 @@
 },
 "2064d992d83e9fb8": {
 "en": "ServMod is an independent tool. It is not made, approved or supported by Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell or any other manufacturer. Product and company names belong to their owners. Use it at your own risk and bench-test before working on production equipment; it is not a safety function and not an emergency stop. App release 0.99.296, in testing. Created by Dariusz Grabowski, United Kingdom.",
-"tr": "ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, w testach. Autor: Dariusz Grabowski, Wielka Brytania.",
+"tr": "ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, w testach. Utworzone przez Dariusz Grabowski, Wielka Brytania.",
 "v": 3
 },
 "c440770f94add3e0": {
@@ -29206,7 +29206,7 @@
 },
 "7f2482c81a9fd4ee": {
 "en": "Omron E5CN Temperaturregler über RS-485 auslesen und einstellen: Istwert, Sollwert, Alarme und Parameter. JUMO safetyM STB/STW 701150 über den USB mini-B Anschluss: einzelne Parameter lesen, bearbeiten, Sicherung erstellen, vergleichen und die gesamte Datei schreiben. JUMO: Alle Funktionen der App funktionieren an einem Testmodul. Omron E5CN: nur am Prüfstand, noch nicht an einem Regler getestet.",
-"tr": "Odczyt i konfiguracja ogranicznika temperatury Omron E5CN przez RS-485: wartość rzeczywista, zadana, alarmy i parametry. JUMO safetyM STB/STW 701150 przez złącze USB mini-B: odczyt pojedynczych parametrów, edycja, tworzenie kopii zapasowej, porównanie i zapis całej pliku. JUMO: Wszystkie funkcje aplikacji działają na module testowym. Omron E5CN: tylko na stanowisku testowym, jeszcze nie testowane na regulatorze.",
+"tr": "Odczyt i konfiguracja regulatora temperatury Omron E5CN przez RS-485: wartość rzeczywista, zadana, alarmy i parametry. JUMO safetyM STB/STW 701150 przez złącze USB mini-B: odczyt pojedynczych parametrów, edycja, tworzenie kopii zapasowej, porównanie i zapis całej pliku. JUMO: Wszystkie funkcje aplikacji działają na module testowym. Omron E5CN: tylko na stanowisku testowym, jeszcze nie testowane na regulatorze.",
 "v": 3
 },
 "0f731313ab199c32": {
@@ -29411,12 +29411,12 @@
 },
 "67d16b7d1feae8c2": {
 "en": "ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, w testach. Utworzone przez Dariusz Grabowski, Wielka Brytania.",
-"tr": "ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, W testach w terenie. Autor: Dariusz Grabowski, Wielka Brytania.",
+"tr": "ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, W testach w terenie. Utworzone przez Dariusz Grabowski, Wielka Brytania.",
 "v": 3
 },
 "fa42dd4ef9f12d27": {
 "en": "ServMod é uma ferramenta independente. Não é fabricado, aprovado ou suportado por Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ou qualquer outro fabricante. Nomes de produtos e empresas pertencem a seus respectivos proprietários. Use por sua conta e risco e teste em bancada antes de trabalhar em equipamentos de produção; não é uma função de segurança nem um desligamento de emergência. Versão do aplicativo 0.99.296, em teste. Criado por Dariusz Grabowski, Reino Unido.",
-"tr": "ServMod to narzędzie niezależne. Nie jest produkowane, zatwierdzane ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm są własnością ich właścicieli. Używaj na własne ryzyko i testuj na stole roboczym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, W testach w terenie. Autor: Dariusz Grabowski, Wielka Brytania.",
+"tr": "ServMod to narzędzie niezależne. Nie jest produkowane, zatwierdzane ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm są własnością ich właścicieli. Używaj na własne ryzyko i testuj na stole roboczym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, W testach w terenie. Utworzone przez Dariusz Grabowski, Wielka Brytania.",
 "v": 3
 },
 "817f8349c2ae02a3": {
@@ -29446,7 +29446,7 @@
 },
 "43ee0befdc5c6d10": {
 "en": "ServMod ist ein unabhängiges Werkzeug. Es wird nicht von Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell oder einem anderen Hersteller hergestellt, unterstützt oder genehmigt. Produkt- und Firmennamen gehören ihren jeweiligen Eigentümern. Verwenden Sie es auf eigenes Risiko und testen Sie es an einer Prüfbank, bevor Sie an Produktionsanlagen arbeiten; es ist keine Sicherheitsfunktion und kein Not-Aus. App-Version 0.99.296, in der Testphase. Erstellt von Dariusz Grabowski, Vereinigtes Königreich.",
-"tr": "ServMod jest niezależnym narzędziem. Nie jest produkowany, wspierany ani zatwierdzony przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm są własnością ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, w fazie testów. Autor: Dariusz Grabowski, Wielka Brytania.",
+"tr": "ServMod jest niezależnym narzędziem. Nie jest produkowany, wspierany ani zatwierdzony przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm są własnością ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.296, w fazie testów. Utworzone przez Dariusz Grabowski, Wielka Brytania.",
 "v": 3
 },
 "326a396f871f7a62": {
@@ -29456,7 +29456,7 @@
 },
 "08a80c913985d35c": {
 "en": "ServMod est un outil indépendant. Il n'est pas fabriqué, approuvé ou supporté par Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ni aucun autre fabricant. Les noms de produits et d'entreprises appartiennent à leurs propriétaires respectifs. Utilisez-le à vos propres risques et testez-le sur un banc avant de travailler sur des équipements en production ; ce n'est pas une fonction de sécurité et pas un arrêt d'urgence. Version de la publication 0.99.296, en test. Créé par Dariusz Grabowski, Royaume-Uni.",
-"tr": "ServMod jest niezależnym narzędziem. Nie jest produkowany, zatwierdzony ani wspierany przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm są własnością ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja wydania 0.99.296, w testach. Autor: Dariusz Grabowski, Wielka Brytania.",
+"tr": "ServMod jest niezależnym narzędziem. Nie jest produkowany, zatwierdzony ani wspierany przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm są własnością ich właścicieli. Używaj na własne ryzyko i przetestuj na stanowisku testowym przed pracą z urządzeniami produkcyjnymi; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja wydania 0.99.296, w testach. Utworzone przez Dariusz Grabowski, Wielka Brytania.",
 "v": 3
 },
 "f72801173dde060e": {
@@ -30488,7 +30488,7 @@
 },
 "7a209436ef8a76f0": {
 "en": "[1]Equipamentos compatíveis[/1] / JUMO safetyM STB/STW 701150 temperature limiter",
-"tr": "[1]Equipamentos compatíveis[/1] / JUMO safetyM STB/STW 701150 ogranicznik temperatury",
+"tr": "[1]Obsługiwane urządzenia[/1] / JUMO safetyM STB/STW 701150 ogranicznik temperatury",
 "v": 3
 },
 "e480e758dc81f6b2": {
@@ -31747,7 +31747,7 @@
 },
 "8f38b20a5e73a106": {
 "en": "[1]Equipamentos compatíveis[/1] / Hitachi L200",
-"tr": "[1]Equipamentos compatíveis[/1] / Hitachi L200",
+"tr": "[1]Obsługiwane urządzenia[/1] / Hitachi L200",
 "v": 3
 },
 "eb94e620e4a94867": {
@@ -33512,7 +33512,7 @@
 },
 "9b5fb73bed4adb04": {
 "en": "ServMod is an independent tool. It is not made, approved or supported by Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell or any other manufacturer. Product and company names belong to their owners. Use it at your own risk and bench-test before working on production equipment; it is not a safety function and not an emergency stop. App release 0.99.351, in testing. Created by Dariusz Grabowski, United Kingdom.",
-"tr": "ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i testuj na stole testowym przed pracą na urządzeniach produkcyjnych; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.351, w testach. Autor: Dariusz Grabowski, Zjednoczone Królestwo.",
+"tr": "ServMod jest niezależnym narzędziem. Nie zostało stworzone, zatwierdzone ani wspierane przez Hitachi, Omron, Bilwinco, ICE, Werma, Rockwell Automation, Allen-Bradley, Danfoss, Lenze, Siemens, Schneider Electric, Mitsubishi Electric, Delta, ABB, Inovance, Yaskawa, INVT, Zodiac, Honeywell ani żadnego innego producenta. Nazwy produktów i firm należą do ich właścicieli. Używaj na własne ryzyko i testuj na stole testowym przed pracą na urządzeniach produkcyjnych; nie jest to funkcja bezpieczeństwa ani wyłącznik awaryjny. Wersja aplikacji 0.99.351, w testach. Utworzone przez Dariusz Grabowski, Zjednoczone Królestwo.",
 "v": 3
 },
 "24baa5901732928f": {
@@ -34623,6 +34623,1561 @@
 "d5b81943d51f5b52": {
 "en": "Sicherung erstellen, vergleichen, bearbeiten, wiederherstellen und den Motor an Umrichtern von Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance und Yaskawa manuell betreiben sowie Störungsursachen nachschlagen. An echten Umrichtern getestet: Hitachi L200, WL200 und WJ-C1, Allen-Bradley PowerFlex 40 und 525, Danfoss FC 280, FC 302 und VLT 2800, Lenze 8400 über CAN, Mitsubishi FR-E800 und Siemens MM420 und SIMOVERT P 6SE21. Teilweise getestet: Hitachi WJ200 und SJ200, Danfoss FC 51 und Schneider ATV320. Der Rest wurde aus den Handbüchern erstellt und noch nicht an einem Umrichter ausprobiert; jeder Umrichter hat seinen eigenen Status auf der Seite 'Umrichter'.",
 "tr": "Twórz kopię zapasową, porównuj, edytuj, przywracaj i ręcznie steruj silnikiem na falownikach Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance i Yaskawa oraz wyszukuj przyczyny awarii. Testowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525, Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 przez CAN, Mitsubishi FR-E800 oraz Siemens MM420 i SIMOVERT P 6SE21. Częściowo testowane: Hitachi WJ200 i SJ200, Danfoss FC 51 i Schneider ATV320. Reszta została utworzona na podstawie instrukcji obsługi i nie została jeszcze wypróbowana na falowniku; każdy falownik ma swój własny status na stronie 'Falowniki'.",
+"v": 3
+},
+"cdd7bb2816b7a8f8": {
+"en": "Setup",
+"tr": "Konfiguracja",
+"v": 3
+},
+"20a2a4ea19330a7b": {
+"en": "Fixes",
+"tr": "Naprawy",
+"v": 3
+},
+"5aea12fd289d3fe1": {
+"en": "Causes",
+"tr": "Przyczyny",
+"v": 3
+},
+"5165daf49b08b132": {
+"en": "Fitting",
+"tr": "Montaż",
+"v": 3
+},
+"62ba118d2b2aed69": {
+"en": "Autotune",
+"tr": "Strojenie automatyczne",
+"v": 3
+},
+"61b2946469884156": {
+"en": "Checklist",
+"tr": "Lista kontrolna",
+"v": 3
+},
+"5f74dc0ddee9e7d6": {
+"en": "Registers",
+"tr": "Rejestry",
+"v": 3
+},
+"46d30f01b619edcf": {
+"en": "Afterwards",
+"tr": "Następnie",
+"v": 3
+},
+"4f10e4cfdcb5a8e1": {
+"en": "Safe order",
+"tr": "Bezpieczne zamówienie",
+"v": 3
+},
+"78809f276b9e56b5": {
+"en": "CAN drives",
+"tr": "Falowniki CAN",
+"v": 3
+},
+"3be40669838b8ac0": {
+"en": "More guides",
+"tr": "Więcej poradników",
+"v": 3
+},
+"98a3969604ae00bb": {
+"en": "[1]Guides[/1]",
+"tr": "[1]Poradniki[/1]",
+"v": 3
+},
+"805c0dc773936fb9": {
+"en": "Swap A and B.",
+"tr": "Zamień A i B.",
+"v": 3
+},
+"8643e286e282010a": {
+"en": "Why it happens",
+"tr": "Przyczyna wystąpienia",
+"v": 3
+},
+"f2f7ba316149a99f": {
+"en": "Fixes, in order",
+"tr": "Rozwiązania, po kolei",
+"v": 3
+},
+"c2300219ed35c920": {
+"en": "Still no answer",
+"tr": "Nadal brak odpowiedzi",
+"v": 3
+},
+"811aa7b43b57a45b": {
+"en": "Values to enter",
+"tr": "Wartości do wprowadzenia",
+"v": 3
+},
+"62264fc11aa6b691": {
+"en": "Common mistakes",
+"tr": "Typowe błędy",
+"v": 3
+},
+"1c634b4e87f1db69": {
+"en": "Typical problems",
+"tr": "Typowe problemy",
+"v": 3
+},
+"47b4baab5a52ae77": {
+"en": "When did it trip?",
+"tr": "Kiedy nastąpiło wyłączenie?",
+"v": 3
+},
+"7e4f586bc9de48ed": {
+"en": "Intermittent trips",
+"tr": "Wyłączania przerywane",
+"v": 3
+},
+"a72136f33a89a93c": {
+"en": "A CRC-16 checksum.",
+"tr": "Suma kontrolna CRC-16.",
+"v": 3
+},
+"2cac7ea5a2d42759": {
+"en": "Check in this order",
+"tr": "Sprawdź w tej kolejności",
+"v": 3
+},
+"135ebe3664e04f26": {
+"en": "What can go missing",
+"tr": "Co może być zgubione",
+"v": 3
+},
+"9ce3d56e70e0de6e": {
+"en": "2. USB-RS485 adapter",
+"tr": "2. Adapter USB-RS485",
+"v": 3
+},
+"8a9f7254462ebe3b": {
+"en": "Two wires, two names",
+"tr": "Dwa przewody, dwie nazwy",
+"v": 3
+},
+"ec21d12d886b890a": {
+"en": "[1]Rekomendowane[/1]",
+"tr": "[1]Rekomendowane[/1]",
+"v": 3
+},
+"49f12d43c471e2c3": {
+"en": "When to take a backup",
+"tr": "Kiedy wykonać kopię zapasową",
+"v": 3
+},
+"faa6069d975ab08f": {
+"en": "Three ways to take it",
+"tr": "Trzy sposoby jej wykonania",
+"v": 3
+},
+"ea301ef8e3ff3a81": {
+"en": "Check before you start",
+"tr": "Sprawdź przed rozpoczęciem",
+"v": 3
+},
+"48cf5c9e4efea7da": {
+"en": "Do not mix up the RJ45",
+"tr": "Nie myl złącza RJ45",
+"v": 3
+},
+"eb9499749fbc5524": {
+"en": "What a request contains",
+"tr": "Co zawiera żądanie",
+"v": 3
+},
+"10621f18f4718052": {
+"en": "Three useful comparisons",
+"tr": "Trzy przydatne porównania",
+"v": 3
+},
+"9357a636931a9a9c": {
+"en": "Setting up the new drive",
+"tr": "Konfiguracja nowego falownika",
+"v": 3
+},
+"d2b07df93c18dbe4": {
+"en": "Settings that must match",
+"tr": "Ustawienia, które muszą być zgodne",
+"v": 3
+},
+"0f2f9909dc9d1ca2": {
+"en": "1. Drives with a USB port",
+"tr": "1. Falowniki z portem USB",
+"v": 3
+},
+"91ef8b890e2584b1": {
+"en": "Before you touch anything",
+"tr": "Zanim cokolwiek dotkniesz",
+"v": 3
+},
+"d2ae56f8a25aa992": {
+"en": "Note the motor nameplate.",
+"tr": "Zanotuj dane z tabliczki znamionowej silnika.",
+"v": 3
+},
+"15b1bee7b9346d73": {
+"en": "How to read the difference",
+"tr": "Jak odczytać różnicę",
+"v": 3
+},
+"4ea559cb4d79c57c": {
+"en": "3. A gateway (ServMod Box)",
+"tr": "3. Brama (ServMod Box)",
+"v": 3
+},
+"b447aa21e9164c93": {
+"en": "[1]A and B.[/1] Swap them.",
+"tr": "[1]A i B.[/1] Zamień je miejscami.",
+"v": 3
+},
+"42821095c5d5f4da": {
+"en": "What a good backup contains",
+"tr": "Co powinna zawierać dobra kopia zapasowa",
+"v": 3
+},
+"dcbcf3e589d5e9f4": {
+"en": "If the speed does not follow",
+"tr": "Jeśli prędkość nie podąża za zadaniem",
+"v": 3
+},
+"2f021c86c31db44f": {
+"en": "Mixing 50 Hz and 60 Hz data.",
+"tr": "Mieszanie danych 50 Hz i 60 Hz.",
+"v": 3
+},
+"73e85b268d86fdb4": {
+"en": "The slave address (1 to 247).",
+"tr": "Adres urządzenia (od 1 do 247).",
+"v": 3
+},
+"1cd4f6f60ab0bb0a": {
+"en": "Ground, shield and termination",
+"tr": "Uziemienie, ekranowanie i terminacja",
+"v": 3
+},
+"b7f41c47a59c37ea": {
+"en": "Lengthen the deceleration ramp.",
+"tr": "Wydłuż czas rampy wyhamowania.",
+"v": 3
+},
+"f19a537f107a0d76": {
+"en": "Guides for maintenance engineers",
+"tr": "Poradniki dla inżynierów utrzymania ruchu",
+"v": 3
+},
+"5c83097f6483a161": {
+"en": "Restoring to a replacement drive",
+"tr": "Przywracanie do falownika zamiennego",
+"v": 3
+},
+"89f6ce0904ae7ec7": {
+"en": "The start address and the count.",
+"tr": "Adres startowy i liczba elementów.",
+"v": 3
+},
+"bd4d806468c96b5c": {
+"en": "Aktualizacje pochodzą ze sklepu.",
+"tr": "Aktualizacje pochodzą ze sklepu.",
+"v": 3
+},
+"228e6205526565f3": {
+"en": "On some drives the fault history.",
+"tr": "Historia błędów w niektórych falownikach.",
+"v": 3
+},
+"71de6cb8358a34d5": {
+"en": "A data cable, not a charge-only cable.",
+"tr": "Kabel danych, a nie tylko do ładowania.",
+"v": 3
+},
+"7a4eb4ba872356ca": {
+"en": "Save all parameters first ([1]how[/1]).",
+"tr": "Najpierw zapisz wszystkie parametry ([1]jak[/1]).",
+"v": 3
+},
+"113111ed78c3a7d9": {
+"en": "Power factor, if the drive asks for it.",
+"tr": "Współczynnik mocy, jeśli falownik tego wymaga.",
+"v": 3
+},
+"81d477f4bc4109ee": {
+"en": "[1][s1] Bezpośrednie pobieranie APK[/1]",
+"tr": "[1][s1] Bezpośrednie pobieranie APK[/1]",
+"v": 3
+},
+"1b038191e45dda52": {
+"en": "Run unloaded before you couple the motor.",
+"tr": "Uruchom falownik bez obciążenia przed podłączeniem silnika.",
+"v": 3
+},
+"3029008d3bfebd4b": {
+"en": "Add a small filter if the signal is noisy.",
+"tr": "Dodaj mały filtr, jeśli sygnał jest zakłócony.",
+"v": 3
+},
+"760b354323b07640": {
+"en": "[1]Slave address[/1] (1 to 247 for Modbus).",
+"tr": "[1]Adres węzła[/1] (od 1 do 247 dla Modbus).",
+"v": 3
+},
+"f44a0cee0a4eed24": {
+"en": "Move the wires one by one and tick them off.",
+"tr": "Przesuwaj przewody pojedynczo i odznaczaj je.",
+"v": 3
+},
+"f403cd70e7cc11ce": {
+"en": "[1]Baud rate[/1], for example 9600 or 19200.",
+"tr": "[1]Szybkość transmisji[/1], na przykład 9600 lub 19200.",
+"v": 3
+},
+"2ea437d7a0b346db": {
+"en": "Set the reference source to the analog input.",
+"tr": "Ustaw źródło referencyjne na wejście analogowe.",
+"v": 3
+},
+"2b90aef38fcd238a": {
+"en": "The model, the firmware version and the date.",
+"tr": "Model, wersja oprogramowania układowego i data.",
+"v": 3
+},
+"3ce26b1cc65dc2ab": {
+"en": "Check the loop supply (24 V) and the polarity.",
+"tr": "Sprawdź zasilanie pętli (24 V) i polaryzację.",
+"v": 3
+},
+"89205c5e3dd7414b": {
+"en": "Try another address or slow down the baud rate.",
+"tr": "Spróbuj innego adresu lub zmniejsz prędkość transmisji.",
+"v": 3
+},
+"28ad934742787356": {
+"en": "Set the communication parameters on the keypad.",
+"tr": "Ustaw parametry komunikacji na panelu sterowania.",
+"v": 3
+},
+"d5cbbe3ad6d540c6": {
+"en": "See also the [1]drive replacement checklist[/1].",
+"tr": "Zobacz także [1]listę kontrolną wymiany falownika[/1].",
+"v": 3
+},
+"ed3d91548c955c63": {
+"en": "Inverter overtemperature fault: cooling checklist",
+"tr": "Awaria przegrzania falownika: lista kontrolna chłodzenia.",
+"v": 3
+},
+"df92724b9c074d64": {
+"en": "Check the mains voltage against the drive rating.",
+"tr": "Sprawdź napięcie zasilające w stosunku do parametrów falownika.",
+"v": 3
+},
+"dc1e33f3c17060e6": {
+"en": "Note the nameplate of the drive and of the motor.",
+"tr": "Zanotuj tabliczkę znamionową falownika i silnika.",
+"v": 3
+},
+"9b2583fb2f71c2c4": {
+"en": "Write down what was different from the old drive.",
+"tr": "Zapisz, czym różnił się od starego falownika.",
+"v": 3
+},
+"d9904f09a00978ac": {
+"en": "The USB permission prompt on the phone: accept it.",
+"tr": "Na telefonie pojawi się prośba o uprawnienia USB: zaakceptuj ją.",
+"v": 3
+},
+"2c4fa1466dadbcf7": {
+"en": "Check the line reactor or filter if one is fitted.",
+"tr": "Sprawdź dławik lub filtr linii, jeśli jest zainstalowany.",
+"v": 3
+},
+"960fd93da274fd38": {
+"en": "Inverter guides for maintenance engineers - ServMod",
+"tr": "Instrukcje dla falowników – ServMod",
+"v": 3
+},
+"569b3e0d2b7112f5": {
+"en": "How to compare VFD parameters and find what changed",
+"tr": "Jak porównać parametry falownika i znaleźć zmiany",
+"v": 3
+},
+"729cccf160d3596d": {
+"en": "Set the communication parameters and test the link.",
+"tr": "Ustaw parametry komunikacji i przetestuj połączenie.",
+"v": 3
+},
+"d27e9d9f7e436a66": {
+"en": "Check the three settings above on the drive keypad.",
+"tr": "Sprawdź trzy powyższe ustawienia na panelu sterowania falownika.",
+"v": 3
+},
+"c7ec006610ef6f2c": {
+"en": "Inverter overcurrent fault: causes and what to check",
+"tr": "Awaria przetężenia falownika: przyczyny i co sprawdzić",
+"v": 3
+},
+"9f6b016624f8855c": {
+"en": "Turn the motor shaft by hand. It should move freely.",
+"tr": "Obróć wałem silnika ręcznie. Powinien obracać się swobodnie.",
+"v": 3
+},
+"8f4085d28b3d5114": {
+"en": "VFD factory reset: what it clears and how to prepare",
+"tr": "Przywrócenie ustawień fabrycznych falownika: co jest czyszczone i jak się przygotować",
+"v": 3
+},
+"6b86197017d33418": {
+"en": "Check motor insulation and cable before you power up.",
+"tr": "Sprawdź izolację silnika i kabli przed włączeniem zasilania.",
+"v": 3
+},
+"7b75e7f9b2138390": {
+"en": "Bench-test before you connect to a production machine.",
+"tr": "Przeprowadź testy na stole roboczym przed podłączeniem do maszyny produkcyjnej.",
+"v": 3
+},
+"092e067b43182309": {
+"en": "[1]Inverter overtemperature fault: cooling checklist[/1]",
+"tr": "[1]Awaria przegrzania falownika: lista kontrolna chłodzenia[/1]",
+"v": 3
+},
+"6862646e261f910c": {
+"en": "Short, practical pages written by a maintenance engineer.",
+"tr": "Krótkie, praktyczne strony napisane przez inżyniera utrzymania ruchu.",
+"v": 3
+},
+"58016f7aa050baa6": {
+"en": "[1]How to compare VFD parameters and find what changed[/1]",
+"tr": "[1]Jak porównać parametry falowników i znaleźć co się zmieniło[/1]",
+"v": 3
+},
+"a0be8cf0ea145dd2": {
+"en": "Check the input contactor and its contacts for burn marks.",
+"tr": "Sprawdź kontaktor wejściowy i jego styki pod kątem śladów przypalenia.",
+"v": 3
+},
+"acf9b8de0e2168bb": {
+"en": "Leaving the default motor size of a different power class.",
+"tr": "Pozostawienie domyślnej wielkości silnika innej klasy mocy.",
+"v": 3
+},
+"0afd9da11bbd43d0": {
+"en": "[1]Inverter overcurrent fault: causes and what to check[/1]",
+"tr": "[1]Awaria przetężenia falownika: przyczyny i co sprawdzić[/1]",
+"v": 3
+},
+"44737b04d0306abb": {
+"en": "[1]VFD factory reset: what it clears and how to prepare[/1]",
+"tr": "[1]Przywrócenie ustawień fabrycznych falownika: co jest czyszczone i jak się przygotować[/1]",
+"v": 3
+},
+"d450e10ed1a1ddaa": {
+"en": "Inverter overtemperature fault: cooling checklist - ServMod",
+"tr": "Awaria przegrzania falownika: lista kontrolna chłodzenia - ServMod",
+"v": 3
+},
+"cede6c0695ceb0f1": {
+"en": "4-20 mA speed reference for a VFD: setup and troubleshooting",
+"tr": "Referencja prędkości 4-20 mA dla falownika: konfiguracja i rozwiązywanie problemów",
+"v": 3
+},
+"5920aa732eb3f09c": {
+"en": "Inverter overvoltage fault on deceleration: causes and fixes",
+"tr": "Awaria przepięcia falownika podczas hamowania: przyczyny i rozwiązania",
+"v": 3
+},
+"e5efb9be15fefcb7": {
+"en": "How to compare VFD parameters and find what changed - ServMod",
+"tr": "Jak porównać parametry falownika i znaleźć co się zmieniło - ServMod",
+"v": 3
+},
+"301193906a3a2d40": {
+"en": "VFD motor data and autotune: what to enter from the nameplate",
+"tr": "Dane silnika falownika i autostrunowanie: jakie dane wprowadzić z tabliczki znamionowej",
+"v": 3
+},
+"1c7e9ba2261de40a": {
+"en": "Check the shield and keep the cable away from the motor cable.",
+"tr": "Sprawdź ekranowanie i trzymaj kabel z dala od kabla silnikowego.",
+"v": 3
+},
+"be7620329554d8a2": {
+"en": "There are three ways, and the drive decides which one you use.",
+"tr": "Istnieją trzy sposoby, a falownik decyduje, który z nich zostanie użyty.",
+"v": 3
+},
+"4c2984e70112b507": {
+"en": "Wiring diagrams for each drive are on the [1]Connect page[/1].",
+"tr": "Schematy podłączenia dla każdego falownika znajdują się na stronie [1]Connect[/1].",
+"v": 3
+},
+"de2c058f9b6c9212": {
+"en": "Inverter overcurrent fault: causes and what to check - ServMod",
+"tr": "Awaria prądowa falownika: przyczyny i co sprawdzić - ServMod",
+"v": 3
+},
+"7061c782f5a670b7": {
+"en": "VFD factory reset: what it clears and how to prepare - ServMod",
+"tr": "Przywrócenie ustawień fabrycznych falownika: co jest czyszczone i jak się przygotować - ServMod",
+"v": 3
+},
+"d49caa9251010547": {
+"en": "Ramps, limits and the control source (terminals, keypad, bus).",
+"tr": "Rampy, limity i źródło sterowania (zaciski, panel sterowania, magistrala).",
+"v": 3
+},
+"45e0c86fbf130ae0": {
+"en": "How to back up VFD parameters (and restore them to a new drive)",
+"tr": "Jak wykonać kopię zapasową parametrów falownika (i przywrócić je do nowego falownika)",
+"v": 3
+},
+"25cd0cff75d086f3": {
+"en": "An overhauling load (a lowering hoist, a long downhill conveyor).",
+"tr": "Obciążenie regeneracyjne (opuszczający się podnośnik, długa zjeżdżalnia taśmowa).",
+"v": 3
+},
+"83b32b4655a1dfa8": {
+"en": "Inverter undervoltage and mains phase loss: how to find the cause",
+"tr": "Napięcie za niskie i utrata fazy w zasilaniu falownika: jak znaleźć przyczynę",
+"v": 3
+},
+"a03934271d4fe5d0": {
+"en": "Motor runs in the wrong direction after a drive swap: quick fixes",
+"tr": "Silnik obraca się w złym kierunku po wymianie falownika: szybkie rozwiązania",
+"v": 3
+},
+"70b906c1fc227f01": {
+"en": "The control wiring uses the direction inputs the other way round.",
+"tr": "Okablowanie sterujące wykorzystuje wejścia kierunku w odwrotny sposób.",
+"v": 3
+},
+"47c3eaecebb39600": {
+"en": "Photograph the wiring, the terminals and any jumpers or switches.",
+"tr": "Zrób zdjęcie okablowania, zacisków i wszelkich zwork lub przełączników.",
+"v": 3
+},
+"8f44b212089c7437": {
+"en": "Save a new backup of the working drive and file it with the date.",
+"tr": "Zapisz nową kopię zapasową działającego falownika i archiwizuj ją wraz z datą.",
+"v": 3
+},
+"a39be36941ef40d0": {
+"en": "Use a twisted, shielded pair. Connect the shield at one end only.",
+"tr": "Użyj skręconej pary ekranowanej. Podłącz ekran tylko na jednym końcu.",
+"v": 3
+},
+"64daced331da605c": {
+"en": "A deceleration ramp that is too short for the inertia of the load.",
+"tr": "Rampa wyhamowania zbyt krótka dla bezwładności obciążenia.",
+"v": 3
+},
+"5c9ccceeec0e6772": {
+"en": "The phase order at the motor terminals differs from the old setup.",
+"tr": "Kolejność faz na zaciskach silnika różni się od starej konfiguracji.",
+"v": 3
+},
+"08f3d04f200548b1": {
+"en": "[1]Inverter overvoltage fault on deceleration: causes and fixes[/1]",
+"tr": "[1]Awaria przepięcia falownika podczas hamowania: przyczyny i rozwiązania[/1]",
+"v": 3
+},
+"6fc0c12e87e61f32": {
+"en": "[1]4-20 mA speed reference for a VFD: setup and troubleshooting[/1]",
+"tr": "[1]Referencja prędkości 4-20 mA dla falownika: konfiguracja i rozwiązywanie problemów[/1]",
+"v": 3
+},
+"001fbdb822c282e4": {
+"en": "[1]VFD motor data and autotune: what to enter from the nameplate[/1]",
+"tr": "[1]Dane silnika i autotuning falownika: co wpisać z tabliczki znamionowej[/1]",
+"v": 3
+},
+"94ba4337d407b61a": {
+"en": "The communication settings of the drive: address, baud rate, parity.",
+"tr": "Ustawienia komunikacji falownika: adres, prędkość transmisji, parzystość.",
+"v": 3
+},
+"38e0f42951fe96f7": {
+"en": "Look up the exact code of your drive in the [1]fault code lists[/1].",
+"tr": "Sprawdź dokładny kod błędu w [1]listach kodów błędów[/1].",
+"v": 3
+},
+"5dba615ec0a4e843": {
+"en": "Keep the old drive's fault code and cause in the maintenance record.",
+"tr": "Zachowaj kod i przyczynę błędu starego falownika w dokumentacji serwisowej.",
+"v": 3
+},
+"10f092347ca3c231": {
+"en": "All parameters of the drive, not only the ones you remember changing.",
+"tr": "Wszystkie parametry falownika, nie tylko te, które pamiętasz zmieniać.",
+"v": 3
+},
+"60a0cefb00c17d59": {
+"en": "4-20 mA speed reference for a VFD: setup and troubleshooting - ServMod",
+"tr": "Referencja prędkości 4-20 mA dla falownika: konfiguracja i rozwiązywanie problemów - ServMod",
+"v": 3
+},
+"41c6b57b554d7239": {
+"en": "[1]How to back up VFD parameters (and restore them to a new drive)[/1]",
+"tr": "[1]Jak wykonać kopię zapasową parametrów falownika (i przywrócić je do nowego falownika)[/1]",
+"v": 3
+},
+"1413b71cdda84f66": {
+"en": "Inverter overvoltage fault on deceleration: causes and fixes - ServMod",
+"tr": "Awaria przepięciowa falownika podczas hamowania: przyczyny i rozwiązania - ServMod",
+"v": 3
+},
+"1e8c4c8aeef926db": {
+"en": "Isolate and lock out. Wait for the DC bus to discharge and measure it.",
+"tr": "Wyizoluj i zablokuj. Odczekaj do rozładowania szyny DC i zmierz ją.",
+"v": 3
+},
+"77545f51d3760c50": {
+"en": "Run unloaded, then loaded. Watch current, direction and the stop ramp.",
+"tr": "Uruchom na biegu jałowym, następnie pod obciążeniem. Obserwuj prąd, kierunek i rampę zatrzymania.",
+"v": 3
+},
+"d946c33d6b1e30ef": {
+"en": "Number of poles, if the drive asks for it (it follows from the speed).",
+"tr": "Liczba biegunów, jeśli falownik o to pyta (wynika z prędkości).",
+"v": 3
+},
+"e6345579f54137d7": {
+"en": "VFD not communicating: troubleshooting Modbus, USS and CAN connections",
+"tr": "Falownik nie komunikuje się: rozwiązywanie problemów z połączeniami Modbus, USS i CAN.",
+"v": 3
+},
+"5362fb4e7f6e0abe": {
+"en": "Google Play i logo Google Play są znakami towarowymi firmy Google LLC.",
+"tr": "Google Play i logo Google Play są znakami towarowymi firmy Google LLC.",
+"v": 3
+},
+"f43a38c34c5babe6": {
+"en": "Fault codes: [1]all ABB ACS355 fault codes with meaning and checks[/1].",
+"tr": "Kody błędów: [1]wszystkie kody awarii ABB ACS355 wraz z opisem i sprawdzeniem[/1].",
+"v": 3
+},
+"37bbc6f82021ef6d": {
+"en": "Write down the reason for every change you keep, and save a new backup.",
+"tr": "Zapisz powód każdej zmiany, którą zachowasz, i zapisz nową kopię zapasową.",
+"v": 3
+},
+"a74a7da770e0b451": {
+"en": "The new drive has a different default for forward and reverse commands.",
+"tr": "Nowy falownik ma inną domyślną wartość dla poleceń do przodu i tyłu.",
+"v": 3
+},
+"c9736d20b9e481a7": {
+"en": "Reset to factory settings first, so no old values hide in the new unit.",
+"tr": "Najpierw przywróć ustawienia fabryczne, aby żadne stare wartości nie pozostały w nowym urządzeniu.",
+"v": 3
+},
+"4658653898e118a6": {
+"en": "VFD motor data and autotune: what to enter from the nameplate - ServMod",
+"tr": "Dane silnika falownika i autostrójenie: co wprowadzić z tabliczki znamionowej – ServMod",
+"v": 3
+},
+"2ff0a589ad47041f": {
+"en": "Scale: 4 mA = minimum frequency (often 0 Hz), 20 mA = maximum frequency.",
+"tr": "Skala: 4 mA = minimalna częstotliwość (często 0 Hz), 20 mA = maksymalna częstotliwość.",
+"v": 3
+},
+"b609ebcbbf917011": {
+"en": "[1]Inverter undervoltage and mains phase loss: how to find the cause[/1]",
+"tr": "[1]Zbyt niskie napięcie falownika i utrata fazy zasilania: jak znaleźć przyczynę[/1]",
+"v": 3
+},
+"5f7ecd5f00549055": {
+"en": "[1]Motor runs in the wrong direction after a drive swap: quick fixes[/1]",
+"tr": "[1]Silnik obraca się w złym kierunku po wymianie falownika: szybkie rozwiązania[/1]",
+"v": 3
+},
+"3de64b8a87c9399e": {
+"en": "Motor data (current, voltage, speed, frequency) and any autotune result.",
+"tr": "Dane silnika (prąd, napięcie, prędkość, częstotliwość) oraz wszelkie wyniki autostrójenia.",
+"v": 3
+},
+"856c1e377762570e": {
+"en": "How to back up VFD parameters (and restore them to a new drive) - ServMod",
+"tr": "Jak wykonać kopię zapasową parametrów falownika (i przywrócić je do nowego falownika) – ServMod",
+"v": 3
+},
+"08806926d3a8bb68": {
+"en": "After every change that is a keeper, with a note of what changed and why.",
+"tr": "Po każdej zmianie, którą chcesz zachować, z uwagą co zostało zmienione i dlaczego.",
+"v": 3
+},
+"6950a39c48f67f3b": {
+"en": "High mains voltage, especially at night when the load on the grid is low.",
+"tr": "Wysokie napięcie sieciowe, szczególnie w nocy przy niskim obciążeniu.",
+"v": 3
+},
+"5a5c0836e7a84ab7": {
+"en": "Tighten the terminals. A loose input terminal causes intermittent faults.",
+"tr": "Dokręć zaciski. Luźny zacisk wejściowy powoduje sporadyczne błędy.",
+"v": 3
+},
+"32af82997ed5e380": {
+"en": "Replacing a VFD: a maintenance checklist that avoids the second breakdown",
+"tr": "Wymiana falownika: lista kontrolna dla konserwacji zapobiegająca drugiej awarii",
+"v": 3
+},
+"362e2c13380fdc82": {
+"en": "Regional defaults. Some drives load 60 Hz and 460 V values after a reset.",
+"tr": "Domyślne ustawienia regionalne. Niektóre falowniki ładują wartości 60 Hz i 460 V po resecie.",
+"v": 3
+},
+"75ccc1caf7050d4b": {
+"en": "Isolate the drive and lock out. Disconnect the motor cable from the drive.",
+"tr": "Wyizoluj falownik i zablokuj. Odłącz kabel silnika od falownika.",
+"v": 3
+},
+"d96e4ed8060c57c0": {
+"en": "A braking resistor or brake chopper that is missing, too small, or damaged.",
+"tr": "Brak, zbyt mały lub uszkodzony rezystor hamowania lub dławik hamowania.",
+"v": 3
+},
+"4a0d69d871113a0e": {
+"en": "Inverter undervoltage and mains phase loss: how to find the cause - ServMod",
+"tr": "Niedostateczne napięcie falownika i utrata fazy sieciowej: jak znaleźć przyczynę - ServMod",
+"v": 3
+},
+"a30f13f787c6db78": {
+"en": "Motor runs in the wrong direction after a drive swap: quick fixes - ServMod",
+"tr": "Silnik obraca się w złym kierunku po wymianie falownika: szybkie rozwiązania - ServMod",
+"v": 3
+},
+"277e78c07bcc2bce": {
+"en": "[1]Bezpośrednie pobieranie pliku APK[/1] (wersja beta i najnowsze poprawki)",
+"tr": "[1]Bezpośrednie pobieranie pliku APK[/1] (wersja beta i najnowsze poprawki)",
+"v": 3
+},
+"26f3e90b13fe77ab": {
+"en": "A line about the control: terminals, fieldbus, run source, reference source.",
+"tr": "Informacja o sterowaniu: zaciski, magistrala polowa, źródło pracy, źródło referencyjne.",
+"v": 3
+},
+"2dbd4680c7519cd7": {
+"en": "Fault codes: [1]all Danfoss VLT 2800 fault codes with meaning and checks[/1].",
+"tr": "Kody błędów: [1]wszystkie kody awarii Danfoss VLT 2800 z opisem i sprawdzeniami[/1].",
+"v": 3
+},
+"4f90d065ccf9e6a8": {
+"en": "[1]VFD not communicating: troubleshooting Modbus, USS and CAN connections[/1]",
+"tr": "[1]Falownik nie komunikuje się: rozwiązywanie problemów z połączeniami Modbus, USS i CAN[/1]",
+"v": 3
+},
+"d01cee5642c7c863": {
+"en": "Right after commissioning, when the drive runs the machine the way it should.",
+"tr": "Bezpośrednio po uruchomieniu, gdy falownik steruje maszyną zgodnie z oczekiwaniami.",
+"v": 3
+},
+"9834e64396fd786e": {
+"en": "Look first at motor data, ramps, limits and the control and reference source.",
+"tr": "Najpierw sprawdź dane silnika, rampy, ograniczenia oraz źródło sterowania i referencyjne.",
+"v": 3
+},
+"bcfa918bfc5c57f4": {
+"en": "Check the fuses and the breaker. A blown fuse often leaves one phase missing.",
+"tr": "Sprawdź bezpieczniki i wyłącznik. Przepalony bezpiecznik często powoduje brak jednej fazy.",
+"v": 3
+},
+"29c329277dedea51": {
+"en": "Looking for the meaning of a code? See the [1]fault codes[/1] for your drive.",
+"tr": "Szukasz znaczenia kodu? Sprawdź [1]kody awarii[/1] dla swojego falownika.",
+"v": 3
+},
+"30e6875c43b1fa43": {
+"en": "On most drives the new communication settings only apply after a power cycle.",
+"tr": "W większości falowników nowe ustawienia komunikacji będą obowiązywać dopiero po ponownym włączeniu zasilania.",
+"v": 3
+},
+"35b3a9cd9523aa6f": {
+"en": "Modbus RTU basics for maintenance engineers: registers, function codes and CRC",
+"tr": "Podstawy Modbus RTU dla inżynierów utrzymania ruchu: rejestry, kody funkcji i CRC",
+"v": 3
+},
+"8981d0218591f5d4": {
+"en": "Before any change: a new ramp, a new motor, a firmware update, a factory reset.",
+"tr": "Przed każdą zmianą: nowa rampa rozbiegu/hamowania, nowy silnik, aktualizacja oprogramowania układowego, przywrócenie ustawień fabrycznych.",
+"v": 3
+},
+"cba680a0a7cf4164": {
+"en": "Lengthen the acceleration and deceleration ramps and see if the trip goes away.",
+"tr": "Wydłuż rampy rozbiegu i hamowania i sprawdź, czy awaria ustąpi.",
+"v": 3
+},
+"708d0422b88755b6": {
+"en": "[1]Replacing a VFD: a maintenance checklist that avoids the second breakdown[/1]",
+"tr": "[1]Wymiana falownika: lista kontrolna dla inżynierów utrzymania ruchu, która zapobiega drugiej awarii[/1]",
+"v": 3
+},
+"7ca4b7c9886859ce": {
+"en": "How to connect an Android phone to an inverter: OTG, USB cable or RS-485 adapter",
+"tr": "Jak podłączyć telefon z Androidem do falownika: OTG, kabel USB lub adapter RS-485",
+"v": 3
+},
+"3e81a78d37d3d30a": {
+"en": "If the drive trips with the motor disconnected, the output stage may be damaged.",
+"tr": "Jeśli falownik wyłącza się przy odłączonym silniku, stopień wyjściowy może być uszkodzony.",
+"v": 3
+},
+"8faaf56a374edee5": {
+"en": "VFD not communicating: troubleshooting Modbus, USS and CAN connections - ServMod",
+"tr": "Falownik nie komunikuje się: rozwiązywanie problemów z połączeniami Modbus, USS i CAN - ServMod",
+"v": 3
+},
+"8aaa44e1cc4fda30": {
+"en": "Fault codes: [1]all Siemens SINAMICS V20 fault codes with meaning and checks[/1].",
+"tr": "Kody błędów: [1]wszystkie kody awarii Siemens SINAMICS V20 z opisem i kontrolami[/1].",
+"v": 3
+},
+"d38a86ecf473a978": {
+"en": "[1]Drive against its own backup.[/1] Shows every change since the last good state.",
+"tr": "[1]Falownik względem jego własnej kopii zapasowej.[/1] Pokazuje każdą zmianę od ostatniego poprawnego stanu.",
+"v": 3
+},
+"6a3c0239e41e63ab": {
+"en": "Replacing a VFD: a maintenance checklist that avoids the second breakdown - ServMod",
+"tr": "Wymiana falownika: lista kontrolna dla konserwacji, która pozwala uniknąć drugiej awarii - ServMod",
+"v": 3
+},
+"7effe68e3fb7278d": {
+"en": "RS-485 and Modbus RTU wiring for frequency inverters: A/B, termination and settings",
+"tr": "Okablowanie RS-485 i Modbus RTU dla falowników: A/B, terminacja i ustawienia",
+"v": 3
+},
+"e434cb5ebef9d039": {
+"en": "Enter the motor data, then write the saved parameters or set the application again.",
+"tr": "Wprowadź dane silnika, a następnie zapisz parametry lub ponownie skonfiguruj aplikację.",
+"v": 3
+},
+"66742860b846c35a": {
+"en": "Fault codes: [1]all Siemens MICROMASTER 420 fault codes with meaning and checks[/1].",
+"tr": "Kody błędów: [1]wszystkie kody awarii Siemens MICROMASTER 420 z opisem i kontrolami[/1].",
+"v": 3
+},
+"f010d183da849a29": {
+"en": "[1]Modbus RTU basics for maintenance engineers: registers, function codes and CRC[/1]",
+"tr": "[1]Podstawy Modbus RTU dla inżynierów utrzymania ruchu: rejestry, kody funkcji i CRC[/1]",
+"v": 3
+},
+"3295d9472afecefb": {
+"en": "Fault codes: [1]all Allen-Bradley PowerFlex 40 fault codes with meaning and checks[/1].",
+"tr": "Kody błędów: [1]wszystkie kody awarii Allen-Bradley PowerFlex 40 z opisem i kontrolami[/1].",
+"v": 3
+},
+"77c7ec68a4d0300f": {
+"en": "[1]How to connect an Android phone to an inverter: OTG, USB cable or RS-485 adapter[/1]",
+"tr": "[1]Jak podłączyć telefon z systemem Android do falownika: OTG, kabel USB lub adapter RS-485[/1]",
+"v": 3
+},
+"8b6446bb3eb86dc1": {
+"en": "Modbus RTU basics for maintenance engineers: registers, function codes and CRC - ServMod",
+"tr": "Podstawy Modbus RTU dla inżynierów utrzymania ruchu: rejestry, kody funkcji i CRC - ServMod",
+"v": 3
+},
+"ebabf05a8dc77adb": {
+"en": "Entering the 400 V current for a motor wired in delta for 230 V, or the other way round.",
+"tr": "Wprowadzenie prądu 400 V dla silnika połączonego w gwiazdę na napięcie 230 V lub odwrotnie.",
+"v": 3
+},
+"455bb9fc0353ccab": {
+"en": "Fault codes: [1]all Mitsubishi FR-D700 / FR-E700 fault codes with meaning and checks[/1].",
+"tr": "Kody błędów: [1]wszystkie kody awarii Mitsubishi FR-D700 / FR-E700 z opisem i sprawdzeniami[/1].",
+"v": 3
+},
+"1b73d41c5a8d14ad": {
+"en": "Check motor data against the nameplate, then run the motor unloaded before you couple it.",
+"tr": "Sprawdź dane silnika na tabliczce znamionowej, a następnie uruchom silnik bez obciążenia przed jego sprzęgnięciem.",
+"v": 3
+},
+"c73281a43a5474c5": {
+"en": "[1]RS-485 and Modbus RTU wiring for frequency inverters: A/B, termination and settings[/1]",
+"tr": "[1]Okablowanie RS-485 i Modbus RTU dla falowników: A/B, terminacja i ustawienia[/1]",
+"v": 3
+},
+"3eef212e4a4ac860": {
+"en": "How to connect an Android phone to an inverter: OTG, USB cable or RS-485 adapter - ServMod",
+"tr": "Jak podłączyć telefon z systemem Android do falownika: OTG, kabel USB lub adapter RS-485 - ServMod",
+"v": 3
+},
+"e462fd97b291ba26": {
+"en": "Always isolate and wait for the DC bus to discharge before you measure inside the cabinet.",
+"tr": "Zawsze odizoluj i poczekaj na rozładowanie szyny DC przed pomiarem wewnątrz szafy.",
+"v": 3
+},
+"4c04bebcbbb7ab18": {
+"en": "Ignore live values and counters that change by themselves (run time, energy, temperatures).",
+"tr": "Ignoruj wartości na żywo i liczniki, które zmieniają się samoczynnie (czas pracy, energia, temperatury).",
+"v": 3
+},
+"0ef463147e25eda0": {
+"en": "Decide what happens when the signal is lost (below 4 mA): stop, run at a set speed or fault.",
+"tr": "Zdecyduj, co się stanie w przypadku utraty sygnału (poniżej 4 mA): zatrzymanie, praca z ustawioną prędkością lub błąd.",
+"v": 3
+},
+"54e281114049b34e": {
+"en": "Compare the motor data in the drive with the nameplate (current, voltage, frequency, speed).",
+"tr": "Porównaj dane silnika w falowniku z danymi na tabliczce znamionowej (prąd, napięcie, częstotliwość, prędkość).",
+"v": 3
+},
+"b72ec43c8189ed06": {
+"en": "Check the communication parameters, because a changed address or format explains a dead link.",
+"tr": "Sprawdź parametry komunikacji, ponieważ zmieniony adres lub format wyjaśnia brak połączenia.",
+"v": 3
+},
+"b6693b2b08066749": {
+"en": "RS-485 and Modbus RTU wiring for frequency inverters: A/B, termination and settings - ServMod",
+"tr": "Okablowanie RS-485 i Modbus RTU dla falowników: A/B, terminacja i ustawienia - ServMod.",
+"v": 3
+},
+"d66b0a702462d97f": {
+"en": "Go in this order. Each step takes a minute, and the cause is nearly always in the first five.",
+"tr": "Postępuj w tej kolejności. Każdy krok zajmuje minutę, a przyczyna jest prawie zawsze w pierwszych pięciu.",
+"v": 3
+},
+"a0ae56bd5a2867b9": {
+"en": "Write the saved file. Compare the drive with the file afterwards and look at every difference.",
+"tr": "Zapisz plik. Porównaj falownik z plikiem później i zwróć uwagę na każdą różnicę.",
+"v": 3
+},
+"b3f74a64719e11f6": {
+"en": "[1]Working drive against a replacement.[/1] Shows what is missing before you start the machine.",
+"tr": "[1]Sprawny falownik kontra zamiennik.[/1] Pokazuje, czego brakuje przed uruchomieniem maszyny.",
+"v": 3
+},
+"c936fbc3e8c7c510": {
+"en": "Overcurrent is the most common drive trip. The moment it happens tells you where to look first.",
+"tr": "Prąd przeciążeniowy jest najczęstszą przyczyną wyłączenia falownika. Moment wystąpienia wskazuje, gdzie szukać problemu.",
+"v": 3
+},
+"373f5931a843c256": {
+"en": "[1]Control input.[/1] Check which input means forward and which reverse, and what the PLC sends.",
+"tr": "[1]Wejście sterujące.[/1] Sprawdź, które wejście oznacza ruch do przodu, a które wsteczny, oraz co wysyła PLC.",
+"v": 3
+},
+"3833ff5de2e65fb6": {
+"en": "The [1]connection[/1] (star or delta) that matches the voltage on the nameplate for your supply.",
+"tr": "Połączenie [1]gwiazda-trójkąt[/1], odpowiadające napięciu na tabliczce znamionowej zasilania.",
+"v": 3
+},
+"8d5986de2c88436d": {
+"en": "[1]At constant speed:[/1] a sudden load change, a jam, a failing bearing, a motor or cable fault.",
+"tr": "[1]Przy stałej prędkości:[/1] nagła zmiana obciążenia, zacięcie, uszkodzone łożysko, awaria silnika lub kabla.",
+"v": 3
+},
+"d77de9de39f5d44d": {
+"en": "A new drive, the same wires, and the motor turns backwards. It is annoying and it is easy to fix.",
+"tr": "Nowy falownik, te same przewody, a silnik kręci się w przeciwną stronę. To denerwujące i łatwe do naprawienia.",
+"v": 3
+},
+"1961b96326d78e84": {
+"en": "Enter the motor data from the nameplate, then write the backup or set the application parameters.",
+"tr": "Wprowadź dane silnika z tabliczki znamionowej, następnie zapisz kopię zapasową lub ustaw parametry aplikacji.",
+"v": 3
+},
+"ccbac649f9f83cb3": {
+"en": "The drive controls the motor from a model. The model is only as good as the motor data you enter.",
+"tr": "Falownik steruje silnikiem na podstawie modelu. Model jest tak dobry, jak dane silnika, które wprowadzisz.",
+"v": 3
+},
+"a3d3665314ae7ca1": {
+"en": "After a drive swap, motor data is the first thing to check: see the [1]replacement checklist[/1].",
+"tr": "Po wymianie falownika, dane silnika to pierwsza rzecz do sprawdzenia: zobacz [1]listę kontrolną wymiany[/1].",
+"v": 3
+},
+"b35de885305f73c5": {
+"en": "Save the parameters of the old drive if it still talks (see [1]how to back up VFD parameters[/1]).",
+"tr": "Zapisz parametry starego falownika, jeśli jeszcze odpowiada (patrz [1]jak wykonać kopię zapasową parametrów falownika[/1]).",
+"v": 3
+},
+"d110b8a539648175": {
+"en": "[1]Fan.[/1] Does the fan run? Is it noisy, slow or stopped? Fans wear out and are cheap to replace.",
+"tr": "[1]Wentylator.[/1] Czy wentylator pracuje? Czy jest głośny, wolnoobrotowy lub zatrzymany? Wentylatory się zużywają i są tanie w wymianie.",
+"v": 3
+},
+"402e1e3a234732de": {
+"en": "Check that the resistor and its wiring are intact. Measure its resistance with the supply isolated.",
+"tr": "Sprawdź, czy rezystor i jego okablowanie są nienaruszone. Zmierz jego rezystancję przy odłączonym zasilaniu.",
+"v": 3
+},
+"09e887524fbbe157": {
+"en": "Measure the current in series with the loop, or the voltage across the input resistor if you know it.",
+"tr": "Zmierz prąd szeregowo z pętlą lub napięcie na rezystorze wejściowym, jeśli jest znane.",
+"v": 3
+},
+"f649df6eb34fa9a3": {
+"en": "Fit the same model if you can. If not, compare ratings, the control terminals and the fieldbus option.",
+"tr": "Jeśli to możliwe, zamontuj ten sam model. Jeśli nie, porównaj parametry, zaciski sterownicze i opcję magistrali terenowej.",
+"v": 3
+},
+"a3ca17120caea417": {
+"en": "[1]No answer:[/1] A and B swapped, wrong address, baud rate or parity. See [2]the wiring checklist[/2].",
+"tr": "[1]Brak odpowiedzi:[/1] A i B zamienione miejscami, zły adres, prędkość transmisji lub parzystość. Patrz [2]lista kontrolna okablowania[/2].",
+"v": 3
+},
+"5f8052f2413160fd": {
+"en": "Check that the drive allows control over the bus, and that the local/remote setting is not blocking it.",
+"tr": "Sprawdź, czy falownik dopuszcza sterowanie przez magistralę oraz czy ustawienie lokalne/zdalne tego nie blokuje.",
+"v": 3
+},
+"12493932118cf87c": {
+"en": "[1]Rated power[/1] (kW or hp), [2]voltage[/2], [3]current[/3], [4]frequency[/4] and [5]speed[/5] (rpm).",
+"tr": "[1]Moc znamionowa[/1] (kW lub KM), [2]napięcie[/2], [3]prąd[/3], [4]częstotliwość[/4] i [5]obroty[/5] (rpm).",
+"v": 3
+},
+"565d0760cfca57a5": {
+"en": "[1]Noise.[/1] Keep the data cable away from motor cables. A shielded pair, shield connected at one end.",
+"tr": "[1]Szumy.[/1] Trzymaj kabel danych z dala od kabli silnikowych. Użyj pary ekranowanej, z uziemieniem na jednym końcu.",
+"v": 3
+},
+"903c1ba5f52633e0": {
+"en": "\"It worked yesterday\" is a common sentence. A parameter comparison turns it into a list of what changed.",
+"tr": "\"Działało wczoraj\" to częste zdanie. Porównanie parametrów zamienia je w listę zmian.",
+"v": 3
+},
+"14db591ed4e4fbf9": {
+"en": "General information. Check the manual of your drive, and work on live equipment only if you are qualified.",
+"tr": "Informacje ogólne. Sprawdź instrukcję obsługi swojego falownika i pracuj pod napięciem tylko jeśli masz do tego kwalifikacje.",
+"v": 3
+},
+"62f8491879d6f772": {
+"en": "[1]At start, instantly:[/1] a short circuit or earth fault in the cable or motor, or a failed output stage.",
+"tr": "[1]Przy starcie, natychmiast:[/1] zwarcie lub uziemienie w kablu lub silniku, albo uszkodzony stopień wyjściowy.",
+"v": 3
+},
+"d94d2733a68fd2e1": {
+"en": "Check the cable length. Long cables add charging current. An output reactor or a dV/dt filter may be needed.",
+"tr": "Sprawdź długość kabla. Długie kable zwiększają prąd ładowania. Może być potrzebny dławik LC lub filtr dV/dt.",
+"v": 3
+},
+"bc340d845760b9a3": {
+"en": "[1]Sensor.[/1] A wrong reading is rare, but a drive that trips cold with a good fan may have a failed sensor.",
+"tr": "[1]Czujnik.[/1] Błędny odczyt jest rzadki, ale falownik, który wyłącza się przy zimnym starcie z dobrym wentylatorem, może mieć uszkodzony czujnik.",
+"v": 3
+},
+"cf09332c3edc0e29": {
+"en": "Many drives lose the fault history when they are reset to factory settings. Save the [1]parameters[/1] first.",
+"tr": "Wiele falowników traci historię awarii po przywróceniu ustawień fabrycznych. Zapisz najpierw [1]parametry[/1].",
+"v": 3
+},
+"95a6470be32b47bd": {
+"en": "[1]Writes do nothing:[/1] some parameters only change when the drive is stopped, and some need a power cycle.",
+"tr": "[1]Zapisy nic nie dają:[/1] niektóre parametry zmieniają się tylko, gdy falownik jest zatrzymany, a niektóre wymagają cyklu zasilania.",
+"v": 3
+},
+"70721dd0c107d208": {
+"en": "Check the frequency limits, and whether another reference source (keypad, bus, multi-speed input) has priority.",
+"tr": "Sprawdź ograniczenia częstotliwości i czy inne źródło referencyjne (panel sterowania, magistrala, wejście wieloprzędkościowe) ma priorytet.",
+"v": 3
+},
+"ec692787338f4a4d": {
+"en": "Set the communication parameters on the keypad first (address, baud rate, parity) so you can talk to the drive.",
+"tr": "Ustaw parametry komunikacji najpierw na panelu sterowania (adres, prędkość transmisji, parzystość), aby móc komunikować się z falownikiem.",
+"v": 3
+},
+"787a476ce8a19c8f": {
+"en": "[1]Data format:[/1] data bits, parity and stop bits, for example 8-N-1 or 8-E-1. This is the one people forget.",
+"tr": "[1]Format danych:[/1] bity danych, parzystość i bit stop, np. 8-N-1 lub 8-E-1. To jest to, o czym ludzie zapominają.",
+"v": 3
+},
+"7c7e5772f30147ba": {
+"en": "Measure insulation of the motor and cable to earth, and resistance between the phases. All three should be equal.",
+"tr": "Zmierz izolację silnika i kabla do uziemienia oraz rezystancję między fazami. Wszystkie trzy powinny być równe.",
+"v": 3
+},
+"322dee45bf39d704": {
+"en": "Check fault history: a drive that failed from an earth fault or a locked motor will fail the new one the same way.",
+"tr": "Sprawdź historię awarii: falownik, który uległ awarii z powodu zwarcia do ziemi lub zablokowanego silnika, spowoduje taką samą awarię nowego falownika.",
+"v": 3
+},
+"d185e957ea873c83": {
+"en": "Heat is the main enemy of a drive. Most overtemperature trips come from a blocked path for air, not from the drive.",
+"tr": "Ciepło jest głównym wrogiem falownika. Większość wyłączeń termicznych wynika z zablokowanej drogi przepływu powietrza, a nie z samego falownika.",
+"v": 3
+},
+"6209d6a5c14f413f": {
+"en": "A function code: [1]03[/1] reads holding registers, [2]06[/2] writes one register, [3]16[/3] (0x10) writes several.",
+"tr": "Kod funkcji: [1]03[/1] odczytuje rejestry holding, [2]06[/2] zapisuje jeden rejestr, [3]16[/3] (0x10) zapisuje kilka.",
+"v": 3
+},
+"80f149dd02489e57": {
+"en": "[1]Two phases.[/1] Isolate and lock out the drive. Swap any two of the three motor leads, at the drive or the motor.",
+"tr": "[1]Dwie fazy.[/1] Odizoluj i wyłącz falownik. Zamień dowolne dwa z trzech przewodów silnika, przy falowniku lub silniku.",
+"v": 3
+},
+"8c6d8704c1c8e79b": {
+"en": "Always isolate and lock out the supply before you open a drive or touch the wiring. Wait for the DC bus to discharge.",
+"tr": "Zawsze odizoluj i zablokuj zasilanie przed otwarciem falownika lub dotknięciem okablowania. Poczekaj na rozładowanie szyny DC.",
+"v": 3
+},
+"07804442cd76135c": {
+"en": "[1]Cable.[/1] Check continuity of both wires. Look for a corroded plug, a crushed cable or a wire in the wrong terminal.",
+"tr": "[1]Kabel.[/1] Sprawdź ciągłość obu przewodów. Poszukaj skorodowanej wtyczki, zmiażdżonego kabla lub przewodu podłączonego do niewłaściwego zacisku.",
+"v": 3
+},
+"c73e2cebe8e9bb67": {
+"en": "Do the reset with the motor stopped, and with the drive safe to run (nothing connected that can hurt anyone if it starts).",
+"tr": "Wykonaj reset z zatrzymanym silnikiem i przy bezpiecznym falowniku (nic niepodłączone, co mogłoby kogoś skrzywdzić po uruchomieniu).",
+"v": 3
+},
+"8be82ac7ca681b10": {
+"en": "[1]Ambient temperature.[/1] Check the cabinet temperature. Check the rated ambient in the manual, and the derating above it.",
+"tr": "[1]Temperatura otoczenia.[/1] Sprawdź temperaturę w szafie. Sprawdź dopuszczalną temperaturę otoczenia w instrukcji oraz jej obniżenie powyżej tej wartości.",
+"v": 3
+},
+"c4471f074b6d0732": {
+"en": "ServMod handles the register maps of the [1]supported drives[/1] for you, and shows the raw reply when something goes wrong.",
+"tr": "ServMod zarządza mapami rejestrów [1]obsługiwanych falowników[/1] i wyświetla surową odpowiedź, gdy coś pójdzie nie tak.",
+"v": 3
+},
+"01f2c520c18d6b33": {
+"en": "Confirm the adapter chip is supported by the phone (FTDI, CP210x, CH340 and CH343 work well) and that you used a data cable.",
+"tr": "Upewnij się, że adapter chip jest obsługiwany przez telefon (FTDI, CP210x, CH340 i CH343 działają dobrze) i że użyłeś kabla danych.",
+"v": 3
+},
+"cabbc06296413e1d": {
+"en": "[1]Clearance.[/1] Leave the free space around the drive that the manual asks for. A second drive right above warms the first.",
+"tr": "[1]Przestrzeń.[/1] Pozostaw wolną przestrzeń wokół falownika zgodnie z wymaganiami instrukcji. Drugi falownik bezpośrednio nad nim nagrzewa pierwszy.",
+"v": 3
+},
+"4fa6efa895de9868": {
+"en": "Fit a braking resistor and enable the brake chopper in the drive. Size the resistor and its power from the manual of the drive.",
+"tr": "Zamontuj rezystor hamowania i włącz siekacz hamowania w falowniku. Dobierz rozmiar rezystora i jego moc na podstawie instrukcji do falownika.",
+"v": 3
+},
+"8245eeb9b1d14308": {
+"en": "[1]CRC error:[/1] noise, a wrong parity setting, or a response that is cut short. Slow down the baud rate and check the shield.",
+"tr": "[1]Błąd CRC:[/1] zakłócenia, błędne ustawienie parzystości lub niekompletna odpowiedź. Zmniejsz prędkość transmisji i sprawdź ekranowanie.",
+"v": 3
+},
+"cce3f1df19c3ad4f": {
+"en": "Which motor nameplate values a drive needs, why wrong motor data causes overcurrent and poor control, and when to use autotune.",
+"tr": "Jakie wartości z tabliczki znamionowej silnika są wymagane przez falownik, dlaczego błędne dane silnika powodują przepływ przeciążenia i słabą regulację oraz kiedy użyć autotuningu.",
+"v": 3
+},
+"395d32d92a22a7b5": {
+"en": "[1]During deceleration:[/1] the ramp is too short for the inertia, or a mechanical brake is closing while the drive still drives.",
+"tr": "[1]Podczas hamowania:[/1] rampa jest zbyt krótka w stosunku do bezwładności lub hamulec mechaniczny zamyka się, gdy falownik nadal napędza.",
+"v": 3
+},
+"121dd0fb44ee415d": {
+"en": "[1]Termination and ground.[/1] Terminator at the two ends only. A common reference between adapter and drive helps on long lines.",
+"tr": "[1]Terminacja i uziemienie.[/1] Terminatory tylko na obu końcach. Wspólne odniesienie między adapterem a falownikiem pomaga przy długich liniach.",
+"v": 3
+},
+"d28f1690cf94cf2b": {
+"en": "[1]Adapter and phone.[/1] A charge-only cable, a missing OTG adapter or a refused USB permission looks exactly like a dead drive.",
+"tr": "[1]Adapter i telefon.[/1] Kabel służący wyłącznie do ładowania, brak adaptera OTG lub odrzucone uprawnienia USB wyglądają dokładnie jak uszkodzony falownik.",
+"v": 3
+},
+"1d5d6a52c4cd1777": {
+"en": "[1]PC software of the manufacturer.[/1] Reliable, but it needs a laptop, a cable and often a licence, on the machine, in the dust.",
+"tr": "[1]Oprogramowanie PC producenta.[/1] Niezawodne, ale wymaga laptopa, kabla i często licencji, na maszynie, w kurzu.",
+"v": 3
+},
+"b4cd7fa777bdba8f": {
+"en": "[1]Load.[/1] A motor running near or over the rated current for hours heats the drive. Compare the output current with the rating.",
+"tr": "[1]Obciążenie.[/1] Silnik pracujący przez kilka godzin przy prądzie bliskim lub powyżej znamionowego nagrzewa falownik. Porównaj prąd wyjściowy z wartością znamionową.",
+"v": 3
+},
+"979ce3418b45b903": {
+"en": "For the connection details of your drive, open the [1]equipment page[/1] of the model. If the drive is not listed, [2]tell us[/2].",
+"tr": "Aby uzyskać szczegóły dotyczące podłączenia twojego falownika, otwórz [1]stronę urządzenia[/1] dla danego modelu. Jeśli falownik nie jest na liście, [2]skontaktuj się z nami[/2].",
+"v": 3
+},
+"f112d408bd66a854": {
+"en": "Measure the three phase voltages at the drive input while it is trying to run, not only when idle. A weak contact drops under load.",
+"tr": "Zmierz napięcia trójfazowe na wejściu falownika podczas próby uruchomienia, nie tylko gdy jest w stanie spoczynku. Słaby kontakt powoduje spadek napięcia pod obciążeniem.",
+"v": 3
+},
+"6a725bdd73c8a4a8": {
+"en": "The [1]Connect page[/1] has wiring diagrams per drive, and the [2]equipment list[/2] shows which drives ServMod has been tested on.",
+"tr": "Strona [1]Podłączenia[/1] zawiera schematy podłączenia dla każdego falownika, a [2]lista urządzeń[/2] pokazuje, na których falownikach ServMod został przetestowany.",
+"v": 3
+},
+"d0f13e73d1f9d549": {
+"en": "Why a drive trips on heatsink or overtemperature, and what to check: fans, filters, ambient temperature, carrier frequency and load.",
+"tr": "Dlaczego falownik wyłącza się z powodu przegrzania radiatora lub zbyt wysokiej temperatury i co sprawdzić: wentylatory, filtry, temperatura otoczenia, częstotliwość nośna i obciążenie.",
+"v": 3
+},
+"7fbd8d13506c10e0": {
+"en": "The motor nameplate (power, voltage, current, speed, frequency), because a replacement drive may need it for motor data and autotune.",
+"tr": "Tabliczka znamionowa silnika (moc, napięcie, prąd, prędkość, częstotliwość), ponieważ zamienny falownik może jej potrzebować do danych silnika i autostrunowania.",
+"v": 3
+},
+"2aead6cf2ff26b1c": {
+"en": "Fit the same model if you can. A different size or firmware needs a check of the parameter list: some numbers move or change meaning.",
+"tr": "Jeśli to możliwe, zainstaluj ten sam model. Inny rozmiar lub oprogramowanie układowe wymaga sprawdzenia listy parametrów: niektóre wartości przesuwają się lub zmieniają znaczenie.",
+"v": 3
+},
+"f8d14e2300288c4e": {
+"en": "Why an inverter trips on DC bus overvoltage while slowing down a load, and how to fix it: ramp time, braking resistor, supply voltage.",
+"tr": "Dlaczego falownik wyłącza się z powodu przepięcia na szynie DC podczas hamowania obciążenia i jak to naprawić: czas narastania, rezystor hamujący, napięcie zasilania.",
+"v": 3
+},
+"ef7394d99d4b8132": {
+"en": "A phone makes this quick: read the drive, open the backup, and the app lists the differences. See [1]how to back up VFD parameters[/1].",
+"tr": "Telefon ułatwia to zadanie: odczytaj dane z falownika, otwórz kopię zapasową, a aplikacja wyświetli różnice. Zobacz [1]jak wykonać kopię zapasową parametrów VFD[/1].",
+"v": 3
+},
+"53c7d7caac067ba9": {
+"en": "[1]Carrier (switching) frequency.[/1] A higher carrier frequency means more losses. Lowering it reduces heat but increases motor noise.",
+"tr": "[1]Częstotliwość nośna (przełączania).[/1] Wyższa częstotliwość nośna oznacza większe straty. Obniżenie jej zmniejsza ciepło, ale zwiększa szumy silnika.",
+"v": 3
+},
+"bbf95a15b4f6060d": {
+"en": "Short practical guides: VFD parameter backup, RS-485 and Modbus wiring, communication troubleshooting and a drive replacement checklist.",
+"tr": "Krótkie praktyczne przewodniki: kopia zapasowa parametrów falownika, schemat podłączenia RS-485 i Modbus, rozwiązywanie problemów z komunikacją oraz lista kontrolna wymiany falownika.",
+"v": 3
+},
+"28c82a3e212b42a9": {
+"en": "Record the heatsink temperature if the drive shows it, with the load and the room temperature. A trend tells you more than a single trip.",
+"tr": "Zapisz temperaturę radiatora, jeśli falownik ją wyświetla, wraz z obciążeniem i temperaturą otoczenia. Trend powie Ci więcej niż pojedyncza awaria.",
+"v": 3
+},
+"e329aaec8ac50c60": {
+"en": "What to note and check when you swap a frequency inverter: nameplate, parameters, wiring photos, motor data, first run and documentation.",
+"tr": "Co zanotować i sprawdzić podczas wymiany falownika: tabliczka znamionowa, parametry, zdjęcia okablowania, dane silnika, pierwszy rozruch i dokumentacja.",
+"v": 3
+},
+"967fb217db81ae38": {
+"en": "Switch on the 120 ohm termination at the two ends of the line only. On a short bench cable it is often not needed, on a long cable it is.",
+"tr": "Włącz terminację 120 omów tylko na dwóch końcach linii. Na krótkim kablu testowym często nie jest potrzebna, na długim tak.",
+"v": 3
+},
+"14e699ae6d6787f0": {
+"en": "[1]Filters and heatsink.[/1] Dust in the filter mat or between the fins blocks the air. Blow it out with dry air, with the supply isolated.",
+"tr": "[1]Filtry i radiator.[/1] Kurz w macie filtracyjnej lub między żeberkami blokuje przepływ powietrza. Odkurz je suchym powietrzem, przy wyłączonym zasilaniu.",
+"v": 3
+},
+"ce596be987d7f3a8": {
+"en": "What an undervoltage or phase loss fault means on a frequency inverter, and how to check supply, fuses, contactors and the input rectifier.",
+"tr": "Co oznacza awaria podnapięcia lub utraty fazy na falowniku i jak sprawdzić zasilanie, bezpieczniki, kontaktory i prostownik wejściowy.",
+"v": 3
+},
+"2c96e94c1323253c": {
+"en": "Why a motor turns the wrong way after a new inverter is fitted and how to fix it safely: swap two phases or change the direction parameter.",
+"tr": "Dlaczego silnik obraca się w niewłaściwym kierunku po zamontowaniu nowego falownika i jak to bezpiecznie naprawić: zamień dwie fazy lub zmień parametr kierunku obrotów.",
+"v": 3
+},
+"7200645df833250c": {
+"en": "[1]Parameter.[/1] Many drives have a motor direction or phase order parameter. This is the cleanest fix, because the cabling stays as it is.",
+"tr": "[1]Parametr.[/1] Wiele falowników ma parametr kierunku obrotów silnika lub kolejności faz. To najczystsze rozwiązanie, ponieważ okablowanie pozostaje bez zmian.",
+"v": 3
+},
+"881d115fa36110c7": {
+"en": "[1]Drive limits.[/1] Some drives only answer a few registers per request, or only when the control source allows it. Read one parameter first.",
+"tr": "[1]Limity falownika.[/1] Niektóre falowniki odpowiadają tylko na kilka rejestrów w jednym zapytaniu, lub tylko wtedy, gdy źródło sterowania na to pozwala. Najpierw odczytaj jeden parametr.",
+"v": 3
+},
+"fe804e9858cbbf87": {
+"en": "Why a frequency inverter needs a parameter backup, when to take it, what to write down, and how to restore the settings on a replacement drive.",
+"tr": "Dlaczego falownik wymaga kopii zapasowej parametrów, kiedy ją wykonać, co zanotować i jak przywrócić ustawienia w przypadku wymiany falownika.",
+"v": 3
+},
+"cacc6a97c8149149": {
+"en": "Undervoltage and phase-loss faults point to the supply side of the drive: the mains, the fuses, the contactor or the input of the drive itself.",
+"tr": "Awaria podnapięciowa lub utraty fazy wskazuje na stronę zasilania falownika: sieć elektryczną, bezpieczniki, kontaktor lub wejście samego falownika.",
+"v": 3
+},
+"7c089f9cb3745641": {
+"en": "What a factory reset does on a frequency inverter, what you lose, and a safe order of steps: backup, reset, motor data, communication, restore.",
+"tr": "Co robi reset fabryczny w falowniku, co tracisz i bezpieczna kolejność kroków: kopia zapasowa, reset, dane silnika, komunikacja, przywracanie.",
+"v": 3
+},
+"813939a4ac0648a1": {
+"en": "Why a frequency inverter trips on overcurrent (during acceleration, at constant speed or during deceleration) and a checklist to find the cause.",
+"tr": "Dlaczego falownik wyłącza się z powodu przeciążenia (podczas rozbiegu, przy stałej prędkości lub podczas hamowania) oraz lista kontrolna do znalezienia przyczyny.",
+"v": 3
+},
+"1322a7943a2358b8": {
+"en": "[1]During acceleration:[/1] the ramp is too short for the load, the torque boost is too high, the motor is too small, or the motor data is wrong.",
+"tr": "[1]Podczas rozbiegu:[/1] rampa jest zbyt krótka dla obciążenia, wzmocnienie momentu obrotowego jest za wysokie, silnik jest za mały lub dane silnika są nieprawidłowe.",
+"v": 3
+},
+"d1b72fe71d617f07": {
+"en": "How to wire a USB-RS485 adapter or a gateway to an inverter: A and B, ground, shield, 120 ohm termination, and the three settings that must match.",
+"tr": "Jak podłączyć adapter USB-RS485 lub bramę do falownika: A i B, uziemienie, ekran, terminacja 120 omów oraz trzy ustawienia, które muszą być identyczne.",
+"v": 3
+},
+"b3a6e492e315e963": {
+"en": "[1]Address, baud rate and parity.[/1] They must be identical on both sides. 9600 8-E-1 and 9600 8-N-1 look the same and do not talk to each other.",
+"tr": "[1]Adres, prędkość transmisji i parzystość.[/1] Muszą być identyczne po obu stronach. 9600 8-E-1 i 9600 8-N-1 wyglądają podobnie i nie komunikują się ze sobą.",
+"v": 3
+},
+"c05550e66226ade1": {
+"en": "Communication settings. After a reset the link to a phone or PLC may go silent until you set the address, baud rate and parity again on the keypad.",
+"tr": "Ustawienia komunikacji. Po resecie połączenie z telefonem lub PLC może zostać przerwane do czasu ponownego ustawienia adresu, prędkości transmisji i parzystości na panelu sterowania.",
+"v": 3
+},
+"3804478fb512d20c": {
+"en": "Connect the signal ground (0 V or SG) between the adapter and the drive if the drive has such a terminal, and use an isolated adapter where you can.",
+"tr": "Połącz masę sygnałową (0 V lub SG) między adapterem a falownikiem, jeśli falownik posiada taki zacisk. Użyj adaptera izolowanego, jeśli to możliwe.",
+"v": 3
+},
+"87616c4c9b97d8cc": {
+"en": "How to set a drive to follow a 4-20 mA speed reference: analog input type, scaling, signal loss behaviour and what to measure when it does not follow.",
+"tr": "Jak ustawić falownik do współpracy z referencją prędkości 4-20 mA: typ wejścia analogowego, skalowanie, zachowanie w przypadku utraty sygnału i co mierzyć, gdy nie podąża za sygnałem.",
+"v": 3
+},
+"6ed12fcf57209d74": {
+"en": "What you need to connect an Android phone to a frequency inverter: OTG adapter, a USB cable for drives with a USB port, or a USB-RS485 adapter or box.",
+"tr": "Co jest potrzebne do połączenia telefonu Android z falownikiem: adapter OTG, kabel USB do falowników z portem USB lub adapter/ServMod Box USB-RS485.",
+"v": 3
+},
+"615aba787b15886f": {
+"en": "Modbus RTU is a simple master and slave protocol. One master (a PLC, a PC or a phone) asks, and the slaves answer. A drive is a slave with an address.",
+"tr": "Modbus RTU to prosty protokół typu master i slave. Jeden master (PLC, PC lub telefon) zadaje pytania, a slave'y odpowiadają. Falownik jest slavem z adresem.",
+"v": 3
+},
+"345b58afdad1b15b": {
+"en": "[1]Keypad copy.[/1] Many drives have a copy function to the keypad or a memory card. It works, but the file stays inside that keypad and is easy to lose.",
+"tr": "[1]Kopiowanie z panelu sterowania.[/1] Wiele falowników posiada funkcję kopiowania na panel sterowania lub kartę pamięci. Działa to, ale plik pozostaje wewnątrz tego panelu i łatwo go zgubić.",
+"v": 3
+},
+"df056160d05b4afa": {
+"en": "How to find the difference between two parameter sets of a frequency inverter: a drive against a backup, two drives, or a drive against factory settings.",
+"tr": "Jak znaleźć różnicę między dwoma zestawami parametrów falownika: falownik a kopia zapasowa, dwa falowniki lub falownik a ustawienia fabryczne.",
+"v": 3
+},
+"ae524f333579c68f": {
+"en": "A short, practical introduction to Modbus RTU for drives and instruments: slave address, holding registers, function codes 03, 06 and 16, and CRC errors.",
+"tr": "Krótkie, praktyczne wprowadzenie do Modbus RTU dla falowników i instrumentów: adres slave'a, rejestry holding, kody funkcji 03, 06 i 16 oraz błędy CRC.",
+"v": 3
+},
+"d502ad820d1dd3a5": {
+"en": "Set the analog input to [1]current[/1] (a switch or a parameter on most drives). A voltage setting on a current signal gives a wrong and unstable reading.",
+"tr": "Ustaw wejście analogowe na [1]prąd[/1] (przełącznik lub parametr w większości falowników). Ustawienie napięcia na sygnale prądowym daje nieprawidłowy i niestabilny odczyt.",
+"v": 3
+},
+"2ff997839132c500": {
+"en": "[1]Drive against factory settings.[/1] Shows everything that was ever set, which is the shortest way to learn how a drive you did not commission is set up.",
+"tr": "[1]Falownik względem ustawień fabrycznych.[/1] Pokazuje wszystko, co kiedykolwiek zostało ustawione, co jest najszybszym sposobem na poznanie konfiguracji falownika, którego nie uruchamiałeś.",
+"v": 3
+},
+"e0055edabff65c29": {
+"en": "A swap done in a hurry often causes the second stop: a wrong parameter, a swapped wire, a missed jumper. Ten minutes of preparation saves an hour of searching.",
+"tr": "Przyspieszona wymiana często powoduje drugi problem: zły parametr, zamienione przewody, brakujący zwornik. Dziesięć minut przygotowań oszczędza godzinę poszukiwań.",
+"v": 3
+},
+"07f8f8a2d11dc851": {
+"en": "CAN needs terminators (120 ohm) at both ends, the same bit rate on every node, and CAN-High and CAN-Low in the right terminals. The node number must be unique.",
+"tr": "CAN wymaga terminatorów (120 omów) na obu końcach, tej samej prędkości transmisji danych w każdym węźle oraz podłączenia CAN-High i CAN-Low do właściwych zacisków. Numer węzła musi być unikalny.",
+"v": 3
+},
+"f983254442481799": {
+"en": "Wybierz jedno źródło i trzymaj się go: wersja ze Sklepu Play i plik APK ze strony internetowej są podpisane inaczej, więc jeden nie może aktualizować drugiego.",
+"tr": "Wybierz jedno źródło i trzymaj się go: wersja ze Sklepu Play i plik APK ze strony internetowej są podpisane inaczej, więc jeden nie może aktualizować drugiego.",
+"v": 3
+},
+"d6d2541ee7d88a87": {
+"en": "A short troubleshooting path for inverters that do not answer over RS-485, Modbus, USS or CAN: cable, A/B, settings, termination and what to check on the drive.",
+"tr": "Krótka ścieżka rozwiązywania problemów dla falowników, które nie odpowiadają przez RS-485, Modbus, USS lub CAN: kabel, A/B, ustawienia, terminacja i co sprawdzić na falowniku.",
+"v": 3
+},
+"c418dfbdfe02334a": {
+"en": "[1]Power and state.[/1] Is the drive powered and not in a fault that blocks the port? Some drives need a power cycle after you change the communication parameters.",
+"tr": "[1]Zasilanie i stan.[/1] Czy falownik jest zasilany i nie zgłasza błędu blokującego port? Niektóre falowniki wymagają cyklu zasilania po zmianie parametrów komunikacyjnych.",
+"v": 3
+},
+"f3d43b3dc5dea251": {
+"en": "If the supply is good and the drive still reports phase loss, the input rectifier or the DC bus capacitors may be worn. This is common on drives that are many years old.",
+"tr": "Jeśli zasilanie jest dobre, a falownik nadal zgłasza utratę fazy, uszkodzony może być prostownik wejściowy lub kondensatory na szynie DC. Jest to powszechne w falownikach, które mają wiele lat.",
+"v": 3
+},
+"0d9c24ecba60e59f": {
+"en": "A drive that fails at 3 a.m. is a small problem if its settings are saved, and a long one if they are not. A parameter backup is the cheapest insurance in a maintenance job.",
+"tr": "Awaria falownika o godzinie 3 w nocy to mały problem, jeśli ustawienia zostały zapisane, i duży, jeśli nie. Kopia zapasowa parametrów to najtańsze ubezpieczenie w pracy konserwacyjnej.",
+"v": 3
+},
+"898c9150ec1ddfd5": {
+"en": "[1]Exception reply:[/1] the drive heard you and refused: an unknown register, a value out of range, or a write that is not allowed in this state (for example while running).",
+"tr": "[1]Odpowiedź wyjątku:[/1] falownik usłyszał cię i odmówił: nieznany rejestr, wartość poza zakresem lub zapis niedozwolony w tym stanie (np. podczas pracy).",
+"v": 3
+},
+"67c737be5917ebaa": {
+"en": "Most \"the drive does not answer\" cases are one of four things: A and B swapped, a wrong setting, a missing ground reference or a missing terminator. This page is the checklist.",
+"tr": "W większości przypadków „falownik nie odpowiada” problem leży po stronie jednej z czterech rzeczy: zamienione A i B, błędna konfiguracja, brak masy referencyjnej lub brak terminacji. Ta strona to lista kontrolna.",
+"v": 3
+},
+"2729304ea8e8e0f8": {
+"en": "When a motor slows a heavy load faster than friction does, it works as a generator and pumps energy back into the DC bus of the drive. The bus voltage rises and the drive trips.",
+"tr": "Gdy silnik spowalnia ciężkie obciążenie szybciej niż tarcie, działa jak generator i pompuje energię z powrotem do szyny DC falownika. Napięcie na szynie rośnie i falownik się wyłącza.",
+"v": 3
+},
+"f1279f5176887eb3": {
+"en": "A factory reset is a useful tool, and a destructive one. It loads the default value into every parameter, so the drive forgets the motor, the control source and the communication setup.",
+"tr": "Przywrócenie ustawień fabrycznych to przydatne narzędzie, ale destrukcyjne. Wczytuje wartość domyślną do każdego parametru, więc falownik zapomina silnik, źródło sterowania i konfigurację komunikacji.",
+"v": 3
+},
+"aa5b029e63ded54a": {
+"en": "A 4-20 mA signal is the usual way for a PLC or a controller to give a speed or a PID reference. It is robust, and it has a built-in wire break check: 4 mA is zero and anything below is a fault.",
+"tr": "Sygnał 4-20 mA jest standardowym sposobem dla PLC lub regulatora na przekazanie wartości prędkości lub referencji PID. Jest niezawodny i ma wbudowaną kontrolę przerwy przewodu: 4 mA to zero, a wszystko poniżej to błąd.",
+"v": 3
+},
+"a2718d544d139c45": {
+"en": "[1]A phone.[/1] With a USB-RS485 adapter or a ServMod Box the phone reads every parameter and saves a file you can mail to yourself. This is what ServMod does for the [2]drives it supports[/2].",
+"tr": "[1]Telefon.[/1] Z adapterem USB-RS485 lub ServMod Box telefon odczytuje każdy parametr i zapisuje plik, który możesz wysłać sobie na adres e-mail. Tak działa ServMod dla [2]obsługiwanych falowników[/2].",
+"v": 3
+},
+"e7ee223e5865dfa1": {
+"en": "Some drives put RS-485 on an RJ45 socket that looks like Ethernet. Never plug an Ethernet cable into it, and check the pin numbers in the manual before you wire. Some pins carry a supply voltage.",
+"tr": "Niektóre falowniki umieszczają RS-485 w gnieździe RJ45, które wygląda jak Ethernet. Nigdy nie podłączaj do niego kabla Ethernet i sprawdź numery pinów w instrukcji przed podłączeniem. Niektóre piny przenoszą napięcie zasilania.",
+"v": 3
+},
+"4bf9a29da6143bcf": {
+"en": "Check the direction with the load uncoupled where the machine allows it. A pump, a fan or a conveyor that runs backwards can be damaged, and some fans move very little air that way and give no warning.",
+"tr": "Sprawdź kierunek obrotów z odłączonym obciążeniem, jeśli maszyna na to pozwala. Pompa, wentylator lub przenośnik pracujący w odwrotnym kierunku mogą ulec uszkodzeniu, a niektóre wentylatory przepompowują wtedy bardzo mało powietrza i nie dają żadnego ostrzeżenia.",
+"v": 3
+},
+"0ac716e4eda9b2dd": {
+"en": "A box on the machine talks RS-485, USB host or CAN to the drive and links to the phone over Wi-Fi or Bluetooth. This is useful when the drive is out of reach or when the phone should not hang on a cable.",
+"tr": "ServMod Box na maszynie komunikuje się z falownikiem przez RS-485, USB host lub CAN, a następnie łączy się z telefonem przez Wi-Fi lub Bluetooth. Jest to przydatne, gdy falownik jest poza zasięgiem lub gdy telefon nie powinien być podłączony kablem.",
+"v": 3
+},
+"08e603adae553044": {
+"en": "[1][2]Inverter overtemperature fault: cooling checklist[/2][/1][br][3]Why a drive trips on heatsink or overtemperature, and what to check: fans, filters, ambient temperature, carrier frequency and load.[/3]",
+"tr": "[1][2]Awaria przegrzania falownika: lista kontrolna chłodzenia[/2][/1][br][3]Dlaczego falownik wyłącza się z powodu wysokiej temperatury radiatora lub przegrzania i co należy sprawdzić: wentylatory, filtry, temperatura otoczenia, częstotliwość nośna i obciążenie.[/3]",
+"v": 3
+},
+"7de4e47ab45e9d5a": {
+"en": "Enable the DC bus voltage controller (often called overvoltage controller or deceleration stall prevention). The drive then stretches the ramp by itself. It cannot hold a load that keeps pushing, such as a hoist.",
+"tr": "Włącz sterownik napięcia szyny DC (często nazywany regulatorem nadnapięciowym lub zapobieganiem zatrzymaniu podczas hamowania). Falownik samodzielnie wydłuży wtedy czas rampy. Nie jest w stanie utrzymać obciążenia, które stale go wypycha, takiego jak wciąstarka.",
+"v": 3
+},
+"a20984cd7ad9c313": {
+"en": "[1][2]VFD motor data and autotune: what to enter from the nameplate[/2][/1][br][3]Which motor nameplate values a drive needs, why wrong motor data causes overcurrent and poor control, and when to use autotune.[/3]",
+"tr": "[1][2]Dane silnika falownika i autotuning: jakie wartości wprowadzić z tabliczki znamionowej[/2][/1][br][3]Jakie dane z tabliczki znamionowej silnika potrzebuje falownik, dlaczego błędne dane silnika powodują przepływ przeciążenia i słabą kontrolę oraz kiedy użyć autotuningu.[/3]",
+"v": 3
+},
+"2e8cea4288b3535b": {
+"en": "[1][2]Inverter overvoltage fault on deceleration: causes and fixes[/2][/1][br][3]Why an inverter trips on DC bus overvoltage while slowing down a load, and how to fix it: ramp time, braking resistor, supply voltage.[/3]",
+"tr": "[1][2]Awaria nadnapięcia falownika podczas hamowania: przyczyny i rozwiązania[/2][/1][br][3]Dlaczego falownik wyłącza się z powodu zbyt wysokiego napięcia szyny DC podczas zwalniania obciążenia oraz jak to naprawić: czas rampy, rezystor hamujący, napięcie zasilania.[/3]",
+"v": 3
+},
+"4ab59cc7c38b12d7": {
+"en": "[1][2]VFD factory reset: what it clears and how to prepare[/2][/1][br][3]What a factory reset does on a frequency inverter, what you lose, and a safe order of steps: backup, reset, motor data, communication, restore.[/3]",
+"tr": "[1][2]Przywrócenie ustawień fabrycznych falownika: co czyści i jak się przygotować[/2][/1][br][3]Co przywrócenie ustawień fabrycznych robi w falowniku częstotliwości, co tracisz oraz bezpieczna kolejność kroków: kopia zapasowa, reset, dane silnika, komunikacja, przywracanie.[/3]",
+"v": 3
+},
+"ee1fac866246bfa8": {
+"en": "[1][2]Inverter overcurrent fault: causes and what to check[/2][/1][br][3]Why a frequency inverter trips on overcurrent (during acceleration, at constant speed or during deceleration) and a checklist to find the cause.[/3]",
+"tr": "[1][2]Awaria przepływu przeciążenia falownika: przyczyny i co sprawdzić[/2][/1][br][3]Dlaczego falownik częstotliwości wyłącza się z powodu przepływu przeciążenia (podczas przyspieszania, przy stałej prędkości lub podczas hamowania) oraz lista kontrolna do znalezienia przyczyny.[/3]",
+"v": 3
+},
+"fdfdbb9983a8b2c3": {
+"en": "[1]Protocol.[/1] Modbus RTU, USS (Siemens), the FC protocol (Danfoss) and CAN are different. A drive set to the FC protocol does not answer Modbus, and a Siemens drive can speak USS only. Check the protocol parameter first.",
+"tr": "[1]Protokół.[/1] Modbus RTU, USS (Siemens), protokół FC (Danfoss) i CAN są różne. Falownik ustawiony na protokół FC nie odpowiada na Modbus, a falownik Siemens może mówić tylko w USS. Najpierw sprawdź parametr protokołu.",
+"v": 3
+},
+"7ac2ed3555a23613": {
+"en": "[1][2]Inverter undervoltage and mains phase loss: how to find the cause[/2][/1][br][3]What an undervoltage or phase loss fault means on a frequency inverter, and how to check supply, fuses, contactors and the input rectifier.[/3]",
+"tr": "[1][2]Niedostateczne napięcie falownika i utrata fazy zasilania: jak znaleźć przyczynę[/2][/1][br][3]Co oznacza błąd niedostatecznego napięcia lub utraty fazy na falowniku, oraz jak sprawdzić zasilanie, bezpieczniki, kontaktory i prostownik wejściowy.[/3]",
+"v": 3
+},
+"41ff4852acaa6171": {
+"en": "[1][2]How to compare VFD parameters and find what changed[/2][/1][br][3]How to find the difference between two parameter sets of a frequency inverter: a drive against a backup, two drives, or a drive against factory settings.[/3]",
+"tr": "[1][2]Jak porównać parametry falownika i znaleźć co się zmieniło[/2][/1][br][3]Jak znaleźć różnicę między dwoma zestawami parametrów falownika: falownik a kopia zapasowa, dwa falowniki lub falownik a ustawienia fabryczne.[/3]",
+"v": 3
+},
+"b4777640c3ede902": {
+"en": "[1][2]Motor runs in the wrong direction after a drive swap: quick fixes[/2][/1][br][3]Why a motor turns the wrong way after a new inverter is fitted and how to fix it safely: swap two phases or change the direction parameter.[/3]",
+"tr": "[1][2]Silnik obraca się w złym kierunku po wymianie falownika: szybkie rozwiązania[/2][/1][br][3]Dlaczego silnik kręci się w złą stronę po zamontowaniu nowego falownika i jak to bezpiecznie naprawić: zamień dwie fazy lub zmień parametr kierunku.[/3]",
+"v": 3
+},
+"df366ccc72b2e924": {
+"en": "A register holds 16 bits. Values larger than that use two registers. Drive manuals list their registers in decimal or hexadecimal, and some number from 0 while others from 1. If you read the wrong parameter, check the offset of 1.",
+"tr": "Rejestr przechowuje 16 bitów. Wartości większe niż to wykorzystują dwa rejestry. Instrukcje do falowników wymieniają ich rejestry w systemie dziesiętnym lub szesnastkowym, a niektóre zaczynają się od 0, inne od 1. Jeśli odczytasz zły parametr, sprawdź przesunięcie o 1.",
+"v": 3
+},
+"83ecf6711d13c838": {
+"en": "[1][2]How to back up VFD parameters (and restore them to a new drive)[/2][/1][br][3]Why a frequency inverter needs a parameter backup, when to take it, what to write down, and how to restore the settings on a replacement drive.[/3]",
+"tr": "[1][2]Jak wykonać kopię zapasową parametrów falownika (i przywrócić je do nowego falownika)[/2][/1][br][3]Dlaczego falownik potrzebuje kopii zapasowej parametrów, kiedy ją zrobić, co zanotować i jak przywrócić ustawienia na zamiennym falowniku.[/3]",
+"v": 3
+},
+"b31c4f71e23c4f0d": {
+"en": "[1][2]Replacing a VFD: a maintenance checklist that avoids the second breakdown[/2][/1][br][3]What to note and check when you swap a frequency inverter: nameplate, parameters, wiring photos, motor data, first run and documentation.[/3]",
+"tr": "[1][2]Wymiana falownika: lista kontrolna konserwacji, która pozwala uniknąć drugiej awarii[/2][/1][br][3]Na co zwrócić uwagę i co sprawdzić podczas wymiany falownika: tabliczka znamionowa, parametry, zdjęcia okablowania, dane silnika, pierwszy rozruch i dokumentacja.[/3]",
+"v": 3
+},
+"bb3e5482bd0c25da": {
+"en": "[1][2]4-20 mA speed reference for a VFD: setup and troubleshooting[/2][/1][br][3]How to set a drive to follow a 4-20 mA speed reference: analog input type, scaling, signal loss behaviour and what to measure when it does not follow.[/3]",
+"tr": "[1][2]Sygnał odniesienia 4-20 mA dla falownika: konfiguracja i rozwiązywanie problemów[/2][/1][br][3]Jak ustawić falownik do podążania za sygnałem odniesienia prędkości 4-20 mA: typ wejścia analogowego, skalowanie, zachowanie w przypadku utraty sygnału i co zmierzyć, gdy nie reaguje.[/3]",
+"v": 3
+},
+"ad23dca745d3e81b": {
+"en": "Po zainstalowaniu APK, Play Protect może poprosić o przeskanowanie pliku lub zablokować instalację, na przykład w sieci firmowej. Następnie zainstaluj przez dane mobilne lub inną sieć, albo wyłącz skanowanie Play Protect podczas instalacji.",
+"tr": "Po zainstalowaniu APK, Play Protect może poprosić o przeskanowanie pliku lub zablokować instalację, na przykład w sieci firmowej. Następnie zainstaluj przez dane mobilne lub inną sieć, albo wyłącz skanowanie Play Protect podczas instalacji.",
+"v": 3
+},
+"37ee7927560e2b1d": {
+"en": "Wybierz jedno źródło i trzymaj się go: wersja ze Sklepu Play i APK z witryny są podpisane inaczej, więc jeden nie może aktualizować drugiego. Aby przełączyć, najpierw wykonaj kopię zapasową w aplikacji, odinstaluj, a następnie zainstaluj drugi.",
+"tr": "Wybierz jedno źródło i trzymaj się go: wersja ze Sklepu Play i APK z witryny są podpisane inaczej, więc jeden nie może aktualizować drugiego. Aby przełączyć, najpierw wykonaj kopię zapasową w aplikacji, odinstaluj, a następnie zainstaluj drugi.",
+"v": 3
+},
+"7b2d9571855cdd19": {
+"en": "Some drives have a USB port on the keypad or the front (mini-USB, micro-USB or USB-B). A USB-C phone with the right cable can talk to the drive directly. If the phone cannot power the drive over USB, power the drive from the mains and use a data cable.",
+"tr": "Niektóre falowniki mają port USB na panelu sterowania lub z przodu (mini-USB, micro-USB lub USB-B). Telefon z USB-C i odpowiednim kablem może komunikować się bezpośrednio z falownikiem. Jeśli telefon nie może zasilić falownika przez USB, podłącz falownik do sieci i użyj kabla danych.",
+"v": 3
+},
+"9da775436e5f9f33": {
+"en": "RS-485 uses a twisted pair. Manufacturers call the two lines A and B, D+ and D-, P and N, or +/-, and they do not agree on which is which. If the drive stays silent, swap the two wires. It cannot damage anything and it fixes a large share of the cases.",
+"tr": "RS-485 wykorzystuje parę skręconą. Producenci nazywają te dwie linie A i B, D+ i D-, P i N lub +/- i nie zgadzają się co do tego, która jest która. Jeśli falownik pozostaje cichy, zamień te dwa przewody. Nie spowoduje to żadnych uszkodzeń i rozwiązuje dużą część problemów.",
+"v": 3
+},
+"05197fda6fda3baa": {
+"en": "[1][2]RS-485 and Modbus RTU wiring for frequency inverters: A/B, termination and settings[/2][/1][br][3]How to wire a USB-RS485 adapter or a gateway to an inverter: A and B, ground, shield, 120 ohm termination, and the three settings that must match.[/3]",
+"tr": "[1][2]RS-485 i Modbus RTU – schemat podłączenia dla falowników: A/B, terminacja i ustawienia[/2][/1][br][3]Jak podłączyć adapter USB-RS485 lub bramę do falownika: A i B, uziemienie, ekran, terminacja 120 omów oraz trzy ustawienia, które muszą być zgodne.[/3]",
+"v": 3
+},
+"ae4622d95a2b9efd": {
+"en": "Short mains dips, a heavy motor starting on the same supply, or a weak transformer cause undervoltage trips that cannot be seen later. A recorded supply voltage over a few days shows it. Some drives can ride through a short dip if the setting is enabled.",
+"tr": "Krótkie spadki napięcia w sieci, uruchomienie silnika o dużym poborze mocy na tym samym zasilaniu lub słaby transformator powodują wyłączenia spowodowane niedostatecznym napięciem, których nie można zobaczyć później. Rejestrowane napięcie zasilania przez kilka dni to ujawni. Niektóre falowniki mogą przetrwać krótki spadek napięcia, jeśli ta opcja jest włączona.",
+"v": 3
+},
+"5b6d33f95db76b3c": {
+"en": "[1][2]VFD not communicating: troubleshooting Modbus, USS and CAN connections[/2][/1][br][3]A short troubleshooting path for inverters that do not answer over RS-485, Modbus, USS or CAN: cable, A/B, settings, termination and what to check on the drive.[/3]",
+"tr": "[1][2]Falownik nie komunikuje się: rozwiązywanie problemów z połączeniami Modbus, USS i CAN[/2][/1][br][3]Krótka ścieżka rozwiązywania problemów dla falowników, które nie odpowiadają przez RS-485, Modbus, USS lub CAN: kabel, A/B, ustawienia, terminacja i co sprawdzić na falowniku.[/3]",
+"v": 3
+},
+"18ba05a1d5bdd6e5": {
+"en": "[1][2]How to connect an Android phone to an inverter: OTG, USB cable or RS-485 adapter[/2][/1][br][3]What you need to connect an Android phone to a frequency inverter: OTG adapter, a USB cable for drives with a USB port, or a USB-RS485 adapter or box.[/3]",
+"tr": "[1][2]Jak podłączyć telefon z Androidem do falownika: OTG, kabel USB lub adapter RS-485[/2][/1][br][3]Co potrzebujesz, aby podłączyć telefon z Androidem do falownika: adapter OTG, kabel USB do falowników z portem USB lub adapter USB-RS485 lub ServMod Box.[/3]",
+"v": 3
+},
+"05c6252fca4f1f1b": {
+"en": "[1][2]Modbus RTU basics for maintenance engineers: registers, function codes and CRC[/2][/1][br][3]A short, practical introduction to Modbus RTU for drives and instruments: slave address, holding registers, function codes 03, 06 and 16, and CRC errors.[/3]",
+"tr": "[1][2]Podstawy Modbus RTU dla inżynierów utrzymania: rejestry, kody funkcji i CRC[/2][/1][br][3]Krótkie, praktyczne wprowadzenie do Modbus RTU dla falowników i przyrządów: adres węzła, rejestry wejściowe, kody funkcji 03, 06 i 16 oraz błędy CRC.[/3]",
+"v": 3
+},
+"011f0269ccf21a50": {
+"en": "Esses passos são para o download direto do APK. O Android mostra alguns avisos para cada aplicativo instalado fora da loja. Se você não quiser nenhum deles, instale pelo Google Play. Em todas as capturas de tela abaixo, a moldura laranja marca o que tocar.",
+"tr": "Te kroki dotyczą bezpośredniego pobierania APK. Android wyświetla kilka ostrzeżeń dla każdej aplikacji zainstalowanej spoza sklepu. Jeśli nie chcesz ich widzieć, zainstaluj ze Sklepu Google Play. Na każdym zrzucie ekranu poniżej pomarańczowa ramka oznacza, co dotknąć.",
+"v": 3
+},
+"6b0d4467ba0bf2b9": {
+"en": "Questi passaggi sono per il download diretto dell'APK. Android mostra alcuni avvisi per ogni app installata al di fuori dello store. Se non vuoi nessuno di essi, installa da Google Play invece. In ogni schermata qui sotto, la cornice arancione indica cosa toccare.",
+"tr": "Te kroki dotyczą bezpośredniego pobierania APK. Android wyświetla kilka ostrzeżeń dla każdej aplikacji zainstalowanej spoza sklepu. Jeśli nie chcesz ich widzieć, zainstaluj ze Sklepu Google Play. Na każdym zrzucie ekranu poniżej pomarańczowa ramka oznacza, co dotknąć.",
+"v": 3
+},
+"d28b7f97702a3c5d": {
+"en": "For drives with an RS-485 port, use a USB-RS485 adapter on the phone (with an OTG adapter if the phone needs one). Use an adapter with a common chip (FTDI, CP210x, CH340 or CH343) and, if you can, an isolated one. Wire A and B to the drive terminals as in the manual.",
+"tr": "Dla falowników z portem RS-485 użyj adaptera USB-RS485 w telefonie (z adapterem OTG, jeśli jest wymagany). Użyj adaptera z popularnym układem scalonym (FTDI, CP210x, CH340 lub CH343) i, jeśli to możliwe, izolowanym. Podłącz A i B do zacisków falownika zgodnie z instrukcją.",
+"v": 3
+},
+"7fc99388eef7c149": {
+"en": "Te kroki dotyczą bezpośredniego pobierania APK. Android wyświetla kilka ostrzeżeń dla każdej aplikacji zainstalowanej spoza sklepu. Jeśli nie chcesz ich widzieć, zainstaluj ze Sklepu Google Play. Na każdym zrzucie ekranu poniżej pomarańczowa ramka oznacza, co dotknąć.",
+"tr": "Te kroki dotyczą bezpośredniego pobierania APK. Android wyświetla kilka ostrzeżeń dla każdej aplikacji zainstalowanej spoza sklepu. Jeśli nie chcesz ich widzieć, zainstaluj ze Sklepu Google Play. Na każdym zrzucie ekranu poniżej pomarańczowa ramka oznacza, co dotknąć.",
+"v": 3
+},
+"672686b79fac2dda": {
+"en": "Dotknij [1]Bezpośrednie pobieranie APK[/1] i poczekaj na plik. Chrome ostrzega, że plik może być szkodliwy, tak jak robi to dla każdego APK. Dotknij [2]Pobierz mimo wszystko[/2]. Jeśli pobrałeś go wcześniej, Chrome pyta \"Pobierz ponownie?\": dotknij [3]Pobierz ponownie[/3].",
+"tr": "Dotknij [1]Bezpośrednie pobieranie APK[/1] i poczekaj na plik. Chrome ostrzega, że plik może być szkodliwy, tak jak robi to dla każdego APK. Dotknij [2]Pobierz mimo wszystko[/2]. Jeśli pobrałeś go wcześniej, Chrome pyta \"Pobierz ponownie?\": dotknij [3]Pobierz ponownie[/3].",
+"v": 3
+},
+"a84744417ce4e53a": {
+"en": "Most drives have a standstill or a rotating autotune that measures stator resistance and sometimes more. Use it when the drive runs a vector mode, when the motor cable is long, or when the motor is a different make from the standard. A rotating autotune needs the motor uncoupled from the load. Follow the manual of your drive.",
+"tr": "Większość falowników ma autotuning w stanie spoczynku lub podczas obrotów, który mierzy rezystancję stojana i czasami więcej. Użyj go, gdy falownik pracuje w trybie wektorowym, gdy kabel silnikowy jest długi lub gdy silnik jest innego producenta niż standardowy. Autotuning podczas obrotów wymaga odłączenia silnika od obciążenia. Postępuj zgodnie z instrukcją obsługi swojego falownika.",
 "v": 3
 }
 }

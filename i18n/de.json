@@ -34375,5 +34375,1845 @@
 "en": "Faça backup, compare, edite, restaure e execute o motor manualmente em inversores de frequência de Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance e Yaskawa, e procure as causas de falhas. Testado em inversores reais: Hitachi L200, WL200 e WJ-C1, Allen-Bradley PowerFlex 40 e 525, Danfoss FC 280, FC 302 e VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 e Siemens MM420 e SIMOVERT P 6SE21. Parcialmente testado: Hitachi WJ200 e SJ200, Danfoss FC 51 e Schneider ATV320. O restante é construído a partir dos manuais e ainda não foi testado em um inversor; cada inversor tem seu próprio status na página de Inversores.",
 "tr": "Erstellen Sie eine Sicherung, vergleichen, bearbeiten, wiederherstellen Sie und steuern Sie den Motor manuell in Frequenzumrichtern von Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance und Yaskawa, und suchen Sie nach Ursachen für Störungen. Getestet an realen Umrichtern: Hitachi L200, WL200 und WJ-C1, Allen-Bradley PowerFlex 40 und 525, Danfoss FC 280, FC 302 und VLT 2800, Lenze 8400 via CAN, Mitsubishi FR-E800 und Siemens MM420 und SIMOVERT P 6SE21. Teilweise getestet: Hitachi WJ200 und SJ200, Danfoss FC 51 und Schneider ATV320. Der Rest basiert auf Handbüchern und wurde noch nicht an einem Umrichter getestet; jeder Umrichter hat seinen eigenen Status auf der Seite Inverter.",
 "v": 3
+},
+"cdd7bb2816b7a8f8": {
+"en": "Setup",
+"tr": "Einrichtung",
+"v": 3
+},
+"20a2a4ea19330a7b": {
+"en": "Fixes",
+"tr": "Behebungen",
+"v": 3
+},
+"5aea12fd289d3fe1": {
+"en": "Causes",
+"tr": "Ursachen",
+"v": 3
+},
+"5165daf49b08b132": {
+"en": "Fitting",
+"tr": "Montage",
+"v": 3
+},
+"62ba118d2b2aed69": {
+"en": "Autotune",
+"tr": "Autotuning",
+"v": 3
+},
+"61b2946469884156": {
+"en": "Checklist",
+"tr": "Prüfliste",
+"v": 3
+},
+"5f74dc0ddee9e7d6": {
+"en": "Registers",
+"tr": "Register",
+"v": 3
+},
+"46d30f01b619edcf": {
+"en": "Afterwards",
+"tr": "Danach",
+"v": 3
+},
+"4f10e4cfdcb5a8e1": {
+"en": "Safe order",
+"tr": "Sichere Bestellung",
+"v": 3
+},
+"78809f276b9e56b5": {
+"en": "CAN drives",
+"tr": "CAN-Umrichter",
+"v": 3
+},
+"3be40669838b8ac0": {
+"en": "More guides",
+"tr": "Weitere Anleitungen",
+"v": 3
+},
+"98a3969604ae00bb": {
+"en": "[1]Guides[/1]",
+"tr": "[1]Anleitungen[/1]",
+"v": 3
+},
+"805c0dc773936fb9": {
+"en": "Swap A and B.",
+"tr": "A und B tauschen.",
+"v": 3
+},
+"8643e286e282010a": {
+"en": "Why it happens",
+"tr": "Ursachen",
+"v": 3
+},
+"f2f7ba316149a99f": {
+"en": "Fixes, in order",
+"tr": "Behebungen, in Reihenfolge",
+"v": 3
+},
+"c2300219ed35c920": {
+"en": "Still no answer",
+"tr": "Immer noch keine Antwort",
+"v": 3
+},
+"811aa7b43b57a45b": {
+"en": "Values to enter",
+"tr": "Eingabewerte",
+"v": 3
+},
+"62264fc11aa6b691": {
+"en": "Common mistakes",
+"tr": "Häufige Fehler",
+"v": 3
+},
+"b16f8e2927a2cb67": {
+"en": "[1]Empfohlen[/1]",
+"tr": "[1]Empfohlen[/1]",
+"v": 3
+},
+"1c634b4e87f1db69": {
+"en": "Typical problems",
+"tr": "Typische Probleme",
+"v": 3
+},
+"47b4baab5a52ae77": {
+"en": "When did it trip?",
+"tr": "Wann ist die Störung aufgetreten?",
+"v": 3
+},
+"cb379cb6b53a948b": {
+"en": "[1]Recommandé[/1]",
+"tr": "[1]Recommandé[/1]",
+"v": 3
+},
+"7e4f586bc9de48ed": {
+"en": "Intermittent trips",
+"tr": "Intermittierende Auslösungen",
+"v": 3
+},
+"a72136f33a89a93c": {
+"en": "A CRC-16 checksum.",
+"tr": "Eine CRC-16 Prüfsumme.",
+"v": 3
+},
+"39835b23962114f6": {
+"en": "[1]Recomendado[/1]",
+"tr": "[1]Empfohlen[/1]",
+"v": 3
+},
+"8fcd4325a52f45c5": {
+"en": "[1]Consigliato[/1]",
+"tr": "[1]Consigliato[/1]",
+"v": 3
+},
+"2cac7ea5a2d42759": {
+"en": "Check in this order",
+"tr": "In dieser Reihenfolge prüfen",
+"v": 3
+},
+"135ebe3664e04f26": {
+"en": "What can go missing",
+"tr": "Was fehlen kann",
+"v": 3
+},
+"9ce3d56e70e0de6e": {
+"en": "2. USB-RS485 adapter",
+"tr": "2. USB-RS485 Adapter",
+"v": 3
+},
+"8a9f7254462ebe3b": {
+"en": "Two wires, two names",
+"tr": "Zwei Drähte, zwei Bezeichnungen",
+"v": 3
+},
+"ec21d12d886b890a": {
+"en": "[1]Rekomendowane[/1]",
+"tr": "[1]Rekomendowane[/1]",
+"v": 3
+},
+"49f12d43c471e2c3": {
+"en": "When to take a backup",
+"tr": "Wann eine Sicherung erstellen",
+"v": 3
+},
+"faa6069d975ab08f": {
+"en": "Three ways to take it",
+"tr": "Drei Möglichkeiten, es zu erledigen",
+"v": 3
+},
+"ea301ef8e3ff3a81": {
+"en": "Check before you start",
+"tr": "Vor dem Start prüfen",
+"v": 3
+},
+"48cf5c9e4efea7da": {
+"en": "Do not mix up the RJ45",
+"tr": "RJ45 nicht verwechseln",
+"v": 3
+},
+"c9744dce31e1b802": {
+"en": "Obtenha no Google Play",
+"tr": "Auf Google Play beziehen",
+"v": 3
+},
+"eb9499749fbc5524": {
+"en": "What a request contains",
+"tr": "Was eine Anfrage enthält",
+"v": 3
+},
+"10621f18f4718052": {
+"en": "Three useful comparisons",
+"tr": "Drei nützliche Vergleiche",
+"v": 3
+},
+"9357a636931a9a9c": {
+"en": "Setting up the new drive",
+"tr": "Einrichten des neuen Umrichters",
+"v": 3
+},
+"d2b07df93c18dbe4": {
+"en": "Settings that must match",
+"tr": "Einstellungen, die übereinstimmen müssen",
+"v": 3
+},
+"53b6a97c9ba6f843": {
+"en": "Scaricalo da Google Play",
+"tr": "Lade es von Google Play herunter",
+"v": 3
+},
+"0f2f9909dc9d1ca2": {
+"en": "1. Drives with a USB port",
+"tr": "1. Umrichter mit USB-Anschluss",
+"v": 3
+},
+"91ef8b890e2584b1": {
+"en": "Before you touch anything",
+"tr": "Bevor Sie etwas berühren",
+"v": 3
+},
+"d2ae56f8a25aa992": {
+"en": "Note the motor nameplate.",
+"tr": "Notieren Sie das Typenschild des Motors.",
+"v": 3
+},
+"9e333b33598f95c4": {
+"en": "Descárgalo en Google Play",
+"tr": "Descárgalo en Google Play",
+"v": 3
+},
+"15b1bee7b9346d73": {
+"en": "How to read the difference",
+"tr": "So lesen Sie den Unterschied",
+"v": 3
+},
+"4ea559cb4d79c57c": {
+"en": "3. A gateway (ServMod Box)",
+"tr": "3. Ein Gateway (ServMod Box)",
+"v": 3
+},
+"b447aa21e9164c93": {
+"en": "[1]A and B.[/1] Swap them.",
+"tr": "[1]A und B.[/1] Vertausche sie.",
+"v": 3
+},
+"eb980c812fc6fd4a": {
+"en": "Disponible sur Google Play",
+"tr": "Erhältlich bei Google Play",
+"v": 3
+},
+"42821095c5d5f4da": {
+"en": "What a good backup contains",
+"tr": "Was eine gute Sicherung enthält",
+"v": 3
+},
+"dcbcf3e589d5e9f4": {
+"en": "If the speed does not follow",
+"tr": "Wenn die Geschwindigkeit nicht folgt",
+"v": 3
+},
+"2f021c86c31db44f": {
+"en": "Mixing 50 Hz and 60 Hz data.",
+"tr": "Mischen von 50 Hz und 60 Hz Daten.",
+"v": 3
+},
+"8e080b439fb33069": {
+"en": "As atualizações vêm da loja.",
+"tr": "Die Aktualisierungen kommen aus dem Store.",
+"v": 3
+},
+"4c3b66cb511c3bfe": {
+"en": "Auf Google Play herunterladen",
+"tr": "Auf Google Play herunterladen",
+"v": 3
+},
+"73e85b268d86fdb4": {
+"en": "The slave address (1 to 247).",
+"tr": "Die Slave-Adresse (1 bis 247).",
+"v": 3
+},
+"1cd4f6f60ab0bb0a": {
+"en": "Ground, shield and termination",
+"tr": "Masse, Schirmung und Abschluss",
+"v": 3
+},
+"b7f41c47a59c37ea": {
+"en": "Lengthen the deceleration ramp.",
+"tr": "Verlängern Sie die Verzögerungsrampe.",
+"v": 3
+},
+"c62e4b090984e1e4": {
+"en": "Updates erfolgen über den Store.",
+"tr": "Updates erfolgen über den Store.",
+"v": 3
+},
+"f19a537f107a0d76": {
+"en": "Guides for maintenance engineers",
+"tr": "Anleitungen für Wartungstechniker",
+"v": 3
+},
+"5c83097f6483a161": {
+"en": "Restoring to a replacement drive",
+"tr": "Wiederherstellen auf einen Ersatz-Frequenzumrichter",
+"v": 3
+},
+"89f6ce0904ae7ec7": {
+"en": "The start address and the count.",
+"tr": "Die Startadresse und die Anzahl.",
+"v": 3
+},
+"be7e1bcd0a8ad4f3": {
+"en": "[1][s1] Download diretto APK[/1]",
+"tr": "[1][s1] Download diretto APK[/1]",
+"v": 3
+},
+"bd4d806468c96b5c": {
+"en": "Aktualizacje pochodzą ze sklepu.",
+"tr": "Aktualizacje pochodzą ze sklepu.",
+"v": 3
+},
+"b41de7012e3f1937": {
+"en": "[1][s1] Direkter APK-Download[/1]",
+"tr": "[1][s1] Direkter APK-Download[/1]",
+"v": 3
+},
+"228e6205526565f3": {
+"en": "On some drives the fault history.",
+"tr": "Bei einigen Umrichtern die Störungsgeschichte.",
+"v": 3
+},
+"e8efdb258007a527": {
+"en": "[1][s1] Download direto do APK[/1]",
+"tr": "[1][s1] APK direkt herunterladen[/1]",
+"v": 3
+},
+"5b24a5b044cb0eea": {
+"en": "[1][s1] Descarga directa del APK[/1]",
+"tr": "[1][s1] APK direkt herunterladen[/1]",
+"v": 3
+},
+"75462861e7b2e8fe": {
+"en": "Si Play Protect bloque l'installation",
+"tr": "Wenn Play Protect die Installation blockiert",
+"v": 3
+},
+"71de6cb8358a34d5": {
+"en": "A data cable, not a charge-only cable.",
+"tr": "Ein Datenkabel, kein Ladekabel.",
+"v": 3
+},
+"b83087408b2a52a2": {
+"en": "Si Play Protect bloquea la instalación",
+"tr": "Wenn Play Protect die Installation blockiert",
+"v": 3
+},
+"958ad9071bf9d705": {
+"en": "Se Play Protect blocca l'installazione",
+"tr": "Se Play Protect blocca l'installazione",
+"v": 3
+},
+"7a4eb4ba872356ca": {
+"en": "Save all parameters first ([1]how[/1]).",
+"tr": "Speichern Sie zuerst alle Parameter ([1]wie[/1]).",
+"v": 3
+},
+"113111ed78c3a7d9": {
+"en": "Power factor, if the drive asks for it.",
+"tr": "Leistungsfaktor, falls der Umrichter danach fragt.",
+"v": 3
+},
+"81d477f4bc4109ee": {
+"en": "[1][s1] Bezpośrednie pobieranie APK[/1]",
+"tr": "[1][s1] Direkter APK-Download[/1]",
+"v": 3
+},
+"09a411af6e63ecf2": {
+"en": "Se o Play Protect bloquear a instalação",
+"tr": "Wenn Play Protect die Installation blockiert",
+"v": 3
+},
+"5ffcb2f8ae963a3a": {
+"en": "Les mises à jour proviennent du magasin.",
+"tr": "Die Updates stammen aus dem Store.",
+"v": 3
+},
+"1b038191e45dda52": {
+"en": "Run unloaded before you couple the motor.",
+"tr": "Lassen Sie den Umrichter vor dem Ankuppeln des Motors unbelastet laufen.",
+"v": 3
+},
+"3590834872c120b8": {
+"en": "Gli aggiornamenti provengono dallo store.",
+"tr": "Gli aggiornamenti provengono dallo store.",
+"v": 3
+},
+"3029008d3bfebd4b": {
+"en": "Add a small filter if the signal is noisy.",
+"tr": "Fügen Sie einen kleinen Filter hinzu, wenn das Signal verrauscht ist.",
+"v": 3
+},
+"e8c4193407642668": {
+"en": "[1][s1] Téléchargement direct de l'APK[/1]",
+"tr": "[1][s1] Téléchargement direct de l'APK[/1]",
+"v": 3
+},
+"760b354323b07640": {
+"en": "[1]Slave address[/1] (1 to 247 for Modbus).",
+"tr": "[1]Slave-Adresse[/1] (1 bis 247 für Modbus).",
+"v": 3
+},
+"76ef8ee3c4abf357": {
+"en": "Las actualizaciones provienen de la tienda.",
+"tr": "Die Aktualisierungen stammen aus dem Shop.",
+"v": 3
+},
+"bc4808397bb5e5ca": {
+"en": "Wenn Play Protect die Installation blockiert",
+"tr": "Wenn Play Protect die Installation blockiert",
+"v": 3
+},
+"f44a0cee0a4eed24": {
+"en": "Move the wires one by one and tick them off.",
+"tr": "Verlegen Sie die Drähte einzeln und haken Sie sie ab.",
+"v": 3
+},
+"f403cd70e7cc11ce": {
+"en": "[1]Baud rate[/1], for example 9600 or 19200.",
+"tr": "[1]Baudrate[/1], zum Beispiel 9600 oder 19200.",
+"v": 3
+},
+"2ea437d7a0b346db": {
+"en": "Set the reference source to the analog input.",
+"tr": "Stellen Sie die Referenzquelle auf den Analog-Eingang ein.",
+"v": 3
+},
+"2b90aef38fcd238a": {
+"en": "The model, the firmware version and the date.",
+"tr": "Das Modell, die Firmware-Version und das Datum.",
+"v": 3
+},
+"3ce26b1cc65dc2ab": {
+"en": "Check the loop supply (24 V) and the polarity.",
+"tr": "Überprüfen Sie die Schleifenspannung (24 V) und die Polarität.",
+"v": 3
+},
+"89205c5e3dd7414b": {
+"en": "Try another address or slow down the baud rate.",
+"tr": "Versuchen Sie eine andere Adresse oder reduzieren Sie die Baudrate.",
+"v": 3
+},
+"28ad934742787356": {
+"en": "Set the communication parameters on the keypad.",
+"tr": "Stellen Sie die Kommunikationsparameter am Bedienfeld ein.",
+"v": 3
+},
+"d5cbbe3ad6d540c6": {
+"en": "See also the [1]drive replacement checklist[/1].",
+"tr": "Siehe auch die [1]Checkliste zum Austausch des Umrichters[/1].",
+"v": 3
+},
+"ed3d91548c955c63": {
+"en": "Inverter overtemperature fault: cooling checklist",
+"tr": "Umrichter-Übertemperaturstörung: Kühlercheckliste",
+"v": 3
+},
+"df92724b9c074d64": {
+"en": "Check the mains voltage against the drive rating.",
+"tr": "Prüfen Sie die Netzspannung gegen die Nennleistung des Umrichters.",
+"v": 3
+},
+"dc1e33f3c17060e6": {
+"en": "Note the nameplate of the drive and of the motor.",
+"tr": "Notieren Sie das Typenschild des Umrichters und des Motors.",
+"v": 3
+},
+"9b2583fb2f71c2c4": {
+"en": "Write down what was different from the old drive.",
+"tr": "Schreiben Sie auf, was sich vom alten Umrichter unterschied.",
+"v": 3
+},
+"d9904f09a00978ac": {
+"en": "The USB permission prompt on the phone: accept it.",
+"tr": "Die USB-Berechtigungsmeldung auf dem Telefon: akzeptieren Sie diese.",
+"v": 3
+},
+"2c4fa1466dadbcf7": {
+"en": "Check the line reactor or filter if one is fitted.",
+"tr": "Überprüfen Sie den Netzreaktor oder Filter, falls vorhanden.",
+"v": 3
+},
+"960fd93da274fd38": {
+"en": "Inverter guides for maintenance engineers - ServMod",
+"tr": "Frequenzumrichter-Anleitungen für Wartungstechniker – ServMod",
+"v": 3
+},
+"569b3e0d2b7112f5": {
+"en": "How to compare VFD parameters and find what changed",
+"tr": "So vergleichen Sie Frequenzumrichterparameter und finden heraus, was geändert wurde",
+"v": 3
+},
+"729cccf160d3596d": {
+"en": "Set the communication parameters and test the link.",
+"tr": "Stellen Sie die Kommunikationsparameter ein und testen Sie die Verbindung.",
+"v": 3
+},
+"d27e9d9f7e436a66": {
+"en": "Check the three settings above on the drive keypad.",
+"tr": "Überprüfen Sie die oben genannten drei Einstellungen am Bedienfeld des Umrichters.",
+"v": 3
+},
+"c7ec006610ef6f2c": {
+"en": "Inverter overcurrent fault: causes and what to check",
+"tr": "Frequenzumrichter-Überstromstörung: Ursachen und zu prüfende Punkte",
+"v": 3
+},
+"9f6b016624f8855c": {
+"en": "Turn the motor shaft by hand. It should move freely.",
+"tr": "Drehen Sie die Motorwelle von Hand. Sie sollte sich frei bewegen.",
+"v": 3
+},
+"8f4085d28b3d5114": {
+"en": "VFD factory reset: what it clears and how to prepare",
+"tr": "Frequenzumrichter auf Werkseinstellungen zurücksetzen: Was gelöscht wird und wie Sie sich vorbereiten",
+"v": 3
+},
+"6b86197017d33418": {
+"en": "Check motor insulation and cable before you power up.",
+"tr": "Überprüfen Sie die Motorisolierung und das Kabel, bevor Sie das Gerät einschalten.",
+"v": 3
+},
+"7b75e7f9b2138390": {
+"en": "Bench-test before you connect to a production machine.",
+"tr": "Testen Sie zuerst am Prüfstand, bevor Sie es an eine Produktionsmaschine anschließen.",
+"v": 3
+},
+"092e067b43182309": {
+"en": "[1]Inverter overtemperature fault: cooling checklist[/1]",
+"tr": "[1]Frequenzumrichter Übertemperatur-Störung: Checkliste zur Kühlung[/1]",
+"v": 3
+},
+"6862646e261f910c": {
+"en": "Short, practical pages written by a maintenance engineer.",
+"tr": "Kurze, praktische Seiten geschrieben von einem Wartungsingenieur.",
+"v": 3
+},
+"ccf11d3ec8bd6e2e": {
+"en": "[1]Download diretto APK[/1] (beta e le ultime correzioni)",
+"tr": "[1]Download diretto APK[/1] (Beta und die neuesten Korrekturen)",
+"v": 3
+},
+"58016f7aa050baa6": {
+"en": "[1]How to compare VFD parameters and find what changed[/1]",
+"tr": "[1]So vergleichen Sie Frequenzumrichterparameter und finden heraus, was sich geändert hat[/1]",
+"v": 3
+},
+"a0be8cf0ea145dd2": {
+"en": "Check the input contactor and its contacts for burn marks.",
+"tr": "Überprüfen Sie den Eingangsschütz und seine Kontakte auf Brandspuren.",
+"v": 3
+},
+"acf9b8de0e2168bb": {
+"en": "Leaving the default motor size of a different power class.",
+"tr": "Beibehaltung der Standardmotorgröße einer anderen Leistungsklasse.",
+"v": 3
+},
+"0afd9da11bbd43d0": {
+"en": "[1]Inverter overcurrent fault: causes and what to check[/1]",
+"tr": "[1]Frequenzumrichter-Überstromstörung: Ursachen und was zu prüfen ist[/1]",
+"v": 3
+},
+"44737b04d0306abb": {
+"en": "[1]VFD factory reset: what it clears and how to prepare[/1]",
+"tr": "[1]Werkseinstellungen des Umrichters zurücksetzen: Was gelöscht wird und wie Sie sich vorbereiten[/1]",
+"v": 3
+},
+"d450e10ed1a1ddaa": {
+"en": "Inverter overtemperature fault: cooling checklist - ServMod",
+"tr": "Frequenzumrichter-Übertemperaturstörung: Kühler-Checkliste - ServMod",
+"v": 3
+},
+"e1840ead3813cdcd": {
+"en": "[1]Download direto do APK[/1] (beta e as últimas correções)",
+"tr": "[1]Direkter APK-Download[/1] (Beta und die neuesten Korrekturen)",
+"v": 3
+},
+"cede6c0695ceb0f1": {
+"en": "4-20 mA speed reference for a VFD: setup and troubleshooting",
+"tr": "4-20 mA Geschwindigkeitsreferenz für einen Frequenzumrichter: Einrichtung und Fehlerbehebung",
+"v": 3
+},
+"5920aa732eb3f09c": {
+"en": "Inverter overvoltage fault on deceleration: causes and fixes",
+"tr": "Frequenzumrichter-Überspannungsstörung beim Abbremsen: Ursachen und Lösungen",
+"v": 3
+},
+"e5efb9be15fefcb7": {
+"en": "How to compare VFD parameters and find what changed - ServMod",
+"tr": "So vergleichen Sie Umrichterparameter und finden heraus, was sich geändert hat - ServMod",
+"v": 3
+},
+"301193906a3a2d40": {
+"en": "VFD motor data and autotune: what to enter from the nameplate",
+"tr": "Frequenzumrichter-Motordaten und Autotune: Was Sie aus dem Typenschild eingeben müssen",
+"v": 3
+},
+"1c7e9ba2261de40a": {
+"en": "Check the shield and keep the cable away from the motor cable.",
+"tr": "Überprüfen Sie die Schirmung und halten Sie das Kabel fern vom Motorkabel.",
+"v": 3
+},
+"be7620329554d8a2": {
+"en": "There are three ways, and the drive decides which one you use.",
+"tr": "Es gibt drei Möglichkeiten, und der Umrichter entscheidet, welche Sie verwenden.",
+"v": 3
+},
+"4c2984e70112b507": {
+"en": "Wiring diagrams for each drive are on the [1]Connect page[/1].",
+"tr": "Anschlusspläne für jeden Umrichter finden Sie auf der Seite [1]Connect[/1].",
+"v": 3
+},
+"de2c058f9b6c9212": {
+"en": "Inverter overcurrent fault: causes and what to check - ServMod",
+"tr": "Umrichter-Überstromstörung: Ursachen und was zu prüfen ist - ServMod",
+"v": 3
+},
+"7061c782f5a670b7": {
+"en": "VFD factory reset: what it clears and how to prepare - ServMod",
+"tr": "Frequenzumrichter auf Werkseinstellungen zurücksetzen: Was gelöscht wird und wie Sie sich vorbereiten - ServMod",
+"v": 3
+},
+"d49caa9251010547": {
+"en": "Ramps, limits and the control source (terminals, keypad, bus).",
+"tr": "Rampen, Grenzwerte und die Steuerung (Klemmen, Bedienfeld, Bus).",
+"v": 3
+},
+"45e0c86fbf130ae0": {
+"en": "How to back up VFD parameters (and restore them to a new drive)",
+"tr": "So erstellen Sie eine Sicherung der Umrichterparameter (und stellen sie auf einem neuen Umrichter wieder her)",
+"v": 3
+},
+"f6a4eaa78ce7aa74": {
+"en": "Google Play und das Google Play Logo sind Marken von Google LLC.",
+"tr": "Google Play und das Google Play Logo sind Marken von Google LLC.",
+"v": 3
+},
+"25cd0cff75d086f3": {
+"en": "An overhauling load (a lowering hoist, a long downhill conveyor).",
+"tr": "Eine überholende Last (ein Absenkaufzug, ein langer Gefälleförderer).",
+"v": 3
+},
+"83b32b4655a1dfa8": {
+"en": "Inverter undervoltage and mains phase loss: how to find the cause",
+"tr": "Frequenzumrichter-Unterspannung und Verlust einer Netzphase: wie man die Ursache findet",
+"v": 3
+},
+"a03934271d4fe5d0": {
+"en": "Motor runs in the wrong direction after a drive swap: quick fixes",
+"tr": "Motor läuft nach einem Umrichtertausch in die falsche Richtung: schnelle Lösungen",
+"v": 3
+},
+"70b906c1fc227f01": {
+"en": "The control wiring uses the direction inputs the other way round.",
+"tr": "Die Steuerverkabelung verwendet die Richtungs­eingänge verkehrt herum.",
+"v": 3
+},
+"47c3eaecebb39600": {
+"en": "Photograph the wiring, the terminals and any jumpers or switches.",
+"tr": "Fotografieren Sie die Verkabelung, die Klemmen und alle Jumper oder Schalter.",
+"v": 3
+},
+"8f44b212089c7437": {
+"en": "Save a new backup of the working drive and file it with the date.",
+"tr": "Speichern Sie eine neue Sicherung des funktionierenden Umrichters und archivieren Sie sie mit dem Datum.",
+"v": 3
+},
+"a39be36941ef40d0": {
+"en": "Use a twisted, shielded pair. Connect the shield at one end only.",
+"tr": "Verwenden Sie ein verdrilltes, abgeschirmtes Aderpaar. Verbinden Sie die Abschirmung nur an einem Ende.",
+"v": 3
+},
+"939b57ff245fb6fe": {
+"en": "[1]Descarga directa del APK[/1] (beta y las últimas correcciones)",
+"tr": "[1]Descarga directa del APK[/1] (beta y las últimas correcciones)",
+"v": 3
+},
+"64daced331da605c": {
+"en": "A deceleration ramp that is too short for the inertia of the load.",
+"tr": "Eine zu kurze Abbremsrampe für die Lastträgheit.",
+"v": 3
+},
+"5c9ccceeec0e6772": {
+"en": "The phase order at the motor terminals differs from the old setup.",
+"tr": "Die Phasenreihenfolge an den Motorklemmen unterscheidet sich von der alten Einrichtung.",
+"v": 3
+},
+"df848a85dd154b70": {
+"en": "[1]Direkter APK-Download[/1] (Beta und aktuellste Fehlerbehebungen)",
+"tr": "[1]Direkter APK-Download[/1] (Beta und aktuellste Fehlerbehebungen)",
+"v": 3
+},
+"08f3d04f200548b1": {
+"en": "[1]Inverter overvoltage fault on deceleration: causes and fixes[/1]",
+"tr": "[1]Frequenzumrichter-Überspannungsstörung beim Abbremsen: Ursachen und Lösungen[/1]",
+"v": 3
+},
+"6fc0c12e87e61f32": {
+"en": "[1]4-20 mA speed reference for a VFD: setup and troubleshooting[/1]",
+"tr": "[1]4-20 mA Geschwindigkeitsreferenz für einen Frequenzumrichter: Einrichtung und Fehlersuche[/1]",
+"v": 3
+},
+"b7b69c2300dd0b97": {
+"en": "[1]Téléchargement direct de l'APK[/1] (bêta et derniers correctifs)",
+"tr": "[1]Téléchargement direct de l'APK[/1] (bêta et derniers correctifs)",
+"v": 3
+},
+"001fbdb822c282e4": {
+"en": "[1]VFD motor data and autotune: what to enter from the nameplate[/1]",
+"tr": "[1]Frequenzumrichter-Motordaten und Autotune: Welche Daten vom Typenschild übernehmen?[/1]",
+"v": 3
+},
+"94ba4337d407b61a": {
+"en": "The communication settings of the drive: address, baud rate, parity.",
+"tr": "Die Kommunikationseinstellungen des Umrichters: Adresse, Baudrate, Parität.",
+"v": 3
+},
+"38e0f42951fe96f7": {
+"en": "Look up the exact code of your drive in the [1]fault code lists[/1].",
+"tr": "Suchen Sie den genauen Fehlercode Ihres Frequenzumrichters in den [1]Fehlercodelisten[/1].",
+"v": 3
+},
+"5dba615ec0a4e843": {
+"en": "Keep the old drive's fault code and cause in the maintenance record.",
+"tr": "Notieren Sie den Fehlercode und die Ursache des alten Umrichters im Wartungsprotokoll.",
+"v": 3
+},
+"10f092347ca3c231": {
+"en": "All parameters of the drive, not only the ones you remember changing.",
+"tr": "Alle Parameter des Umrichters, nicht nur diejenigen, an die Sie sich erinnern, geändert zu haben.",
+"v": 3
+},
+"60a0cefb00c17d59": {
+"en": "4-20 mA speed reference for a VFD: setup and troubleshooting - ServMod",
+"tr": "4-20 mA Sollwert für einen Frequenzumrichter: Einrichtung und Fehlersuche - ServMod",
+"v": 3
+},
+"41c6b57b554d7239": {
+"en": "[1]How to back up VFD parameters (and restore them to a new drive)[/1]",
+"tr": "[1]So sichern Sie Frequenzumrichterparameter (und stellen sie auf einem neuen Umrichter wieder her)[/1]",
+"v": 3
+},
+"1413b71cdda84f66": {
+"en": "Inverter overvoltage fault on deceleration: causes and fixes - ServMod",
+"tr": "Überspannungsfehler des Wechselrichters beim Abbremsen: Ursachen und Lösungen - ServMod",
+"v": 3
+},
+"1e8c4c8aeef926db": {
+"en": "Isolate and lock out. Wait for the DC bus to discharge and measure it.",
+"tr": "Isolieren und verriegeln. Warten Sie, bis sich der Gleichstrombus entladen hat, und messen Sie ihn.",
+"v": 3
+},
+"77545f51d3760c50": {
+"en": "Run unloaded, then loaded. Watch current, direction and the stop ramp.",
+"tr": "Laufprobe ohne Last, dann mit Last. Beobachten Sie Strom, Richtung und die Stopprampe.",
+"v": 3
+},
+"d946c33d6b1e30ef": {
+"en": "Number of poles, if the drive asks for it (it follows from the speed).",
+"tr": "Anzahl der Pole, falls der Umrichter dies abfragt (ergibt sich aus der Drehzahl).",
+"v": 3
+},
+"e6345579f54137d7": {
+"en": "VFD not communicating: troubleshooting Modbus, USS and CAN connections",
+"tr": "Frequenzumrichter kommuniziert nicht: Fehlersuche bei Modbus-, USS- und CAN-Verbindungen.",
+"v": 3
+},
+"5362fb4e7f6e0abe": {
+"en": "Google Play i logo Google Play są znakami towarowymi firmy Google LLC.",
+"tr": "Google Play i Logo Google Play ist eine Marke von Google LLC.",
+"v": 3
+},
+"f43a38c34c5babe6": {
+"en": "Fault codes: [1]all ABB ACS355 fault codes with meaning and checks[/1].",
+"tr": "Störungscodes: [1]alle ABB ACS355 Störungscodes mit Bedeutung und Prüfungen[/1].",
+"v": 3
+},
+"37bbc6f82021ef6d": {
+"en": "Write down the reason for every change you keep, and save a new backup.",
+"tr": "Notieren Sie den Grund für jede Änderung, die Sie beibehalten, und speichern Sie eine neue Sicherung.",
+"v": 3
+},
+"a74a7da770e0b451": {
+"en": "The new drive has a different default for forward and reverse commands.",
+"tr": "Der neue Umrichter hat andere Standardwerte für Vorwärts- und Rückwärtsbefehle.",
+"v": 3
+},
+"c9736d20b9e481a7": {
+"en": "Reset to factory settings first, so no old values hide in the new unit.",
+"tr": "Setzen Sie zuerst auf Werkseinstellungen zurück, damit keine alten Werte in der neuen Einheit verborgen bleiben.",
+"v": 3
+},
+"4658653898e118a6": {
+"en": "VFD motor data and autotune: what to enter from the nameplate - ServMod",
+"tr": "Frequenzumrichter Motordaten und Autotune: was von Typenschild einzugeben ist - ServMod",
+"v": 3
+},
+"cc916d9b56485d60": {
+"en": "Google Play e il logo Google Play sono marchi registrati di Google LLC.",
+"tr": "Google Play und das Google Play-Logo sind eingetragene Marken von Google LLC.",
+"v": 3
+},
+"2ff0a589ad47041f": {
+"en": "Scale: 4 mA = minimum frequency (often 0 Hz), 20 mA = maximum frequency.",
+"tr": "Skala: 4 mA = minimale Frequenz (oft 0 Hz), 20 mA = maximale Frequenz.",
+"v": 3
+},
+"b609ebcbbf917011": {
+"en": "[1]Inverter undervoltage and mains phase loss: how to find the cause[/1]",
+"tr": "[1]Frequenzumrichter-Unterspannung und Phasenausfall im Netz: Ursachen finden[/1]",
+"v": 3
+},
+"5f7ecd5f00549055": {
+"en": "[1]Motor runs in the wrong direction after a drive swap: quick fixes[/1]",
+"tr": "[1]Motor läuft nach einem Umrichtertausch in die falsche Richtung: schnelle Lösungen[/1]",
+"v": 3
+},
+"3de64b8a87c9399e": {
+"en": "Motor data (current, voltage, speed, frequency) and any autotune result.",
+"tr": "Motordaten (Strom, Spannung, Drehzahl, Frequenz) und alle Ergebnisse der Autotune-Funktion.",
+"v": 3
+},
+"856c1e377762570e": {
+"en": "How to back up VFD parameters (and restore them to a new drive) - ServMod",
+"tr": "So sichern Sie Parameter von Frequenzumrichtern (und stellen sie auf einem neuen Umrichter wieder her) – ServMod",
+"v": 3
+},
+"08806926d3a8bb68": {
+"en": "After every change that is a keeper, with a note of what changed and why.",
+"tr": "Nach jeder Änderung, die beibehalten werden soll, mit einer Notiz darüber, was geändert wurde und warum.",
+"v": 3
+},
+"6950a39c48f67f3b": {
+"en": "High mains voltage, especially at night when the load on the grid is low.",
+"tr": "Hohe Netzspannung, insbesondere nachts bei geringer Last im Stromnetz.",
+"v": 3
+},
+"5a5c0836e7a84ab7": {
+"en": "Tighten the terminals. A loose input terminal causes intermittent faults.",
+"tr": "Ziehen Sie die Klemmen fest. Eine lose Eingangsklemme verursacht intermittierende Störungen.",
+"v": 3
+},
+"32af82997ed5e380": {
+"en": "Replacing a VFD: a maintenance checklist that avoids the second breakdown",
+"tr": "Austausch eines Frequenzumrichters: eine Wartungscheckliste, um den zweiten Ausfall zu vermeiden",
+"v": 3
+},
+"362e2c13380fdc82": {
+"en": "Regional defaults. Some drives load 60 Hz and 460 V values after a reset.",
+"tr": "Regionale Voreinstellungen. Einige Umrichter laden nach einem Reset 60 Hz- und 460 V-Werte.",
+"v": 3
+},
+"75ccc1caf7050d4b": {
+"en": "Isolate the drive and lock out. Disconnect the motor cable from the drive.",
+"tr": "Trennen Sie den Umrichter vom Stromnetz und sperren Sie ihn ab. Trennen Sie das Motorkabel vom Umrichter.",
+"v": 3
+},
+"d96e4ed8060c57c0": {
+"en": "A braking resistor or brake chopper that is missing, too small, or damaged.",
+"tr": "Ein fehlender, zu kleiner oder beschädigter Bremswiderstand oder Bremschopper.",
+"v": 3
+},
+"4a0d69d871113a0e": {
+"en": "Inverter undervoltage and mains phase loss: how to find the cause - ServMod",
+"tr": "Unterspannung des Wechselrichters und Verlust einer Netzphase: So finden Sie die Ursache - ServMod",
+"v": 3
+},
+"a30f13f787c6db78": {
+"en": "Motor runs in the wrong direction after a drive swap: quick fixes - ServMod",
+"tr": "Motor läuft nach einem Umrichtertausch in die falsche Richtung: schnelle Lösungen - ServMod",
+"v": 3
+},
+"49ed796a6e876654": {
+"en": "Google Play et le logo Google Play sont des marques déposées de Google LLC.",
+"tr": "Google Play und das Google Play-Logo sind eingetragene Marken von Google LLC.",
+"v": 3
+},
+"277e78c07bcc2bce": {
+"en": "[1]Bezpośrednie pobieranie pliku APK[/1] (wersja beta i najnowsze poprawki)",
+"tr": "[1]Direkter APK-Download[/1] (Beta-Version und neueste Korrekturen)",
+"v": 3
+},
+"26f3e90b13fe77ab": {
+"en": "A line about the control: terminals, fieldbus, run source, reference source.",
+"tr": "Informationen zur Steuerung: Klemmen, Feldbus, Laufquelle, Referenzquelle.",
+"v": 3
+},
+"2dbd4680c7519cd7": {
+"en": "Fault codes: [1]all Danfoss VLT 2800 fault codes with meaning and checks[/1].",
+"tr": "Störungscodes: [1]Alle Danfoss VLT 2800 Störungscodes mit Bedeutung und Prüfungen[/1].",
+"v": 3
+},
+"4f90d065ccf9e6a8": {
+"en": "[1]VFD not communicating: troubleshooting Modbus, USS and CAN connections[/1]",
+"tr": "[1]Frequenzumrichter kommuniziert nicht: Fehlersuche bei Modbus-, USS- und CAN-Verbindungen[/1]",
+"v": 3
+},
+"d01cee5642c7c863": {
+"en": "Right after commissioning, when the drive runs the machine the way it should.",
+"tr": "Direkt nach der Inbetriebnahme, wenn der Umrichter die Maschine wie erwartet betreibt.",
+"v": 3
+},
+"9834e64396fd786e": {
+"en": "Look first at motor data, ramps, limits and the control and reference source.",
+"tr": "Überprüfen Sie zuerst Motordaten, Ramps, Grenzen sowie die Steuerungs- und Referenzquelle.",
+"v": 3
+},
+"bcfa918bfc5c57f4": {
+"en": "Check the fuses and the breaker. A blown fuse often leaves one phase missing.",
+"tr": "Prüfen Sie die Sicherungen und den Leitungsschutzschalter. Eine durchgebrannte Sicherung führt oft zum Verlust einer Phase.",
+"v": 3
+},
+"29c329277dedea51": {
+"en": "Looking for the meaning of a code? See the [1]fault codes[/1] for your drive.",
+"tr": "Suchen Sie nach der Bedeutung eines Codes? Sehen Sie sich die [1]Störungscodes[/1] für Ihren Umrichter an.",
+"v": 3
+},
+"30e6875c43b1fa43": {
+"en": "On most drives the new communication settings only apply after a power cycle.",
+"tr": "Bei den meisten Umrichtern werden die neuen Kommunikationseinstellungen erst nach einem Neustart wirksam.",
+"v": 3
+},
+"e68bcf3cef330bfd": {
+"en": "Google Play e o logotipo do Google Play são marcas registradas da Google LLC.",
+"tr": "Google Play und das Google Play Logo sind eingetragene Marken von Google LLC.",
+"v": 3
+},
+"35b3a9cd9523aa6f": {
+"en": "Modbus RTU basics for maintenance engineers: registers, function codes and CRC",
+"tr": "Modbus RTU Grundlagen für Wartungsingenieure: Register, Funktionscodes und CRC",
+"v": 3
+},
+"ad5515aae08ec60f": {
+"en": "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+"tr": "Google Play y el logotipo de Google Play son marcas comerciales de Google LLC.",
+"v": 3
+},
+"8981d0218591f5d4": {
+"en": "Before any change: a new ramp, a new motor, a firmware update, a factory reset.",
+"tr": "Vor jeder Änderung: eine neue Anfahrrampe, ein neuer Motor, ein Firmware-Update, ein Werksreset.",
+"v": 3
+},
+"cba680a0a7cf4164": {
+"en": "Lengthen the acceleration and deceleration ramps and see if the trip goes away.",
+"tr": "Verlängern Sie die Beschleunigungs- und Abbremsrampen und prüfen Sie, ob der Fehler dadurch behoben wird.",
+"v": 3
+},
+"708d0422b88755b6": {
+"en": "[1]Replacing a VFD: a maintenance checklist that avoids the second breakdown[/1]",
+"tr": "[1]Austausch eines Frequenzumrichters: eine Wartungscheckliste zur Vermeidung des zweiten Ausfalls[/1]",
+"v": 3
+},
+"7ca4b7c9886859ce": {
+"en": "How to connect an Android phone to an inverter: OTG, USB cable or RS-485 adapter",
+"tr": "So verbinden Sie ein Android-Telefon mit einem Umrichter: OTG, USB-Kabel oder RS-485-Adapter",
+"v": 3
+},
+"3e81a78d37d3d30a": {
+"en": "If the drive trips with the motor disconnected, the output stage may be damaged.",
+"tr": "Wenn der Umrichter mit abgeklemmtem Motor auslöst, kann die Ausgangsstufe beschädigt sein.",
+"v": 3
+},
+"8faaf56a374edee5": {
+"en": "VFD not communicating: troubleshooting Modbus, USS and CAN connections - ServMod",
+"tr": "Frequenzumrichter kommuniziert nicht: Fehlersuche bei Modbus-, USS- und CAN-Verbindungen – ServMod",
+"v": 3
+},
+"8aaa44e1cc4fda30": {
+"en": "Fault codes: [1]all Siemens SINAMICS V20 fault codes with meaning and checks[/1].",
+"tr": "Störungscodes: [1]Alle Siemens SINAMICS V20 Störungscodes mit Bedeutung und Prüfungen[/1].",
+"v": 3
+},
+"d38a86ecf473a978": {
+"en": "[1]Drive against its own backup.[/1] Shows every change since the last good state.",
+"tr": "[1]Umrichter gegen seine eigene Sicherung.[/1] Zeigt jede Änderung seit dem letzten guten Zustand an.",
+"v": 3
+},
+"6a3c0239e41e63ab": {
+"en": "Replacing a VFD: a maintenance checklist that avoids the second breakdown - ServMod",
+"tr": "Austausch eines Frequenzumrichters: eine Wartungscheckliste, die einen zweiten Ausfall vermeidet – ServMod",
+"v": 3
+},
+"7effe68e3fb7278d": {
+"en": "RS-485 and Modbus RTU wiring for frequency inverters: A/B, termination and settings",
+"tr": "RS-485- und Modbus RTU-Verkabelung für Frequenzumrichter: A/B, Abschluss und Einstellungen",
+"v": 3
+},
+"e434cb5ebef9d039": {
+"en": "Enter the motor data, then write the saved parameters or set the application again.",
+"tr": "Geben Sie die Motordaten ein, schreiben Sie dann die gespeicherten Parameter oder setzen Sie die Anwendung erneut.",
+"v": 3
+},
+"66742860b846c35a": {
+"en": "Fault codes: [1]all Siemens MICROMASTER 420 fault codes with meaning and checks[/1].",
+"tr": "Störungscodes: [1]Alle Siemens MICROMASTER 420 Störungscodes mit Bedeutung und Prüfungen[/1].",
+"v": 3
+},
+"f010d183da849a29": {
+"en": "[1]Modbus RTU basics for maintenance engineers: registers, function codes and CRC[/1]",
+"tr": "[1]Modbus RTU Grundlagen für Wartungstechniker: Register, Funktionscodes und CRC[/1]",
+"v": 3
+},
+"3295d9472afecefb": {
+"en": "Fault codes: [1]all Allen-Bradley PowerFlex 40 fault codes with meaning and checks[/1].",
+"tr": "Störungscodes: [1]alle Allen-Bradley PowerFlex 40 Störungscodes mit Bedeutung und Prüfungen[/1].",
+"v": 3
+},
+"77c7ec68a4d0300f": {
+"en": "[1]How to connect an Android phone to an inverter: OTG, USB cable or RS-485 adapter[/1]",
+"tr": "[1]So verbinden Sie ein Android-Telefon mit einem Umrichter: OTG, USB-Kabel oder RS-485-Adapter[/1]",
+"v": 3
+},
+"8b6446bb3eb86dc1": {
+"en": "Modbus RTU basics for maintenance engineers: registers, function codes and CRC - ServMod",
+"tr": "Modbus RTU Grundlagen für Wartungstechniker: Register, Funktionscodes und CRC - ServMod",
+"v": 3
+},
+"ebabf05a8dc77adb": {
+"en": "Entering the 400 V current for a motor wired in delta for 230 V, or the other way round.",
+"tr": "Eingabe des Stroms von 400 V für einen in Stern geschalteten Motor für 230 V oder umgekehrt.",
+"v": 3
+},
+"455bb9fc0353ccab": {
+"en": "Fault codes: [1]all Mitsubishi FR-D700 / FR-E700 fault codes with meaning and checks[/1].",
+"tr": "Störungscodes: [1]alle Mitsubishi FR-D700 / FR-E700 Störungscodes mit Bedeutung und Prüfungen[/1].",
+"v": 3
+},
+"1b73d41c5a8d14ad": {
+"en": "Check motor data against the nameplate, then run the motor unloaded before you couple it.",
+"tr": "Überprüfen Sie die Motordaten anhand des Typenschilds, bevor Sie den Motor unbelastet laufen lassen, bevor Sie ihn anklemmen.",
+"v": 3
+},
+"c73281a43a5474c5": {
+"en": "[1]RS-485 and Modbus RTU wiring for frequency inverters: A/B, termination and settings[/1]",
+"tr": "[1]RS-485 und Modbus RTU Verdrahtung für Frequenzumrichter: A/B, Abschluss und Einstellungen[/1]",
+"v": 3
+},
+"3eef212e4a4ac860": {
+"en": "How to connect an Android phone to an inverter: OTG, USB cable or RS-485 adapter - ServMod",
+"tr": "So verbinden Sie ein Android-Telefon mit einem Frequenzumrichter: OTG, USB-Kabel oder RS-485-Adapter – ServMod",
+"v": 3
+},
+"e462fd97b291ba26": {
+"en": "Always isolate and wait for the DC bus to discharge before you measure inside the cabinet.",
+"tr": "Isolieren Sie immer und warten Sie, bis sich der DC-Bus entladen hat, bevor Sie im Schaltschrank messen.",
+"v": 3
+},
+"4c04bebcbbb7ab18": {
+"en": "Ignore live values and counters that change by themselves (run time, energy, temperatures).",
+"tr": "Ignorieren Sie Live-Werte und Zähler, die sich von selbst ändern (Laufzeit, Energie, Temperaturen).",
+"v": 3
+},
+"0ef463147e25eda0": {
+"en": "Decide what happens when the signal is lost (below 4 mA): stop, run at a set speed or fault.",
+"tr": "Entscheiden Sie, was passieren soll, wenn das Signal verloren geht (unter 4 mA): Stoppen, mit einer festgelegten Geschwindigkeit laufen oder Störung.",
+"v": 3
+},
+"54e281114049b34e": {
+"en": "Compare the motor data in the drive with the nameplate (current, voltage, frequency, speed).",
+"tr": "Vergleichen Sie die Motordaten im Frequenzumrichter mit dem Typenschild (Strom, Spannung, Frequenz, Drehzahl).",
+"v": 3
+},
+"b72ec43c8189ed06": {
+"en": "Check the communication parameters, because a changed address or format explains a dead link.",
+"tr": "Überprüfen Sie die Kommunikationsparameter, da eine geänderte Adresse oder Format einen fehlgeschlagenen Link erklären kann.",
+"v": 3
+},
+"b6693b2b08066749": {
+"en": "RS-485 and Modbus RTU wiring for frequency inverters: A/B, termination and settings - ServMod",
+"tr": "RS-485- und Modbus RTU-Verkabelung für Frequenzumrichter: A/B, Abschluss und Einstellungen – ServMod",
+"v": 3
+},
+"d66b0a702462d97f": {
+"en": "Go in this order. Each step takes a minute, and the cause is nearly always in the first five.",
+"tr": "Gehen Sie in dieser Reihenfolge vor. Jeder Schritt dauert eine Minute, und die Ursache liegt fast immer in den ersten fünf.",
+"v": 3
+},
+"a0ae56bd5a2867b9": {
+"en": "Write the saved file. Compare the drive with the file afterwards and look at every difference.",
+"tr": "Schreiben Sie die gespeicherte Datei. Vergleichen Sie den Umrichter anschließend mit der Datei und achten Sie auf jede Abweichung.",
+"v": 3
+},
+"b3f74a64719e11f6": {
+"en": "[1]Working drive against a replacement.[/1] Shows what is missing before you start the machine.",
+"tr": "[1]Funktionierender Umrichter gegen ein Ersatzgerät.[/1] Zeigt, was fehlt, bevor Sie die Maschine starten.",
+"v": 3
+},
+"c936fbc3e8c7c510": {
+"en": "Overcurrent is the most common drive trip. The moment it happens tells you where to look first.",
+"tr": "Überstrom ist die häufigste Ursache für eine Auslösung des Umrichters. Der Zeitpunkt der Auslösung zeigt Ihnen, wo Sie zuerst suchen sollten.",
+"v": 3
+},
+"373f5931a843c256": {
+"en": "[1]Control input.[/1] Check which input means forward and which reverse, and what the PLC sends.",
+"tr": "[1]Steuereingang.[/1] Prüfen Sie, welcher Eingang Vorwärts und welcher Rückwärts bedeutet, und was die SPS sendet.",
+"v": 3
+},
+"3833ff5de2e65fb6": {
+"en": "The [1]connection[/1] (star or delta) that matches the voltage on the nameplate for your supply.",
+"tr": "Die [1]Schaltung[/1] (Stern oder Delta), die der Spannung auf dem Typenschild für Ihre Stromversorgung entspricht.",
+"v": 3
+},
+"8d5986de2c88436d": {
+"en": "[1]At constant speed:[/1] a sudden load change, a jam, a failing bearing, a motor or cable fault.",
+"tr": "[1]Bei konstanter Drehzahl:[/1] eine plötzliche Laständerung, ein Blockieren, ein defektes Lager, eine Motor- oder Kabelstörung.",
+"v": 3
+},
+"d77de9de39f5d44d": {
+"en": "A new drive, the same wires, and the motor turns backwards. It is annoying and it is easy to fix.",
+"tr": "Ein neuer Umrichter, die gleichen Leitungen und der Motor dreht sich rückwärts. Es ist ärgerlich und lässt sich leicht beheben.",
+"v": 3
+},
+"1961b96326d78e84": {
+"en": "Enter the motor data from the nameplate, then write the backup or set the application parameters.",
+"tr": "Geben Sie die Motordaten vom Typenschild ein, schreiben Sie dann die Sicherung oder setzen Sie die Anwendungsparameter.",
+"v": 3
+},
+"ccbac649f9f83cb3": {
+"en": "The drive controls the motor from a model. The model is only as good as the motor data you enter.",
+"tr": "Der Frequenzumrichter steuert den Motor anhand eines Modells. Das Modell ist nur so gut wie die eingegebenen Motordaten.",
+"v": 3
+},
+"a3d3665314ae7ca1": {
+"en": "After a drive swap, motor data is the first thing to check: see the [1]replacement checklist[/1].",
+"tr": "Nach einem Austausch des Umrichters sind die Motordaten das Erste, was Sie überprüfen sollten: siehe [1]die Checkliste für den Austausch[/1].",
+"v": 3
+},
+"b35de885305f73c5": {
+"en": "Save the parameters of the old drive if it still talks (see [1]how to back up VFD parameters[/1]).",
+"tr": "Speichern Sie die Parameter des alten Frequenzumrichters, falls er noch funktioniert (siehe [1]wie man VFD-Parameter sichert[/1]).",
+"v": 3
+},
+"d110b8a539648175": {
+"en": "[1]Fan.[/1] Does the fan run? Is it noisy, slow or stopped? Fans wear out and are cheap to replace.",
+"tr": "[1]Lüfter.[/1] Läuft der Lüfter? Ist er laut, langsam oder steht er still? Lüfter verschleißen und sind günstig zu ersetzen.",
+"v": 3
+},
+"402e1e3a234732de": {
+"en": "Check that the resistor and its wiring are intact. Measure its resistance with the supply isolated.",
+"tr": "Überprüfen Sie, ob der Widerstand und seine Verkabelung intakt sind. Messen Sie seinen Widerstand bei ausgeschalteter Stromversorgung.",
+"v": 3
+},
+"09e887524fbbe157": {
+"en": "Measure the current in series with the loop, or the voltage across the input resistor if you know it.",
+"tr": "Messen Sie den Strom in Reihe mit der Schleife oder die Spannung über den Eingangswiderstand, falls bekannt.",
+"v": 3
+},
+"f649df6eb34fa9a3": {
+"en": "Fit the same model if you can. If not, compare ratings, the control terminals and the fieldbus option.",
+"tr": "Verwenden Sie nach Möglichkeit das gleiche Modell. Wenn nicht, vergleichen Sie Nennwerte, Steuerklemmen und Feldbusoptionen.",
+"v": 3
+},
+"a3ca17120caea417": {
+"en": "[1]No answer:[/1] A and B swapped, wrong address, baud rate or parity. See [2]the wiring checklist[/2].",
+"tr": "[1]Keine Antwort:[/1] A und B vertauscht, falsche Adresse, Baudrate oder Parität. Siehe [2]die Checkliste für die Verkabelung[/2].",
+"v": 3
+},
+"5f8052f2413160fd": {
+"en": "Check that the drive allows control over the bus, and that the local/remote setting is not blocking it.",
+"tr": "Überprüfen Sie, ob der Frequenzumrichter die Steuerung über den Bus zulässt und ob die lokale/Fernschaltung dies nicht blockiert.",
+"v": 3
+},
+"12493932118cf87c": {
+"en": "[1]Rated power[/1] (kW or hp), [2]voltage[/2], [3]current[/3], [4]frequency[/4] and [5]speed[/5] (rpm).",
+"tr": "[1]Nennleistung[/1] (kW oder PS), [2]Spannung[/2], [3]Stromstärke[/3], [4]Frequenz[/4] und [5]Drehzahl[/5] (U/min).",
+"v": 3
+},
+"565d0760cfca57a5": {
+"en": "[1]Noise.[/1] Keep the data cable away from motor cables. A shielded pair, shield connected at one end.",
+"tr": "[1]Störungen.[/1] Halten Sie das Datenkabel fern von Motorkabeln. Verwenden Sie ein abgeschirmtes Adernpaar mit geerdeter Schirmung an einem Ende.",
+"v": 3
+},
+"903c1ba5f52633e0": {
+"en": "\"It worked yesterday\" is a common sentence. A parameter comparison turns it into a list of what changed.",
+"tr": "\"Es hat gestern noch funktioniert\" ist ein häufiger Satz. Ein Parametervergleich macht daraus eine Liste der Änderungen.",
+"v": 3
+},
+"14db591ed4e4fbf9": {
+"en": "General information. Check the manual of your drive, and work on live equipment only if you are qualified.",
+"tr": "Allgemeine Informationen. Lesen Sie die Bedienungsanleitung Ihres Frequenzumrichters und arbeiten Sie nur dann an spannungsführenden Geräten, wenn Sie dafür qualifiziert sind.",
+"v": 3
+},
+"62f8491879d6f772": {
+"en": "[1]At start, instantly:[/1] a short circuit or earth fault in the cable or motor, or a failed output stage.",
+"tr": "[1]Beim Start, sofort:[/1] ein Kurzschluss oder Erdschluss im Kabel oder Motor, oder eine defekte Ausgangsstufe.",
+"v": 3
+},
+"d94d2733a68fd2e1": {
+"en": "Check the cable length. Long cables add charging current. An output reactor or a dV/dt filter may be needed.",
+"tr": "Überprüfen Sie die Kabellänge. Lange Kabel erhöhen den Ladestrom. Ein Ausgangsreaktor oder ein dV/dt-Filter kann erforderlich sein.",
+"v": 3
+},
+"bc340d845760b9a3": {
+"en": "[1]Sensor.[/1] A wrong reading is rare, but a drive that trips cold with a good fan may have a failed sensor.",
+"tr": "[1]Sensor.[/1] Eine falsche Messung ist selten, aber ein Frequenzumrichter, der mit gutem Lüfter kalt auslöst, könnte einen defekten Sensor haben.",
+"v": 3
+},
+"cf09332c3edc0e29": {
+"en": "Many drives lose the fault history when they are reset to factory settings. Save the [1]parameters[/1] first.",
+"tr": "Viele Frequenzumrichter verlieren die Störungsgeschichte, wenn sie auf Werkseinstellungen zurückgesetzt werden. Speichern Sie zuerst die [1]Parameter[/1].",
+"v": 3
+},
+"95a6470be32b47bd": {
+"en": "[1]Writes do nothing:[/1] some parameters only change when the drive is stopped, and some need a power cycle.",
+"tr": "[1]Schreibvorgänge ohne Wirkung:[/1] Einige Parameter ändern sich nur, wenn der Umrichter angehalten ist, und einige benötigen einen Neustart.",
+"v": 3
+},
+"70721dd0c107d208": {
+"en": "Check the frequency limits, and whether another reference source (keypad, bus, multi-speed input) has priority.",
+"tr": "Überprüfen Sie die Frequenzgrenzwerte und ob eine andere Referenzquelle (Bedienfeld, Bus, Mehrgeschwindigkeits-Eingang) Priorität hat.",
+"v": 3
+},
+"ec692787338f4a4d": {
+"en": "Set the communication parameters on the keypad first (address, baud rate, parity) so you can talk to the drive.",
+"tr": "Stellen Sie zuerst die Kommunikationsparameter am Bedienfeld ein (Adresse, Baudrate, Parität), damit Sie mit dem Umrichter kommunizieren können.",
+"v": 3
+},
+"787a476ce8a19c8f": {
+"en": "[1]Data format:[/1] data bits, parity and stop bits, for example 8-N-1 or 8-E-1. This is the one people forget.",
+"tr": "[1]Datenformat:[/1] Datenbits, Parität und Stoppbits, zum Beispiel 8-N-1 oder 8-E-1. Das vergessen viele.",
+"v": 3
+},
+"7c7e5772f30147ba": {
+"en": "Measure insulation of the motor and cable to earth, and resistance between the phases. All three should be equal.",
+"tr": "Messen Sie die Isolation des Motors und Kabels zur Erde sowie den Widerstand zwischen den Phasen. Alle drei sollten gleich sein.",
+"v": 3
+},
+"322dee45bf39d704": {
+"en": "Check fault history: a drive that failed from an earth fault or a locked motor will fail the new one the same way.",
+"tr": "Überprüfen Sie die Fehlerhistorie: Ein Umrichter, der aufgrund eines Erdschlusses oder eines blockierten Motors ausgefallen ist, wird auch den neuen Umrichter auf dieselbe Weise beschädigen.",
+"v": 3
+},
+"d185e957ea873c83": {
+"en": "Heat is the main enemy of a drive. Most overtemperature trips come from a blocked path for air, not from the drive.",
+"tr": "Wärme ist der Hauptfeind eines Umrichters. Die meisten Übertemperatur-Auslösungen entstehen durch einen blockierten Luftstrom, nicht durch den Umrichter selbst.",
+"v": 3
+},
+"6209d6a5c14f413f": {
+"en": "A function code: [1]03[/1] reads holding registers, [2]06[/2] writes one register, [3]16[/3] (0x10) writes several.",
+"tr": "Ein Funktionscode: [1]03[/1] liest Halte-Register, [2]06[/2] schreibt ein Register, [3]16[/3] (0x10) schreibt mehrere.",
+"v": 3
+},
+"80f149dd02489e57": {
+"en": "[1]Two phases.[/1] Isolate and lock out the drive. Swap any two of the three motor leads, at the drive or the motor.",
+"tr": "[1]Zwei Phasen.[/1] Trennen und sperren Sie den Frequenzumrichter. Vertauschen Sie zwei der drei Motorleitungen, entweder am Umrichter oder am Motor.",
+"v": 3
+},
+"8c6d8704c1c8e79b": {
+"en": "Always isolate and lock out the supply before you open a drive or touch the wiring. Wait for the DC bus to discharge.",
+"tr": "Trennen Sie immer die Stromversorgung und sperren Sie sie ab, bevor Sie einen Frequenzumrichter öffnen oder die Verkabelung berühren. Warten Sie, bis sich der DC-Bus entlädt.",
+"v": 3
+},
+"07804442cd76135c": {
+"en": "[1]Cable.[/1] Check continuity of both wires. Look for a corroded plug, a crushed cable or a wire in the wrong terminal.",
+"tr": "[1]Kabel.[/1] Prüfen Sie die Durchgangsprüfung beider Drähte. Suchen Sie nach einem korrodierten Stecker, einem gequetschten Kabel oder einem Draht in der falschen Klemme.",
+"v": 3
+},
+"c73e2cebe8e9bb67": {
+"en": "Do the reset with the motor stopped, and with the drive safe to run (nothing connected that can hurt anyone if it starts).",
+"tr": "Führen Sie den Reset mit dem angehaltenen Motor durch und wenn der Frequenzumrichter sicher zu betreiben ist (nichts angeschlossen, das jemanden verletzen könnte, falls er startet).",
+"v": 3
+},
+"8be82ac7ca681b10": {
+"en": "[1]Ambient temperature.[/1] Check the cabinet temperature. Check the rated ambient in the manual, and the derating above it.",
+"tr": "[1]Umgebungstemperatur.[/1] Überprüfen Sie die Temperatur des Schaltschranks. Überprüfen Sie die zulässige Umgebungstemperatur im Handbuch und die Entwertung darüber.",
+"v": 3
+},
+"c4471f074b6d0732": {
+"en": "ServMod handles the register maps of the [1]supported drives[/1] for you, and shows the raw reply when something goes wrong.",
+"tr": "ServMod verwaltet die Registerbelegungen der [1]unterstützten Frequenzumrichter[/1] für Sie und zeigt die rohe Antwort an, wenn etwas schiefgeht.",
+"v": 3
+},
+"01f2c520c18d6b33": {
+"en": "Confirm the adapter chip is supported by the phone (FTDI, CP210x, CH340 and CH343 work well) and that you used a data cable.",
+"tr": "Bestätigen Sie, dass der Adapterchip vom Telefon unterstützt wird (FTDI, CP210x, CH340 und CH343 funktionieren gut) und dass Sie ein Datenkabel verwendet haben.",
+"v": 3
+},
+"cabbc06296413e1d": {
+"en": "[1]Clearance.[/1] Leave the free space around the drive that the manual asks for. A second drive right above warms the first.",
+"tr": "[1]Freiraum.[/1] Halten Sie den vom Handbuch geforderten Freiraum um den Umrichter ein. Ein zweiter Umrichter direkt darüber erwärmt den ersten.",
+"v": 3
+},
+"4fa6efa895de9868": {
+"en": "Fit a braking resistor and enable the brake chopper in the drive. Size the resistor and its power from the manual of the drive.",
+"tr": "Montieren Sie einen Bremswiderstand und aktivieren Sie den Bremssteller im Umrichter. Dimensionieren Sie den Widerstand und seine Leistung anhand des Handbuchs des Umrichters.",
+"v": 3
+},
+"8245eeb9b1d14308": {
+"en": "[1]CRC error:[/1] noise, a wrong parity setting, or a response that is cut short. Slow down the baud rate and check the shield.",
+"tr": "[1]CRC-Fehler:[/1] Störungen, eine falsche Paritätseinstellung oder eine abgekürzte Antwort. Verlangsamen Sie die Baudrate und prüfen Sie die Schirmung.",
+"v": 3
+},
+"cce3f1df19c3ad4f": {
+"en": "Which motor nameplate values a drive needs, why wrong motor data causes overcurrent and poor control, and when to use autotune.",
+"tr": "Welche Motorleistungsdaten ein Umrichter benötigt, warum falsche Motordaten zu Überstrom und schlechter Regelung führen und wann Autotune verwendet werden sollte.",
+"v": 3
+},
+"395d32d92a22a7b5": {
+"en": "[1]During deceleration:[/1] the ramp is too short for the inertia, or a mechanical brake is closing while the drive still drives.",
+"tr": "[1]Während der Verzögerung:[/1] Die Rampe ist für die Trägheit zu kurz oder eine mechanische Bremse schließt, während der Umrichter noch läuft.",
+"v": 3
+},
+"121dd0fb44ee415d": {
+"en": "[1]Termination and ground.[/1] Terminator at the two ends only. A common reference between adapter and drive helps on long lines.",
+"tr": "[1]Abschluss und Masse.[/1] Abschluss nur an den beiden Enden. Eine gemeinsame Referenz zwischen Adapter und Umrichter hilft bei langen Leitungen.",
+"v": 3
+},
+"d28f1690cf94cf2b": {
+"en": "[1]Adapter and phone.[/1] A charge-only cable, a missing OTG adapter or a refused USB permission looks exactly like a dead drive.",
+"tr": "[1]Adapter und Telefon.[/1] Ein Ladekabel, ein fehlender OTG-Adapter oder eine verweigerte USB-Berechtigung sieht aus wie ein defekter Umrichter.",
+"v": 3
+},
+"1d5d6a52c4cd1777": {
+"en": "[1]PC software of the manufacturer.[/1] Reliable, but it needs a laptop, a cable and often a licence, on the machine, in the dust.",
+"tr": "[1]PC-Software des Herstellers.[/1] Zuverlässig, benötigt aber einen Laptop, ein Kabel und oft eine Lizenz am Gerät im Staub.",
+"v": 3
+},
+"b4cd7fa777bdba8f": {
+"en": "[1]Load.[/1] A motor running near or over the rated current for hours heats the drive. Compare the output current with the rating.",
+"tr": "[1]Last.[/1] Ein Motor, der über Stunden mit oder nahe dem Nennstrom läuft, erwärmt den Umrichter. Vergleichen Sie den Ausgangsstrom mit dem Nennwert.",
+"v": 3
+},
+"979ce3418b45b903": {
+"en": "For the connection details of your drive, open the [1]equipment page[/1] of the model. If the drive is not listed, [2]tell us[/2].",
+"tr": "Für die Verbindungsdetails Ihres Umrichters öffnen Sie die [1]Geräteseite[/1] des Modells. Wenn der Umrichter nicht aufgeführt ist, [2]melden Sie uns dies[/2].",
+"v": 3
+},
+"f112d408bd66a854": {
+"en": "Measure the three phase voltages at the drive input while it is trying to run, not only when idle. A weak contact drops under load.",
+"tr": "Messen Sie die drei Phasen-Spannungen am Eingang des Umrichters während des Betriebsversuchs, nicht nur im Leerlauf. Ein schwacher Kontakt fällt unter Last ab.",
+"v": 3
+},
+"6a725bdd73c8a4a8": {
+"en": "The [1]Connect page[/1] has wiring diagrams per drive, and the [2]equipment list[/2] shows which drives ServMod has been tested on.",
+"tr": "Die [1]Verbindungsseite[/1] enthält Anschlusspläne pro Umrichter und die [2]Geräteliste[/2] zeigt, auf welchen Umrichtern ServMod getestet wurde.",
+"v": 3
+},
+"d0f13e73d1f9d549": {
+"en": "Why a drive trips on heatsink or overtemperature, and what to check: fans, filters, ambient temperature, carrier frequency and load.",
+"tr": "Warum ein Umrichter aufgrund von Kühlkörper- oder Übertemperatur auslöst und was zu prüfen ist: Lüfter, Filter, Umgebungstemperatur, Trägerfrequenz und Last.",
+"v": 3
+},
+"7fbd8d13506c10e0": {
+"en": "The motor nameplate (power, voltage, current, speed, frequency), because a replacement drive may need it for motor data and autotune.",
+"tr": "Das Motornennschild (Leistung, Spannung, Strom, Drehzahl, Frequenz), da ein Ersatzumrichter diese Daten für die Motorparameter und Autotune benötigt.",
+"v": 3
+},
+"2aead6cf2ff26b1c": {
+"en": "Fit the same model if you can. A different size or firmware needs a check of the parameter list: some numbers move or change meaning.",
+"tr": "Verwenden Sie nach Möglichkeit das gleiche Modell. Eine andere Größe oder Firmware erfordert eine Überprüfung der Parameterliste: einige Zahlen verschieben sich oder ändern ihre Bedeutung.",
+"v": 3
+},
+"f8d14e2300288c4e": {
+"en": "Why an inverter trips on DC bus overvoltage while slowing down a load, and how to fix it: ramp time, braking resistor, supply voltage.",
+"tr": "Warum ein Umrichter bei Überspannung am DC-Zwischenkreis beim Abbremsen einer Last auslöst und wie man es behebt: Rampenzeit, Bremswiderstand, Versorgungsspannung.",
+"v": 3
+},
+"ef7394d99d4b8132": {
+"en": "A phone makes this quick: read the drive, open the backup, and the app lists the differences. See [1]how to back up VFD parameters[/1].",
+"tr": "Ein Smartphone macht es schnell: Auslesen des Umrichters, Öffnen der Sicherung und die App listet die Unterschiede auf. Siehe [1]wie man VFD-Parameter sichert[/1].",
+"v": 3
+},
+"53c7d7caac067ba9": {
+"en": "[1]Carrier (switching) frequency.[/1] A higher carrier frequency means more losses. Lowering it reduces heat but increases motor noise.",
+"tr": "[1]Träger(schalt)frequenz.[/1] Eine höhere Trägerfrequenz bedeutet mehr Verluste. Das Absenken reduziert die Wärme, erhöht aber das Motorengeräusch.",
+"v": 3
+},
+"bbf95a15b4f6060d": {
+"en": "Short practical guides: VFD parameter backup, RS-485 and Modbus wiring, communication troubleshooting and a drive replacement checklist.",
+"tr": "Kurze praktische Anleitungen: Sicherung von VFD-Parametern, RS-485- und Modbus-Verkabelung, Kommunikationsfehlerbehebung und Checkliste für den Umrichtertausch.",
+"v": 3
+},
+"28c82a3e212b42a9": {
+"en": "Record the heatsink temperature if the drive shows it, with the load and the room temperature. A trend tells you more than a single trip.",
+"tr": "Notieren Sie die Kühlkörpertemperatur, wenn der Umrichter sie anzeigt, zusammen mit der Last und der Raumtemperatur. Ein Trend sagt mehr aus als eine einzelne Auslösung.",
+"v": 3
+},
+"e329aaec8ac50c60": {
+"en": "What to note and check when you swap a frequency inverter: nameplate, parameters, wiring photos, motor data, first run and documentation.",
+"tr": "Was man notiert und überprüft, wenn man einen Frequenzumrichter austauscht: Typenschild, Parameter, Fotos der Verkabelung, Motordaten, erste Inbetriebnahme und Dokumentation.",
+"v": 3
+},
+"967fb217db81ae38": {
+"en": "Switch on the 120 ohm termination at the two ends of the line only. On a short bench cable it is often not needed, on a long cable it is.",
+"tr": "Schalten Sie den 120-Ohm-Abschluss nur an beiden Enden der Leitung ein. Bei einem kurzen Testkabel ist er oft nicht erforderlich, bei einem langen Kabel schon.",
+"v": 3
+},
+"14e699ae6d6787f0": {
+"en": "[1]Filters and heatsink.[/1] Dust in the filter mat or between the fins blocks the air. Blow it out with dry air, with the supply isolated.",
+"tr": "[1]Filter und Kühlkörper.[/1] Staub in der Filtermatte oder zwischen den Lamellen blockiert die Luft. Blasen Sie ihn mit trockener Druckluft aus, während die Stromversorgung abgeschaltet ist.",
+"v": 3
+},
+"ce596be987d7f3a8": {
+"en": "What an undervoltage or phase loss fault means on a frequency inverter, and how to check supply, fuses, contactors and the input rectifier.",
+"tr": "Was eine Unterspannung oder Phasenausfallstörung an einem Frequenzumrichter bedeutet und wie man Netzteil, Sicherungen, Schütze und Gleichrichter überprüft.",
+"v": 3
+},
+"2c96e94c1323253c": {
+"en": "Why a motor turns the wrong way after a new inverter is fitted and how to fix it safely: swap two phases or change the direction parameter.",
+"tr": "Warum ein Motor nach dem Einbau eines neuen Umrichters falsch läuft und wie man das sicher behebt: zwei Phasen tauschen oder den Richtungsparameter ändern.",
+"v": 3
+},
+"7200645df833250c": {
+"en": "[1]Parameter.[/1] Many drives have a motor direction or phase order parameter. This is the cleanest fix, because the cabling stays as it is.",
+"tr": "[1]Parameter.[/1] Viele Umrichter haben einen Parameter für die Motordrehung oder Phasenreihenfolge. Das ist die sauberste Lösung, da die Verkabelung unverändert bleibt.",
+"v": 3
+},
+"881d115fa36110c7": {
+"en": "[1]Drive limits.[/1] Some drives only answer a few registers per request, or only when the control source allows it. Read one parameter first.",
+"tr": "[1]Umrichtergrenzwerte.[/1] Einige Umrichter beantworten nur wenige Register pro Anfrage oder nur, wenn die Steuerquelle dies zulässt. Lesen Sie zuerst einen Parameter.",
+"v": 3
+},
+"fe804e9858cbbf87": {
+"en": "Why a frequency inverter needs a parameter backup, when to take it, what to write down, and how to restore the settings on a replacement drive.",
+"tr": "Warum ein Frequenzumrichter eine Parametersicherung benötigt, wann diese erstellt werden sollte, was notiert werden muss und wie die Einstellungen auf einem Ersatz-Umrichter wiederhergestellt werden.",
+"v": 3
+},
+"cacc6a97c8149149": {
+"en": "Undervoltage and phase-loss faults point to the supply side of the drive: the mains, the fuses, the contactor or the input of the drive itself.",
+"tr": "Unterspannung und Phasenausfall-Störungen deuten auf die Versorgungsseite des Umrichters hin: das Stromnetz, die Sicherungen, der Schütz oder der Eingang des Umrichters selbst.",
+"v": 3
+},
+"7c089f9cb3745641": {
+"en": "What a factory reset does on a frequency inverter, what you lose, and a safe order of steps: backup, reset, motor data, communication, restore.",
+"tr": "Was ein Werksreset bei einem Frequenzumrichter bewirkt, was verloren geht und eine sichere Reihenfolge von Schritten: Sicherung erstellen, Reset durchführen, Motordaten eingeben, Kommunikation einrichten, Sicherung wiederherstellen.",
+"v": 3
+},
+"813939a4ac0648a1": {
+"en": "Why a frequency inverter trips on overcurrent (during acceleration, at constant speed or during deceleration) and a checklist to find the cause.",
+"tr": "Warum ein Frequenzumrichter bei Überstrom auslöst (während der Beschleunigung, bei konstanter Geschwindigkeit oder während der Verzögerung) und eine Checkliste zur Ursachenfindung.",
+"v": 3
+},
+"270f4f9ae5f72e06": {
+"en": "Escolha uma fonte e mantenha-se com ela: a versão do Play e o APK do site são assinados de forma diferente, então um não pode atualizar o outro.",
+"tr": "Escolha uma fonte e mantenha-se com ela: a versão do Play e o APK do site são assinados de forma diferente, então um não pode atualizar o outro.",
+"v": 3
+},
+"1322a7943a2358b8": {
+"en": "[1]During acceleration:[/1] the ramp is too short for the load, the torque boost is too high, the motor is too small, or the motor data is wrong.",
+"tr": "[1]Während der Beschleunigung:[/1] Die Anfahrrampe ist zu kurz für die Last, die Drehmomentverstärkung ist zu hoch, der Motor ist zu klein oder die Motordaten sind falsch.",
+"v": 3
+},
+"d1b72fe71d617f07": {
+"en": "How to wire a USB-RS485 adapter or a gateway to an inverter: A and B, ground, shield, 120 ohm termination, and the three settings that must match.",
+"tr": "So verdrahten Sie einen USB-RS485-Adapter oder ein Gateway mit einem Umrichter: A und B, Masse, Schirm, 120 Ohm Abschlusswiderstand und die drei Einstellungen, die übereinstimmen müssen.",
+"v": 3
+},
+"b3a6e492e315e963": {
+"en": "[1]Address, baud rate and parity.[/1] They must be identical on both sides. 9600 8-E-1 and 9600 8-N-1 look the same and do not talk to each other.",
+"tr": "[1]Adresse, Baudrate und Parität.[/1] Diese müssen auf beiden Seiten identisch sein. 9600 8-E-1 und 9600 8-N-1 sehen gleich aus und kommunizieren nicht miteinander.",
+"v": 3
+},
+"c05550e66226ade1": {
+"en": "Communication settings. After a reset the link to a phone or PLC may go silent until you set the address, baud rate and parity again on the keypad.",
+"tr": "Kommunikationseinstellungen. Nach einem Reset kann die Verbindung zu einem Telefon oder einer SPS stumm schalten, bis Sie die Adresse, Baudrate und Parität erneut über das Bedienfeld einstellen.",
+"v": 3
+},
+"3804478fb512d20c": {
+"en": "Connect the signal ground (0 V or SG) between the adapter and the drive if the drive has such a terminal, and use an isolated adapter where you can.",
+"tr": "Verbinden Sie die Signalmasse (0 V oder SG) zwischen dem Adapter und dem Umrichter, falls der Umrichter eine solche Klemme hat, und verwenden Sie nach Möglichkeit einen isolierten Adapter.",
+"v": 3
+},
+"11d923b4d98c3851": {
+"en": "Choisissez une seule source et restez-y : la version Play et l'APK du site web sont signés différemment, donc l'un ne peut pas mettre à jour l'autre.",
+"tr": "Wählen Sie eine Quelle aus und bleiben Sie dabei: Die Play-Version und die APK von der Website sind unterschiedlich signiert, daher kann die eine die andere nicht aktualisieren.",
+"v": 3
+},
+"87616c4c9b97d8cc": {
+"en": "How to set a drive to follow a 4-20 mA speed reference: analog input type, scaling, signal loss behaviour and what to measure when it does not follow.",
+"tr": "So stellen Sie einen Umrichter ein, um eine 4-20 mA Drehzahlreferenz zu verfolgen: Analogeingangstyp, Skalierung, Signalverlustverhalten und was gemessen werden muss, wenn er diese nicht verfolgt.",
+"v": 3
+},
+"6ed12fcf57209d74": {
+"en": "What you need to connect an Android phone to a frequency inverter: OTG adapter, a USB cable for drives with a USB port, or a USB-RS485 adapter or box.",
+"tr": "Was Sie benötigen, um ein Android-Telefon mit einem Frequenzumrichter zu verbinden: OTG-Adapter, ein USB-Kabel für Umrichter mit USB-Anschluss oder ein USB-RS485-Adapter oder eine ServMod Box.",
+"v": 3
+},
+"615aba787b15886f": {
+"en": "Modbus RTU is a simple master and slave protocol. One master (a PLC, a PC or a phone) asks, and the slaves answer. A drive is a slave with an address.",
+"tr": "Modbus RTU ist ein einfaches Master-Slave-Protokoll. Ein Master (eine SPS, ein PC oder ein Telefon) fragt, und die Slaves antworten. Ein Frequenzumrichter ist ein Slave mit einer Adresse.",
+"v": 3
+},
+"345b58afdad1b15b": {
+"en": "[1]Keypad copy.[/1] Many drives have a copy function to the keypad or a memory card. It works, but the file stays inside that keypad and is easy to lose.",
+"tr": "[1]Bedienfeld kopieren.[/1] Viele Frequenzumrichter haben eine Kopierfunktion auf das Bedienfeld oder eine Speicherkarte. Es funktioniert, aber die Datei bleibt in diesem Bedienfeld und geht leicht verloren.",
+"v": 3
+},
+"df056160d05b4afa": {
+"en": "How to find the difference between two parameter sets of a frequency inverter: a drive against a backup, two drives, or a drive against factory settings.",
+"tr": "So finden Sie den Unterschied zwischen zwei Parametersätzen eines Frequenzumrichters: ein Umrichter gegen eine Sicherung, zwei Umrichter oder ein Umrichter gegen Werkseinstellungen.",
+"v": 3
+},
+"ae524f333579c68f": {
+"en": "A short, practical introduction to Modbus RTU for drives and instruments: slave address, holding registers, function codes 03, 06 and 16, and CRC errors.",
+"tr": "Eine kurze, praktische Einführung in Modbus RTU für Umrichter und Instrumente: Slave-Adresse, Halte-Register, Funktionscodes 03, 06 und 16 sowie CRC-Fehler.",
+"v": 3
+},
+"d502ad820d1dd3a5": {
+"en": "Set the analog input to [1]current[/1] (a switch or a parameter on most drives). A voltage setting on a current signal gives a wrong and unstable reading.",
+"tr": "Stellen Sie den analogen Eingang auf [1]Strom[/1] ein (ein Schalter oder ein Parameter bei den meisten Umrichtern). Eine Spannungseinstellung an einem Stromsignal führt zu einer falschen und instabilen Messung.",
+"v": 3
+},
+"2ff997839132c500": {
+"en": "[1]Drive against factory settings.[/1] Shows everything that was ever set, which is the shortest way to learn how a drive you did not commission is set up.",
+"tr": "[1]Umrichter gegen Werkseinstellungen.[/1] Zeigt alles, was jemals eingestellt wurde, was der schnellste Weg ist, um herauszufinden, wie ein Umrichter eingerichtet ist, den Sie nicht in Betrieb genommen haben.",
+"v": 3
+},
+"dbdbf7b18c1bd5c3": {
+"en": "Scegli una sorgente e mantienila: la versione di Play e l'APK del sito web sono firmati in modo diverso, quindi non è possibile aggiornare l'uno con l'altro.",
+"tr": "Scegli una sorgente e mantienila: la versione di Play e l'APK del sito web sono firmati in modo diverso, quindi non è possibile aggiornare l'uno con l'altro.",
+"v": 3
+},
+"ee296929eb65a07b": {
+"en": "Elige una fuente y mantente con ella: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro.",
+"tr": "Elige una fuente y mantente con ella: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro.",
+"v": 3
+},
+"e0055edabff65c29": {
+"en": "A swap done in a hurry often causes the second stop: a wrong parameter, a swapped wire, a missed jumper. Ten minutes of preparation saves an hour of searching.",
+"tr": "Eine überstürzte Änderung führt oft zum zweiten Stillstand: ein falscher Parameter, eine vertauschte Leitung, ein vergessener Jumper. Zehn Minuten Vorbereitung sparen eine Stunde Suche.",
+"v": 3
+},
+"07f8f8a2d11dc851": {
+"en": "CAN needs terminators (120 ohm) at both ends, the same bit rate on every node, and CAN-High and CAN-Low in the right terminals. The node number must be unique.",
+"tr": "CAN benötigt an beiden Enden Abschlusswiderstände (120 Ohm), die gleiche Baudrate an jedem Knoten und CAN-High sowie CAN-Low in den richtigen Klemmen. Die Knotennummer muss eindeutig sein.",
+"v": 3
+},
+"f983254442481799": {
+"en": "Wybierz jedno źródło i trzymaj się go: wersja ze Sklepu Play i plik APK ze strony internetowej są podpisane inaczej, więc jeden nie może aktualizować drugiego.",
+"tr": "Wählen Sie eine Quelle und bleiben Sie dabei: Die Version aus dem Google Play Store und die APK-Datei von der Webseite sind unterschiedlich signiert, sodass eine nicht die andere aktualisieren kann.",
+"v": 3
+},
+"d6d2541ee7d88a87": {
+"en": "A short troubleshooting path for inverters that do not answer over RS-485, Modbus, USS or CAN: cable, A/B, settings, termination and what to check on the drive.",
+"tr": "Ein kurzer Fehlerbehebungspfad für Umrichter, die über RS-485, Modbus, USS oder CAN nicht antworten: Kabel, A/B, Einstellungen, Abschluss und was am Umrichter geprüft werden muss.",
+"v": 3
+},
+"f3d43b3dc5dea251": {
+"en": "If the supply is good and the drive still reports phase loss, the input rectifier or the DC bus capacitors may be worn. This is common on drives that are many years old.",
+"tr": "Ein Umrichter, der um 3 Uhr morgens ausfällt, ist ein kleines Problem, wenn seine Einstellungen gespeichert sind, und ein großes, wenn nicht. Eine Parametersicherung ist die günstigste Versicherung bei einer Wartungsarbeit.",
+"v": 3
+},
+"0d9c24ecba60e59f": {
+"en": "A drive that fails at 3 a.m. is a small problem if its settings are saved, and a long one if they are not. A parameter backup is the cheapest insurance in a maintenance job.",
+"tr": "Eine überstürzte Änderung führt oft zum zweiten Stillstand: ein falscher Parameter, eine vertauschte Leitung, ein vergessener Jumper. Zehn Minuten Vorbereitung sparen eine Stunde Suche.",
+"v": 3
+},
+"c418dfbdfe02334a": {
+"en": "[1]Power and state.[/1] Is the drive powered and not in a fault that blocks the port? Some drives need a power cycle after you change the communication parameters.",
+"tr": "[1]Spannung und Status.[/1] Ist der Umrichter mit Spannung versorgt und liegt keine Störung vor, die den Port blockiert? Einige Umrichter benötigen einen Neustart, nachdem Sie die Kommunikationsparameter geändert haben.",
+"v": 3
+},
+"898c9150ec1ddfd5": {
+"en": "[1]Exception reply:[/1] the drive heard you and refused: an unknown register, a value out of range, or a write that is not allowed in this state (for example while running).",
+"tr": "[1]Ausnahmemeldung:[/1] Der Frequenzumrichter hat Sie gehört und abgelehnt: ein unbekanntes Register, ein Wert außerhalb des Bereichs oder eine Schreiboperation, die in diesem Zustand nicht zulässig ist (z. B. während des Betriebs).",
+"v": 3
+},
+"67c737be5917ebaa": {
+"en": "Most \"the drive does not answer\" cases are one of four things: A and B swapped, a wrong setting, a missing ground reference or a missing terminator. This page is the checklist.",
+"tr": "Die meisten Fälle von \"der Frequenzumrichter antwortet nicht\" lassen sich auf eines von vier Dingen zurückführen: A und B vertauscht, eine falsche Einstellung, ein fehlender Masseanschluss oder ein fehlender Abschlusswiderstand. Diese Seite ist die Checkliste.",
+"v": 3
+},
+"2729304ea8e8e0f8": {
+"en": "When a motor slows a heavy load faster than friction does, it works as a generator and pumps energy back into the DC bus of the drive. The bus voltage rises and the drive trips.",
+"tr": "Wenn ein Motor eine schwere Last schneller abbremst als es die Reibung zulässt, arbeitet er wie ein Generator und speist Energie zurück in den DC-Bus des Frequenzumrichters. Die Busspannung steigt und der Frequenzumrichter löst aus.",
+"v": 3
+},
+"f1279f5176887eb3": {
+"en": "A factory reset is a useful tool, and a destructive one. It loads the default value into every parameter, so the drive forgets the motor, the control source and the communication setup.",
+"tr": "Ein Werkseinstellungen-Reset ist ein nützliches, aber auch zerstörerisches Werkzeug. Er lädt den Standardwert in jeden Parameter, sodass der Frequenzumrichter den Motor, die Steuerung und die Kommunikationseinrichtung vergisst.",
+"v": 3
+},
+"aa5b029e63ded54a": {
+"en": "A 4-20 mA signal is the usual way for a PLC or a controller to give a speed or a PID reference. It is robust, and it has a built-in wire break check: 4 mA is zero and anything below is a fault.",
+"tr": "Ein 4-20 mA Signal ist die übliche Methode für eine SPS oder einen Controller, um eine Drehzahl oder einen PID-Sollwert zu liefern. Es ist robust und verfügt über eine integrierte Drahtbruchprüfung: 4 mA entspricht Null und alles darunter ist eine Störung.",
+"v": 3
+},
+"a2718d544d139c45": {
+"en": "[1]A phone.[/1] With a USB-RS485 adapter or a ServMod Box the phone reads every parameter and saves a file you can mail to yourself. This is what ServMod does for the [2]drives it supports[/2].",
+"tr": "[1]Ein Telefon.[/1] Mit einem USB-RS485-Adapter oder einer ServMod Box liest das Telefon jeden Parameter aus und speichert eine Datei, die Sie sich per E-Mail zusenden können. Dies macht ServMod für die [2]Frequenzumrichter[/2], die es unterstützt.",
+"v": 3
+},
+"e7ee223e5865dfa1": {
+"en": "Some drives put RS-485 on an RJ45 socket that looks like Ethernet. Never plug an Ethernet cable into it, and check the pin numbers in the manual before you wire. Some pins carry a supply voltage.",
+"tr": "Einige Frequenzumrichter legen RS-485 an einen RJ45-Stecker, der wie Ethernet aussieht. Schließen Sie niemals ein Ethernetkabel daran an und überprüfen Sie die Pinbelegung in der Bedienungsanleitung, bevor Sie verdrahten. Einige Pins führen eine Versorgungsspannung.",
+"v": 3
+},
+"4bf9a29da6143bcf": {
+"en": "Check the direction with the load uncoupled where the machine allows it. A pump, a fan or a conveyor that runs backwards can be damaged, and some fans move very little air that way and give no warning.",
+"tr": "Überprüfen Sie die Drehrichtung mit entkoppelter Last, wenn dies die Maschine zulässt. Eine Pumpe, ein Ventilator oder ein Förderband, das rückwärts läuft, kann beschädigt werden, und einige Ventilatoren bewegen dann sehr wenig Luft und geben keine Warnung.",
+"v": 3
+},
+"0ac716e4eda9b2dd": {
+"en": "A box on the machine talks RS-485, USB host or CAN to the drive and links to the phone over Wi-Fi or Bluetooth. This is useful when the drive is out of reach or when the phone should not hang on a cable.",
+"tr": "Eine Box an der Maschine kommuniziert über RS-485, USB-Host oder CAN mit dem Umrichter und verbindet sich über Wi-Fi oder Bluetooth mit dem Telefon. Dies ist nützlich, wenn der Umrichter außer Reichweite ist oder das Telefon nicht mit einem Kabel verbunden werden soll.",
+"v": 3
+},
+"08e603adae553044": {
+"en": "[1][2]Inverter overtemperature fault: cooling checklist[/2][/1][br][3]Why a drive trips on heatsink or overtemperature, and what to check: fans, filters, ambient temperature, carrier frequency and load.[/3]",
+"tr": "[1][2]Frequenzumrichter Übertemperaturstörung: Checkliste zur Kühlung[/2][/1][br][3]Warum ein Umrichter aufgrund von Kühlkörper- oder Übertemperatur auslöst und was zu prüfen ist: Lüfter, Filter, Umgebungstemperatur, Trägerfrequenz und Last.[/3]",
+"v": 3
+},
+"7de4e47ab45e9d5a": {
+"en": "Enable the DC bus voltage controller (often called overvoltage controller or deceleration stall prevention). The drive then stretches the ramp by itself. It cannot hold a load that keeps pushing, such as a hoist.",
+"tr": "Aktivieren Sie die DC-Busspannungsteuerung (oft als Überspannungsregler oder Verzögerungsschutz bezeichnet). Der Umrichter verlängert dann die Rampe selbst. Er kann keine Last halten, die weiterhin drückt, wie z. B. eine Hebevorrichtung.",
+"v": 3
+},
+"a20984cd7ad9c313": {
+"en": "[1][2]VFD motor data and autotune: what to enter from the nameplate[/2][/1][br][3]Which motor nameplate values a drive needs, why wrong motor data causes overcurrent and poor control, and when to use autotune.[/3]",
+"tr": "[1][2]Frequenzumrichter Motordaten und Autotune: Welche Werte vom Typenschild einzugeben sind[/2][/1][br][3]Welche Motortypenschildwerte ein Umrichter benötigt, warum falsche Motordaten zu Überstrom und schlechter Regelung führen und wann Autotune verwendet werden sollte.[/3]",
+"v": 3
+},
+"2e8cea4288b3535b": {
+"en": "[1][2]Inverter overvoltage fault on deceleration: causes and fixes[/2][/1][br][3]Why an inverter trips on DC bus overvoltage while slowing down a load, and how to fix it: ramp time, braking resistor, supply voltage.[/3]",
+"tr": "[1][2]Frequenzumrichter Überspannungsstörung beim Abbremsen: Ursachen und Lösungen[/2][/1][br][3]Warum ein Umrichter bei Überspannung des DC-Busses während der Verlangsamung einer Last auslöst und wie man dies behebt: Rampenzeit, Bremswiderstand, Versorgungsspannung.[/3]",
+"v": 3
+},
+"4ab59cc7c38b12d7": {
+"en": "[1][2]VFD factory reset: what it clears and how to prepare[/2][/1][br][3]What a factory reset does on a frequency inverter, what you lose, and a safe order of steps: backup, reset, motor data, communication, restore.[/3]",
+"tr": "[1][2]Frequenzumrichter Werkseinstellungen zurücksetzen: Was gelöscht wird und wie Sie sich vorbereiten[/2][/1][br][3]Was ein Reset auf die Werkseinstellungen bei einem Frequenzumrichter bewirkt, was Sie verlieren, und eine sichere Reihenfolge der Schritte: Sicherung erstellen, zurücksetzen, Motordaten, Kommunikation, wiederherstellen.[/3]",
+"v": 3
+},
+"ee1fac866246bfa8": {
+"en": "[1][2]Inverter overcurrent fault: causes and what to check[/2][/1][br][3]Why a frequency inverter trips on overcurrent (during acceleration, at constant speed or during deceleration) and a checklist to find the cause.[/3]",
+"tr": "[1][2]Frequenzumrichter Überstromstörung: Ursachen und was zu prüfen ist[/2][/1][br][3]Warum ein Frequenzumrichter bei Überstrom auslöst (während der Beschleunigung, bei konstanter Geschwindigkeit oder während des Abbremsens) und eine Checkliste zur Fehlerbehebung.[/3]",
+"v": 3
+},
+"74f449600d91b10a": {
+"en": "Escolha uma fonte e mantenha-se nela: a versão do Play e o APK do site são assinados de forma diferente, então um não pode atualizar o outro. Para mudar, faça um backup no aplicativo primeiro, desinstale e instale o outro.",
+"tr": "Wählen Sie eine Quelle und bleiben Sie dabei: Die Play-Version und das APK von der Website sind unterschiedlich signiert, sodass ein Update mit dem anderen nicht möglich ist. Um zu wechseln, erstellen Sie zuerst eine Sicherung in der App, deinstallieren Sie sie und installieren Sie die andere.",
+"v": 3
+},
+"fdfdbb9983a8b2c3": {
+"en": "[1]Protocol.[/1] Modbus RTU, USS (Siemens), the FC protocol (Danfoss) and CAN are different. A drive set to the FC protocol does not answer Modbus, and a Siemens drive can speak USS only. Check the protocol parameter first.",
+"tr": "[1]Protokoll.[/1] Modbus RTU, USS (Siemens), das FC-Protokoll (Danfoss) und CAN sind unterschiedlich. Ein auf das FC-Protokoll eingestellter Umrichter antwortet nicht auf Modbus, und ein Siemens-Umrichter kann nur USS sprechen. Überprüfen Sie zuerst den Protokollparameter.",
+"v": 3
+},
+"7ac2ed3555a23613": {
+"en": "[1][2]Inverter undervoltage and mains phase loss: how to find the cause[/2][/1][br][3]What an undervoltage or phase loss fault means on a frequency inverter, and how to check supply, fuses, contactors and the input rectifier.[/3]",
+"tr": "[1][2]Unterspannung des Umrichters und Verlust einer Netzphase: wie man die Ursache findet[/2][/1][br][3]Was eine Unterspannungs- oder Phasenausfallstörung an einem Frequenzumrichter bedeutet und wie man Versorgung, Sicherungen, Schütze und das Eingangsgleichrichter prüft.[/3]",
+"v": 3
+},
+"41ff4852acaa6171": {
+"en": "[1][2]How to compare VFD parameters and find what changed[/2][/1][br][3]How to find the difference between two parameter sets of a frequency inverter: a drive against a backup, two drives, or a drive against factory settings.[/3]",
+"tr": "[1][2]So vergleichen Sie Umrichterparameter und finden heraus, was sich geändert hat[/2][/1][br][3]Wie Sie den Unterschied zwischen zwei Parametersätzen eines Frequenzumrichters ermitteln: ein Umrichter gegenüber einer Sicherung, zwei Umrichter oder ein Umrichter gegenüber Werkseinstellungen.[/3]",
+"v": 3
+},
+"b4777640c3ede902": {
+"en": "[1][2]Motor runs in the wrong direction after a drive swap: quick fixes[/2][/1][br][3]Why a motor turns the wrong way after a new inverter is fitted and how to fix it safely: swap two phases or change the direction parameter.[/3]",
+"tr": "[1][2]Motor läuft nach einem Umrichtertausch in die falsche Richtung: schnelle Lösungen[/2][/1][br][3]Warum sich ein Motor nach dem Einbau eines neuen Umrichters falsch dreht und wie Sie dies sicher beheben können: zwei Phasen tauschen oder den Richtungs-Parameter ändern.[/3]",
+"v": 3
+},
+"df366ccc72b2e924": {
+"en": "A register holds 16 bits. Values larger than that use two registers. Drive manuals list their registers in decimal or hexadecimal, and some number from 0 while others from 1. If you read the wrong parameter, check the offset of 1.",
+"tr": "Ein Register enthält 16 Bits. Werte, die größer sind, verwenden zwei Register. Die Handbücher für Umrichter listen ihre Register dezimal oder hexadezimal auf, wobei einige bei 0 und andere bei 1 beginnen. Wenn Sie den falschen Parameter auslesen, prüfen Sie den Offset von 1.",
+"v": 3
+},
+"83ecf6711d13c838": {
+"en": "[1][2]How to back up VFD parameters (and restore them to a new drive)[/2][/1][br][3]Why a frequency inverter needs a parameter backup, when to take it, what to write down, and how to restore the settings on a replacement drive.[/3]",
+"tr": "[1][2]So sichern Sie VFD-Parameter (und stellen sie auf einem neuen Umrichter wieder her)[/2][/1][br][3]Warum ein Frequenzumrichter eine Parametersicherung benötigt, wann diese erstellt werden sollte, was notiert werden muss und wie die Einstellungen auf einem Ersatzgerät wiederhergestellt werden.[/3]",
+"v": 3
+},
+"b31c4f71e23c4f0d": {
+"en": "[1][2]Replacing a VFD: a maintenance checklist that avoids the second breakdown[/2][/1][br][3]What to note and check when you swap a frequency inverter: nameplate, parameters, wiring photos, motor data, first run and documentation.[/3]",
+"tr": "[1][2]Austausch eines VFD: eine Wartungscheckliste, die einen zweiten Ausfall vermeidet[/2][/1][br][3]Was Sie beim Austausch eines Frequenzumrichters beachten und prüfen sollten: Typenschild, Parameter, Verdrahtungsfotos, Motordaten, erste Inbetriebnahme und Dokumentation.[/3]",
+"v": 3
+},
+"bb3e5482bd0c25da": {
+"en": "[1][2]4-20 mA speed reference for a VFD: setup and troubleshooting[/2][/1][br][3]How to set a drive to follow a 4-20 mA speed reference: analog input type, scaling, signal loss behaviour and what to measure when it does not follow.[/3]",
+"tr": "[1][2]4-20 mA Geschwindigkeitsreferenz für einen VFD: Einrichtung und Fehlerbehebung[/2][/1][br][3]So stellen Sie einen Umrichter ein, um eine 4-20 mA Geschwindigkeitsreferenz zu verfolgen: Analogeingangstyp, Skalierung, Signalverlustverhalten und was gemessen werden sollte, wenn er diese nicht verfolgt.[/3]",
+"v": 3
+},
+"ad23dca745d3e81b": {
+"en": "Po zainstalowaniu APK, Play Protect może poprosić o przeskanowanie pliku lub zablokować instalację, na przykład w sieci firmowej. Następnie zainstaluj przez dane mobilne lub inną sieć, albo wyłącz skanowanie Play Protect podczas instalacji.",
+"tr": "Nach der Installation des APK kann Play Protect dich auffordern, die Datei zu scannen oder die Installation zu blockieren, beispielsweise in einem Unternehmensnetzwerk. Installiere dann über mobile Daten oder ein anderes Netzwerk, oder deaktiviere den Scan von Play Protect während der Installation.",
+"v": 3
+},
+"3a1e1ac4acde6738": {
+"en": "Cuando instales el APK, Play Protect podría pedirte escanear el archivo o bloquear la instalación, por ejemplo en una red de empresa. Luego instala a través de datos móviles u otra red, o desactiva el escaneo de Play Protect mientras instalas.",
+"tr": "Beim Installieren des APK kann Play Protect dich bitten, die Datei zu scannen oder die Installation zu blockieren, zum Beispiel in einem Firmennetzwerk. Installiere dann über mobile Daten oder ein anderes Netzwerk, oder deaktiviere die Überprüfung von Play Protect während der Installation.",
+"v": 3
+},
+"7974e3e15a35bf5c": {
+"en": "Ao instalar o APK, o Play Protect pode pedir para escanear o arquivo ou pode bloquear a instalação, por exemplo em uma rede corporativa. Então instale usando dados móveis ou outra rede, ou desligue a verificação do Play Protect durante a instalação.",
+"tr": "Beim Installieren des APK kann Play Protect dich auffordern, die Datei zu scannen oder die Installation zu blockieren, beispielsweise in einem Unternehmensnetzwerk. Installiere dann über mobile Daten oder ein anderes Netzwerk, oder schalte die Überprüfung von Play Protect während der Installation aus.",
+"v": 3
+},
+"7b2d9571855cdd19": {
+"en": "Some drives have a USB port on the keypad or the front (mini-USB, micro-USB or USB-B). A USB-C phone with the right cable can talk to the drive directly. If the phone cannot power the drive over USB, power the drive from the mains and use a data cable.",
+"tr": "Einige Frequenzumrichter haben einen USB-Anschluss am Bedienfeld oder an der Vorderseite (Mini-USB, Micro-USB oder USB-B). Ein Telefon mit USB-C und dem richtigen Kabel kann direkt mit dem Umrichter kommunizieren. Wenn das Telefon den Umrichter nicht über USB mit Strom versorgen kann, schließe den Umrichter an das Netz an und verwende ein Datenkabel.",
+"v": 3
+},
+"9da775436e5f9f33": {
+"en": "RS-485 uses a twisted pair. Manufacturers call the two lines A and B, D+ and D-, P and N, or +/-, and they do not agree on which is which. If the drive stays silent, swap the two wires. It cannot damage anything and it fixes a large share of the cases.",
+"tr": "RS-485 verwendet eine verdrillte Aderpaarleitung. Hersteller bezeichnen die beiden Leitungen als A und B, D+ und D-, P und N oder +/- und sind sich nicht einig, welche welche ist. Wenn der Umrichter still bleibt, tausche die beiden Drähte. Das kann nichts beschädigen und behebt einen großen Teil der Fälle.",
+"v": 3
+},
+"05197fda6fda3baa": {
+"en": "[1][2]RS-485 and Modbus RTU wiring for frequency inverters: A/B, termination and settings[/2][/1][br][3]How to wire a USB-RS485 adapter or a gateway to an inverter: A and B, ground, shield, 120 ohm termination, and the three settings that must match.[/3]",
+"tr": "[1][2]RS-485 und Modbus RTU Verdrahtung für Frequenzumrichter: A/B, Abschluss und Einstellungen[/2][/1][br][3]So verdrahten Sie einen USB-RS485-Adapter oder ein Gateway mit einem Umrichter: A und B, Masse, Schirm, 120 Ohm Abschluss und die drei Einstellungen, die übereinstimmen müssen.[/3]",
+"v": 3
+},
+"ae4622d95a2b9efd": {
+"en": "Short mains dips, a heavy motor starting on the same supply, or a weak transformer cause undervoltage trips that cannot be seen later. A recorded supply voltage over a few days shows it. Some drives can ride through a short dip if the setting is enabled.",
+"tr": "Kurze Netzspannungsabfälle, der Start eines großen Motors am selben Anschluss oder ein schwacher Transformator verursachen Unterspannungsauslösungen, die später nicht mehr sichtbar sind. Eine aufgezeichnete Versorgungsspannung über einige Tage zeigt dies. Einige Umrichter können einen kurzen Abfall durchhalten, wenn die Einstellung aktiviert ist.",
+"v": 3
+},
+"5b6d33f95db76b3c": {
+"en": "[1][2]VFD not communicating: troubleshooting Modbus, USS and CAN connections[/2][/1][br][3]A short troubleshooting path for inverters that do not answer over RS-485, Modbus, USS or CAN: cable, A/B, settings, termination and what to check on the drive.[/3]",
+"tr": "[1][2]Frequenzumrichter kommuniziert nicht: Fehlerbehebung bei Modbus-, USS- und CAN-Verbindungen[/2][/1][br][3]Ein kurzer Pfad zur Fehlerbehebung für Umrichter, die über RS-485, Modbus, USS oder CAN nicht antworten: Kabel, A/B, Einstellungen, Abschluss und was am Umrichter geprüft werden muss.[/3]",
+"v": 3
+},
+"18ba05a1d5bdd6e5": {
+"en": "[1][2]How to connect an Android phone to an inverter: OTG, USB cable or RS-485 adapter[/2][/1][br][3]What you need to connect an Android phone to a frequency inverter: OTG adapter, a USB cable for drives with a USB port, or a USB-RS485 adapter or box.[/3]",
+"tr": "[1][2]So verbinden Sie ein Android-Telefon mit einem Frequenzumrichter: OTG, USB-Kabel oder RS-485-Adapter[/2][/1][br][3]Was Sie benötigen, um ein Android-Telefon mit einem Frequenzumrichter zu verbinden: OTG-Adapter, ein USB-Kabel für Umrichter mit USB-Anschluss oder ein USB-RS485-Adapter oder eine ServMod Box.[/3]",
+"v": 3
+},
+"05c6252fca4f1f1b": {
+"en": "[1][2]Modbus RTU basics for maintenance engineers: registers, function codes and CRC[/2][/1][br][3]A short, practical introduction to Modbus RTU for drives and instruments: slave address, holding registers, function codes 03, 06 and 16, and CRC errors.[/3]",
+"tr": "[1][2]Modbus RTU Grundlagen für Wartungsingenieure: Register, Funktionscodes und CRC[/2][/1][br][3]Eine kurze, praktische Einführung in Modbus RTU für Umrichter und Instrumente: Slave-Adresse, Halteregister, Funktionscodes 03, 06 und 16 sowie CRC-Fehler.[/3]",
+"v": 3
+},
+"011f0269ccf21a50": {
+"en": "Esses passos são para o download direto do APK. O Android mostra alguns avisos para cada aplicativo instalado fora da loja. Se você não quiser nenhum deles, instale pelo Google Play. Em todas as capturas de tela abaixo, a moldura laranja marca o que tocar.",
+"tr": "Diese Schritte gelten für den direkten APK-Download. Android zeigt für jede außerhalb des Stores installierte App einige Warnungen an. Wenn Sie keine davon wünschen, installieren Sie sie über Google Play. In allen Screenshots unten markiert der orangefarbene Rahmen, was zu tippen ist.",
+"v": 3
+},
+"06ecb45732f4ec36": {
+"en": "Tocca [1]Download diretto APK[/1] e attendi il file. Chrome avvisa che il file potrebbe essere dannoso, come fa per ogni APK. Tocca [2]Scarica comunque[/2]. Se lo hai scaricato prima, Chrome chiede \"Scaricare di nuovo il file?\": tocca [3]Scarica di nuovo[/3].",
+"tr": "Tippen Sie auf [1]Direktes APK herunterladen[/1] und warten Sie auf die Datei. Chrome warnt, dass die Datei schädlich sein könnte, wie es bei jedem APK tut. Tippen Sie auf [2]Trotzdem herunterladen[/2]. Wenn Sie sie bereits zuvor heruntergeladen haben, fragt Chrome: „Datei erneut herunterladen?“: Tippen Sie auf [3]Erneut herunterladen[/3].",
+"v": 3
+},
+"9e0cb5a7a6507fc7": {
+"en": "Elige una fuente y mantente con ella: la versión de Play y el APK del sitio web están firmados de forma diferente, por lo que uno no puede actualizar al otro. Para cambiar, haz una copia de seguridad en la aplicación primero, desinstala y luego instala la otra.",
+"tr": "Wählen Sie eine Quelle und bleiben Sie dabei: Die Play-Version und das APK von der Website sind unterschiedlich signiert, sodass man nicht die andere aktualisieren kann. Um zu wechseln, erstellen Sie zuerst ein Sicherung in der App, deinstallieren Sie sie und installieren Sie dann die andere.",
+"v": 3
+},
+"6b0d4467ba0bf2b9": {
+"en": "Questi passaggi sono per il download diretto dell'APK. Android mostra alcuni avvisi per ogni app installata al di fuori dello store. Se non vuoi nessuno di essi, installa da Google Play invece. In ogni schermata qui sotto, la cornice arancione indica cosa toccare.",
+"tr": "Diese Schritte beziehen sich auf das direkte Herunterladen der APK-Datei. Android zeigt für jede App, die außerhalb des Stores installiert wird, einige Warnungen an. Wenn Sie diese nicht sehen möchten, installieren Sie sie stattdessen über Google Play. In jedem Screenshot unten zeigt der orangefarbene Rahmen, was zu tippen ist.",
+"v": 3
+},
+"d28b7f97702a3c5d": {
+"en": "For drives with an RS-485 port, use a USB-RS485 adapter on the phone (with an OTG adapter if the phone needs one). Use an adapter with a common chip (FTDI, CP210x, CH340 or CH343) and, if you can, an isolated one. Wire A and B to the drive terminals as in the manual.",
+"tr": "Für Umrichter mit einem RS-485-Anschluss verwenden Sie einen USB-RS485-Adapter am Telefon (mit einem OTG-Adapter, falls das Telefon dies benötigt). Verwenden Sie einen Adapter mit einem gängigen Chip (FTDI, CP210x, CH340 oder CH343) und wenn möglich einen isolierten. Verbinden Sie A und B mit den Klemmen des Umrichters wie in der Bedienungsanleitung beschrieben.",
+"v": 3
+},
+"7fc99388eef7c149": {
+"en": "Te kroki dotyczą bezpośredniego pobierania APK. Android wyświetla kilka ostrzeżeń dla każdej aplikacji zainstalowanej spoza sklepu. Jeśli nie chcesz ich widzieć, zainstaluj ze Sklepu Google Play. Na każdym zrzucie ekranu poniżej pomarańczowa ramka oznacza, co dotknąć.",
+"tr": "Diese Schritte beziehen sich auf das direkte Herunterladen der APK-Datei. Android zeigt für jede App, die außerhalb des Stores installiert wird, einige Warnungen an. Wenn Sie diese nicht sehen möchten, installieren Sie sie stattdessen über Google Play. In jedem Screenshot unten zeigt der orangefarbene Rahmen, was zu tippen ist.",
+"v": 3
+},
+"bd61fc1232b651ec": {
+"en": "Quando installi l'APK, Play Protect potrebbe chiedere di scansionare il file o potrebbe bloccare l'installazione, ad esempio su una rete aziendale. Quindi installa tramite dati mobili o un'altra rete, oppure disattiva la scansione di Play Protect durante l'installazione.",
+"tr": "Beim Installieren der APK kann Play Protect anbieten, die Datei zu scannen oder die Installation zu blockieren, beispielsweise in einem Unternehmensnetzwerk. Installieren Sie dann über mobile Daten oder ein anderes Netzwerk, oder deaktivieren Sie die Play-Protect-Scans während der Installation.",
+"v": 3
+},
+"672686b79fac2dda": {
+"en": "Dotknij [1]Bezpośrednie pobieranie APK[/1] i poczekaj na plik. Chrome ostrzega, że plik może być szkodliwy, tak jak robi to dla każdego APK. Dotknij [2]Pobierz mimo wszystko[/2]. Jeśli pobrałeś go wcześniej, Chrome pyta \"Pobierz ponownie?\": dotknij [3]Pobierz ponownie[/3].",
+"tr": "Tippen Sie auf [1]Direkter APK-Download[/1] und warten Sie auf die Datei. Chrome warnt, dass die Datei schädlich sein könnte, so wie es bei jeder APK-Datei tut. Tippen Sie auf [2]Trotzdem herunterladen[/2]. Wenn Sie sie bereits zuvor heruntergeladen haben, fragt Chrome \"Erneut herunterladen?\": tippen Sie auf [3]Erneut herunterladen[/3].",
+"v": 3
+},
+"9f91c2e501c38abe": {
+"en": "Lorsque vous installez l'APK, Play Protect peut demander de scanner le fichier ou peut bloquer l'installation, par exemple sur un réseau d'entreprise. Ensuite, installez via les données mobiles ou un autre réseau, ou désactivez la numérisation Play Protect pendant l'installation.",
+"tr": "Beim Installieren der APK kann Play Protect anbieten, die Datei zu scannen oder die Installation zu blockieren, beispielsweise in einem Unternehmensnetzwerk. Installieren Sie dann über mobile Daten oder ein anderes Netzwerk, oder deaktivieren Sie die Play-Protect-Scans während der Installation.",
+"v": 3
+},
+"bafbe0603ac01e10": {
+"en": "Toca [1]Descarga directa del APK[/1] y espera al archivo. Chrome dice que el archivo podría ser dañino, como lo hace con todos los APK. Toca [2]Descargar de todas formas[/2]. Si ya lo descargaste antes, Chrome pregunta \"¿Volver a descargar el archivo?\": toca [3]Volver a descargar[/3].",
+"tr": "Tippen Sie auf [1]Direkter APK-Download[/1] und warten Sie auf die Datei. Chrome sagt, dass die Datei schädlich sein könnte, so wie es bei allen APKs tut. Tippen Sie auf [2]Trotzdem herunterladen[/2]. Wenn Sie sie bereits zuvor heruntergeladen haben, fragt Chrome \"Datei erneut herunterladen?\": tippen Sie auf [3]Erneut herunterladen[/3].",
+"v": 3
+},
+"a585eb79dab83beb": {
+"en": "Toque em [1]Download direto do APK[/1] e espere pelo arquivo. O Chrome diz que o arquivo pode ser prejudicial, como faz com todos os APKs. Toque em [2]Fazer download de qualquer forma[/2]. Se você já baixou antes, o Chrome pergunta \"Baixar o arquivo novamente?\": toque em [3]Baixar novamente[/3].",
+"tr": "Tippen Sie auf [1]Direkt zum APK-Download[/1] und warten Sie auf die Datei. Chrome warnt, dass die Datei schädlich sein könnte, wie bei allen APKs. Tippen Sie auf [2]Trotzdem herunterladen[/2]. Wenn Sie sie bereits heruntergeladen haben, fragt Chrome: „Datei erneut herunterladen?“: Tippen Sie auf [3]Erneut herunterladen[/3].",
+"v": 3
+},
+"11d0ce7a2bd815c6": {
+"en": "Wählen Sie eine Quelle und bleiben Sie dabei: Die Play-Version und die Website-APK sind unterschiedlich signiert, sodass eine nicht die andere aktualisieren kann. Um zu wechseln, erstellen Sie zuerst ein SicherungBackup[/Sicherung] in der App, deinstallieren Sie sie und installieren Sie dann die andere.",
+"tr": "Wählen Sie eine Quelle und bleiben Sie dabei: Die Play-Version und die APK von der Website sind unterschiedlich signiert, sodass keine die andere aktualisieren kann. Um zu wechseln, erstellen Sie zuerst eine SicherungBackup[/Sicherung] in der App, deinstallieren Sie sie und installieren Sie dann die andere.",
+"v": 3
+},
+"3117ac1c4bb02db8": {
+"en": "Beim Installieren der APK kann Play Protect dazu auffordern, die Datei zu scannen oder die Installation beispielsweise in einem Unternehmensnetzwerk blockieren. Installieren Sie dann über mobile Daten oder ein anderes Netzwerk, oder deaktivieren Sie die Play-Protect-Überprüfung während der Installation.",
+"tr": "Bei der Installation der APK kann Play Protect dazu auffordern, die Datei zu scannen oder die Installation beispielsweise in einem Unternehmensnetzwerk blockieren. Installieren Sie dann über mobile Daten oder ein anderes Netzwerk, oder deaktivieren Sie die Play-Protect-Überprüfung während der Installation.",
+"v": 3
+},
+"6babad9fa21ba83e": {
+"en": "Ces étapes concernent le téléchargement direct de l'APK. Android affiche quelques avertissements pour chaque application installée en dehors du magasin. Si vous ne voulez aucun d'entre eux, installez depuis Google Play à la place. Sur chaque capture d'écran ci-dessous, la trame orange marque ce sur quoi appuyer.",
+"tr": "Diese Schritte beziehen sich auf den direkten APK-Download. Android zeigt bei jeder App, die außerhalb des Stores installiert wird, einige Warnungen an. Wenn Sie keine davon wünschen, installieren Sie sie stattdessen aus Google Play. In jedem Screenshot unten markiert der orangefarbene Rahmen, worauf getippt werden soll.",
+"v": 3
+},
+"17745f7df1099919": {
+"en": "Diese Schritte gelten für den direkten APK-Download. Android zeigt bei jeder App, die außerhalb des Stores installiert wird, einige Warnungen an. Wenn Sie keine davon wünschen, installieren Sie sie stattdessen aus Google Play. In jedem Screenshot unten markiert der orangefarbene Rahmen, was tippentap[/tippen] werden soll.",
+"tr": "Diese Schritte gelten für den direkten APK-Download. Android zeigt bei jeder App, die außerhalb des Stores installiert wird, einige Warnungen an. Wenn Sie keine davon wünschen, installieren Sie sie stattdessen aus Google Play. In jedem Screenshot unten markiert der orangefarbene Rahmen, was tippen[/tippen] werden soll.",
+"v": 3
+},
+"3fcba17d27fe8ff8": {
+"en": "Appuyez sur [1]Téléchargement direct de l'APK[/1] et attendez le fichier. Chrome indique que le fichier pourrait être dangereux, comme il le fait pour chaque APK. Appuyez sur [2]Télécharger quand même[/2]. Si vous l'avez déjà téléchargé, Chrome demande « Télécharger à nouveau ? » : appuyez sur [3]Télécharger à nouveau[/3].",
+"tr": "Tippen Sie auf [1]Direkt zum APK-Download[/1] und warten Sie auf die Datei. Chrome warnt, dass die Datei schädlich sein könnte, wie bei allen APKs. Tippen Sie auf [2]Trotzdem herunterladen[/2]. Wenn Sie sie bereits heruntergeladen haben, fragt Chrome: „Datei erneut herunterladen?“: Tippen Sie auf [3]Erneut herunterladen[/3].",
+"v": 3
+},
+"a84744417ce4e53a": {
+"en": "Most drives have a standstill or a rotating autotune that measures stator resistance and sometimes more. Use it when the drive runs a vector mode, when the motor cable is long, or when the motor is a different make from the standard. A rotating autotune needs the motor uncoupled from the load. Follow the manual of your drive.",
+"tr": "Die meisten Frequenzumrichter verfügen über eine Standstill- oder rotierende Autotune-Funktion, die den Statorwiderstand und manchmal mehr misst. Verwenden Sie diese Funktion, wenn der Umrichter im Vektorregelbetrieb läuft, wenn das Motorkabel lang ist oder wenn der Motor von einem anderen Hersteller als dem Standard stammt. Eine rotierende Autotune-Funktion benötigt einen vom Last trennbaren Motor. Beachten Sie die Bedienungsanleitung Ihres Frequenzumrichters.",
+"v": 3
+},
+"a79661f72cd2cca3": {
+"en": "Limitatore di temperatura JUMO safetyM STB/STW 701150: come collegarlo a un telefono Android (cablaggio, adattatore, morsetti) ed eseguire il backup, confrontare e ripristinare i suoi parametri con l'app ServMod. Testato: tutte le funzioni dell'app funzionano su un modulo di test (29 novembre 2026). Non testare su un modulo che protegge un",
+"tr": "JUMO safetyM STB/STW 701150 Temperaturbegrenzer: wie verbinde ich ihn mit einem Android-Telefon (Verkabelung, Adapter, Steuerklemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Getestet: Alle Funktionen der App funktionieren auf einem Testmodul (29 November 2026). Nicht an einem Modul testen, das einen",
+"v": 3
+},
+"e749e04c7ce9f59c": {
+"en": "JUMO safetyM STB/STW 701150 ogranicznik temperatury: jak podłączyć go do telefonu Android (okablowanie, adapter, zaciski) i wykonać kopię zapasową, porównać oraz przywrócić jego parametry za pomocą aplikacji ServMod. Testowane: wszystkie funkcje aplikacji działają na module testowym (29 listopada 2026 r.). Nie testować na module chroniącym",
+"tr": "JUMO safetyM STB/STW 701150 Temperaturbegrenzer: wie verbinde ich ihn mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Getestet: Alle Funktionen der App funktionieren auf einem Testmodul (29 November 2026). Nicht an einem Modul testen, das einen",
+"v": 3
+},
+"75ec7f97f2829bfb": {
+"en": "TippenTap[/Tippen] auf [1]Direkter APK-Download[/1] und warten Sie auf die Datei. Chrome meldet, dass die Datei schädlich sein könnte, wie bei jeder APK. TippenTap[/Tippen] auf [2]Dennoch herunterladen[/2]. Wenn Sie sie bereits heruntergeladen haben, fragt Chrome: „Datei erneut herunterladen?“: TippenTap[/Tippen] auf [3]Erneut herunterladen[/3].",
+"tr": "TippenTap[/Tippen] auf [1]Direkter APK-Download[/1] und warten Sie auf die Datei. Chrome meldet, dass die Datei schädlich sein könnte, wie bei jeder APK. TippenTap[/Tippen] auf [2]Dennoch herunterladen[/2]. Wenn Sie sie bereits heruntergeladen haben, fragt Chrome: „Datei erneut herunterladen?“: TippenTap[/Tippen] auf [3]Erneut herunterladen[/3].",
+"v": 3
+},
+"00674a59fddb012d": {
+"en": "JUMO safetyM STB/STW 701150 limitador de temperatura: como conectá-lo a um telefone Android (fiação, adaptador, bornes de controle) e fazer backup, comparar e restaurar seus parâmetros com o aplicativo ServMod. Testado: todas as funções do aplicativo funcionam em um módulo de teste (29 de novembro de 2026). Não testar em um módulo que protege um",
+"tr": "JUMO safetyM STB/STW 701150 Temperaturbegrenzer: wie verbinde ich ihn mit einem Android-Telefon (Verkabelung, Adapter, Steuerklemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Getestet: Alle Funktionen der App funktionieren auf einem Testmodul (29 November 2026). Nicht an einem Modul testen, das einen",
+"v": 3
+},
+"e871fed1602bde7c": {
+"en": "JUMO safetyM STB/STW 701150 Temperaturregler: wie verbinde ich es mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Getestet: Alle Funktionen der App funktionieren auf einem Testmodul (29 November 2026). Nicht an einem Modul testen, das einen",
+"tr": "JUMO safetyM STB/STW 701150 Temperaturregler: wie verbinde ich es mit einem Android-Telefon (Verkabelung, Adapter, Klemmen) und erstelle eine Sicherung, vergleiche und stelle seine Parameter mit der ServMod App wieder her. Getestet: Alle Funktionen der App funktionieren auf einem Testmodul (29 November 2026). Nicht an einem Modul testen, das einen",
+"v": 3
+},
+"eedd163e39e85ccc": {
+"en": "Wykonaj kopię zapasową, porównaj, edytuj, przywróć i steruj silnikiem ręcznie na falownikach od Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance i Yaskawa oraz sprawdź przyczyny awarii. Przetestowane na rzeczywistych falownikach: Hitachi L200, WL200 i WJ-C1, Allen-Bradley PowerFlex 40 i 525, Danfoss FC 280, FC 302 i VLT 2800, Lenze 8400 przez CAN, Mitsubishi FR-E800 oraz Siemens MM420 i SIMOVERT P 6SE21. Częściowo przetestowane: Hitachi WJ200 i SJ200, Danfoss FC 51 i Schneider ATV320. Reszta zbudowana na podstawie instrukcji obsługi i nieprzetestowana na falowniku; status każdego falownika znajduje się na stronie Falowniki.",
+"tr": "Erstellen Sie eine Sicherung, vergleichen, bearbeiten, wiederherstellen und steuern Sie den Motor manuell an Frequenzumrichtern von Hitachi, Allen-Bradley, Danfoss, Lenze, Mitsubishi, Omron, Schneider, Siemens, Delta, INVT, ABB, Inovance und Yaskawa sowie prüfen Sie die Ursachen für Störungen. Getestet an realen Umrichtern: Hitachi L200, WL200 und WJ-C1, Allen-Bradley PowerFlex 40 und 525, Danfoss FC 280, FC 302 und VLT 2800, Lenze 8400 über CAN, Mitsubishi FR-E800 sowie Siemens MM420 und SIMOVERT P 6SE21. Teilweise getestet: Hitachi WJ200 und SJ200, Danfoss FC 51 und Schneider ATV320. Der Rest basiert auf der Bedienungsanleitung und wurde nicht an einem Umrichter getestet; der Status jedes Umrichters befindet sich auf der Seite Frequenzumrichter.",
+"v": 3
 }
 }

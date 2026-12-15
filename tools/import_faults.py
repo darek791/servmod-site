@@ -11,6 +11,8 @@ DRIVES = {  # export file -> (id, maker, title, models)
  "mitsubishi_fre800_faults": ("fre800", "Mitsubishi", "Mitsubishi FR-E800", "FR-E800"),
  "siemens_mm420_faults": ("mm420", "Siemens", "Siemens MICROMASTER 420", "6SE6420"),
  "siemens_v20_faults": ("v20", "Siemens", "Siemens SINAMICS V20", "6SL3210-5BB"),
+ "hitachi_sj200_faults": ("sj200", "Hitachi", "Hitachi SJ200", "SJ200"),
+ "lenze_8400_faults": ("lenze8400", "Lenze", "Lenze 8400 StateLine C", "8400"),
 }
 VERB = r"(?:check|look|compare|lengthen|enable|add|clear|replace|reduce|increase|make|ensure|verify|reset|remove|use|set|switch|try|measure|inspect|test|confirm|disconnect|shorten|lower|raise|reduce|fit|adjust|change|clean|tighten|wait|cycle|power)"
 def split(c):
