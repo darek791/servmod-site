@@ -506,3 +506,25 @@ def test_admin_give_licence_plans_and_notify(c):
     assert c.post("/api/admin/grant", json={"email": "g2@x.com", "plan": "pro"}, headers=H).json() == {"ok": True, "features": "PRO", "mailed": False}
     assert c.post("/api/admin/grant", json={"email": "g3@x.com", "plan": "all"}, headers=H).json()["features"] == "ALL"
     assert c.post("/api/admin/grant", json={"email": "g4@x.com", "plan": "bogus"}, headers=H).status_code == 400
+
+def test_lineorder_service_licence(c, tmp_path, monkeypatch):
+    import base64, hashlib
+    from cryptography.hazmat.primitives import hashes
+    lk = ec.generate_private_key(ec.SECP256R1()); kp = tmp_path / "lo.pem"
+    kp.write_bytes(lk.private_bytes(serialization.Encoding.PEM, serialization.PrivateFormat.PKCS8, serialization.NoEncryption()))
+    monkeypatch.setenv("LO_LICENSE_KEY", str(kp))
+    assert c.get("/api/admin/lo/list").status_code == 401
+    tok, _ = login(c, "boss@x.com"); c.post("/api/auth/verify", json={"token": tok}, headers=H)
+    r = c.post("/api/admin/lo/issue", json={"name": "J. Smith", "device": "abcd-efgh-ijkl-mnop", "systems": "1234-5678-9012", "months": 12}, headers=H)
+    assert r.status_code == 400 and "system code" in r.json()["detail"]  # bad Luhn digit
+    good = "123456789015"  # Luhn ok
+    r = c.post("/api/admin/lo/issue", json={"name": "J|Smith", "device": "abcd-efgh-ijkl-mnop", "systems": good, "months": 12}, headers=H)
+    assert r.status_code == 200, r.text
+    tag, p, s = r.json()["code"].split(".")
+    un = lambda x: base64.urlsafe_b64decode(x + "=" * (-len(x) % 4))
+    lk.public_key().verify(un(s), un(p), ec.ECDSA(hashes.SHA256()))
+    dev, feats, exp, name = un(p).decode().split("|")
+    assert tag == "LO1" and dev == "ABCDEFGHIJKLMNOP" and name == "J Smith" and int(exp) > 20260000
+    assert feats == "SVC,SYS:" + hashlib.sha256(b"LineOrder/lic/" + good.encode()).digest()[:4].hex().upper()
+    lst = c.get("/api/admin/lo/list").json()
+    assert lst["pub"].startswith("-----BEGIN PUBLIC KEY") and good not in str(lst) and lst["items"][0]["scope_note"] == "...9015"

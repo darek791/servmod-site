@@ -254,3 +254,6 @@ All POST/DELETE need header `X-Requested-With: servmod` and same-origin. SQLite 
 - APP_VERSION 0.99.351. JUMO safetyM and SIMOVERT P 6SE21 are Tested; new device page /equipment/hitachi-l200.html (Tested, RS-485 via ServMod Box); Hitachi SJ200 Partly tested. No SJ200 "read flaw" note on the site.
 - /guides.html and /wiring.html redirect (301) to /connect.html, also in pl/de/es/pt/fr/it (this replaces any older note about 404).
 - Translations: de/es/pt/fr/it imported 2026-12-07; pl and the new L200 / changed segments (about 65 per language) still English until the next run of translate_all_langs_v2.cmd.
+
+## Line Order service licences (2026-12-15)
+- Admin tab **Line Order** (`/api/admin/lo/list|issue|revoke`, `backend/servmod_api/lineorder.py`, table `lo_licences`): codes for local technicians of the owner's other project (Line Order System service app). Format as ServMod codes but tag `LO1` and its own key `/etc/servmod/lineorder_licence.key` (env `LO_LICENSE_KEY`), installed once by `tools/install_lineorder_key.cmd`. Payload DEVICE|FEATURES|EXP|NAME: DEVICE = 16 base32 chars of SHA-256 of the phone's key, FEATURES = `SVC,ALL` or `SVC,SYS:<8 hex>` per plant, EXP = last day YYYYMMDD. Full plant codes are not stored (only last 4 digits). Withdraw only marks the row: devices check offline.
