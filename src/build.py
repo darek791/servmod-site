@@ -31,6 +31,7 @@ def page(key, title, desc, body, path, extra_head="", noindex=False):
 <meta name="theme-color" content="#000000">
 <link rel="canonical" href="{DOMAIN}{path}">
 <link rel="icon" href="/assets/favicon.ico" sizes="48x48">
+<link rel="manifest" href="/manifest.webmanifest">
 <link rel="icon" href="/assets/icon-192.png" type="image/png" sizes="192x192">
 <link rel="apple-touch-icon" href="/assets/icon-180.png">
 <meta property="og:type" content="website"><meta property="og:site_name" content="ServMod">
@@ -988,6 +989,11 @@ def main():
         os.makedirs(os.path.dirname(os.path.join(OUT, name)), exist_ok=True)
         open(os.path.join(OUT, name), "w", encoding="utf-8").write(content)
     shutil.copy(os.path.join(HERE, "style.css"), os.path.join(OUT, "style.css"))
+    # installable web app (Chrome "Install app"): manifest plus a no-op service worker, nothing is cached
+    json.dump({"name": "ServMod", "short_name": "ServMod", "description": "Service toolbox for maintenance engineers", "start_url": "/account/?source=pwa", "scope": "/", "display": "standalone", "background_color": "#000000", "theme_color": "#000000",
+        "icons": [{"src": "/assets/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/assets/icon-512.png", "sizes": "512x512", "type": "image/png"}]},
+        open(os.path.join(OUT, "manifest.webmanifest"), "w"))
+    open(os.path.join(OUT, "sw.js"), "w").write("self.addEventListener('fetch',function(){});\n")
     ms = []
     for f in sorted(glob.glob(os.path.join(HERE, "..", "manuals_src", "data", "*.json"))):
         ms.append(json.load(open(f, encoding="utf-8")))

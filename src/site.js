@@ -127,3 +127,6 @@
 
 /* optional customer chat: shown only when the server has it switched on */
 (function(){try{fetch("/api/chat/status").then(function(r){return r.json()}).then(function(d){if(d&&d.enabled){var s=document.createElement("script");s.src="/chat.js?v=__CHATV__";s.defer=true;document.body.appendChild(s)}}).catch(function(){})}catch(e){}})();
+
+/* lets Chrome offer "Install app" */
+(function(){try{if("serviceWorker" in navigator)navigator.serviceWorker.register("/sw.js")}catch(e){}})();
