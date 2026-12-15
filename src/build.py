@@ -582,7 +582,7 @@ def account():
 </section>
 <section id="a-admin" hidden>
   <h2 style="font-size:1.5rem;margin:40px 0 10px">Admin</h2>
-  <div class="adchips" style="margin:0 0 14px"><button type="button" class="chip on" data-tab="lic">Licences</button> <button type="button" class="chip" data-tab="req">Requests</button> <button type="button" class="chip" data-tab="sup">Support</button> <button type="button" class="chip" data-tab="vis">Visits</button> <button type="button" class="chip" data-tab="grant">Give licence</button></div>
+  <div class="adchips" style="margin:0 0 14px"><button type="button" class="chip on" data-tab="lic">Licences</button> <button type="button" class="chip" data-tab="req">Requests</button> <button type="button" class="chip" data-tab="sup">Support</button> <button type="button" class="chip" data-tab="vis">Visits</button> <button type="button" class="chip" data-tab="grant">Give licence</button> <button type="button" class="chip" data-tab="lo">Line Order</button></div>
   <div id="ad-p-lic">
     <label for="ad-q" class="hint">Search by e-mail, Device ID, Google Play id (play-...), order id or licence number</label>
     <input id="ad-q" type="search" placeholder="e.g. john@, play-7d8b, ABCD-1234, #12" autocomplete="off" style="width:100%;max-width:560px">
@@ -594,6 +594,20 @@ def account():
   <div id="ad-p-req" hidden><div id="ad-r"></div></div>
   <div id="ad-p-sup" hidden><div id="ad-t"></div></div>
   <div id="ad-p-vis" hidden><div id="ad-v"></div></div>
+  <div id="ad-p-lo" hidden>
+  <form class="f" id="a-lo" style="max-width:560px" novalidate>
+  <p class="hint">Service licence for the Line Order System service app (local technicians). The technician opens the app, copies the Device ID from the Licence screen and sends it to you. The code works only on that phone, only for the plants given here, until the end date.</p>
+  <div class="row"><div><label for="lo-name">Technician name</label><input id="lo-name" maxlength="40" placeholder="e.g. J. Smith, Maintenance"></div>
+  <div><label for="lo-dev">Device ID</label><input id="lo-dev" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX"></div></div>
+  <div><label for="lo-sys">System codes (plants), comma separated</label><input id="lo-sys" autocomplete="off" inputmode="numeric" placeholder="1234-5678-9012"></div>
+  <div><label><input id="lo-all" type="checkbox"> All plants (only for people you fully trust)</label></div>
+  <div class="row"><div><label for="lo-months">Valid for</label><select id="lo-months"><option value="1">1 month</option><option value="3">3 months</option><option value="6">6 months</option><option value="12" selected>1 year</option><option value="24">2 years</option><option value="0">No end date</option></select></div>
+  <div><label for="lo-note">Note (optional)</label><input id="lo-note" maxlength="120" placeholder="e.g. company, phone"></div></div>
+  <div><button class="btn" type="submit">Make licence code</button></div></form>
+  <div id="lo-out" style="margin-top:16px"></div>
+  <h3 style="margin:24px 0 8px">Issued</h3><div id="lo-list"></div>
+  <details style="margin-top:14px"><summary class="hint">Public key (must match the one in the firmware and apps)</summary><pre id="lo-pub" style="font-size:.75rem;white-space:pre-wrap"></pre></details>
+  </div>
   <div id="ad-p-grant" hidden>
   <form class="f" id="a-grant" style="max-width:560px" novalidate>
   <p class="hint">Gives a free licence to this e-mail straight away, no payment. Nothing is sent to the customer unless the box below is ticked.</p>

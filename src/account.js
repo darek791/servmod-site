@@ -33,7 +33,7 @@ function licLoad(more){
     if(more) $('ad-lr').insertAdjacentHTML('beforeend',html); else $('ad-lr').innerHTML=html||'<p class="hint">Nothing found.</p>';
     lic.off+=r.items.length; $('ad-lm').style.display=r.more?'':'none';
   }).catch(function(x){say(x.message,'err')})}
-function tabs(name){['lic','vis','req','sup','grant'].forEach(function(t){var p=$('ad-p-'+t), b=document.querySelector('[data-tab="'+t+'"]'); if(p) p.hidden=(t!==name); if(b) b.className='chip'+(t===name?' on':'')})}
+function tabs(name){['lic','vis','req','sup','grant','lo'].forEach(function(t){var p=$('ad-p-'+t), b=document.querySelector('[data-tab="'+t+'"]'); if(p) p.hidden=(t!==name); if(b) b.className='chip'+(t===name?' on':'')})}
 function admin(){ $('a-admin').hidden=false; licLoad(false); api('GET','/api/admin/overview').then(function(o){
   (function(){var v=o.visits||{daily:[]};var max=Math.max.apply(null,[1].concat(v.daily.map(function(d){return d.views})));
     function row(n,t){return '<b>'+n+'</b>: '+(t?t.views:0)+' views · '+(t?t.visitors:0)+' visitors · '+(t?t.downloads:0)+' APK clicks · '+(t?t.play:0)+' Google Play clicks'}
@@ -71,9 +71,18 @@ document.addEventListener('click',function(e){var t=e.target, id; if(t.closest) 
   else if((id=t.getAttribute&&t.getAttribute('data-purge'))){e.preventDefault(); if(confirm('Delete disabled licence #'+id+' and its phone list permanently?\n\nOnly clears the list. The order stays on record. Cannot be undone.')) api('POST','/api/admin/purge',{id:+id}).then(function(){licLoad(false)}).catch(function(x){say(x.message,'err')})}
   else if((id=t.getAttribute&&t.getAttribute('data-pacc'))){e.preventDefault(); if(confirm('Delete this account permanently? It has no licence. Cannot be undone.')) api('POST','/api/admin/purge',{user_id:+id}).then(function(){licLoad(false)}).catch(function(x){say(x.message,'err')})}
   else if((id=t.getAttribute&&t.getAttribute('data-grp'))){e.preventDefault(); lic.grp=id; licLoad(false)}
-  else if((id=t.getAttribute&&t.getAttribute('data-tab'))){e.preventDefault(); tabs(id)}
+  else if((id=t.getAttribute&&t.getAttribute('data-tab'))){e.preventDefault(); tabs(id); if(id==='lo') loLoad()}
+  else if((id=t.getAttribute&&t.getAttribute('data-lorev'))){e.preventDefault(); if(confirm('Mark licence #'+id+' as withdrawn?\n\nDevices check codes offline, so the code keeps working until its end date. Use short periods for people who may leave.')) api('POST','/api/admin/lo/revoke',{id:+id}).then(loLoad)}
+  else if((id=t.getAttribute&&t.getAttribute('data-locopy'))){e.preventDefault(); var el=$('loc-'+id); if(el&&navigator.clipboard) navigator.clipboard.writeText(el.textContent).then(function(){say('Code copied.')})}
   else if(t.id==='ad-lm'){licLoad(true)}
   else if(t.id==='a-del'){ if(confirm('Delete your account and licences permanently? This cannot be undone.')) api('DELETE','/api/me').then(function(){show('a-login');say('Your account was deleted.')}) } });
+function loExp(x){x=String(x);return x==='0'?'no end date':'until '+x.slice(0,4)+'-'+x.slice(4,6)+'-'+x.slice(6,8)}
+function loLoad(){api('GET','/api/admin/lo/list').then(function(r){$('lo-pub').textContent=r.pub||'Signing key not installed on the server yet.';
+  $('lo-list').innerHTML=r.items.length?r.items.map(function(l){return '<div class="mhit"><b>'+esc(l.name)+'</b> <span class="hint">#'+l.id+' · '+esc(l.device)+' · '+esc(l.scope_note)+' · '+loExp(l.exp)+' · '+date(l.created)+(l.revoked?' · <b>WITHDRAWN</b>':'')+'</span>'+(l.note?'<p class="hint">'+esc(l.note)+'</p>':'')+'<p style="word-break:break-all;font-size:.8rem"><code id="loc-'+l.id+'">'+esc(l.code)+'</code></p><p class="hint"><a href="#" data-locopy="'+l.id+'">Copy code</a>'+(l.revoked?'':' · <a href="#" data-lorev="'+l.id+'">Withdraw</a>')+'</p></div>'}).join(''):'<p class="hint">None yet.</p>'}).catch(function(x){say(x.message,'err')})}
+$('a-lo').addEventListener('submit',function(e){e.preventDefault();
+  api('POST','/api/admin/lo/issue',{name:$('lo-name').value,device:$('lo-dev').value,systems:$('lo-sys').value,all:$('lo-all').checked,months:+$('lo-months').value,note:$('lo-note').value}).then(function(r){
+    $('lo-out').innerHTML='<p>Licence code for '+esc($('lo-name').value)+' ('+loExp(r.exp)+'). Send it to the technician; they paste it in the service app, Licence screen.</p><p style="word-break:break-all"><code>'+esc(r.code)+'</code></p>';
+    if(navigator.clipboard) navigator.clipboard.writeText(r.code).catch(function(){}); say('Licence code made and copied.'); loLoad()}).catch(function(x){say(x.message,'err')})});
 $('ad-q').addEventListener('input',function(){clearTimeout(lic.tmr);lic.tmr=setTimeout(function(){lic.q=$('ad-q').value.trim();licLoad(false)},300)});
 function grantSync(){var p=$('g-plan').value; $('g-years').disabled=(p==='all'||p==='pro')}
 $('g-plan').addEventListener('change',grantSync); grantSync();
