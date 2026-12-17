@@ -914,7 +914,7 @@ def _build_i18n(bust):
     for k, v in FLAG_SVG.items(): open(os.path.join(OUT, "assets", "flags", k + ".svg"), "w", encoding="utf-8").write(v)
     sys.path.insert(0, os.path.join(HERE, "..", "tools"))
     import translate_site as T
-    def urlpath(n): return "/" + ("" if n == "index.html" else n[:-10] + "/" if n.endswith("/index.html") else n)
+    def urlpath(n): return "/" + ("" if n == "index.html" else n[:-10] if n.endswith("/index.html") else n)
     pages = {}
     for n, c in PAGES.items():
         up = urlpath(n)
