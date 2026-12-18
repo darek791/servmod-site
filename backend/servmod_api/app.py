@@ -356,6 +356,38 @@ async def grant(req: Request):
             f"It works on up to {seats} phone{'s' if seats > 1 else ''}.\n\nQuestions: reply to this e-mail.\n\nServMod")
     return {"ok": True, "features": feats, "mailed": mailed}
 
+@app.post("/api/admin/activate")
+async def admin_activate(req: Request):
+    """Gives a phone a licence by Device ID alone (no e-mail, no login). The app collects the code via /api/activation/check."""
+    a = admin(req); d = await body(req)
+    dev = str(d.get("device_id", "")).strip().upper()
+    if not core.DEVICE_RE.match(dev): raise HTTPException(400, "invalid Device ID")
+    name = str(d.get("name", "")).strip()[:60]
+    feats = _grant_features({"plan": d.get("plan") or "all", "years": d.get("years", 1)})
+    try: key = licence.load_key()
+    except Exception: raise HTTPException(503, "licence signing is not configured yet")
+    u = core._user_for(f"device-{dev.lower()}@activation.invalid")
+    core.q("UPDATE entitlements SET revoked=1 WHERE user_id=?", (u["id"],))  # a second activation of the same phone replaces the first
+    cur = core.q("INSERT INTO entitlements(user_id,product,features,seats,source,created) VALUES(?,?,?,?,?,?)",
+                 (u["id"], "servmod", feats, 1, "admin:" + a["email"], core.now()))
+    code = licence.make_code(key, dev, feats, 0, name or "admin")
+    core.q("INSERT INTO licences(entitlement_id,device_id,label,code,created) VALUES(?,?,?,?,?)", (cur.lastrowid, dev, name, code, core.now()))
+    core.audit(a["email"], "activate-device", f"{dev}:{feats}")
+    return {"ok": True, "device_id": dev, "features": feats}
+
+@app.post("/api/activation/check")
+async def activation_check(req: Request):
+    """Public (app, variant web): the code an admin prepared for this Device ID, or none. Repeatable; a disabled licence gives none."""
+    d = await body(req)
+    dev = str(d.get("device_id", "")).strip().upper()
+    if not core.DEVICE_RE.match(dev): raise HTTPException(400, "invalid Device ID")
+    if not core.rate_ok("act-ip:" + ip(req), 60, 3600) or not core.rate_ok("act-dev:" + dev, 20, 3600): raise HTTPException(429, "too many requests")
+    r = core.q("SELECT l.code FROM licences l JOIN entitlements e ON e.id=l.entitlement_id JOIN users u ON u.id=e.user_id "
+               "WHERE l.device_id=? AND l.released IS NULL AND e.revoked=0 AND u.email LIKE 'device-%@activation.invalid' ORDER BY l.id DESC LIMIT 1", (dev,)).fetchone()
+    if not r: return {"status": "none"}
+    if not core.q("SELECT 1 FROM audit WHERE action='activation-pickup' AND detail=?", (dev,)).fetchone(): core.audit("app", "activation-pickup", dev)
+    return {"status": "ready", "code": r["code"]}
+
 @app.post("/api/admin/revoke")
 async def revoke(req: Request):
     a = admin(req); d = await body(req)

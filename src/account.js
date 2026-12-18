@@ -88,6 +88,8 @@ function grantSync(){var p=$('g-plan').value; $('g-years').disabled=(p==='all'||
 $('g-plan').addEventListener('change',grantSync); grantSync();
 $('a-grant').addEventListener('submit',function(e){e.preventDefault();var em=$('g-email').value.trim(); if(!em) return say('Enter the customer e-mail.','err');
   api('POST','/api/admin/grant',{email:em,seats:+$('g-seats').value||1,plan:$('g-plan').value,years:+$('g-years').value||1,notify:$('g-notify').checked}).then(function(r){say('Licence given to '+em+' ('+featl(r.features)+')'+(r.mailed?'; e-mail sent.':'; no e-mail sent.'));$('g-email').value='';licLoad(false);tabs('lic')}).catch(function(x){say(x.message,'err')})});
+$('a-act').addEventListener('submit',function(e){e.preventDefault();var dv=$('x-dev').value.trim().toUpperCase(); if(!/^[0-9A-Z]{4}(-[0-9A-Z]{4}){3}$/.test(dv)) return say('Device ID must look like XXXX-XXXX-XXXX-XXXX.','err');
+  api('POST','/api/admin/activate',{device_id:dv,name:$('x-name').value.trim(),plan:$('x-plan').value,years:1}).then(function(r){say('Device '+r.device_id+' activated ('+featl(r.features)+'). The app collects the code when it is opened.');$('x-dev').value='';$('x-name').value='';licLoad(false);tabs('lic')}).catch(function(x){say(x.message,'err')})});
 // magic link: #t=TOKEN (fragment never reaches servers or logs)
 var m=/[#&]t=([\w-]+)/.exec(location.hash);
 if(m){ history.replaceState(null,'',location.pathname); say('Signing you in…');

@@ -528,3 +528,21 @@ def test_lineorder_service_licence(c, tmp_path, monkeypatch):
     assert feats == "SVC,SYS:" + hashlib.sha256(b"LineOrder/lic/" + good.encode()).digest()[:4].hex().upper()
     lst = c.get("/api/admin/lo/list").json()
     assert lst["pub"].startswith("-----BEGIN PUBLIC KEY") and good not in str(lst) and lst["items"][0]["scope_note"] == "...9015"
+
+
+def test_admin_activate_and_pickup(c):
+    dev = "ABCD-1234-EF56-7890"
+    assert c.post("/api/activation/check", json={"device_id": dev}, headers=H).json() == {"status": "none"}
+    tok, _ = login(c, "boss@x.com"); c.post("/api/auth/verify", json={"token": tok}, headers=H)
+    r = c.post("/api/admin/activate", json={"device_id": "bad"}, headers=H); assert r.status_code == 400
+    assert c.post("/api/admin/activate", json={"device_id": dev.lower(), "name": "Antony"}, headers=H).json()["features"] == "ALL"
+    a = c.post("/api/activation/check", json={"device_id": dev}, headers=H).json()
+    assert a["status"] == "ready" and a["code"].startswith("WL1.")
+    from servmod_api import licence
+    assert licence.verify_code(c.key.public_key(), a["code"]) and licence.code_features(a["code"]) == "ALL"
+    assert c.post("/api/activation/check", json={"device_id": dev}, headers=H).json() == a  # idempotent
+    items = c.get("/api/admin/licences?group=admin", headers=H).json()["items"]
+    assert items[0]["devices"][0]["device_id"] == dev
+    c.post("/api/admin/revoke", json={"id": items[0]["id"]}, headers=H)
+    assert c.post("/api/activation/check", json={"device_id": dev}, headers=H).json() == {"status": "none"}
+    assert c.post("/api/activation/check", json={"device_id": dev}).status_code == 403

@@ -619,6 +619,13 @@ def account():
   <div class="row"><div><label for="g-seats">Phones</label><input id="g-seats" type="number" min="1" max="20" value="1"></div></div>
   <div><label><input id="g-notify" type="checkbox" checked> E-mail the customer how to activate it</label></div>
   <div><button class="btn" type="submit">Give licence</button></div></form>
+  <form class="f" id="a-act" style="max-width:560px;margin-top:26px" novalidate>
+  <h3>Activate a phone by Device ID</h3>
+  <p class="hint">No e-mail, no login. The app on that phone collects the code itself (Settings &gt; Subscription, or at start-up). Disable it later under Licences &gt; Given free.</p>
+  <div><label for="x-dev">Device ID</label><input id="x-dev" placeholder="XXXX-XXXX-XXXX-XXXX" autocapitalize="characters" autocomplete="off"></div>
+  <div><label for="x-name">Name (optional)</label><input id="x-name" maxlength="60"></div>
+  <div><label for="x-plan">What it gets</label><select id="x-plan"><option value="all">Everything (Pro + Subscription, no end date)</option><option value="pro">Pro only</option><option value="pro_sub">Pro + Subscription for 1 year</option></select></div>
+  <div><button class="btn" type="submit">Activate device</button></div></form>
   </div>
 </section></div>"""
     return page("", "Your account", "Sign in to ServMod to manage your licence and activation codes.", body, "/account/", extra_head='<script src="/account.js" defer></script>', noindex=True)
